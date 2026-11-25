@@ -16,6 +16,8 @@
 <script src="../../pwa.js" defer></script>
 <script src="../../timezone.js"></script>
 <script src="../../severity.js"></script>
+<script src="../../watchlist.js"></script>
+<script src="../../roster-page.js"></script>
 <title>MLB Roster Monitor</title>
 
 <style>
@@ -226,6 +228,7 @@ async function loadDashboard(){
 
     summary=await fetchJson("../../data/mlb/summary.json");
     statusRows=await fetchJson("../../data/mlb/status.json");
+    selectedCode=RosterPage.initialTeam(statusRows,selectedCode);   // ?team=CODE deep link (roster-page.js)
 
     try{
       allChanges=await fetchJson("../../logs/mlb/all_changes.json");
@@ -615,7 +618,5 @@ function exportCsv(){
 loadDashboard();
 </script>
 
-<script src="../../watchlist.js"></script>
-<script src="../../roster-page.js"></script>
 </body>
 </html>

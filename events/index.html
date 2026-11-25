@@ -76,6 +76,7 @@ h1{margin:0;font-size:42px}.subtitle{margin-top:8px;color:#cbd5e1}
 .side .noimg{width:20px;height:20px;flex:none}
 .tname{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px;font-weight:700}
 .tname .short{display:none}
+a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underline}a.tname:focus-visible{outline:3px solid #2563eb;outline-offset:2px;border-radius:4px}
 .side .at{color:var(--muted);font-size:12px;font-weight:700;margin-right:-4px}
 .score{flex:none;min-width:28px;text-align:right;font-size:15px;font-weight:900;font-variant-numeric:tabular-nums}
 .side.win .tname,.side.win .score{font-weight:900}
@@ -204,12 +205,14 @@ h1{margin:0;font-size:42px}.subtitle{margin-top:8px;color:#cbd5e1}
     w.appendChild(st); w.appendChild(el('span', 'lg', ev.league))
     return w
   }
-  function side(t, score, cls, sec, isHome, neutral) {
+  function side(t, score, cls, sec, isHome, neutral, leagueKey) {
     var s = el('div', 'side ' + cls)
     if (t.logo) { var img = el('img'); img.src = t.logo; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.width = 20; img.height = 20; s.appendChild(img) }
     else s.appendChild(el('span', 'noimg'))
     if (isHome) { var at = el('span', 'at', neutral ? 'vs' : '@'); at.title = neutral ? 'Neutral site' : 'Home team'; s.appendChild(at) }
-    var n = el('span', 'tname'); n.appendChild(el('span', 'full', t.name)); n.appendChild(el('span', 'short', t.shortName || t.name)); n.title = t.name + (isHome ? (neutral ? ' (neutral site, listed home)' : ' (home)') : ' (away)')
+    // a monitored team links to its roster page (by its roster code); an unmonitored opponent stays plain text
+    var n = t.rosterCode ? el('a', 'tname') : el('span', 'tname')
+    if (t.rosterCode) n.href = '../leagues/' + leagueKey + '/?team=' + encodeURIComponent(t.rosterCode); n.appendChild(el('span', 'full', t.name)); n.appendChild(el('span', 'short', t.shortName || t.name)); n.title = t.name + (isHome ? (neutral ? ' (neutral site, listed home)' : ' (home)') : ' (away)')
     s.appendChild(n)
     s.appendChild(el('span', 'score', sec === 'live' || sec === 'finished' ? (score === null ? '–' : String(score)) : ''))
     return s
@@ -222,8 +225,8 @@ h1{margin:0;font-size:42px}.subtitle{margin-top:8px;color:#cbd5e1}
     pin.addEventListener('click', function () { var t0 = performance.now(); state.pins = G.togglePin(state.pins, ev.eventId, now()); G.writePins(localStorage, state.pins); render(); perf.pinMs = (performance.now() - t0).toFixed(1); restartPolling() })
     r.appendChild(pin); r.appendChild(statusCell(ev))
     var teams = el('div', 'teams'), hs = ev.score.home, as = ev.score.away, done = sec === 'finished' && hs !== null && as !== null && hs !== as
-    teams.appendChild(side(ev.away, as, done ? (as > hs ? 'win' : 'lose') : '', sec, false, ev.neutralSite))
-    teams.appendChild(side(ev.home, hs, done ? (hs > as ? 'win' : 'lose') : '', sec, true, ev.neutralSite))
+    teams.appendChild(side(ev.away, as, done ? (as > hs ? 'win' : 'lose') : '', sec, false, ev.neutralSite, ev.leagueKey))
+    teams.appendChild(side(ev.home, hs, done ? (hs > as ? 'win' : 'lose') : '', sec, true, ev.neutralSite, ev.leagueKey))
     if (ev.neutralSite && ev.venue) teams.appendChild(el('div', 'venue', ev.venue))
     r.appendChild(teams)
     // details: built from what the page already has (schedule + last live overlay) - no extra request

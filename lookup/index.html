@@ -63,6 +63,7 @@ details.review ul{margin:6px 0 0;padding-left:18px;max-height:180px;overflow:aut
 .issue{color:var(--yellow);font-weight:700}
 /* results */
 .summary{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+a.team-link{color:inherit;text-decoration:underline;text-decoration-color:#94a3b8}a.team-link:hover{text-decoration-color:currentColor}
 .count{padding:5px 10px;border-radius:999px;background:#f1f5f9;font-size:12px;font-weight:800}
 .results{width:100%;border-collapse:collapse;font-size:14px}
 .results th,.results td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
@@ -238,7 +239,8 @@ function clearAll(){
 // --- lookup ---
 function candidateLine(c){
   const st=c.rosterStatus&&c.rosterStatus!=='ACTIVE'?` · roster status ${esc(c.rosterStatus)}`:''
-  return `<li>${esc(c.name)} - <b>${esc(c.team)}</b> (${esc(c.league)}${c.position?', '+esc(c.position):''})${st}${c.sourceIssue?' · source issue, last good roster':''}</li>`
+  const team=c.leagueKey&&c.teamCode?`<a class="team-link" href="../leagues/${esc(c.leagueKey)}/?team=${encodeURIComponent(c.teamCode)}">${esc(c.team)}</a>`:esc(c.team)
+  return `<li>${esc(c.name)} - <b>${team}</b> (${esc(c.league)}${c.position?', '+esc(c.position):''})${st}${c.sourceIssue?' · source issue, last good roster':''}</li>`
 }
 function renderResults(results){
   lastResults=results
@@ -252,7 +254,7 @@ function renderResults(results){
     let team='—',league='—',position='—'
     if(r.match){
       const m=r.match
-      team=`${esc(m.team)}<div class="meta">${m.name!==r.input.trim()?'Roster name: '+esc(m.name)+' · ':''}roster checked ${esc(gmt(m.checkedAt))}${m.sourceIssue?' · source issue, last good roster':''}</div>`
+      team=`<a class="team-link" href="../leagues/${esc(m.leagueKey)}/?team=${encodeURIComponent(m.teamCode)}">${esc(m.team)}</a><div class="meta">${m.name!==r.input.trim()?'Roster name: '+esc(m.name)+' · ':''}roster checked ${esc(gmt(m.checkedAt))}${m.sourceIssue?' · source issue, last good roster':''}</div>`
       league=esc(m.league); position=esc(m.position||'—')
     }else if(r.status==='Ambiguous'){
       team=`<b>${r.candidates.length} current teams - not chosen:</b><ul class="cands">${r.candidates.map(candidateLine).join('')}</ul>`

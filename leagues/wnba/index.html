@@ -16,6 +16,8 @@
 <script src="../../pwa.js" defer></script>
 <script src="../../timezone.js"></script>
 <script src="../../severity.js"></script>
+<script src="../../watchlist.js"></script>
+<script src="../../roster-page.js"></script>
 <title>WNBA Roster Monitor</title>
 
 <style>
@@ -222,6 +224,7 @@ async function loadDashboard(){
 
     summary=await fetchJson("../../data/wnba/summary.json");
     statusRows=await fetchJson("../../data/wnba/status.json");
+    selectedCode=RosterPage.initialTeam(statusRows,selectedCode);   // ?team=CODE deep link (roster-page.js)
 
     try{
       allChanges=await fetchJson("../../logs/wnba/all_changes.json");
@@ -582,7 +585,5 @@ function exportCsv(){
 loadDashboard();
 </script>
 
-<script src="../../watchlist.js"></script>
-<script src="../../roster-page.js"></script>
 </body>
 </html>

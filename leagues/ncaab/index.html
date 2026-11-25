@@ -16,6 +16,8 @@
 <script src="../../pwa.js" defer></script>
 <script src="../../timezone.js"></script>
 <script src="../../severity.js"></script>
+<script src="../../watchlist.js"></script>
+<script src="../../roster-page.js"></script>
 <script src="../../roster-bundle.js"></script>
 <title>NCAAB Roster Monitor</title>
 <style>
@@ -298,6 +300,7 @@ async function loadDashboard(){
     const t0=performance.now();
     // first load only (a refresh never switches the selected team)
     if(firstLoad)selectedCode=defaultTeam(statusRows,DEFAULT_TEAM);
+    selectedCode=RosterPage.initialTeam(statusRows,selectedCode);   // ?team=CODE deep link (roster-page.js)
     firstLoad=false;
     renderSummary(); renderConferences(); renderTeamOptions(); renderChanges(); renderSelectedTeam(); renderBulkPositions(); renderBulkTeams();
     document.documentElement.dataset.renderMs=String(Math.round(performance.now()-t0));
@@ -635,7 +638,5 @@ function exportBulkRosterCsv(){
 loadDashboard();
 </script>
 
-<script src="../../watchlist.js"></script>
-<script src="../../roster-page.js"></script>
 </body>
 </html>

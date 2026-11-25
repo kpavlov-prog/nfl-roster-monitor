@@ -16,6 +16,8 @@
 <script src="../../pwa.js" defer></script>
 <script src="../../timezone.js"></script>
 <script src="../../severity.js"></script>
+<script src="../../watchlist.js"></script>
+<script src="../../roster-page.js"></script>
 <title>NFL Roster Monitor</title>
 <style>
 :root{
@@ -505,6 +507,7 @@ async function loadDashboard(){
     rosters=loadedRosters;
     historyCache={};
 
+    selectedCode=RosterPage.initialTeam(statusRows,selectedCode);   // ?team=CODE deep link (roster-page.js)
     if(!statusRows.find(r=>r.teamCode===selectedCode)&&statusRows.length){
       selectedCode=statusRows[0].teamCode;
     }
@@ -976,7 +979,5 @@ renderBulkPositionFilters();
 loadDashboard();
 setInterval(loadDashboard,24*60*60*1000);
 </script>
-<script src="../../watchlist.js"></script>
-<script src="../../roster-page.js"></script>
 </body>
 </html>
