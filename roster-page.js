@@ -12,6 +12,8 @@
  *                title on every selection; a MutationObserver puts the star back, so the pages need no edits.
  *   Players      roster names in the selected-team panel link to the player profile (player/player.js rules:
  *                NCAAB by ESPN athlete id from data-pid, other leagues by team + exact name).
+ *   Freshness    next to the status line: "⚠ Scheduled refresh late / overdue" when the league's last successful run
+ *                (summary.lastRunFinished) is older than the cadence allows (freshness.js). Shown only when late.
  *   Severity     All / High / Important / Info filter above Latest Changes (RosterSeverity, severity.js); the page
  *                filters its own list before slicing it, so the unchecked total and "Checked" buttons stay correct.
  *
@@ -92,6 +94,25 @@
       .observe(title, { childList: true, subtree: true, characterData: true })
     window.addEventListener('storage', function (e) { if (e.key === W.KEY) mount() })
     mount()
+
+    // ---------------------------------------------------------------- freshness (derived, never stored)
+    var statusEl = document.getElementById('status')
+    if (statusEl && window.RosterFreshness) {
+      var fs = document.createElement('style'); fs.textContent = '.rp-fresh{display:inline-block;margin-left:10px;padding:2px 9px;border-radius:999px;background:#fef3c7;color:#92400e;font-size:12px;font-weight:800}'; document.head.appendChild(fs)
+      var fresh = function () {
+        var iso = null; try { iso = typeof summary === 'object' && summary ? summary.lastRunFinished : null } catch (e) { iso = null }   // eslint-disable-line no-undef
+        var old = statusEl.parentNode.querySelector('.rp-fresh')
+        if (!iso) { if (old) old.remove(); return }
+        var f = window.RosterFreshness.state(iso, 'roster', Date.now())
+        if (f.state === 'ok') { if (old) old.remove(); return }
+        var chip = old || document.createElement('span'); chip.className = 'rp-fresh'; chip.setAttribute('role', 'status')
+        chip.textContent = window.RosterFreshness.notice(f)
+        chip.title = 'Last successful check ' + window.RosterFreshness.ageText(f.ageMs) + '. The data shown is from that check; the scheduled refresh has not landed yet.'
+        if (!old) statusEl.parentNode.insertBefore(chip, statusEl.nextSibling)
+      }
+      new MutationObserver(fresh).observe(statusEl, { childList: true, characterData: true, subtree: true })
+      setInterval(fresh, 5 * 60e3); fresh()
+    }
 
     // ---------------------------------------------------------------- player profile links
     var teamBox = document.getElementById('selectedTeam')

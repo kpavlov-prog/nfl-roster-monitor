@@ -28,3 +28,10 @@ test('age text and non-colour badges', () => {
   assert.equal(F.ageText(3 * 86400e3), '3 days ago'); assert.equal(F.ageText(null), '–')
   assert.deepEqual(['ok', 'late', 'overdue', 'unknown'].map(F.badgeText), ['OK', '⚠ LATE', '⚠ OVERDUE', '? UNKNOWN'])
 })
+
+test('compact status-line notice', () => {
+  assert.equal(F.notice(F.state(ago(2), 'roster', NOW)), '')
+  assert.equal(F.notice(F.state(ago(45.5), 'roster', NOW)), '⚠ Scheduled refresh overdue · 45h 30min ago')
+  assert.equal(F.notice(F.state(ago(12), 'events', NOW)), '⚠ Scheduled refresh late · 12h ago')
+  assert.equal(F.notice(F.state(new Date(NOW + 3 * 3600e3).toISOString(), 'roster', NOW)), '? Check time is in the future')
+})

@@ -46,20 +46,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-
-          git add data/ncaab logs/ncaab
-
-          if git diff --cached --quiet; then
-            echo "No NCAAB data changes"
-            exit 0
-          fi
-
-          git commit -m "Update NCAAB roster data"
-
-          # Another league's job may have pushed meanwhile: rebase this data-only commit and retry.
-          for attempt in 1 2 3; do
-            git pull --rebase origin main && git push && exit 0
-            echo "push attempt $attempt failed; retrying"
-            sleep 10
-          done
-          exit 1
+          # commit once; rebase + push with retries on GitHub 5xx / network errors; stops on a real conflict (never forces)
+          python scripts/commit_and_push.py --message "Update NCAAB roster data" --paths data/ncaab logs/ncaab

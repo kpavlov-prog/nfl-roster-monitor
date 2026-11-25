@@ -16,6 +16,7 @@
 <script src="../pwa.js" defer></script>
 <script src="../timezone.js"></script>
 <script src="games.js"></script>
+<script src="../freshness.js"></script>
 <title>Games - Roster Monitor</title>
 <style>
 :root{--bg:#081226;--text:#111827;--muted:#64748b;--line:#e5e7eb;--blue:#2563eb;--purple:#7c3aed;--live:#e11d48;--live-bg:#fff1f2}
@@ -283,6 +284,8 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
     if (state.loadError) { s.textContent = 'Game data unavailable'; return }
     if (!state.doc) { s.textContent = 'Loading games...'; return }
     s.appendChild(document.createTextNode('Schedule updated: ' + (T ? T.format(state.doc.generatedAt) : state.doc.generatedAt)))
+    var F = window.RosterFreshness, f = F && F.state(state.doc.generatedAt, 'events', now())
+    if (f && f.state !== 'ok') { s.appendChild(document.createTextNode(' · ')); s.appendChild(el('span', 'stale', F.notice(f))) }
     if (state.lastLive) s.appendChild(document.createTextNode(' · Live scores refreshed: ' + T.format(state.lastLive)))
     var p = state.poller && G.plan(state.events, now(), state.pins), stale = p && state.poller.stale(now(), p)
     if (stale && stale.length) { s.appendChild(document.createTextNode(' · ')); s.appendChild(el('span', 'stale', 'Live data may be stale (' + stale.map(function (k) { return k.toUpperCase() }).join(', ') + ')')) }

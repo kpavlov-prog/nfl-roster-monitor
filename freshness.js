@@ -35,5 +35,10 @@
   }
   /** Short status label, never colour-only: "OK", "⚠ LATE", "⚠ OVERDUE", "? UNKNOWN". */
   function badgeText(s) { return s === 'ok' ? 'OK' : s === 'late' ? '⚠ LATE' : s === 'overdue' ? '⚠ OVERDUE' : '? UNKNOWN' }
-  return { THRESHOLDS: THRESHOLDS, state: state, ageText: ageText, badgeText: badgeText, TEXT: TEXT }
+  /** Compact one-line notice for a status line: "⚠ Scheduled refresh overdue · 45h 10min ago" ("" when OK). */
+  function notice(f) {
+    if (!f || f.state === 'ok') return ''
+    return (f.state === 'unknown' ? '? ' : '⚠ ') + f.text + (f.state !== 'unknown' && f.ageMs !== null ? ' · ' + ageText(f.ageMs) : '')
+  }
+  return { THRESHOLDS: THRESHOLDS, state: state, ageText: ageText, badgeText: badgeText, notice: notice, TEXT: TEXT }
 })

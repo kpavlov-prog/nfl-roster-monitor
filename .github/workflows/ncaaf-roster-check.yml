@@ -40,6 +40,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ncaaf logs/ncaaf
-          git diff --cached --quiet || git commit -m "Update NCAAF roster data"
-          git push
+          # commit once; rebase + push with retries on GitHub 5xx / network errors; stops on a real conflict (never forces)
+          python scripts/commit_and_push.py --message "Update NCAAF roster data" --paths data/ncaaf logs/ncaaf
