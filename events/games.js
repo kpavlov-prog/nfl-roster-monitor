@@ -283,6 +283,54 @@
     return Object.keys(p.leagues).filter(function (k) { var s = self.leagueState[k]; return s && s.failures > 0 && (!s.lastOk || nowMs - s.lastOk > POLL.staleAfterMs) })
   }
 
+  // ---------------------------------------------------------------- game details (from data already on the page)
+  var PERIOD = { nfl: 'Quarter', ncaaf: 'Quarter', nba: 'Quarter', wnba: 'Quarter', ncaab: 'Half', nhl: 'Period', mlb: 'Inning' }
+  var REGULATION = { nfl: 4, ncaaf: 4, nba: 4, wnba: 4, ncaab: 2, nhl: 3, mlb: 9 }
+  function ordinal(n) { var s = ['th', 'st', 'nd', 'rd'], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]) }
+  /** "Quarter 3", "2nd half", "Overtime 1", "Top 5th" (baseball: top/bottom only when ESPN's status text says so). */
+  function periodLabel(ev) {
+    if (ev.state === 'pre' || ev.period === null || ev.period === 0) return null
+    var p = ev.period, k = ev.leagueKey
+    if (k === 'mlb') {
+      var m = /^(Top|Bot|Bottom|Mid|Middle|End)\b/i.exec(ev.detail || '')
+      var half = m ? ({ top: 'Top', bot: 'Bottom', bottom: 'Bottom', mid: 'Middle', middle: 'Middle', end: 'End' })[m[1].toLowerCase()] : null
+      return (half ? half + ' of the ' : 'Inning: ') + ordinal(p) + (p > REGULATION.mlb ? ' (extra innings)' : '')
+    }
+    if (p > REGULATION[k]) return 'Overtime' + (p - REGULATION[k] > 1 ? ' ' + (p - REGULATION[k]) : '')
+    return k === 'ncaab' ? ordinal(p) + ' half' : PERIOD[k] + ' ' + p
+  }
+  function stateLabel(ev) {
+    if (ev.cancelled) return 'Cancelled'; if (ev.postponed) return 'Postponed'
+    if (ev.state === 'in') return 'Live'; if (ev.state === 'post') return 'Final'
+    return ev.delayed ? 'Delayed' : 'Scheduled'
+  }
+  function stamp(ms, off) {
+    var d = shifted(ms, off), p = dayParts(dayKey(ms, off))
+    return p.weekday + ' ' + p.day + ' ' + p.month + ' ' + d.getUTCFullYear() + ', ' + pad(d.getUTCHours()) + ':' + pad(d.getUTCMinutes())
+  }
+  /**
+   * [label, value] rows for the detail panel. Only fields the stored event / live overlay actually have; a
+   * missing value says so instead of being guessed. ctx = { offset, zone, scheduleAt (ISO), pinned }
+   */
+  function details(ev, ctx) {
+    var NA = 'Not provided by the scoreboard', live = ev.state === 'in', played = ev.state === 'in' || ev.state === 'post'
+    var rows = [
+      ['League', ev.league],
+      ['Status', stateLabel(ev) + (ev.detail && ev.state !== 'pre' ? ' · ' + ev.detail : '')],
+      [PERIOD[ev.leagueKey] || 'Period', periodLabel(ev) || (played ? NA : 'Not started')],
+      ['Clock', live ? (ev.clock || NA) : played ? 'Game over' : 'Not started'],
+      ['Score', played ? ev.away.name + ' ' + (ev.score.away === null ? '–' : ev.score.away) + ', ' + ev.home.name + ' ' + (ev.score.home === null ? '–' : ev.score.home) : 'No score yet'],
+      ['Away team', ev.away.name],
+      ['Home team', ev.home.name + (ev.neutralSite ? ' (listed home; neutral site)' : '')],
+      ['Venue', (ev.venue || NA) + (ev.neutralSite ? ' · neutral site' : '')],
+      ['Scheduled start', stamp(ev.startMs, ctx.offset) + ' ' + ctx.zone + ' (' + (ctx.zone === 'GMT' ? stamp(ev.startMs, -300) + ' EST' : stamp(ev.startMs, 0) + ' GMT') + ')'],
+      ['Data', ev.live ? 'Live scoreboard, refreshed ' + timeLabel(ev.live.at, ctx.offset) + ' ' + ctx.zone : 'Schedule' + (ctx.scheduleAt ? ' (updated ' + stamp(Date.parse(ctx.scheduleAt), ctx.offset) + ' ' + ctx.zone + ')' : '')],
+      ['My Games', ctx.pinned ? 'Pinned ★' : 'Not pinned'],
+      ['ESPN event', ev.eventId]
+    ]
+    return rows
+  }
+
   // ---------------------------------------------------------------- query parameters
   function parseQuery(search, groups, days) {
     var q = {}; try { new URLSearchParams(search).forEach(function (v, k) { q[k.toLowerCase()] = v }) } catch (e) { /* ignore */ }
@@ -300,6 +348,7 @@
     POLL: POLL, PIN_KEY: PIN_KEY, LEAGUE_API: LEAGUE_API, validate: validate, load: load, dayKey: dayKey, timeLabel: timeLabel, addDays: addDays,
     dayParts: dayParts, dayList: dayList, section: section, select: select, sections: sections, countsByDay: countsByDay,
     readPins: readPins, writePins: writePins, togglePin: togglePin, prunePins: prunePins,
-    scoreboardUrl: scoreboardUrl, liveFields: liveFields, merge: merge, relevant: relevant, plan: plan, Poller: Poller, parseQuery: parseQuery
+    scoreboardUrl: scoreboardUrl, liveFields: liveFields, merge: merge, relevant: relevant, plan: plan, Poller: Poller, parseQuery: parseQuery,
+    periodLabel: periodLabel, stateLabel: stateLabel, details: details
   }
 })

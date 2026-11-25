@@ -55,7 +55,13 @@ h1{margin:0;font-size:42px}.subtitle{margin-top:8px;color:#cbd5e1}
 .sec-head{display:flex;align-items:center;gap:8px;padding:8px 16px;background:#f1f5f9;border-top:1px solid var(--line);font-size:12px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:#334155}
 .sec-head .n{color:var(--muted);font-weight:700}
 .sec-head.live{color:var(--live);background:var(--live-bg)}
-.game{display:grid;grid-template-columns:48px 104px minmax(0,560px);align-items:center;border-top:1px solid var(--line);min-height:62px}
+.game{display:grid;grid-template-columns:48px 104px minmax(0,560px) 48px;align-items:center;border-top:1px solid var(--line);min-height:62px}
+.more{width:44px;height:44px;border:none;background:none;border-radius:10px;color:#64748b;font-size:18px;cursor:pointer;justify-self:start}
+.more:hover{background:#f1f5f9}.more:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+.more[aria-expanded="true"]{color:#0f172a;transform:rotate(180deg)}
+.detail{grid-column:1/-1;margin:0 12px 12px 48px;padding:10px 14px;border-radius:12px;background:#f8fafc;border:1px solid var(--line)}
+.detail dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:0;font-size:13px}
+.detail dt{color:var(--muted);font-weight:800}.detail dd{margin:0;min-width:0;overflow-wrap:anywhere}
 .game.pinned{background:#fffbeb}
 .pin{width:44px;height:44px;margin:0 2px;border:none;background:none;font-size:22px;line-height:1;color:#94a3b8;cursor:pointer;border-radius:10px}
 .pin[aria-pressed="true"]{color:#d97706}
@@ -80,7 +86,8 @@ h1{margin:0;font-size:42px}.subtitle{margin-top:8px;color:#cbd5e1}
   .filters{padding:10px}.modes{margin-left:0}
   .seg .chip{padding:8px 11px}
   #leagueSelect{flex:1}
-  .game{grid-template-columns:46px 78px minmax(0,1fr)}
+  .game{grid-template-columns:46px 78px minmax(0,1fr) 44px}
+  .detail{margin:0 8px 10px 8px}.detail dl{grid-template-columns:1fr;gap:0}.detail dd{margin-bottom:6px}
   .tname .full{display:none}.tname .short{display:inline}
   .teams{padding-right:10px}
   .day{flex-basis:66px}
@@ -130,7 +137,7 @@ h1{margin:0;font-size:42px}.subtitle{margin-top:8px;color:#cbd5e1}
   'use strict'
   var G = window.Games, GROUPS = (window.RosterNav && window.RosterNav.GROUPS) || [], T = window.RosterTime
   var SHORT = { football: 'Football', basketball: 'Basketball', baseball: 'Baseball', hockey: 'Hockey' }
-  var state = { events: [], doc: null, sport: 'all', league: 'all', mode: 'all', day: null, pins: G.readPins(localStorage), loadError: null, lastLive: null, poll: null }
+  var state = { events: [], doc: null, sport: 'all', league: 'all', mode: 'all', day: null, pins: G.readPins(localStorage), loadError: null, lastLive: null, poll: null, open: {} }
   var perf = document.documentElement.dataset
   function offset() { return T ? T.offsetMinutes() : 0 }
   function now() { return Date.now() }
@@ -219,6 +226,20 @@ h1{margin:0;font-size:42px}.subtitle{margin-top:8px;color:#cbd5e1}
     teams.appendChild(side(ev.home, hs, done ? (hs > as ? 'win' : 'lose') : '', sec, true, ev.neutralSite))
     if (ev.neutralSite && ev.venue) teams.appendChild(el('div', 'venue', ev.venue))
     r.appendChild(teams)
+    // details: built from what the page already has (schedule + last live overlay) - no extra request
+    var isOpen = !!state.open[ev.eventId], more = el('button', 'more', '▾'); more.type = 'button'
+    more.setAttribute('aria-expanded', String(isOpen)); more.setAttribute('aria-controls', 'detail-' + ev.eventId)
+    more.setAttribute('aria-label', (isOpen ? 'Hide details: ' : 'Show details: ') + ev.away.name + (ev.neutralSite ? ' vs ' : ' at ') + ev.home.name)
+    function toggle() { var t0 = performance.now(); if (state.open[ev.eventId]) delete state.open[ev.eventId]; else state.open[ev.eventId] = true; var fresh = row(ev); r.replaceWith(fresh); perf.detailMs = (performance.now() - t0).toFixed(1); fresh.querySelector('.more').focus() }
+    more.addEventListener('click', toggle)
+    teams.addEventListener('click', function (e) { if (!e.target.closest('a')) toggle() }); teams.style.cursor = 'pointer'
+    r.appendChild(more)
+    if (isOpen) {
+      var d = el('div', 'detail'); d.id = 'detail-' + ev.eventId; var dl = el('dl')
+      G.details(ev, { offset: offset(), zone: T ? T.get() : 'GMT', scheduleAt: state.doc && state.doc.generatedAt, pinned: pinned })
+        .forEach(function (kv) { dl.appendChild(el('dt', null, kv[0])); dl.appendChild(el('dd', null, kv[1])) })
+      d.appendChild(dl); r.appendChild(d)
+    }
     return r
   }
   var SEC_LABEL = { live: 'Live', upcoming: 'Upcoming', finished: 'Finished', off: 'Postponed / cancelled' }

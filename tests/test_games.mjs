@@ -186,3 +186,39 @@ test('query parameters: valid values applied, unknown ones fall back', () => {
   assert.deepEqual(G.parseQuery('?league=XFL&sport=cricket&filter=all&date=2030-01-01', GROUPS, days), { sport: 'all', league: 'all', mode: 'all', day: null })
   assert.deepEqual(G.parseQuery('?date=2026-11-25%3Cscript%3E', GROUPS, days).day, null)
 })
+
+test('game details: sport-specific period labels, overtime, baseball top/bottom only from ESPN text', () => {
+  const mk = (league, period, detail = '', state = 'in') => ({ leagueKey: league, period, detail, state })
+  assert.equal(G.periodLabel(mk('nfl', 3)), 'Quarter 3'); assert.equal(G.periodLabel(mk('ncaaf', 5)), 'Overtime')
+  assert.equal(G.periodLabel(mk('nba', 4)), 'Quarter 4'); assert.equal(G.periodLabel(mk('wnba', 6)), 'Overtime 2')
+  assert.equal(G.periodLabel(mk('ncaab', 2)), '2nd half'); assert.equal(G.periodLabel(mk('ncaab', 3)), 'Overtime')
+  assert.equal(G.periodLabel(mk('nhl', 2)), 'Period 2'); assert.equal(G.periodLabel(mk('nhl', 4)), 'Overtime')
+  assert.equal(G.periodLabel(mk('mlb', 5, 'Top 5th')), 'Top of the 5th'); assert.equal(G.periodLabel(mk('mlb', 7, 'Bot 7th')), 'Bottom of the 7th')
+  assert.equal(G.periodLabel(mk('mlb', 11, '')), 'Inning: 11th (extra innings)')       // no top/bottom invented
+  assert.equal(G.periodLabel(mk('nba', 2, '', 'pre')), null)
+})
+
+test('game details: only fields the page has; scheduled / live / final / neutral / postponed / cancelled', () => {
+  const base = { eventId: '401', leagueKey: 'nba', league: 'NBA', startMs: Date.parse('2026-11-26T01:00:00Z'), home: { name: 'Knicks' }, away: { name: 'Celtics' },
+    venue: 'MSG', neutralSite: false, score: { home: null, away: null }, period: null, clock: null, detail: '', live: null }
+  const rows = (ev, ctx = {}) => Object.fromEntries(G.details(ev, { offset: 0, zone: 'GMT', scheduleAt: '2026-11-25T16:03:26Z', pinned: false, ...ctx }))
+  const pre = rows({ ...base, state: 'pre' })
+  assert.deepEqual([pre.Status, pre.Quarter, pre.Clock, pre.Score], ['Scheduled', 'Not started', 'Not started', 'No score yet'])
+  assert.equal(pre['Scheduled start'], 'Thu 26 Nov 2026, 01:00 GMT (Wed 25 Nov 2026, 20:00 EST)')
+  assert.match(pre.Data, /^Schedule \(updated Wed 25 Nov 2026, 16:03 GMT\)$/)
+  const est = rows({ ...base, state: 'pre' }, { offset: -300, zone: 'EST' })
+  assert.equal(est['Scheduled start'], 'Wed 25 Nov 2026, 20:00 EST (Thu 26 Nov 2026, 01:00 GMT)')
+  const live = rows({ ...base, state: 'in', period: 3, clock: '4:21', detail: 'Q3 4:21', score: { home: 74, away: 78 }, live: { at: Date.parse('2026-11-26T02:10:05Z') } }, { pinned: true })
+  assert.deepEqual([live.Status, live.Quarter, live.Clock, live.Score, live['My Games']], ['Live · Q3 4:21', 'Quarter 3', '4:21', 'Celtics 78, Knicks 74', 'Pinned ★'])
+  assert.equal(live.Data, 'Live scoreboard, refreshed 02:10 GMT')
+  const noClock = rows({ ...base, state: 'in', period: 2, clock: null })
+  assert.equal(noClock.Clock, 'Not provided by the scoreboard')
+  const fin = rows({ ...base, state: 'post', period: 4, detail: 'Final/OT', score: { home: 101, away: 99 } })
+  assert.deepEqual([fin.Status, fin.Clock], ['Final · Final/OT', 'Game over'])
+  const neutral = rows({ ...base, state: 'pre', neutralSite: true, venue: 'Barclays Center' })
+  assert.deepEqual([neutral['Home team'], neutral.Venue], ['Knicks (listed home; neutral site)', 'Barclays Center · neutral site'])
+  assert.equal(rows({ ...base, state: 'pre', postponed: true }).Status, 'Postponed')
+  assert.equal(rows({ ...base, state: 'pre', cancelled: true }).Status, 'Cancelled')
+  assert.equal(rows({ ...base, state: 'pre', venue: '' }).Venue, 'Not provided by the scoreboard')
+  assert.equal(rows({ ...base, leagueKey: 'mlb', league: 'MLB', state: 'in', period: 5, detail: 'Top 5th' }).Inning, 'Top of the 5th')
+})
