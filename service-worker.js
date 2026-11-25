@@ -31,6 +31,8 @@ const SHELL = [
   'lookup/player-lookup.js',
   'events/',
   'events/games.js',
+  'player/',
+  'player/player.js',
   OFFLINE_PAGE,
   'pwa.js',
   'theme.css',

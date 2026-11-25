@@ -310,6 +310,13 @@ class Changes(SiteTest):
         self.assertEqual(sorted((c["type"], c["playerName"]) for c in self.s.log("DUKE")),
                          [("added", "D Newcomer"), ("position changed", "D Player 07"), ("removed", "D Player 03")])
 
+    def test_changes_carry_the_espn_athlete_id(self):
+        base = squad("D", 15); self.first(base)
+        nxt = [a for a in base if a["id"] != "D3"] + [athlete("D99", "D Newcomer")]
+        self.s.espn.site(150, nxt); self.s.run()
+        ids = {c["playerName"]: c["providerPlayerId"] for c in self.s.log("DUKE")}
+        self.assertEqual(ids, {"D Newcomer": "D99", "D Player 03": "D3"})
+
     def test_no_change_logs_nothing(self):
         self.first(squad("D", 15)); self.s.run()
         self.assertEqual(self.s.log("DUKE"), []); self.assertEqual(self.s.status("DUKE")["lastChangeCount"], 0)

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- PWA: manifest, icons and service worker (paths relative to this page) -->
+<link rel="manifest" href="../manifest.webmanifest" />
+<meta name="theme-color" content="#4f46e5" />
+<link rel="icon" href="../icons/icon.svg" type="image/svg+xml" />
+<link rel="icon" href="../icons/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="Roster Monitor" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+<script src="../pwa.js" defer></script>
+<script src="../timezone.js"></script>
+<script src="../severity.js"></script>
+<script src="player.js"></script>
+<title>Player - Roster Monitor</title>
+<style>
+:root{--bg:#081226;--text:#111827;--muted:#64748b;--line:#e5e7eb;--blue:#2563eb;--purple:#7c3aed}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:radial-gradient(circle at top left,rgba(37,99,235,.28),transparent 32%),radial-gradient(circle at top right,rgba(124,58,237,.22),transparent 28%),var(--bg);color:#fff;min-height:100vh}
+.container{max-width:1500px;margin:0 auto;padding:28px 24px 40px}
+.top-nav{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.profile{max-width:900px}
+h1{margin:0;font-size:38px;overflow-wrap:anywhere}
+.subtitle{margin-top:8px;color:#cbd5e1;font-size:15px}
+.subtitle a{color:#bfdbfe}
+.status{margin-top:14px;color:#dbeafe;font-size:13px}
+.panel{margin-top:16px;background:#fff;color:var(--text);border-radius:18px;padding:16px 18px;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.panel h2{margin:0 0 10px;font-size:16px;text-transform:uppercase;letter-spacing:.05em;color:#334155}
+.note{padding:10px 12px;border-radius:12px;background:#eef2ff;color:#312e81;font-size:13px;line-height:1.5}
+.note.warn{background:#fef3c7;color:#92400e}
+dl.facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0;font-size:14px}
+dl.facts dt{color:var(--muted);font-weight:800}dl.facts dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.hist{display:grid;gap:8px}
+.h-item{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;padding:8px 0;border-top:1px solid #eef2f7;font-size:14px}
+.hist>:first-child{border-top:none}
+.h-when{color:var(--muted);font-size:12px;min-width:150px}
+.h-basis{color:var(--muted);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.03em}
+.empty{color:var(--muted);font-style:italic}
+.error{padding:14px;border-radius:12px;background:#fef3c7;color:#92400e;font-weight:700}
+@media(max-width:600px){.container{padding:20px 12px 32px}h1{font-size:30px}dl.facts{grid-template-columns:1fr;gap:0}dl.facts dd{margin-bottom:8px}.h-when{min-width:0;flex-basis:100%}}
+</style>
+<link rel="stylesheet" href="../theme.css" />
+</head>
+
+<body>
+<div class="container">
+<nav class="top-nav" aria-label="Roster Monitor" data-nav-root="../" data-nav-current="">
+  <a class="nav-card" href="../">Sports Hub</a>
+  <a class="nav-card" href="../lookup/">Player Lookup</a>
+</nav>
+<script src="../nav.js"></script>
+
+<div class="profile">
+  <h1 id="pName">Player</h1>
+  <div class="subtitle" id="pSub">Loading...</div>
+  <div class="status-row"><div id="status" class="status">Loading player...</div><span class="tz-control"><label for="tzSelect">Time zone</label><select id="tzSelect" data-tz-select><option value="GMT">GMT</option><option value="EST">EST</option></select></span></div>
+  <div id="pBody"></div>
+</div>
+</div>
+
+<script>
+(function () {
+  'use strict'
+  var P = window.RosterPlayer, T = window.RosterTime, S = window.RosterSeverity, perf = document.documentElement.dataset
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined && text !== null) e.textContent = text; return e }
+  function stamp(iso) { return iso ? T.format(iso) : '–' }
+  function getJson(path) { return fetch(path + '?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { if (!r.ok) { var e = new Error(path + ' ' + r.status); e.status = r.status; throw e } return r.json() }) }
+  function panel(title) { var p = el('section', 'panel'); p.appendChild(el('h2', null, title)); document.getElementById('pBody').appendChild(p); return p }
+  function facts(p, rows) { var dl = el('dl', 'facts'); rows.forEach(function (r) { if (r[1] === undefined || r[1] === null || r[1] === '') return; dl.appendChild(el('dt', null, r[0])); dl.appendChild(el('dd', null, r[1])) }); p.appendChild(dl) }
+  function fail(text) { document.getElementById('pName').textContent = 'Player'; document.getElementById('pSub').textContent = ''; document.getElementById('status').textContent = ''; var b = document.getElementById('pBody'); b.textContent = ''; b.appendChild(el('div', 'error', text)); perf.ready = 'error' }
+
+  var id = P.parseQuery(location.search)
+  if (id.error) { fail(id.error); return }
+  var t0 = performance.now(), base = '../'
+
+  function load() {
+    if (id.mode === 'name') {
+      return Promise.all([
+        getJson(base + 'data/' + id.leagueKey + '/status.json'),
+        getJson(base + 'data/' + id.leagueKey + '/latest/' + encodeURIComponent(id.team) + '.json').catch(function (e) { if (e.status === 404) return null; throw e }),
+        getJson(base + 'logs/' + id.leagueKey + '/' + encodeURIComponent(id.team) + '.json').catch(function (e) { if (e.status === 404) return []; throw e })
+      ]).then(function (r) { var ros = {}; if (r[1]) ros[id.team] = r[1]; return { status: r[0], rosters: ros, changes: r[2], logTeams: [id.team] } })
+    }
+    // NCAAB by provider id: the roster bundle (all teams, one request) finds the player's current team
+    return Promise.all([getJson(base + 'data/ncaab/rosters.json'), getJson(base + 'data/ncaab/summary.json'), getJson(base + 'data/ncaab/status.json')]).then(function (r) {
+      var bundle = r[0], summary = r[1], ros = {}
+      ;(bundle.teams || []).forEach(function (t) { if (Array.isArray(t.players)) ros[t.teamCode] = { team: t.teamName, players: t.players, checkedAt: t.checkedAt, source: t.source } })
+      var hasLog = summary.hasLeagueLog !== false, jobs = []
+      jobs.push(hasLog ? getJson(base + 'logs/ncaab/all_changes.json').catch(function (e) { if (e.status === 404) return []; throw e }) : Promise.resolve([]))
+      return Promise.all(jobs).then(function (j) { return { status: r[2], rosters: ros, changes: j[0], summary: summary } })
+    })
+  }
+
+  load().then(function (d) {
+    var cur = P.currentEntries(id, d.rosters)
+    if (id.mode === 'id') { id.name = cur[0] ? cur[0].player.name : null }
+    var teamCode = cur[0] ? cur[0].teamCode : id.team, row = (d.status || []).filter(function (r) { return r.teamCode === teamCode })[0] || {}
+    var teamName = row.teamName || (cur[0] && cur[0].roster.team) || teamCode || ''
+    // name-matching of older NCAAB entries is limited to the current team's log
+    var hist = P.history(id, d.changes, id.mode === 'id' ? (teamCode ? [teamCode] : []) : [id.team])
+    var name = id.name || (hist[0] && hist[0].change.playerName) || 'Unknown player'
+    document.title = name + ' - ' + id.label + ' - Roster Monitor'
+    document.getElementById('pName').textContent = name
+    var sub = document.getElementById('pSub'); sub.textContent = id.label + ' · '
+    if (teamCode) { var a = el('a', null, teamName); a.href = base + 'leagues/' + id.leagueKey + '/?team=' + encodeURIComponent(teamCode); sub.appendChild(a) } else sub.appendChild(document.createTextNode('no current team'))
+    if (id.mode === 'id') sub.appendChild(document.createTextNode(' · ESPN athlete id ' + id.id))
+
+    var who = panel('Identity')
+    who.appendChild(el('div', 'note', id.mode === 'id'
+      ? 'Identified by ESPN athlete id ' + id.id + '. Changes that carry this id are matched on any team; older changes (logged before ids were recorded) only by exact name on the current team.'
+      : 'The ' + id.label + ' roster source has no stable player id. This profile covers only ' + (teamName || id.team) + ' records under the exact name "' + id.name + '". A player with the same name on another team is a different profile, and moves between teams are not tracked.'))
+    if (cur.length > 1) who.appendChild(el('div', 'note warn', cur.length + ' current roster entries match this identity; their histories cannot be told apart.'))
+
+    var now = panel('Current roster')
+    if (!cur.length) {
+      now.appendChild(el('div', 'empty', id.mode === 'id' ? 'Not on any current NCAAB roster (this id is not in the latest rosters).' : 'Not on the current ' + (teamName || id.team) + ' roster' + (row.checkedAt ? ' (checked ' + stamp(row.checkedAt) + ')' : '') + '.'))
+    }
+    cur.forEach(function (e) {
+      var p = e.player
+      facts(now, [['Team', row.teamName || e.roster.team || e.teamCode], ['Position', p.position || '–'], ['Number', p.number ? '#' + p.number : '–'], ['Status', p.status || '–'],
+        ['Class', id.leagueKey === 'ncaab' ? (p.class || 'Not provided') : null], ['ESPN athlete id', p.providerPlayerId || null],
+        ['Roster checked', stamp(e.roster.checkedAt || row.checkedAt)], ['Roster source', e.roster.source || p.source || row.source || '–']])
+      if (row.sourceIssue || row.lastError) now.appendChild(el('div', 'note warn', 'The last check of this team had a source issue; this is the last good roster.'))
+    })
+
+    var moves = P.movements(hist)
+    if (moves.length) {
+      var mv = panel('Team movement')
+      moves.forEach(function (m) { mv.appendChild(el('div', 'h-item', 'Appeared on ' + m.to + ' after removal from ' + m.from + ' · removed ' + stamp(m.removedAt) + ', appeared ' + stamp(m.appearedAt))) })
+    }
+    var hp = panel('Roster history')
+    if (!hist.length) hp.appendChild(el('div', 'empty', 'No logged roster changes for this player' + (id.mode === 'name' ? ' on ' + (teamName || id.team) : '') + '.'))
+    var list = el('div', 'hist')
+    hist.forEach(function (h) {
+      var c = h.change, it = el('div', 'h-item')
+      it.appendChild(el('span', 'h-when', stamp(c.timestamp)))
+      if (S) { var b = el('span', 'sev sev-' + S.level(c), S.label(S.level(c))); it.appendChild(b) }
+      it.appendChild(el('span', null, P.sentence(c)))
+      it.appendChild(el('span', 'h-basis', h.basis === 'id' ? 'matched by id' : 'name match on this team'))
+      list.appendChild(it)
+    })
+    hp.appendChild(list)
+    document.getElementById('status').textContent = 'Data checked: ' + stamp((cur[0] && cur[0].roster.checkedAt) || row.checkedAt)
+    perf.loadMs = (performance.now() - t0).toFixed(1); perf.history = String(hist.length); perf.ready = '1'
+  }).catch(function (e) { fail('The player data could not be loaded (' + String(e && e.message || e).slice(0, 100) + ').') })
+})()
+</script>
+</body>
+</html>

@@ -315,6 +315,8 @@ def make_change(roster, change_type, player, old_value="", new_value=""):
         "newValue": new_value or "",
         "source": roster.get("source", SITE_SOURCE),
         "severity": "medium" if change_type in ("removed", "status changed") else "low",
+        # ESPN athlete id: lets player history follow one person across teams (names alone are not unique)
+        "providerPlayerId": str(player.get("providerPlayerId") or ""),
     }
 
 

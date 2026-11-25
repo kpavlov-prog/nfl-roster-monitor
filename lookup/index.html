@@ -17,6 +17,7 @@
 <script src="../timezone.js"></script>
 <script src="../roster-bundle.js"></script>
 <script src="player-lookup.js"></script>
+<script src="../player/player.js"></script>
 <style>
 :root{
   --bg:#081226;--text:#111827;--muted:#64748b;--blue:#2563eb;--purple:#7c3aed;
@@ -240,7 +241,8 @@ function clearAll(){
 function candidateLine(c){
   const st=c.rosterStatus&&c.rosterStatus!=='ACTIVE'?` · roster status ${esc(c.rosterStatus)}`:''
   const team=c.leagueKey&&c.teamCode?`<a class="team-link" href="../leagues/${esc(c.leagueKey)}/?team=${encodeURIComponent(c.teamCode)}">${esc(c.team)}</a>`:esc(c.team)
-  return `<li>${esc(c.name)} - <b>${team}</b> (${esc(c.league)}${c.position?', '+esc(c.position):''})${st}${c.sourceIssue?' · source issue, last good roster':''}</li>`
+  const prof=RosterPlayer.href('../',c.leagueKey,c.providerPlayerId?{id:c.providerPlayerId}:{team:c.teamCode,name:c.name})
+  return `<li>${prof?`<a class="team-link" href="${esc(prof)}">${esc(c.name)}</a>`:esc(c.name)} - <b>${team}</b> (${esc(c.league)}${c.position?', '+esc(c.position):''})${st}${c.sourceIssue?' · source issue, last good roster':''}</li>`
 }
 function renderResults(results){
   lastResults=results
@@ -254,7 +256,8 @@ function renderResults(results){
     let team='—',league='—',position='—'
     if(r.match){
       const m=r.match
-      team=`<a class="team-link" href="../leagues/${esc(m.leagueKey)}/?team=${encodeURIComponent(m.teamCode)}">${esc(m.team)}</a><div class="meta">${m.name!==r.input.trim()?'Roster name: '+esc(m.name)+' · ':''}roster checked ${esc(gmt(m.checkedAt))}${m.sourceIssue?' · source issue, last good roster':''}</div>`
+      const prof=RosterPlayer.href('../',m.leagueKey,m.providerPlayerId?{id:m.providerPlayerId}:{team:m.teamCode,name:m.name})
+      team=`<a class="team-link" href="../leagues/${esc(m.leagueKey)}/?team=${encodeURIComponent(m.teamCode)}">${esc(m.team)}</a>${prof?` · <a class="team-link player-profile" href="${esc(prof)}">player profile</a>`:''}<div class="meta">${m.name!==r.input.trim()?'Roster name: '+esc(m.name)+' · ':''}roster checked ${esc(gmt(m.checkedAt))}${m.sourceIssue?' · source issue, last good roster':''}</div>`
       league=esc(m.league); position=esc(m.position||'—')
     }else if(r.status==='Ambiguous'){
       team=`<b>${r.candidates.length} current teams - not chosen:</b><ul class="cands">${r.candidates.map(candidateLine).join('')}</ul>`

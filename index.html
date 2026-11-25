@@ -100,7 +100,8 @@ h1{
 .ops-main{flex:1;min-width:0}
 .ops-line{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:14px;min-width:0}
 .ops-name{font-weight:900;color:var(--text);text-decoration:none;overflow-wrap:anywhere}
-a.ops-name:hover,.ops-matchup:hover{text-decoration:underline}
+a.ops-name:hover,.ops-matchup:hover,a.ops-player:hover{text-decoration:underline}
+a.ops-player{color:var(--text);text-decoration:none}
 .ops-lg{flex:none;padding:1px 7px;border-radius:999px;background:#eef2ff;color:#3730a3;font-size:11px;font-weight:900}
 .ops-facts{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px}
 .ops-chip{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:999px;background:#f1f5f9;color:#334155;font-size:12px;font-weight:800}
@@ -469,6 +470,7 @@ a.ops-name:hover,.ops-matchup:hover{text-decoration:underline}
 <script src="severity.js"></script>
 <script src="freshness.js"></script>
 <script src="events/games.js"></script>
+<script src="player/player.js"></script>
 <script src="operations.js"></script>
 </body>
 </html>

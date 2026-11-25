@@ -104,7 +104,8 @@
             team: row.teamName || roster.team || row.teamCode, teamCode: row.teamCode,
             position: player.position || '', number: player.number || '', rosterStatus: player.status || '',
             checkedAt: roster.checkedAt || row.lastSuccessfulCheckedAt || row.checkedAt || '',
-            sourceIssue: row.sourceIssue || ''
+            sourceIssue: row.sourceIssue || '',
+            providerPlayerId: player.providerPlayerId ? String(player.providerPlayerId) : ''   // NCAAB only (ESPN athlete id)
           }
           var nk = normalizedKey(name)
           add(byExact, exactKey(name), entry); add(byNormalized, nk, entry)

@@ -10,6 +10,8 @@
  *                The page calls RosterPage.initialTeam(statusRows, selectedCode) once its team list is loaded.
  *   Watch star   ☆ / ★ next to the selected team's title (RosterWatch, watchlist.js). The page re-renders its
  *                title on every selection; a MutationObserver puts the star back, so the pages need no edits.
+ *   Players      roster names in the selected-team panel link to the player profile (player/player.js rules:
+ *                NCAAB by ESPN athlete id from data-pid, other leagues by team + exact name).
  *   Severity     All / High / Important / Info filter above Latest Changes (RosterSeverity, severity.js); the page
  *                filters its own list before slicing it, so the unchecked total and "Checked" buttons stay correct.
  *
@@ -90,6 +92,22 @@
       .observe(title, { childList: true, subtree: true, characterData: true })
     window.addEventListener('storage', function (e) { if (e.key === W.KEY) mount() })
     mount()
+
+    // ---------------------------------------------------------------- player profile links
+    var teamBox = document.getElementById('selectedTeam')
+    if (teamBox && window.RosterPlayer) {
+      var linkify = function () {
+        teamBox.querySelectorAll('.player-name:not([data-linked])').forEach(function (n) {
+          n.setAttribute('data-linked', '1')
+          var text = n.textContent, h = window.RosterPlayer.href('../../', key, key === 'ncaab' ? { id: n.getAttribute('data-pid') } : { team: code(), name: text.trim() })
+          if (!h) return
+          var a = document.createElement('a'); a.href = h; a.className = 'player-link'; a.textContent = text; n.textContent = ''; n.appendChild(a)
+        })
+      }
+      var ps = document.createElement('style'); ps.textContent = 'a.player-link{color:inherit;text-decoration:none}a.player-link:hover{text-decoration:underline}a.player-link:focus-visible{outline:3px solid #2563eb;outline-offset:2px;border-radius:4px}'; document.head.appendChild(ps)
+      new MutationObserver(linkify).observe(teamBox, { childList: true, subtree: true })
+      linkify()
+    }
 
     // ---------------------------------------------------------------- severity filter for Latest Changes
     // The page filters its own list before it slices it (so "High" means the latest High changes), through
