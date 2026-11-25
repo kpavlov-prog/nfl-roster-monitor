@@ -81,10 +81,11 @@ class Site:
         m.get_json = self.espn.get
         teams = {"nfl": [("teamCode", c) for c in ("WAS", "DAL")], "nba": [("teamCode", c) for c in ("BOS", "NY")],
                  "wnba": [("teamCode", "LV")], "mlb": [("teamCode", "NYY")], "nhl": [("teamCode", c) for c in ("LAK", "NJD")],
-                 "ncaaf": [("teamId", "333")], "ncaab": [("teamId", i) for i in ("150", "2305", "96")]}
+                 "ncaaf": [("teamId", "333", "ALA")], "ncaab": [("teamId", "150", "DUKE"), ("teamId", "2305", "KU"), ("teamId", "96", "UK")]}
         for lg, rows in teams.items():
             (m.DATA / lg).mkdir(parents=True, exist_ok=True)
-            (m.DATA / lg / "status.json").write_text(json.dumps([{k: v} for k, v in rows]), encoding="utf-8")
+            status = [{"teamCode": r[1]} if r[0] == "teamCode" else {"teamId": r[1], "teamCode": r[2]} for r in rows]
+            (m.DATA / lg / "status.json").write_text(json.dumps(status), encoding="utf-8")
 
     def run(self, today=TODAY):
         with mock.patch("builtins.print"):
@@ -174,7 +175,15 @@ class Relevance(Base):
         nhl, nfl = self.s.events("nhl")[0], self.s.events("nfl")[0]
         self.assertTrue(nhl["homeTeam"]["monitored"] and nhl["awayTeam"]["monitored"])
         self.assertEqual(nhl["homeTeam"]["code"], "NJ")                   # ESPN's code is kept as-is
+        self.assertEqual((nhl["homeTeam"]["rosterCode"], nhl["awayTeam"]["rosterCode"]), ("NJD", "LAK"))   # our code, for links
         self.assertTrue(nfl["awayTeam"]["monitored"])
+        self.assertEqual(nfl["awayTeam"]["rosterCode"], "WAS")
+
+    def test_roster_code_by_espn_id_for_college_and_none_for_unmonitored(self):
+        self.s.espn.set(P["ncaab"], "20261125", [event(2, "2026-11-25T23:00Z", UK, NOND1)])
+        self.s.run()
+        ev = self.s.events("ncaab")[0]
+        self.assertEqual((ev["homeTeam"]["rosterCode"], ev["awayTeam"]["rosterCode"], ev["awayTeam"]["monitored"]), ("UK", None, False))
 
     def test_tbd_bracket_slots(self):
         self.s.espn.set(P["ncaab"], "20261127", [event(1, "2026-11-27T17:00Z", TBD, dict(TBD, id="-2")), event(2, "2026-11-27T19:00Z", DUKE, TBD)])

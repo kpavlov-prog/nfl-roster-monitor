@@ -135,22 +135,27 @@ def parse_time(value):
 # --- monitored teams ------------------------------------------------------------------------------
 
 def monitored_teams(key):
-    """Set of monitored ESPN team ids (match=id) or our team codes (match=code); None if unknown."""
+    """{ESPN team id (match=id) or our team code (match=code): our team code}; None if unknown."""
     rows = load_json(DATA / key / "status.json")
     if not isinstance(rows, list) or not rows:
         return None
     field = "teamId" if LEAGUES[key]["match"] == "id" else "teamCode"
-    values = {str(r.get(field)).strip() for r in rows if isinstance(r, dict) and r.get(field)}
+    values = {str(r.get(field)).strip(): str(r.get("teamCode") or "").strip() for r in rows if isinstance(r, dict) and r.get(field)}
     return values or None
 
 
-def is_monitored(key, team, monitored):
+def roster_code(key, team, monitored):
+    """Our roster team code for a monitored team (links Games to the roster pages), or None."""
     if team.get("placeholder"):
-        return False
+        return None
     if LEAGUES[key]["match"] == "id":
-        return team["id"] in monitored
+        return monitored.get(team["id"]) or None
     code = ALIASES.get(key, {}).get(team["code"], team["code"])
-    return code in monitored
+    return code if code in monitored else None
+
+
+def is_monitored(key, team, monitored):
+    return roster_code(key, team, monitored) is not None
 
 
 # --- normalisation --------------------------------------------------------------------------------
@@ -240,7 +245,9 @@ def normalize(key, event, espn_date, monitored, checked_at):
         raise ValueError("competitors without one home and one away team")
     raw_status, status = status_of(event, comp)
     home, away = team_of(sides["home"]), team_of(sides["away"])
-    home["monitored"], away["monitored"] = is_monitored(key, home, monitored), is_monitored(key, away, monitored)
+    for side in (home, away):
+        side["rosterCode"] = roster_code(key, side, monitored)
+        side["monitored"] = side["rosterCode"] is not None
     if not (home["monitored"] or away["monitored"]):
         return None
     period = raw_status.get("period")

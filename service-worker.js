@@ -14,7 +14,7 @@
  *   when a PDF is opened; it is cached network-first like other static files on first use.
  */
 const CACHE_PREFIX = 'roster-monitor-'
-const CACHE_NAME = CACHE_PREFIX + 'shell-v12'
+const CACHE_NAME = CACHE_PREFIX + 'shell-v13'
 const SCOPE_PATH = new URL('./', self.location.href).pathname
 const OFFLINE_PAGE = 'offline.html'
 
@@ -37,6 +37,8 @@ const SHELL = [
   'timezone.js',
   'roster-bundle.js',
   'nav.js',
+  'watchlist.js',
+  'roster-page.js',
   'themes/ncaaf-stadium.svg',
   'themes/nfl-field.svg',
   'themes/basketball-court.svg',

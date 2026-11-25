@@ -48,7 +48,8 @@
   function team(t) {
     if (!t || typeof t !== 'object') return null
     return { id: str(t.id, 12), code: str(t.code, 10), name: str(t.name, 80) || str(t.code, 10) || 'TBD', shortName: str(t.shortName, 40) || str(t.name, 40),
-             logo: /^https:\/\//.test(str(t.logo, 300)) ? str(t.logo, 300) : '', monitored: t.monitored === true }
+             logo: /^https:\/\//.test(str(t.logo, 300)) ? str(t.logo, 300) : '', monitored: t.monitored === true,
+             rosterCode: /^[A-Z0-9_]{1,12}$/.test(str(t.rosterCode, 12)) ? str(t.rosterCode, 12) : null }
   }
   /** A stored event, checked field by field; null if it cannot be shown safely (one bad event never breaks the page). */
   function validate(e) {
