@@ -26,6 +26,10 @@ jobs:
       - name: Run roster checker
         run: python scripts/check_rosters.py
 
+      - name: Build recent changes for the Sports Hub
+        run: |
+          python scripts/build_recent_changes.py nfl
+
       - name: Commit data changes
         run: |
           git config user.name "github-actions[bot]"

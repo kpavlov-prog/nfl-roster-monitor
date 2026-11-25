@@ -14,6 +14,7 @@
 <meta name="apple-mobile-web-app-title" content="Roster Monitor" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black" />
 <script src="pwa.js" defer></script>
+<script src="timezone.js"></script>
 <title>Sports Roster Monitor</title>
 
 <style>
@@ -77,6 +78,48 @@ h1{
   font-size:17px;
   line-height:1.5;
 }
+
+/* Operations: what needs attention now (read-only; built by operations.js from the league + Games data) */
+.ops{margin-top:4px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:16px}
+.ops-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 4px 12px}
+.ops-head h2{margin:0;font-size:22px}
+.ops-status{color:#cbd5e1;font-size:13px;font-weight:700}
+.ops-head .tz-control{margin-left:auto;display:inline-flex;align-items:center;gap:6px;color:#e2e8f0;font-size:13px;font-weight:700}
+.ops-head select{padding:6px 8px;border-radius:10px;border:none;font:700 13px Arial,sans-serif}
+.ops-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;align-items:start}
+.ops-col{display:grid;gap:14px;min-width:0}
+.ops-card{background:#fff;color:var(--text);border-radius:18px;padding:14px 16px;min-width:0}
+.ops-card h3{margin:0 0 10px;font-size:15px;text-transform:uppercase;letter-spacing:.05em;color:#334155}
+.ops-list{display:grid;gap:8px}
+.ops-empty{color:var(--muted);font-size:14px;font-style:italic}
+.ops-sub{color:var(--muted);font-size:12px;margin-top:4px}
+.ops-more{display:inline-block;margin-top:8px;font-weight:800;color:#2563eb}
+.ops-team,.ops-change,.ops-game{display:flex;align-items:center;gap:10px;min-width:0;padding:8px 0;border-top:1px solid #eef2f7}
+.ops-list>:first-child{border-top:none}
+.ops-team img,.ops-noimg{width:28px;height:28px;object-fit:contain;flex:none}
+.ops-main{flex:1;min-width:0}
+.ops-line{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:14px;min-width:0}
+.ops-name{font-weight:900;color:var(--text);text-decoration:none;overflow-wrap:anywhere}
+a.ops-name:hover,.ops-matchup:hover{text-decoration:underline}
+.ops-lg{flex:none;padding:1px 7px;border-radius:999px;background:#eef2ff;color:#3730a3;font-size:11px;font-weight:900}
+.ops-facts{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px}
+.ops-chip{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:999px;background:#f1f5f9;color:#334155;font-size:12px;font-weight:800}
+.ops-chip.ok{background:#dcfce7;color:#166534}.ops-chip.warn{background:#fef3c7;color:#92400e}.ops-chip.live{background:#fff1f2;color:#be123c}
+.live-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#e11d48}
+.ops-unwatch{flex:none;width:44px;height:44px;border-radius:12px;border:1px solid #f59e0b;background:#fffbeb;color:#d97706;font-size:22px;cursor:pointer}
+.ops-unwatch:focus-visible,.ops-card a:focus-visible,.ops-card button:focus-visible,.ops-issue summary:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+.ops-when{flex:none;min-width:70px;font-size:13px;font-weight:900;color:#334155}.ops-when.live{color:#be123c}
+.ops-matchup{flex:1;min-width:0;color:var(--text);font-size:14px;font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+.ops-score{flex:none;font-weight:900;font-variant-numeric:tabular-nums}
+.ops-issue{padding:6px 0;border-top:1px solid #eef2f7}
+.ops-issue summary{display:flex;flex-wrap:wrap;align-items:center;gap:6px;cursor:pointer;min-height:32px}
+.ops-health{width:100%;border-collapse:collapse;font-size:13px}
+.ops-health th{text-align:left;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.04em;padding:4px 6px}
+.ops-health td{padding:6px;border-top:1px solid #eef2f7;vertical-align:top}
+.ops-why{color:var(--muted);font-size:12px}
+.sev-filter{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.sev-filter button{min-height:36px;padding:6px 12px;border-radius:999px;border:1px solid #cbd5e1;background:#fff;color:#334155;font:800 12px Arial,sans-serif;cursor:pointer}
+.sev-filter button[aria-pressed="true"]{background:#0f172a;border-color:#0f172a;color:#fff}
 
 /* sport groups: one card per sport, its leagues as direct links */
 .sport-grid{
@@ -299,11 +342,16 @@ h1{
 }
 
 @media(max-width:1050px){
+  .ops-grid{grid-template-columns:1fr}
   .sport-grid{grid-template-columns:repeat(2,1fr)}
   .tool-grid{grid-template-columns:1fr}
 }
 
 @media(max-width:650px){
+  .ops{padding:10px}.ops-card{padding:12px}
+  .ops-change{flex-wrap:wrap;gap:4px 8px}.ops-change .ops-main{flex-basis:100%}
+  .ops-game{flex-wrap:wrap;gap:4px 8px}.ops-game .ops-matchup{flex-basis:calc(100% - 60px)}
+  .ops-health th:nth-child(2),.ops-health td:nth-child(2){display:none}
   .sport-grid{grid-template-columns:1fr}
   .lookup-card,.games-card{flex-wrap:wrap;gap:12px}
   .lookup-card .open,.games-card .open{width:100%}
@@ -321,6 +369,26 @@ h1{
       Central dashboard for official roster monitoring, change history, and CSV reconciliation across major sports.
     </div>
   </div>
+
+  <section class="ops" id="ops" aria-labelledby="ops-title">
+    <div class="ops-head">
+      <h2 id="ops-title">Operations</h2>
+      <span id="opsStatus" class="ops-status" aria-live="polite">Loading operations data...</span>
+      <span class="tz-control"><label for="tzSelect">Time zone</label><select id="tzSelect" data-tz-select><option value="GMT">GMT</option><option value="EST">EST</option></select></span>
+    </div>
+    <noscript><div class="ops-card">The Operations view needs JavaScript. The league pages below work as usual.</div></noscript>
+    <div class="ops-grid">
+      <div class="ops-col">
+        <div class="ops-card" id="opsTeams"><h3>My Teams</h3><div class="ops-body"><div class="ops-empty">Loading...</div></div></div>
+        <div class="ops-card" id="opsChanges"><h3>Latest important changes</h3><div class="ops-body"><div class="ops-empty">Loading...</div></div></div>
+      </div>
+      <div class="ops-col">
+        <div class="ops-card" id="opsLive"><h3>Live / starting soon</h3><div class="ops-body"><div class="ops-empty">Loading...</div></div></div>
+        <div class="ops-card" id="opsIssues"><h3>Source issues</h3><div class="ops-body"><div class="ops-empty">Loading...</div></div></div>
+        <div class="ops-card" id="opsHealth"><h3>Data health</h3><div class="ops-body"><div class="ops-empty">Loading...</div></div></div>
+      </div>
+    </div>
+  </section>
 
   <div class="sport-grid">
 
@@ -397,5 +465,10 @@ h1{
   </div>
 
 </div>
+<script src="watchlist.js"></script>
+<script src="severity.js"></script>
+<script src="freshness.js"></script>
+<script src="events/games.js"></script>
+<script src="operations.js"></script>
 </body>
 </html>

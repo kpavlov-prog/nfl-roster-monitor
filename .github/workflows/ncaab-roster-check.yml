@@ -38,6 +38,10 @@ jobs:
         run: |
           python scripts/check_ncaab_rosters.py
 
+      - name: Build recent changes for the Sports Hub
+        run: |
+          python scripts/build_recent_changes.py ncaab
+
       - name: Commit NCAAB data changes
         run: |
           git config user.name "github-actions[bot]"

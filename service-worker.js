@@ -39,6 +39,8 @@ const SHELL = [
   'nav.js',
   'watchlist.js',
   'severity.js',
+  'freshness.js',
+  'operations.js',
   'roster-page.js',
   'themes/ncaaf-stadium.svg',
   'themes/nfl-field.svg',
