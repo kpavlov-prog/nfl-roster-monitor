@@ -38,6 +38,7 @@ const SHELL = [
   'roster-bundle.js',
   'nav.js',
   'watchlist.js',
+  'severity.js',
   'roster-page.js',
   'themes/ncaaf-stadium.svg',
   'themes/nfl-field.svg',

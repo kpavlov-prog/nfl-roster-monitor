@@ -15,6 +15,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black" />
 <script src="../../pwa.js" defer></script>
 <script src="../../timezone.js"></script>
+<script src="../../severity.js"></script>
 <script src="../../roster-bundle.js"></script>
 <title>NCAAB Roster Monitor</title>
 <style>
@@ -376,7 +377,7 @@ function changeHtml(c,withTeam){
     <div class="change-item">
       <b>${team}${esc(c.playerName)}</b>
       <div class="meta">${esc(c.type)} | ${esc(c.oldValue||"-")} → ${esc(c.newValue||"-")}</div>
-      <div class="meta">${esc(gmt(c.timestamp))} | ${esc(String(c.severity||"low").toUpperCase())}</div>
+      <div class="meta">${esc(gmt(c.timestamp))} | ${RosterSeverity.badge(c)}</div>
       <br>
       <button class="secondary small-btn check-btn" onclick="markChangeChecked(${jsArg(changeId(c))})">Checked</button>
     </div>`;
@@ -387,7 +388,8 @@ function renderChanges(){
   visibleChanges=allChanges.filter(c=>!checked.has(changeId(c)));
   document.getElementById("totalChanges").textContent=changeLogError?"-":(visibleChanges.length||0);
   const warn=changeLogError?`<div class="log-warning">The NCAAB change log could not be loaded (${esc(changeLogError)}). Changes are not shown; this is not an empty log.</div>`:"";
-  box.innerHTML=warn+(visibleChanges.length?visibleChanges.slice(0,30).map(c=>changeHtml(c,true)).join(""):(warn?"":`<div class="empty">No unchecked NCAAB roster changes.</div>`));
+  const shown=visibleChanges.filter(RosterSeverity.pass);   // Latest Changes severity filter (the team's own list below stays complete)
+  box.innerHTML=warn+(visibleChanges.length?shown.slice(0,30).map(c=>changeHtml(c,true)).join(""):(warn?"":`<div class="empty">No unchecked NCAAB roster changes.</div>`));
   renderTeamChanges();
 }
 function renderTeamChanges(){
@@ -495,7 +497,7 @@ function renderSelectedTeamHistory(){
     <div class="change-item">
       <b>${esc(c.playerName)}</b>
       <div class="meta">${esc(c.type)} | ${esc(c.oldValue||"-")} → ${esc(c.newValue||"-")}</div>
-      <div class="meta">${esc(gmt(c.timestamp))} | ${esc(String(c.severity||"low").toUpperCase())}</div>
+      <div class="meta">${esc(gmt(c.timestamp))} | ${RosterSeverity.badge(c)}</div>
     </div>`).join("");
 }
 

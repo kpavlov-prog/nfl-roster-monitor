@@ -15,6 +15,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black" />
 <script src="../../pwa.js" defer></script>
 <script src="../../timezone.js"></script>
+<script src="../../severity.js"></script>
 <title>NFL Roster Monitor</title>
 <style>
 :root{
@@ -563,7 +564,7 @@ function changeHtml(c){
   return`<div class="change-item ${severityClass(c)}">
     <div class="change-open" onclick="openChange(${jsArg(c.teamCode)},${jsArg(c.playerName)})">
       <div class="change-title">${esc(c.teamName||c.teamCode)}: ${esc(changeSentence(c))}</div>
-      <div class="change-time">${esc(gmt(c.timestamp))} | ${esc(String(c.severity||"low").toUpperCase())}</div>
+      <div class="change-time">${esc(gmt(c.timestamp))} | ${RosterSeverity.badge(c)}</div>
       <div class="change-action">Open team and player →</div>
     </div>
     <button type="button" class="checked-btn" onclick="markChecked(${jsArg(changeId(c))})">Checked ✓</button>
@@ -578,7 +579,7 @@ function renderChangeList(id,changes,emptyText){
 
 function renderChangePanels(){
   const changes=visibleChanges();
-  renderChangeList("latestChanges",changes,"No unchecked roster changes.");
+  renderChangeList("latestChanges",changes.filter(RosterSeverity.pass),RosterSeverity.getFilter()==="all"?"No unchecked roster changes.":"No unchecked changes at this severity.");
   renderChangeList("importantChanges",changes.filter(isImportant),"No unchecked important changes.");
   renderChangeList("last24Changes",changes.filter(isLast24),"No unchecked changes in the last 24 hours.");
   document.getElementById("changeToggleCount").textContent=`${changes.length} unchecked`;

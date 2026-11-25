@@ -15,6 +15,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black" />
 <script src="../../pwa.js" defer></script>
 <script src="../../timezone.js"></script>
+<script src="../../severity.js"></script>
 <title>WNBA Roster Monitor</title>
 
 <style>
@@ -274,6 +275,7 @@ function renderChanges(){
 
   visibleChanges=allChanges.filter(c=>!checked.has(changeId(c)));
   document.getElementById("totalChanges").textContent=visibleChanges.length||0;
+  visibleChanges=visibleChanges.filter(RosterSeverity.pass);   // Latest Changes severity filter (display only; the total above is unfiltered)
 
   if(!visibleChanges.length){
     box.innerHTML=`<div class="empty">No unchecked WNBA roster changes.</div>`;
@@ -284,7 +286,7 @@ function renderChanges(){
     <div class="change-item">
       <b>${c.teamName||c.teamCode}: ${c.playerName}</b>
       <div class="meta">${c.type} | ${c.oldValue||"-"} → ${c.newValue||"-"}</div>
-      <div class="meta">${gmt(c.timestamp)} | ${String(c.severity||"low").toUpperCase()}</div>
+      <div class="meta">${gmt(c.timestamp)} | ${RosterSeverity.badge(c)}</div>
       <br>
       <button class="secondary small-btn" onclick="markVisibleChangeChecked(${index})">Checked</button>
     </div>
@@ -394,7 +396,7 @@ function renderSelectedTeamHistory(){
     <div class="change-item">
       <b>${c.playerName}</b>${c.franchiseName?`<div class="meta">${c.franchiseName} (before relocation)</div>`:""}
       <div class="meta">${c.type} | ${c.oldValue||"-"} → ${c.newValue||"-"}</div>
-      <div class="meta">${gmt(c.timestamp)} | ${String(c.severity||"low").toUpperCase()}</div>
+      <div class="meta">${gmt(c.timestamp)} | ${RosterSeverity.badge(c)}</div>
     </div>
   `).join("");
 }
