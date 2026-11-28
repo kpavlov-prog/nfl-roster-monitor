@@ -10,71 +10,71 @@
  "dates": {
   "20261126": {
    "status": "ok",
-   "checkedAt": "2026-11-28T15:47:39Z",
-   "lastSuccessAt": "2026-11-28T15:47:39Z",
+   "checkedAt": "2026-11-28T23:57:06Z",
+   "lastSuccessAt": "2026-11-28T23:57:06Z",
    "events": 0,
    "skipped": 0
   },
   "20261127": {
    "status": "ok",
-   "checkedAt": "2026-11-28T15:47:39Z",
-   "lastSuccessAt": "2026-11-28T15:47:39Z",
+   "checkedAt": "2026-11-28T23:57:06Z",
+   "lastSuccessAt": "2026-11-28T23:57:06Z",
    "events": 11,
    "skipped": 0
   },
   "20261128": {
    "status": "ok",
-   "checkedAt": "2026-11-28T15:47:39Z",
-   "lastSuccessAt": "2026-11-28T15:47:39Z",
+   "checkedAt": "2026-11-28T23:57:06Z",
+   "lastSuccessAt": "2026-11-28T23:57:06Z",
    "events": 5,
    "skipped": 0
   },
   "20261129": {
    "status": "ok",
-   "checkedAt": "2026-11-28T15:47:39Z",
-   "lastSuccessAt": "2026-11-28T15:47:39Z",
+   "checkedAt": "2026-11-28T23:57:06Z",
+   "lastSuccessAt": "2026-11-28T23:57:06Z",
    "events": 10,
    "skipped": 0
   },
   "20261130": {
    "status": "ok",
-   "checkedAt": "2026-11-28T15:47:39Z",
-   "lastSuccessAt": "2026-11-28T15:47:39Z",
+   "checkedAt": "2026-11-28T23:57:06Z",
+   "lastSuccessAt": "2026-11-28T23:57:06Z",
    "events": 7,
    "skipped": 0
   },
   "20261201": {
    "status": "ok",
-   "checkedAt": "2026-11-28T15:47:39Z",
-   "lastSuccessAt": "2026-11-28T15:47:39Z",
+   "checkedAt": "2026-11-28T23:57:06Z",
+   "lastSuccessAt": "2026-11-28T23:57:06Z",
    "events": 8,
    "skipped": 0
   },
   "20261202": {
    "status": "ok",
-   "checkedAt": "2026-11-28T15:47:39Z",
-   "lastSuccessAt": "2026-11-28T15:47:39Z",
+   "checkedAt": "2026-11-28T23:57:06Z",
+   "lastSuccessAt": "2026-11-28T23:57:06Z",
    "events": 11,
    "skipped": 0
   },
   "20261203": {
    "status": "ok",
-   "checkedAt": "2026-11-28T15:47:39Z",
-   "lastSuccessAt": "2026-11-28T15:47:39Z",
+   "checkedAt": "2026-11-28T23:57:06Z",
+   "lastSuccessAt": "2026-11-28T23:57:06Z",
    "events": 3,
    "skipped": 0
   },
   "20261204": {
    "status": "ok",
-   "checkedAt": "2026-11-28T15:47:39Z",
-   "lastSuccessAt": "2026-11-28T15:47:39Z",
+   "checkedAt": "2026-11-28T23:57:06Z",
+   "lastSuccessAt": "2026-11-28T23:57:06Z",
    "events": 2,
    "skipped": 0
   },
   "20261205": {
    "status": "ok",
-   "checkedAt": "2026-11-28T15:47:39Z",
-   "lastSuccessAt": "2026-11-28T15:47:39Z",
+   "checkedAt": "2026-11-28T23:57:06Z",
+   "lastSuccessAt": "2026-11-28T23:57:06Z",
    "events": 2,
    "skipped": 0
   }
@@ -635,27 +635,27 @@
    "venue": "Capital One Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/28 - 5:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "11:19 - 4th",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 71,
+    "away": 95
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "11/28 - 5:00 PM EST"
+    "period": 4,
+    "clock": "11:19",
+    "display": "11:19 - 4th"
    },
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-28T23:57:06Z"
   },
   {
    "eventId": "401910047",
@@ -683,27 +683,27 @@
    "venue": "Spectrum Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/28 - 6:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "3:31 - 2nd",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 37,
+    "away": 64
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "11/28 - 6:00 PM EST"
+    "period": 2,
+    "clock": "3:31",
+    "display": "3:31 - 2nd"
    },
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-28T23:57:06Z"
   },
   {
    "eventId": "401910048",
@@ -2914,5 +2914,5 @@
    "updatedAt": "2026-11-28T15:47:39Z"
   }
  ],
- "generatedAt": "2026-11-28T15:47:39Z"
+ "generatedAt": "2026-11-28T23:57:06Z"
 }
