@@ -10,71 +10,71 @@
  "dates": {
   "20261127": {
    "status": "ok",
-   "checkedAt": "2026-11-29T07:54:31Z",
-   "lastSuccessAt": "2026-11-29T07:54:31Z",
+   "checkedAt": "2026-11-29T20:50:42Z",
+   "lastSuccessAt": "2026-11-29T20:50:42Z",
    "events": 15,
    "skipped": 0
   },
   "20261128": {
-   "status": "ok",
-   "checkedAt": "2026-11-29T07:54:31Z",
+   "status": "preserved",
+   "checkedAt": "2026-11-29T20:50:42Z",
    "lastSuccessAt": "2026-11-29T07:54:31Z",
    "events": 13,
-   "skipped": 0
+   "error": "SSLError: HTTPSConnectionPool(host='site.api.espn.com', port=443): Max retries exceeded with url: /apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261128 (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INT"
   },
   "20261129": {
    "status": "ok",
-   "checkedAt": "2026-11-29T07:54:31Z",
-   "lastSuccessAt": "2026-11-29T07:54:31Z",
+   "checkedAt": "2026-11-29T20:50:42Z",
+   "lastSuccessAt": "2026-11-29T20:50:42Z",
    "events": 2,
    "skipped": 0
   },
   "20261130": {
    "status": "ok",
-   "checkedAt": "2026-11-29T07:54:31Z",
-   "lastSuccessAt": "2026-11-29T07:54:31Z",
+   "checkedAt": "2026-11-29T20:50:42Z",
+   "lastSuccessAt": "2026-11-29T20:50:42Z",
    "events": 6,
    "skipped": 0
   },
   "20261201": {
    "status": "ok",
-   "checkedAt": "2026-11-29T07:54:31Z",
-   "lastSuccessAt": "2026-11-29T07:54:31Z",
+   "checkedAt": "2026-11-29T20:50:42Z",
+   "lastSuccessAt": "2026-11-29T20:50:42Z",
    "events": 9,
    "skipped": 0
   },
   "20261202": {
    "status": "ok",
-   "checkedAt": "2026-11-29T07:54:31Z",
-   "lastSuccessAt": "2026-11-29T07:54:31Z",
+   "checkedAt": "2026-11-29T20:50:42Z",
+   "lastSuccessAt": "2026-11-29T20:50:42Z",
    "events": 3,
    "skipped": 0
   },
   "20261203": {
    "status": "ok",
-   "checkedAt": "2026-11-29T07:54:31Z",
-   "lastSuccessAt": "2026-11-29T07:54:31Z",
+   "checkedAt": "2026-11-29T20:50:42Z",
+   "lastSuccessAt": "2026-11-29T20:50:42Z",
    "events": 12,
    "skipped": 0
   },
   "20261204": {
    "status": "ok",
-   "checkedAt": "2026-11-29T07:54:31Z",
-   "lastSuccessAt": "2026-11-29T07:54:31Z",
+   "checkedAt": "2026-11-29T20:50:42Z",
+   "lastSuccessAt": "2026-11-29T20:50:42Z",
    "events": 4,
    "skipped": 0
   },
   "20261205": {
    "status": "ok",
-   "checkedAt": "2026-11-29T07:54:31Z",
-   "lastSuccessAt": "2026-11-29T07:54:31Z",
+   "checkedAt": "2026-11-29T20:50:42Z",
+   "lastSuccessAt": "2026-11-29T20:50:42Z",
    "events": 12,
    "skipped": 0
   },
   "20261206": {
    "status": "ok",
-   "checkedAt": "2026-11-29T07:54:31Z",
-   "lastSuccessAt": "2026-11-29T07:54:31Z",
+   "checkedAt": "2026-11-29T20:50:42Z",
+   "lastSuccessAt": "2026-11-29T20:50:42Z",
    "events": 6,
    "skipped": 0
   }
@@ -875,27 +875,27 @@
    "venue": "United Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/29 - 2:00 PM EST",
+    "state": "in",
+    "name": "STATUS_END_PERIOD",
+    "detail": "End of 2nd",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 2
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "11/29 - 2:00 PM EST"
+    "period": 2,
+    "clock": "0:00",
+    "display": "End of 2nd"
    },
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-29T20:50:42Z"
   },
   {
    "eventId": "401892824",
@@ -3442,5 +3442,5 @@
    "updatedAt": "2026-11-29T07:54:31Z"
   }
  ],
- "generatedAt": "2026-11-29T07:54:31Z"
+ "generatedAt": "2026-11-29T20:50:42Z"
 }

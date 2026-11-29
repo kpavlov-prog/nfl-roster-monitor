@@ -1,1 +1,9 @@
-[]
+[
+ {
+  "timestamp": "2026-11-29T20:50:42Z",
+  "league": "nhl",
+  "date": "20261128",
+  "kind": "fetch_error",
+  "message": "SSLError: HTTPSConnectionPool(host='site.api.espn.com', port=443): Max retries exceeded with url: /apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261128 (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INT; 13 known-good events kept"
+ }
+]

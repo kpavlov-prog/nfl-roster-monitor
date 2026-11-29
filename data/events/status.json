@@ -1,6 +1,6 @@
 {
- "lastRunFinished": "2026-11-29T07:55:11Z",
- "runSeconds": 39.5,
+ "lastRunFinished": "2026-11-29T20:51:29Z",
+ "runSeconds": 47.4,
  "requests": 70,
  "window": {
   "fromUTC": "2026-11-28T00:00:00Z",
@@ -113,7 +113,7 @@
    "eventCount": 70,
    "dates": {
     "20261127": "ok",
-    "20261128": "ok",
+    "20261128": "preserved",
     "20261129": "ok",
     "20261130": "ok",
     "20261201": "ok",
@@ -125,7 +125,9 @@
    }
   }
  },
- "issuesThisRun": 0,
- "openIssues": [],
+ "issuesThisRun": 1,
+ "openIssues": [
+  "nhl|20261128|fetch_error"
+ ],
  "pendingEmpty": {}
 }
