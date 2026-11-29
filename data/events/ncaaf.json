@@ -4,611 +4,83 @@
  "sport": "football",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-11-27T00:00:00Z",
-  "toUTC": "2026-12-06T05:00:00Z"
+  "fromUTC": "2026-11-28T00:00:00Z",
+  "toUTC": "2026-12-07T05:00:00Z"
  },
  "dates": {
-  "20261126": {
-   "status": "ok",
-   "checkedAt": "2026-11-28T23:57:06Z",
-   "lastSuccessAt": "2026-11-28T23:57:06Z",
-   "events": 1,
-   "skipped": 0
-  },
   "20261127": {
    "status": "ok",
-   "checkedAt": "2026-11-28T23:57:06Z",
-   "lastSuccessAt": "2026-11-28T23:57:06Z",
+   "checkedAt": "2026-11-29T07:54:31Z",
+   "lastSuccessAt": "2026-11-29T07:54:31Z",
    "events": 13,
    "skipped": 0
   },
   "20261128": {
    "status": "ok",
-   "checkedAt": "2026-11-28T23:57:06Z",
-   "lastSuccessAt": "2026-11-28T23:57:06Z",
+   "checkedAt": "2026-11-29T07:54:31Z",
+   "lastSuccessAt": "2026-11-29T07:54:31Z",
    "events": 53,
    "skipped": 0
   },
   "20261129": {
    "status": "ok",
-   "checkedAt": "2026-11-28T23:57:06Z",
-   "lastSuccessAt": "2026-11-28T23:57:06Z",
+   "checkedAt": "2026-11-29T07:54:31Z",
+   "lastSuccessAt": "2026-11-29T07:54:31Z",
    "events": 0,
    "skipped": 0
   },
   "20261130": {
    "status": "ok",
-   "checkedAt": "2026-11-28T23:57:06Z",
-   "lastSuccessAt": "2026-11-28T23:57:06Z",
+   "checkedAt": "2026-11-29T07:54:31Z",
+   "lastSuccessAt": "2026-11-29T07:54:31Z",
    "events": 0,
    "skipped": 0
   },
   "20261201": {
    "status": "ok",
-   "checkedAt": "2026-11-28T23:57:06Z",
-   "lastSuccessAt": "2026-11-28T23:57:06Z",
+   "checkedAt": "2026-11-29T07:54:31Z",
+   "lastSuccessAt": "2026-11-29T07:54:31Z",
    "events": 0,
    "skipped": 0
   },
   "20261202": {
    "status": "ok",
-   "checkedAt": "2026-11-28T23:57:06Z",
-   "lastSuccessAt": "2026-11-28T23:57:06Z",
+   "checkedAt": "2026-11-29T07:54:31Z",
+   "lastSuccessAt": "2026-11-29T07:54:31Z",
    "events": 0,
    "skipped": 0
   },
   "20261203": {
    "status": "ok",
-   "checkedAt": "2026-11-28T23:57:06Z",
-   "lastSuccessAt": "2026-11-28T23:57:06Z",
+   "checkedAt": "2026-11-29T07:54:31Z",
+   "lastSuccessAt": "2026-11-29T07:54:31Z",
    "events": 0,
    "skipped": 0
   },
   "20261204": {
    "status": "ok",
-   "checkedAt": "2026-11-28T23:57:06Z",
-   "lastSuccessAt": "2026-11-28T23:57:06Z",
+   "checkedAt": "2026-11-29T07:54:31Z",
+   "lastSuccessAt": "2026-11-29T07:54:31Z",
    "events": 5,
    "skipped": 0
   },
   "20261205": {
    "status": "ok",
-   "checkedAt": "2026-11-28T23:57:06Z",
-   "lastSuccessAt": "2026-11-28T23:57:06Z",
-   "events": 4,
+   "checkedAt": "2026-11-29T07:54:31Z",
+   "lastSuccessAt": "2026-11-29T07:54:31Z",
+   "events": 5,
+   "skipped": 0
+  },
+  "20261206": {
+   "status": "ok",
+   "checkedAt": "2026-11-29T07:54:31Z",
+   "lastSuccessAt": "2026-11-29T07:54:31Z",
+   "events": 0,
    "skipped": 0
   }
  },
- "eventCount": 76,
+ "eventCount": 66,
  "events": [
-  {
-   "eventId": "401856879",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-27T01:00:00Z",
-   "espnDate": "20261126",
-   "homeTeam": {
-    "id": "2641",
-    "code": "TTU",
-    "name": "Texas Tech Red Raiders",
-    "shortName": "Texas Tech",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2628",
-    "code": "TCU",
-    "name": "TCU Horned Frogs",
-    "shortName": "TCU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png",
-    "monitored": true
-   },
-   "venue": "Galaxy Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 48,
-    "away": 27
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-27T16:56:51Z"
-  },
-  {
-   "eventId": "401856762",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-27T17:00:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "145",
-    "code": "MISS",
-    "name": "Ole Miss Rebels",
-    "shortName": "Ole Miss",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "344",
-    "code": "MSST",
-    "name": "Mississippi State Bulldogs",
-    "shortName": "Mississippi St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/344.png",
-    "monitored": true
-   },
-   "venue": "Vaught-Hemingway Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 41,
-    "away": 17
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
-  },
-  {
-   "eventId": "401862840",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-27T17:00:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "2636",
-    "code": "UTSA",
-    "name": "UTSA Roadrunners",
-    "shortName": "UTSA",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "202",
-    "code": "TLSA",
-    "name": "Tulsa Golden Hurricane",
-    "shortName": "Tulsa",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png",
-    "monitored": true
-   },
-   "venue": "Alamodome",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 28,
-    "away": 22
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
-  },
-  {
-   "eventId": "401866472",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-27T17:00:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "2006",
-    "code": "AKR",
-    "name": "Akron Zips",
-    "shortName": "Akron",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2006.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2084",
-    "code": "BUFF",
-    "name": "Buffalo Bulls",
-    "shortName": "Buffalo",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png",
-    "monitored": true
-   },
-   "venue": "InfoCision Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 9,
-    "away": 17
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
-  },
-  {
-   "eventId": "401866473",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-27T17:00:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "195",
-    "code": "OHIO",
-    "name": "Ohio Bobcats",
-    "shortName": "Ohio",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/195.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2649",
-    "code": "TOL",
-    "name": "Toledo Rockets",
-    "shortName": "Toledo",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
-    "monitored": true
-   },
-   "venue": "Peden Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 31,
-    "away": 34
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
-  },
-  {
-   "eventId": "401858536",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-27T17:08:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "2294",
-    "code": "IOWA",
-    "name": "Iowa Hawkeyes",
-    "shortName": "Iowa",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "158",
-    "code": "NEB",
-    "name": "Nebraska Cornhuskers",
-    "shortName": "Nebraska",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
-    "monitored": true
-   },
-   "venue": "Kinnick Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 31,
-    "away": 7
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
-  },
-  {
-   "eventId": "401869930",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-27T20:00:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "6",
-    "code": "USA",
-    "name": "South Alabama Jaguars",
-    "shortName": "South Alabama",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2026",
-    "code": "APP",
-    "name": "App State Mountaineers",
-    "shortName": "App State",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
-    "monitored": true
-   },
-   "venue": "Hancock Whitney Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 20,
-    "away": 13
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
-  },
-  {
-   "eventId": "401856759",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-27T20:30:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "52",
-    "code": "FSU",
-    "name": "Florida State Seminoles",
-    "shortName": "Florida St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "57",
-    "code": "FLA",
-    "name": "Florida Gators",
-    "shortName": "Florida",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
-    "monitored": true
-   },
-   "venue": "Doak Campbell Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 10,
-    "away": 26
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
-  },
-  {
-   "eventId": "401862838",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-27T20:30:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "235",
-    "code": "MEM",
-    "name": "Memphis Tigers",
-    "shortName": "Memphis",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "218",
-    "code": "TEM",
-    "name": "Temple Owls",
-    "shortName": "Temple",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/218.png",
-    "monitored": true
-   },
-   "venue": "Simmons Bank Liberty Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 31,
-    "away": 35
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
-  },
-  {
-   "eventId": "401864549",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-27T20:30:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "23",
-    "code": "SJSU",
-    "name": "San José State Spartans",
-    "shortName": "San José St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/23.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2449",
-    "code": "NDSU",
-    "name": "North Dakota State Bison",
-    "shortName": "N Dakota St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
-    "monitored": true
-   },
-   "venue": "CEFCU Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 31,
-    "away": 38
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
-  },
-  {
-   "eventId": "401864546",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-27T21:30:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "167",
-    "code": "UNM",
-    "name": "New Mexico Lobos",
-    "shortName": "New Mexico",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2005",
-    "code": "AFA",
-    "name": "Air Force Falcons",
-    "shortName": "Air Force",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
-    "monitored": true
-   },
-   "venue": "University Stadium (NM)",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 42,
-    "away": 19
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
-  },
   {
    "eventId": "401856756",
    "league": "NCAAF",
@@ -2171,10 +1643,10 @@
    "venue": "Stanford Stadium",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "1:16 - 4th",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
@@ -2185,13 +1657,13 @@
    },
    "gameState": {
     "period": 4,
-    "clock": "1:16",
-    "display": "1:16 - 4th"
+    "clock": null,
+    "display": "Final"
    },
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T23:57:06Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
   },
   {
    "eventId": "401858539",
@@ -2219,10 +1691,10 @@
    "venue": "SECU Stadium",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "End of 4th",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
@@ -2233,13 +1705,13 @@
    },
    "gameState": {
     "period": 4,
-    "clock": "0:00",
-    "display": "End of 4th"
+    "clock": null,
+    "display": "Final"
    },
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T23:57:06Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
   },
   {
    "eventId": "401858543",
@@ -2315,10 +1787,10 @@
    "venue": "Raymond James Stadium",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "End of 4th",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
@@ -2329,13 +1801,13 @@
    },
    "gameState": {
     "period": 4,
-    "clock": "0:00",
-    "display": "End of 4th"
+    "clock": null,
+    "display": "Final"
    },
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T23:57:06Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
   },
   {
    "eventId": "401864550",
@@ -2363,10 +1835,10 @@
    "venue": "Huskie Stadium",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "0:29 - 4th",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
@@ -2377,13 +1849,13 @@
    },
    "gameState": {
     "period": 4,
-    "clock": "0:29",
-    "display": "0:29 - 4th"
+    "clock": null,
+    "display": "Final"
    },
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T23:57:06Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
   },
   {
    "eventId": "401866475",
@@ -2507,10 +1979,10 @@
    "venue": "DATCU Stadium",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "4:50 - 4th",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
@@ -2521,13 +1993,13 @@
    },
    "gameState": {
     "period": 4,
-    "clock": "4:50",
-    "display": "4:50 - 4th"
+    "clock": null,
+    "display": "Final"
    },
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T23:57:06Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
   },
   {
    "eventId": "401856763",
@@ -2555,27 +2027,27 @@
    "venue": "Memorial Stadium",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "12:55 - 4th",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 23,
-    "away": 24
+    "home": 31,
+    "away": 34
    },
    "gameState": {
     "period": 4,
-    "clock": "12:55",
-    "display": "12:55 - 4th"
+    "clock": null,
+    "display": "Final"
    },
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T23:57:06Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
   },
   {
    "eventId": "401858542",
@@ -2603,27 +2075,27 @@
    "venue": "SHI Stadium",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "12:55 - 4th",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 14,
-    "away": 11
+    "home": 21,
+    "away": 25
    },
    "gameState": {
     "period": 4,
-    "clock": "12:55",
-    "display": "12:55 - 4th"
+    "clock": null,
+    "display": "Final"
    },
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T23:57:06Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
   },
   {
    "eventId": "401860926",
@@ -2651,27 +2123,27 @@
    "venue": "Canvas Stadium",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "13:31 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 21,
-    "away": 14
+    "home": 28,
+    "away": 49
    },
    "gameState": {
-    "period": 2,
-    "clock": "13:31",
-    "display": "13:31 - 2nd"
+    "period": 4,
+    "clock": null,
+    "display": "Final"
    },
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T23:57:06Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
   },
   {
    "eventId": "401856877",
@@ -2699,27 +2171,27 @@
    "venue": "Boone Pickens Stadium",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "3:43 - 1st",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final/2OT",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 7,
-    "away": 7
+    "home": 49,
+    "away": 47
    },
    "gameState": {
-    "period": 1,
-    "clock": "3:43",
-    "display": "3:43 - 1st"
+    "period": 6,
+    "clock": null,
+    "display": "Final/2OT"
    },
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T23:57:06Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
   },
   {
    "eventId": "401860929",
@@ -2747,27 +2219,27 @@
    "venue": "Martin Stadium",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "11:31 - 1st",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 0,
-    "away": 0
+    "home": 20,
+    "away": 14
    },
    "gameState": {
-    "period": 1,
-    "clock": "11:31",
-    "display": "11:31 - 1st"
+    "period": 4,
+    "clock": null,
+    "display": "Final"
    },
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T23:57:06Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
   },
   {
    "eventId": "401856765",
@@ -2795,27 +2267,27 @@
    "venue": "FirstBank Stadium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/28 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 12,
+    "away": 26
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "11/28 - 7:00 PM EST"
+    "display": "Final"
    },
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
   },
   {
    "eventId": "401858538",
@@ -2843,27 +2315,27 @@
    "venue": "Memorial Stadium (Bloomington, IN)",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/28 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 41,
+    "away": 14
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "11/28 - 7:00 PM EST"
+    "display": "Final"
    },
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
   },
   {
    "eventId": "401856757",
@@ -2891,27 +2363,27 @@
    "venue": "Bryant-Denny Stadium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/28 - 7:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 23,
+    "away": 30
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "11/28 - 7:30 PM EST"
+    "display": "Final"
    },
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
   },
   {
    "eventId": "401858315",
@@ -2939,27 +2411,27 @@
    "venue": "California Memorial Stadium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/28 - 7:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 41,
+    "away": 17
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "11/28 - 7:30 PM EST"
+    "display": "Final"
    },
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
   },
   {
    "eventId": "401858541",
@@ -2987,27 +2459,27 @@
    "venue": "Autzen Stadium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/28 - 7:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final/2OT",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 27,
+    "away": 33
    },
    "gameState": {
-    "period": null,
+    "period": 6,
     "clock": null,
-    "display": "11/28 - 7:30 PM EST"
+    "display": "Final/2OT"
    },
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
   },
   {
    "eventId": "401856873",
@@ -3035,27 +2507,27 @@
    "venue": "Casino Del Sol Stadium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/28 - 9:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 42,
+    "away": 21
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "11/28 - 9:00 PM EST"
+    "display": "Final"
    },
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
   },
   {
    "eventId": "401864548",
@@ -3083,27 +2555,27 @@
    "venue": "Allegiant Stadium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/28 - 9:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 34,
+    "away": 14
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "11/28 - 9:00 PM EST"
+    "display": "Final"
    },
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
   },
   {
    "eventId": "401856874",
@@ -3131,27 +2603,27 @@
    "venue": "TDECU Stadium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/28 - 9:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 30,
+    "away": 27
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "11/28 - 9:30 PM EST"
+    "display": "Final"
    },
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
   },
   {
    "eventId": "401860928",
@@ -3179,27 +2651,27 @@
    "venue": "Maverik Stadium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/28 - 9:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 37,
+    "away": 31
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "11/28 - 9:30 PM EST"
+    "display": "Final"
    },
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
   },
   {
    "eventId": "401860927",
@@ -3227,27 +2699,27 @@
    "venue": "Valley Children's Stadium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/28 - 10:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 10,
+    "away": 38
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "11/28 - 10:00 PM EST"
+    "display": "Final"
    },
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
   },
   {
    "eventId": "401864547",
@@ -3275,27 +2747,27 @@
    "venue": "Clarence T.C. Ching Athletics Complex",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/28 - 11:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 16,
+    "away": 13
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "11/28 - 11:00 PM EST"
+    "display": "Final"
    },
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
   },
   {
    "eventId": "401869535",
@@ -3698,13 +3170,12 @@
     "monitored": true
    },
    "awayTeam": {
-    "id": "",
-    "code": "TBD",
-    "name": "TBD",
-    "shortName": "TBD",
-    "logo": "",
-    "placeholder": true,
-    "monitored": false
+    "id": "249",
+    "code": "UNT",
+    "name": "North Texas Mean Green",
+    "shortName": "North Texas",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
+    "monitored": true
    },
    "venue": "Alamodome",
    "neutralSite": false,
@@ -3729,8 +3200,56 @@
    "seasonType": 2,
    "week": 14,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T15:47:39Z"
+   "updatedAt": "2026-11-29T07:54:31Z"
+  },
+  {
+   "eventId": "401869534",
+   "league": "NCAAF",
+   "leagueKey": "ncaaf",
+   "sport": "football",
+   "startTimeUTC": "2026-12-06T01:00:00Z",
+   "espnDate": "20261205",
+   "homeTeam": {
+    "id": "26",
+    "code": "UCLA",
+    "name": "UCLA Bruins",
+    "shortName": "UCLA",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "84",
+    "code": "IU",
+    "name": "Indiana Hoosiers",
+    "shortName": "Indiana",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+    "monitored": true
+   },
+   "venue": "Lucas Oil Stadium",
+   "neutralSite": true,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/5 - 8:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/5 - 8:00 PM EST"
+   },
+   "seasonType": 2,
+   "week": 14,
+   "source": "ESPN",
+   "updatedAt": "2026-11-29T07:54:31Z"
   }
  ],
- "generatedAt": "2026-11-28T23:57:06Z"
+ "generatedAt": "2026-11-29T07:54:31Z"
 }
