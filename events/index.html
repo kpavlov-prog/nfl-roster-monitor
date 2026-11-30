@@ -60,6 +60,7 @@ h1{margin:0;font-size:42px}.subtitle{margin-top:8px;color:#cbd5e1}
 /* quick links on the row: SB next to each team (that university's StatBroadcast page), game links (exact live stats, ESPN) in their own column */
 .qlink{display:inline-flex;align-items:center;justify-content:center;gap:3px;flex:none;min-height:24px;min-width:24px;box-sizing:border-box;padding:0 8px;border-radius:999px;border:1px solid #bfdbfe;background:#eff6ff;color:#1d4ed8;font-size:11px;font-weight:900;line-height:1;text-decoration:none;white-space:nowrap}
 .qlink:hover{background:#dbeafe}.qlink:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+.qlink.sb.find{border-style:dashed;background:#fff}
 .qlink.espn{border-color:#fecaca;background:#fff1f2;color:#b91c1c}.qlink.espn:hover{background:#ffe4e6}
 .qlink.exact{border-color:#bbf7d0;background:#f0fdf4;color:#15803d}.qlink.exact:hover{background:#dcfce7}
 .glinks{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:6px 4px}
@@ -235,7 +236,7 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
     a.addEventListener('click', function (e) { e.stopPropagation() })
     return a
   }
-  function side(t, score, cls, sec, isHome, neutral, leagueKey, sbUrl) {
+  function side(t, score, cls, sec, isHome, neutral, leagueKey, sb) {
     var s = el('div', 'side ' + cls)
     if (t.logo) { var img = el('img'); img.src = t.logo; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.width = 20; img.height = 20; s.appendChild(img) }
     else s.appendChild(el('span', 'noimg'))
@@ -244,7 +245,10 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
     var n = t.rosterCode ? el('a', 'tname') : el('span', 'tname')
     if (t.rosterCode) n.href = '../leagues/' + leagueKey + '/?team=' + encodeURIComponent(t.rosterCode); n.appendChild(el('span', 'full', t.name)); n.appendChild(el('span', 'short', t.shortName || t.name)); n.title = t.name + (isHome ? (neutral ? ' (neutral site, listed home)' : ' (home)') : ' (away)')
     s.appendChild(n)
-    if (sbUrl) s.appendChild(qlink('sb', 'SB', sbUrl, 'Open ' + t.name + ' StatBroadcast page'))
+    if (sb && sb.mapped) s.appendChild(qlink('sb', 'SB', sb.url, 'Open ' + t.name + ' StatBroadcast page'))
+    else if (sb) {                              // no verified page yet: StatBroadcast's events directory, to find the school there
+      var f = qlink('sb find', 'SB', sb.url, 'Find ' + t.name + ' on StatBroadcast')
+      f.title = 'Find ' + t.name + ' on StatBroadcast (opens the StatBroadcast events directory; no direct page mapped yet)'; s.appendChild(f) }
     s.appendChild(el('span', 'score', sec === 'live' || sec === 'finished' ? (score === null ? '–' : String(score)) : ''))
     return s
   }

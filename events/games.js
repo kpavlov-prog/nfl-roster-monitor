@@ -112,15 +112,29 @@
     })
     return out
   }
-  /** The compact row's quick links. Live and upcoming games: each side's university StatBroadcast page (college, when
-   *  mapped), the exact StatBroadcast game page and the ESPN game page. Finished / postponed / cancelled: ESPN only.
-   *  An exact game link replaces the university shortcuts (schoolLinks is already empty then). */
+  /** StatBroadcast's public events directory: where an SB pill goes for a university without a verified page (the
+   *  operator finds the school there). A fixed address; no school page is ever constructed or guessed. */
+  var SB_DIRECTORY = 'https://www.statbroadcast.com/events/index.php'
+  /** Each side's verified university page from the map, or null (college games only). */
+  function mappedSides(ev, schools) {
+    var map = schools || {}, at = function (t) { return /^[1-9]\d{0,9}$/.test(t.id) && Object.prototype.hasOwnProperty.call(map, t.id) ? map[t.id] : null }
+    return SB_LEAGUES.indexOf(ev.leagueKey) < 0 ? { away: null, home: null } : { away: at(ev.away), home: at(ev.home) }
+  }
+  /** The compact row's quick links. Live and upcoming NCAAF / NCAAB games: an SB link for every real team (its verified
+   *  university page, else the StatBroadcast events directory; none for a TBD slot), plus the ESPN game page. An exact
+   *  StatBroadcast game link replaces both SB links. Finished / postponed / cancelled games and other leagues: ESPN only.
+   *  away / home: { url, mapped } or null. */
   function quickLinks(ev) {
     var find = function (type) { var l = ev.links.filter(function (x) { return x.type === type })[0]; return l ? l.url : null }
     var sec = section(ev), active = sec === 'live' || sec === 'upcoming', out = { away: null, home: null, exact: null, espn: find('espn') }
-    if (!active) return out
+    if (!active || SB_LEAGUES.indexOf(ev.leagueKey) < 0) return out
     out.exact = find('statbroadcast')
-    ;(ev.schoolLinks || []).forEach(function (l) { if (l.side === 'away' || l.side === 'home') out[l.side] = l.url })
+    if (out.exact) return out
+    var m = ev.sbSides || {}
+    ;['away', 'home'].forEach(function (s) {
+      if (!/^[1-9]\d{0,9}$/.test(ev[s].id)) return                 // TBD / placeholder slot: not a university
+      out[s] = m[s] ? { url: m[s], mapped: true } : { url: SB_DIRECTORY, mapped: false }
+    })
     return out
   }
   function load(doc) {
@@ -132,6 +146,7 @@
       if (!ev) { bad++; continue }
       if (seen[ev.eventId]) continue           // event id is the identity: never two rows for one game
       ev.schoolLinks = schoolLinks(ev, schools)
+      ev.sbSides = mappedSides(ev, schools)
       seen[ev.eventId] = true; out.push(ev)
     }
     return { events: out, skipped: bad }
@@ -406,6 +421,6 @@
     dayParts: dayParts, dayList: dayList, section: section, select: select, sections: sections, countsByDay: countsByDay,
     readPins: readPins, writePins: writePins, togglePin: togglePin, prunePins: prunePins,
     scoreboardUrl: scoreboardUrl, liveFields: liveFields, merge: merge, relevant: relevant, plan: plan, Poller: Poller, parseQuery: parseQuery,
-    periodLabel: periodLabel, stateLabel: stateLabel, details: details, safeLinks: safeLinks, safeSchoolMap: safeSchoolMap, schoolLinks: schoolLinks, quickLinks: quickLinks
+    periodLabel: periodLabel, stateLabel: stateLabel, details: details, safeLinks: safeLinks, safeSchoolMap: safeSchoolMap, schoolLinks: schoolLinks, quickLinks: quickLinks, SB_DIRECTORY: SB_DIRECTORY
   }
 })
