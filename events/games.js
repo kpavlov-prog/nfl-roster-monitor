@@ -90,13 +90,37 @@
       live: null     // set by the live overlay: { at: ms }
     }
   }
+  /** The schedule's StatBroadcast university shortcuts, re-checked: {ESPN team id: url} (anything bad dropped). */
+  function safeSchoolMap(raw) {
+    var safe = Object.create(null)
+    if (raw && typeof raw === 'object' && !Array.isArray(raw)) Object.keys(raw).forEach(function (id) {
+      var url = raw[id]
+      if (/^[1-9]\d{0,9}$/.test(id) && typeof url === 'string' && url.length <= 300 && SB_URL.test(url)) safe[id] = url
+    })
+    return safe
+  }
+  /** University shortcuts for one game: NCAAF / NCAAB only, and only when there is no exact StatBroadcast game link.
+   *  Away then home (the row's order), matched by the ESPN team id (shared by a university's football and basketball
+   *  teams), never by name; the same URL appears once. */
+  function schoolLinks(ev, schools) {
+    if (SB_LEAGUES.indexOf(ev.leagueKey) < 0 || ev.links.some(function (l) { return l.type === 'statbroadcast' })) return []
+    var map = schools || {}, out = []
+    ;[ev.away, ev.home].forEach(function (t) {
+      var url = /^[1-9]\d{0,9}$/.test(t.id) && Object.prototype.hasOwnProperty.call(map, t.id) ? map[t.id] : null, name = t.shortName || t.name
+      if (url && !out.some(function (x) { return x.url === url }))
+        out.push({ type: 'statbroadcast-school', label: 'StatBroadcast — ' + name, team: name, url: url })
+    })
+    return out
+  }
   function load(doc) {
     var out = [], bad = 0, seen = {}
     var list = doc && Array.isArray(doc.events) ? doc.events : []
+    var schools = safeSchoolMap(doc && doc.statbroadcastSchools)
     for (var i = 0; i < list.length; i++) {
       var ev = validate(list[i])
       if (!ev) { bad++; continue }
       if (seen[ev.eventId]) continue           // event id is the identity: never two rows for one game
+      ev.schoolLinks = schoolLinks(ev, schools)
       seen[ev.eventId] = true; out.push(ev)
     }
     return { events: out, skipped: bad }
@@ -371,6 +395,6 @@
     dayParts: dayParts, dayList: dayList, section: section, select: select, sections: sections, countsByDay: countsByDay,
     readPins: readPins, writePins: writePins, togglePin: togglePin, prunePins: prunePins,
     scoreboardUrl: scoreboardUrl, liveFields: liveFields, merge: merge, relevant: relevant, plan: plan, Poller: Poller, parseQuery: parseQuery,
-    periodLabel: periodLabel, stateLabel: stateLabel, details: details, safeLinks: safeLinks
+    periodLabel: periodLabel, stateLabel: stateLabel, details: details, safeLinks: safeLinks, safeSchoolMap: safeSchoolMap, schoolLinks: schoolLinks
   }
 })

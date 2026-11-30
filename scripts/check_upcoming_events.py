@@ -35,6 +35,17 @@ External links (externalLinks on each event):
       is the exact ESPN event id and its URL is https on statbroadcast.com (or one subdomain of it) with a path.
       A missing file, bad JSON or a bad entry only means no StatBroadcast link: never a source issue, never fatal.
       The label in the file is informational; the page always shows "Live stats on StatBroadcast".
+
+StatBroadcast university shortcuts (statbroadcastSchools in upcoming.json, NCAAF / NCAAB games only):
+    Taken ONLY from the hand-maintained file data/events/statbroadcast_teams.json: one entry per university, keyed
+    by its ESPN team id, which ESPN shares between college football and men's basketball (same id, same name in
+    both of our team lists, even where our roster codes differ, e.g. Buffalo BUFF / BUF). Never keyed by name.
+        {"84": {"name": "Indiana", "url": "https://www.statbroadcast.com/events/statmonitr.php?gid=ind"}}
+    Written once as {espn id: url}, not copied into every event; the page shows "StatBroadcast — <school>" for each
+    side of an NCAAF / NCAAB game whose ESPN id is mapped, when the game has no exact StatBroadcast link. Same URL
+    rule as above. An id that is in neither the NCAAF nor the NCAAB team list, an id written twice in the file, or
+    any other bad entry is ignored (never a source issue, never fatal); "name" is informational. Check the file and
+    its coverage locally with scripts/statbroadcast_teams_report.py.
 """
 
 import json
@@ -76,6 +87,8 @@ ESPN_PATH = {"nfl": "nfl", "ncaaf": "college-football", "nba": "nba", "wnba": "w
 CONTROL = re.compile(r"[\x00-\x1f\x7f]")
 STATBROADCAST_FILE = "statbroadcast_links.json"
 STATBROADCAST_LEAGUES = ("ncaaf", "ncaab")
+STATBROADCAST_TEAMS_FILE = "statbroadcast_teams.json"
+TEAM_ID = re.compile(r"[1-9]\d{0,9}")          # an ESPN team id as written by ESPN (no sign, no leading zero)
 # https; host statbroadcast.com or one subdomain label (so no userinfo, port or look-alike host); a path beyond "/"
 STATBROADCAST_URL = re.compile(r"https://(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)?statbroadcast\.com/[^\s\"'<>\\`]+")
 
@@ -342,6 +355,54 @@ def load_statbroadcast_links():
     return out
 
 
+def college_universities():
+    """{ESPN team id: {"name", "ncaaf", "ncaab"}} from our NCAAF and NCAAB team lists (codes None where absent),
+    or None when neither list is available."""
+    out = {}
+    for key in STATBROADCAST_LEAGUES:
+        for r in load_json(DATA / key / "status.json") or []:
+            tid = str(r.get("teamId") or "").strip() if isinstance(r, dict) else ""
+            if TEAM_ID.fullmatch(tid):
+                u = out.setdefault(tid, {"name": str(r.get("teamName") or r.get("teamCode") or tid), "ncaaf": None, "ncaab": None})
+                u[key] = str(r.get("teamCode") or "") or None
+    return out or None
+
+
+def load_statbroadcast_teams():
+    """({ESPN team id: url}, [rejected (id, reason)]) from the hand-maintained university-shortcut file.
+    Missing or bad data gives no shortcuts, never an error."""
+    seen, dupes = set(), set()
+
+    def pairs(items):                       # JSON allows a key twice (last one silently wins): treat it as an error
+        for k, _ in items:
+            (dupes if k in seen else seen).add(k)
+        return dict(items)
+
+    try:
+        raw = json.loads((OUT / STATBROADCAST_TEAMS_FILE).read_text(encoding="utf-8"), object_pairs_hook=pairs)
+    except FileNotFoundError:
+        return {}, []
+    except (OSError, ValueError) as exc:
+        return {}, [("*", f"file unreadable ({type(exc).__name__})")]
+    if not isinstance(raw, dict):
+        return {}, [("*", "file is not an object")]
+    known = college_universities()          # None: team lists unavailable, check the format only
+    accepted, rejected = {}, []
+    for tid, entry in raw.items():
+        url = statbroadcast_url(entry.get("url")) if isinstance(entry, dict) else None
+        if not TEAM_ID.fullmatch(tid):
+            rejected.append((tid[:20], "not an ESPN team id"))
+        elif tid in dupes:
+            rejected.append((tid, "written more than once in the file"))
+        elif known is not None and tid not in known:
+            rejected.append((tid, "not in our NCAAF or NCAAB team list"))
+        elif not url:
+            rejected.append((tid, "needs an https statbroadcast.com URL"))
+        else:
+            accepted[tid] = url
+    return dict(sorted(accepted.items(), key=lambda kv: int(kv[0]))), rejected
+
+
 def with_statbroadcast(key, ev, sb_links):
     """The event with its StatBroadcast link set from the mapping (added, changed or removed); the ESPN link is untouched."""
     links = [l for l in ev.get("externalLinks") or [] if isinstance(l, dict) and l.get("type") != "statbroadcast"]
@@ -501,6 +562,11 @@ def run(today=None):
     previous_open = status_prev.get("openIssues") or []
     if pending != (status_prev.get("pendingEmpty") or {}) or open_issues != previous_open:
         changed = True
+    sb_teams, sb_rejected = load_statbroadcast_teams()
+    for tid, reason in sb_rejected:
+        print(f"{STATBROADCAST_TEAMS_FILE}: entry {tid!r} ignored ({reason})")
+    if (load_json(OUT / "upcoming.json") or {}).get("statbroadcastSchools") != sb_teams:
+        changed = True                                             # a shortcut edit alone rewrites upcoming.json
     if not changed:
         print("No meaningful change: nothing written")
         return {"changed": False, "requests": requests_total, "issues": issues}
@@ -516,6 +582,7 @@ def run(today=None):
                         "issueDates": sorted(ds for ds, i in d["dates"].items() if i.get("status") != "ok")}
                     for k, d in docs.items()},
         "eventCount": len(all_events), "events": all_events,
+        "statbroadcastSchools": sb_teams,
     }, compact=True)
     new_issues = [i for i in issues if f"{i['league']}|{i['date']}|{i['kind']}" not in previous_open]
     old_issues = load_json(OUT / "source_issues.json") or []

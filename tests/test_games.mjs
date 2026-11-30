@@ -254,3 +254,42 @@ test('StatBroadcast links: NCAAF / NCAAB only, exact https statbroadcast.com pag
   assert.deepEqual(G.safeLinks([sb(SBU, false)], 'ncaab', '5'), [])                                                     // unverified: dropped
   assert.equal(G.safeLinks([espnNcaab, sb(SBU), sb('https://statbroadcast.com/other'), espnNcaab], 'ncaab', '5').length, 2)   // no duplicates
 })
+
+test('StatBroadcast university shortcuts: by ESPN team id in NCAAF and NCAAB, away then home, only without an exact game link', () => {
+  const MEM = 'https://www.statbroadcast.com/events/statmonitr.php?gid=mem', MER = 'https://www.statbroadcast.com/events/statmonitr.php?gid=mer'
+  const side = (id, code, name, short) => ({ id: String(id), code, name, shortName: short, logo: '', monitored: !!code, rosterCode: code })
+  const game = (lg, extra = {}) => stored(9, lg, '2026-11-25T23:00:00Z', 'pre', {
+    homeTeam: side(235, 'MEM', 'Memphis Tigers', 'Memphis'), awayTeam: side(2382, 'MER', 'Mercer Bears', 'Mercer'),
+    externalLinks: [{ type: 'espn', url: `https://www.espn.com/${lg === 'ncaaf' ? 'college-football' : lg === 'ncaab' ? 'mens-college-basketball' : lg}/game/_/gameId/9/x`, verified: true }], ...extra })
+  const load = (ev, schools) => G.load({ events: [ev], statbroadcastSchools: schools }).events[0]
+  const both = { 235: MEM, 2382: MER }
+  for (const lg of ['ncaab', 'ncaaf']) {                                                                           // one entry serves both sports
+    const e = load(game(lg), both)
+    assert.deepEqual(e.links.map(l => l.type), ['espn'], lg)                                                         // ESPN stays the first link
+    assert.deepEqual(e.schoolLinks, [{ type: 'statbroadcast-school', label: 'StatBroadcast — Mercer', team: 'Mercer', url: MER },
+      { type: 'statbroadcast-school', label: 'StatBroadcast — Memphis', team: 'Memphis', url: MEM }], lg)             // away, then home
+  }
+  // different roster codes in the two sports, same ESPN id: both match the one entry
+  const buf = { 2084: 'https://www.statbroadcast.com/events/statmonitr.php?gid=buff' }
+  for (const [lg, code] of [['ncaaf', 'BUFF'], ['ncaab', 'BUF']])
+    assert.deepEqual(load(game(lg, { awayTeam: side(2084, code, 'Buffalo Bulls', 'Buffalo') }), buf).schoolLinks.map(l => l.team), ['Buffalo'], lg)
+  assert.deepEqual(load(game('ncaab'), { 2382: MER }).schoolLinks.map(l => l.team), ['Mercer'])                     // only away mapped
+  assert.deepEqual(load(game('ncaab'), { 235: MEM }).schoolLinks.map(l => l.team), ['Memphis'])                    // only home mapped
+  assert.deepEqual(load(game('ncaab'), {}).schoolLinks, [])                                                         // neither
+  assert.deepEqual(load(game('ncaab'), undefined).schoolLinks, [])                                                  // schedule without the block
+  assert.equal(load(game('ncaab', { neutralSite: true }), both).schoolLinks.length, 2)                              // neutral site: both
+  const exact = load(game('ncaab', { externalLinks: [...game('ncaab').externalLinks, { type: 'statbroadcast', url: 'https://stats.statbroadcast.com/broadcast/?id=1', verified: true }] }), both)
+  assert.deepEqual([exact.links.map(l => l.type), exact.schoolLinks], [['espn', 'statbroadcast'], []])             // exact game link wins
+  for (const lg of ['nfl', 'nba', 'wnba', 'mlb', 'nhl']) assert.deepEqual(load(game(lg), both).schoolLinks, [], lg) // college only
+  // matched by id only: a non-monitored opponent with a mapped id still matches; names and codes never do
+  assert.deepEqual(load(game('ncaab', { awayTeam: side(2382, null, 'Mercer Bears', 'Mercer') }), both).schoolLinks.map(l => l.team), ['Mercer', 'Memphis'])
+  assert.deepEqual(load(game('ncaab'), { MER: MER, Mercer: MER, 'Mercer Bears': MER }).schoolLinks, [])
+  assert.deepEqual(load(game('ncaab', { awayTeam: side(-1, null, 'TBD', 'TBD') }), { '-1': MER, 235: MEM }).schoolLinks.map(l => l.team), ['Memphis'])   // TBD slot
+  assert.equal(load(game('ncaab'), { 235: MEM, 2382: MEM }).schoolLinks.length, 1)                                 // the same URL appears once
+  for (const bad of ['http://www.statbroadcast.com/events/statmonitr.php?gid=mem', 'javascript:alert(1)', 'https://evil.io/events/statmonitr.php?gid=mem',
+    'https://statbroadcast.com.evil.io/x', 'https://user@statbroadcast.com/x', 'https://statbroadcast.com:8443/x', 'https://statbroadcast.com/', 42, null, { url: MEM }])
+    assert.deepEqual(load(game('ncaab'), { 235: bad }).schoolLinks, [], String(bad))
+  const plain = m => JSON.parse(JSON.stringify(m))
+  assert.deepEqual(plain(G.safeSchoolMap({ 235: MEM, '0235': MEM, ' 235': MEM, abc: MEM, constructor: MEM, ncaab: { 235: MEM } })), { 235: MEM })
+  assert.deepEqual(plain(G.safeSchoolMap([MEM])), {}); assert.deepEqual(plain(G.safeSchoolMap('x')), {})
+})

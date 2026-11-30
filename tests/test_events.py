@@ -291,6 +291,90 @@ class StatBroadcastLinks(Base):
         self.assertTrue(self.s.espn.calls and all(u.startswith("https://site.api.espn.com/") for u in self.s.espn.calls))
 
 
+SCHOOL = "https://www.statbroadcast.com/events/statmonitr.php?gid=duke"
+KAN = "https://www.statbroadcast.com/events/statmonitr.php?gid=kan"
+
+
+class StatBroadcastUniversities(Base):
+    """University shortcuts: hand-maintained, one entry per ESPN team id, written once into upcoming.json."""
+    def teams(self, data):
+        self.s.m.OUT.mkdir(parents=True, exist_ok=True)
+        (self.s.m.OUT / "statbroadcast_teams.json").write_text(data if isinstance(data, str) else json.dumps(data), encoding="utf-8")
+
+    def setUp(self):
+        super().setUp()
+        # Kansas plays both sports here under different roster codes (NCAAF KAN, NCAAB KU); same ESPN id 2305
+        (self.s.m.DATA / "ncaaf" / "status.json").write_text(json.dumps([{"teamId": "333", "teamCode": "ALA", "teamName": "Alabama Crimson Tide"},
+                                                                          {"teamId": "2305", "teamCode": "KAN", "teamName": "Kansas Jayhawks"}]), encoding="utf-8")
+        self.s.espn.set(P["ncaab"], "20261125", [with_link(event(7001, "2026-11-26T00:30Z", DUKE, KU), "https://www.espn.com/mens-college-basketball/game/_/gameId/7001/ku-duke")])
+        self.s.espn.set(P["ncaaf"], "20261125", [with_link(event(7002, "2026-11-26T01:30Z", BAMA, KU), "https://www.espn.com/college-football/game/_/gameId/7002/ku-ala")])
+
+    def schools(self):
+        return self.s.read("upcoming.json")["statbroadcastSchools"]
+
+    def test_one_entry_per_university_written_once_and_not_into_events(self):
+        self.teams({"2305": {"name": "Kansas", "url": KAN}, "150": {"name": "Duke", "url": SCHOOL}, "333": {"name": "Alabama", "url": "https://statbroadcast.com/events/statmonitr.php?gid=ala"}})
+        self.s.run()
+        self.assertEqual(self.schools(), {"150": SCHOOL, "333": "https://statbroadcast.com/events/statmonitr.php?gid=ala", "2305": KAN})
+        self.assertEqual(list(self.schools()), ["150", "333", "2305"])                                   # stable order
+        for lg in ("ncaab", "ncaaf"):
+            self.assertEqual([l["type"] for l in self.s.events(lg)[0]["externalLinks"]], ["espn"], lg)  # not copied into events
+            self.assertNotIn("statbroadcastSchools", self.s.read(f"{lg}.json"))
+        self.assertEqual(self.s.read("source_issues.json"), [])
+
+    def test_ncaaf_only_and_ncaab_only_universities_are_known(self):
+        known = self.s.m.college_universities()
+        self.assertEqual((known["333"]["ncaaf"], known["333"]["ncaab"]), ("ALA", None))                 # NCAAF only
+        self.assertEqual((known["150"]["ncaaf"], known["150"]["ncaab"]), (None, "DUKE"))                # NCAAB only
+        self.assertEqual((known["2305"]["ncaaf"], known["2305"]["ncaab"]), ("KAN", "KU"))               # both, different codes
+        self.teams({"333": {"url": SCHOOL}, "150": {"url": KAN}}); self.s.run()
+        self.assertEqual(set(self.schools()), {"333", "150"})
+
+    def test_bad_entries_are_ignored_and_never_fail_the_run(self):
+        self.teams({"2305": {"url": "http://www.statbroadcast.com/events/statmonitr.php?gid=kan"},      # http
+                    "150": {"url": "https://evil.example/events/statmonitr.php?gid=duke"},               # other host
+                    "96": {"url": "javascript:alert(1)"},
+                    "999999": {"url": SCHOOL},                                                           # unknown ESPN id
+                    "KU": {"url": SCHOOL}, "Duke": {"url": SCHOOL}, "0150": {"url": SCHOOL}, "-1": {"url": SCHOOL},   # not ids
+                    "333": SCHOOL})                                                                      # not an object
+        self.s.run()
+        self.assertEqual(self.schools(), {})
+        self.assertEqual(len(self.s.events()), 2)
+        self.assertEqual(self.s.read("source_issues.json"), [])
+        self.assertEqual(len(self.s.m.load_statbroadcast_teams()[1]), 9)
+
+    def test_an_id_written_twice_is_rejected_not_last_one_wins(self):
+        self.teams('{"150": {"url": "%s"}, "2305": {"url": "%s"}, "150": {"url": "%s"}}' % (SCHOOL, KAN, KAN))
+        accepted, rejected = self.s.m.load_statbroadcast_teams()
+        self.assertEqual((accepted, rejected), ({"2305": KAN}, [("150", "written more than once in the file")]))
+
+    def test_missing_or_malformed_file_gives_no_shortcuts(self):
+        for data in (None, "{not json", "[1]", "null", json.dumps({"NCAAB": {"DUKE": {"url": SCHOOL}}})):   # incl. the old nested format
+            p = self.s.m.OUT / "statbroadcast_teams.json"
+            if data is None:
+                p.unlink(missing_ok=True)
+            else:
+                self.teams(data)
+            self.s.run()
+            self.assertEqual(self.schools(), {}, data)
+            self.assertEqual(self.s.read("source_issues.json"), [])
+
+    def test_a_shortcut_edit_alone_rewrites_upcoming_and_unchanged_writes_nothing(self):
+        self.s.run()
+        self.assertFalse(self.s.run()["changed"])
+        self.teams({"150": {"url": SCHOOL}})
+        self.assertTrue(self.s.run()["changed"])
+        self.assertEqual(self.schools(), {"150": SCHOOL})
+        self.assertFalse(self.s.run()["changed"])
+        self.teams({})
+        self.assertTrue(self.s.run()["changed"])
+        self.assertEqual(self.schools(), {})
+
+    def test_never_requested(self):
+        self.teams({"150": {"url": SCHOOL}}); self.s.run()
+        self.assertTrue(self.s.espn.calls and all(u.startswith("https://site.api.espn.com/") for u in self.s.espn.calls))
+
+
 class Relevance(Base):
     def test_ncaab_d1_vs_d1_and_d1_vs_non_d1_included_non_d1_pair_excluded(self):
         self.s.espn.set(P["ncaab"], "20261125", [event(1, "2026-11-25T23:00Z", DUKE, KU), event(2, "2026-11-25T23:00Z", UK, NOND1),
