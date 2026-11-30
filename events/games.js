@@ -112,18 +112,15 @@
     })
     return out
   }
-  /** StatBroadcast's public events directory: where an SB pill goes for a university without a verified page (the
-   *  operator finds the school there). A fixed address; no school page is ever constructed or guessed. */
-  var SB_DIRECTORY = 'https://www.statbroadcast.com/events/index.php'
   /** Each side's verified university page from the map, or null (college games only). */
   function mappedSides(ev, schools) {
     var map = schools || {}, at = function (t) { return /^[1-9]\d{0,9}$/.test(t.id) && Object.prototype.hasOwnProperty.call(map, t.id) ? map[t.id] : null }
     return SB_LEAGUES.indexOf(ev.leagueKey) < 0 ? { away: null, home: null } : { away: at(ev.away), home: at(ev.home) }
   }
-  /** The compact row's quick links. Live and upcoming NCAAF / NCAAB games: an SB link for every real team (its verified
-   *  university page, else the StatBroadcast events directory; none for a TBD slot), plus the ESPN game page. An exact
-   *  StatBroadcast game link replaces both SB links. Finished / postponed / cancelled games and other leagues: ESPN only.
-   *  away / home: { url, mapped } or null. */
+  /** The compact row's quick links. Live and upcoming NCAAF / NCAAB games: an SB link only for a team whose university
+   *  has a verified direct StatBroadcast page (never a generic page), plus the ESPN game page. An exact StatBroadcast
+   *  game link replaces both SB links. Finished / postponed / cancelled games and other leagues: ESPN only.
+   *  away / home: { url } or null. */
   function quickLinks(ev) {
     var find = function (type) { var l = ev.links.filter(function (x) { return x.type === type })[0]; return l ? l.url : null }
     var sec = section(ev), active = sec === 'live' || sec === 'upcoming', out = { away: null, home: null, exact: null, espn: find('espn') }
@@ -131,10 +128,7 @@
     out.exact = find('statbroadcast')
     if (out.exact) return out
     var m = ev.sbSides || {}
-    ;['away', 'home'].forEach(function (s) {
-      if (!/^[1-9]\d{0,9}$/.test(ev[s].id)) return                 // TBD / placeholder slot: not a university
-      out[s] = m[s] ? { url: m[s], mapped: true } : { url: SB_DIRECTORY, mapped: false }
-    })
+    ;['away', 'home'].forEach(function (s) { if (m[s]) out[s] = { url: m[s] } })
     return out
   }
   function load(doc) {
@@ -421,6 +415,6 @@
     dayParts: dayParts, dayList: dayList, section: section, select: select, sections: sections, countsByDay: countsByDay,
     readPins: readPins, writePins: writePins, togglePin: togglePin, prunePins: prunePins,
     scoreboardUrl: scoreboardUrl, liveFields: liveFields, merge: merge, relevant: relevant, plan: plan, Poller: Poller, parseQuery: parseQuery,
-    periodLabel: periodLabel, stateLabel: stateLabel, details: details, safeLinks: safeLinks, safeSchoolMap: safeSchoolMap, schoolLinks: schoolLinks, quickLinks: quickLinks, SB_DIRECTORY: SB_DIRECTORY
+    periodLabel: periodLabel, stateLabel: stateLabel, details: details, safeLinks: safeLinks, safeSchoolMap: safeSchoolMap, schoolLinks: schoolLinks, quickLinks: quickLinks
   }
 })
