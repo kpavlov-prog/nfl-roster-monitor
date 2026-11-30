@@ -266,8 +266,8 @@ test('StatBroadcast university shortcuts: by ESPN team id in NCAAF and NCAAB, aw
   for (const lg of ['ncaab', 'ncaaf']) {                                                                           // one entry serves both sports
     const e = load(game(lg), both)
     assert.deepEqual(e.links.map(l => l.type), ['espn'], lg)                                                         // ESPN stays the first link
-    assert.deepEqual(e.schoolLinks, [{ type: 'statbroadcast-school', label: 'StatBroadcast — Mercer', team: 'Mercer', url: MER },
-      { type: 'statbroadcast-school', label: 'StatBroadcast — Memphis', team: 'Memphis', url: MEM }], lg)             // away, then home
+    assert.deepEqual(e.schoolLinks, [{ type: 'statbroadcast-school', label: 'StatBroadcast — Mercer', team: 'Mercer', side: 'away', url: MER },
+      { type: 'statbroadcast-school', label: 'StatBroadcast — Memphis', team: 'Memphis', side: 'home', url: MEM }], lg)             // away, then home
   }
   // different roster codes in the two sports, same ESPN id: both match the one entry
   const buf = { 2084: 'https://www.statbroadcast.com/events/statmonitr.php?gid=buff' }
@@ -292,4 +292,34 @@ test('StatBroadcast university shortcuts: by ESPN team id in NCAAF and NCAAB, aw
   const plain = m => JSON.parse(JSON.stringify(m))
   assert.deepEqual(plain(G.safeSchoolMap({ 235: MEM, '0235': MEM, ' 235': MEM, abc: MEM, constructor: MEM, ncaab: { 235: MEM } })), { 235: MEM })
   assert.deepEqual(plain(G.safeSchoolMap([MEM])), {}); assert.deepEqual(plain(G.safeSchoolMap('x')), {})
+})
+
+test('row quick links: SB per mapped side and ESPN on live / upcoming college games; finished and other leagues ESPN only; exact link replaces SB', () => {
+  const MEM = 'https://www.statbroadcast.com/events/statmonitr.php?gid=mem', MER = 'https://www.statbroadcast.com/events/statmonitr.php?gid=mer'
+  const EX = 'https://stats.statbroadcast.com/broadcast/?id=7'
+  const side = (id, code, name) => ({ id: String(id), code, name, shortName: name, logo: '', monitored: true, rosterCode: code })
+  const path = lg => ({ ncaaf: 'college-football', ncaab: 'mens-college-basketball' })[lg] || lg
+  const espn = lg => `https://www.espn.com/${path(lg)}/game/_/gameId/9/x`
+  const game = (lg, state, extra = {}) => stored(9, lg, '2026-11-25T23:00:00Z', state, {
+    homeTeam: side(235, 'MEM', 'Memphis'), awayTeam: side(2382, 'MER', 'Mercer'), externalLinks: [{ type: 'espn', url: espn(lg), verified: true }], ...extra })
+  const q = (ev, schools) => G.quickLinks(G.load({ events: [ev], statbroadcastSchools: schools }).events[0])
+  const both = { 235: MEM, 2382: MER }
+  for (const lg of ['ncaaf', 'ncaab']) {
+    for (const st of ['pre', 'in']) {
+      assert.deepEqual(q(game(lg, st), both), { away: MER, home: MEM, exact: null, espn: espn(lg) }, lg + st)
+      assert.deepEqual(q(game(lg, st), { 2382: MER }), { away: MER, home: null, exact: null, espn: espn(lg) }, lg + st + ' away only')
+      assert.deepEqual(q(game(lg, st), { 235: MEM }), { away: null, home: MEM, exact: null, espn: espn(lg) }, lg + st + ' home only')
+      assert.deepEqual(q(game(lg, st), {}), { away: null, home: null, exact: null, espn: espn(lg) }, lg + st + ' neither')
+    }
+    assert.deepEqual(q(game(lg, 'post'), both), { away: null, home: null, exact: null, espn: espn(lg) }, lg + ' finished: ESPN only')
+    const exact = game(lg, 'in', { externalLinks: [{ type: 'espn', url: espn(lg), verified: true }, { type: 'statbroadcast', url: EX, verified: true }] })
+    assert.deepEqual(q(exact, both), { away: null, home: null, exact: EX, espn: espn(lg) }, lg + ' exact replaces SB')
+    assert.deepEqual(q({ ...exact, status: { ...exact.status, state: 'post', completed: true } }, both).exact, null, lg + ' finished: no Live Stats')
+  }
+  for (const flag of ['postponed', 'cancelled'])
+    assert.deepEqual(q(game('ncaab', 'pre', { status: { state: 'pre', detail: '', completed: false, postponed: flag === 'postponed', cancelled: flag === 'cancelled', delayed: false } }), both),
+      { away: null, home: null, exact: null, espn: espn('ncaab') }, flag)
+  for (const lg of ['nfl', 'nba', 'wnba', 'mlb', 'nhl'])
+    for (const st of ['pre', 'in', 'post']) assert.deepEqual(q(game(lg, st), both), { away: null, home: null, exact: null, espn: espn(lg) }, lg + st)
+  assert.deepEqual(q(game('ncaab', 'pre', { externalLinks: [] }), both), { away: MER, home: MEM, exact: null, espn: null })   // no ESPN link: no ESPN pill
 })

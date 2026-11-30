@@ -56,7 +56,14 @@ h1{margin:0;font-size:42px}.subtitle{margin-top:8px;color:#cbd5e1}
 .sec-head{display:flex;align-items:center;gap:8px;padding:8px 16px;background:#f1f5f9;border-top:1px solid var(--line);font-size:12px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:#334155}
 .sec-head .n{color:var(--muted);font-weight:700}
 .sec-head.live{color:var(--live);background:var(--live-bg)}
-.game{display:grid;grid-template-columns:48px 104px minmax(0,560px) 48px;align-items:center;border-top:1px solid var(--line);min-height:62px}
+.game{display:grid;grid-template-columns:48px 104px minmax(0,560px) 96px 48px;align-items:center;border-top:1px solid var(--line);min-height:62px}
+/* quick links on the row: SB next to each team (that university's StatBroadcast page), game links (exact live stats, ESPN) in their own column */
+.qlink{display:inline-flex;align-items:center;justify-content:center;gap:3px;flex:none;min-height:24px;min-width:24px;box-sizing:border-box;padding:0 8px;border-radius:999px;border:1px solid #bfdbfe;background:#eff6ff;color:#1d4ed8;font-size:11px;font-weight:900;line-height:1;text-decoration:none;white-space:nowrap}
+.qlink:hover{background:#dbeafe}.qlink:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+.qlink.espn{border-color:#fecaca;background:#fff1f2;color:#b91c1c}.qlink.espn:hover{background:#ffe4e6}
+.qlink.exact{border-color:#bbf7d0;background:#f0fdf4;color:#15803d}.qlink.exact:hover{background:#dcfce7}
+.glinks{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:6px 4px}
+.glinks:empty{padding:0}
 .more{width:44px;height:44px;border:none;background:none;border-radius:10px;color:#64748b;font-size:18px;cursor:pointer;justify-self:start}
 .more:hover{background:#f1f5f9}.more:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
 .more[aria-expanded="true"]{color:#0f172a;transform:rotate(180deg)}
@@ -94,10 +101,19 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
   .filters{padding:10px}.modes{margin-left:0}
   .seg .chip{padding:8px 11px}
   #leagueSelect{flex:1}
-  .game{grid-template-columns:46px 78px minmax(0,1fr) 44px}
+  .game{grid-template-columns:46px 76px minmax(0,1fr) 48px}
+  /* phones: the game links sit above the details toggle in the last column, so the row keeps its height and the
+     team names keep their width; labels drop the arrow (the accessible name still says "opens in a new tab") */
+  .game>.pin{grid-column:1;grid-row:1/3}.game>.when{grid-column:2;grid-row:1/3}.game>.teams{grid-column:3;grid-row:1/3}
+  .game>.glinks{grid-column:4;grid-row:1;align-self:end;align-items:center;gap:2px;padding:4px 0 0}
+  .game>.more{grid-column:4;grid-row:2;align-self:start;justify-self:center;height:32px;margin-top:2px}
+  .game>.glinks:empty{display:none}.game>.glinks:empty+.more{grid-row:1/3;align-self:center;height:44px}
+  .game>.detail{grid-row:3}
+  .qlink{min-height:28px;min-width:32px;padding:0 4px;font-size:10.5px}.qlink .arr,.qlink .ex-live{display:none}
+  .side{gap:6px}.score:empty{min-width:0}
   .detail{margin:0 8px 10px 8px}.detail dl{grid-template-columns:1fr;gap:0}.detail dd{margin-bottom:6px}
   .tname .full{display:none}.tname .short{display:inline}
-  .teams{padding-right:10px}
+  .teams{padding-right:6px}
   .day{flex-basis:66px}
 }
 @media(prefers-contrast:more){.chip,.day{border-color:#fff}}
@@ -212,7 +228,14 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
     w.appendChild(st); w.appendChild(el('span', 'lg', ev.league))
     return w
   }
-  function side(t, score, cls, sec, isHome, neutral, leagueKey) {
+  /** A compact quick-link pill: new tab, no opener; never toggles the row (the teams block ignores clicks on links). */
+  function qlink(cls, text, url, label) {
+    var a = el('a', 'qlink ' + cls, text); a.appendChild(el('span', 'arr', '↗')); a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'
+    a.title = label; a.setAttribute('aria-label', label + ' (opens in a new tab)')
+    a.addEventListener('click', function (e) { e.stopPropagation() })
+    return a
+  }
+  function side(t, score, cls, sec, isHome, neutral, leagueKey, sbUrl) {
     var s = el('div', 'side ' + cls)
     if (t.logo) { var img = el('img'); img.src = t.logo; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.width = 20; img.height = 20; s.appendChild(img) }
     else s.appendChild(el('span', 'noimg'))
@@ -221,6 +244,7 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
     var n = t.rosterCode ? el('a', 'tname') : el('span', 'tname')
     if (t.rosterCode) n.href = '../leagues/' + leagueKey + '/?team=' + encodeURIComponent(t.rosterCode); n.appendChild(el('span', 'full', t.name)); n.appendChild(el('span', 'short', t.shortName || t.name)); n.title = t.name + (isHome ? (neutral ? ' (neutral site, listed home)' : ' (home)') : ' (away)')
     s.appendChild(n)
+    if (sbUrl) s.appendChild(qlink('sb', 'SB', sbUrl, 'Open ' + t.name + ' StatBroadcast page'))
     s.appendChild(el('span', 'score', sec === 'live' || sec === 'finished' ? (score === null ? '–' : String(score)) : ''))
     return s
   }
@@ -232,10 +256,15 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
     pin.addEventListener('click', function () { var t0 = performance.now(); state.pins = G.togglePin(state.pins, ev.eventId, now()); G.writePins(localStorage, state.pins); render(); perf.pinMs = (performance.now() - t0).toFixed(1); restartPolling() })
     r.appendChild(pin); r.appendChild(statusCell(ev))
     var teams = el('div', 'teams'), hs = ev.score.home, as = ev.score.away, done = sec === 'finished' && hs !== null && as !== null && hs !== as
-    teams.appendChild(side(ev.away, as, done ? (as > hs ? 'win' : 'lose') : '', sec, false, ev.neutralSite, ev.leagueKey))
-    teams.appendChild(side(ev.home, hs, done ? (hs > as ? 'win' : 'lose') : '', sec, true, ev.neutralSite, ev.leagueKey))
+    var q = G.quickLinks(ev)
+    teams.appendChild(side(ev.away, as, done ? (as > hs ? 'win' : 'lose') : '', sec, false, ev.neutralSite, ev.leagueKey, q.away))
+    teams.appendChild(side(ev.home, hs, done ? (hs > as ? 'win' : 'lose') : '', sec, true, ev.neutralSite, ev.leagueKey, q.home))
     if (ev.neutralSite && ev.venue) teams.appendChild(el('div', 'venue', ev.venue))
     r.appendChild(teams)
+    var gl = el('div', 'glinks')               // links for the game itself, apart from either team
+    if (q.exact) { var ex = qlink('exact', 'Stats', q.exact, 'Open live stats for this game on StatBroadcast'); ex.insertBefore(el('span', 'ex-live', 'Live'), ex.firstChild); gl.appendChild(ex) }
+    if (q.espn) gl.appendChild(qlink('espn', 'ESPN', q.espn, 'Open game on ESPN'))
+    r.appendChild(gl)
     // details: built from what the page already has (schedule + last live overlay) - no extra request
     var isOpen = !!state.open[ev.eventId], more = el('button', 'more', '▾'); more.type = 'button'
     more.setAttribute('aria-expanded', String(isOpen)); more.setAttribute('aria-controls', 'detail-' + ev.eventId)

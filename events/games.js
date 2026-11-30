@@ -105,11 +105,22 @@
   function schoolLinks(ev, schools) {
     if (SB_LEAGUES.indexOf(ev.leagueKey) < 0 || ev.links.some(function (l) { return l.type === 'statbroadcast' })) return []
     var map = schools || {}, out = []
-    ;[ev.away, ev.home].forEach(function (t) {
-      var url = /^[1-9]\d{0,9}$/.test(t.id) && Object.prototype.hasOwnProperty.call(map, t.id) ? map[t.id] : null, name = t.shortName || t.name
+    ;[['away', ev.away], ['home', ev.home]].forEach(function (p) {
+      var t = p[1], url = /^[1-9]\d{0,9}$/.test(t.id) && Object.prototype.hasOwnProperty.call(map, t.id) ? map[t.id] : null, name = t.shortName || t.name
       if (url && !out.some(function (x) { return x.url === url }))
-        out.push({ type: 'statbroadcast-school', label: 'StatBroadcast — ' + name, team: name, url: url })
+        out.push({ type: 'statbroadcast-school', label: 'StatBroadcast — ' + name, team: name, side: p[0], url: url })
     })
+    return out
+  }
+  /** The compact row's quick links. Live and upcoming games: each side's university StatBroadcast page (college, when
+   *  mapped), the exact StatBroadcast game page and the ESPN game page. Finished / postponed / cancelled: ESPN only.
+   *  An exact game link replaces the university shortcuts (schoolLinks is already empty then). */
+  function quickLinks(ev) {
+    var find = function (type) { var l = ev.links.filter(function (x) { return x.type === type })[0]; return l ? l.url : null }
+    var sec = section(ev), active = sec === 'live' || sec === 'upcoming', out = { away: null, home: null, exact: null, espn: find('espn') }
+    if (!active) return out
+    out.exact = find('statbroadcast')
+    ;(ev.schoolLinks || []).forEach(function (l) { if (l.side === 'away' || l.side === 'home') out[l.side] = l.url })
     return out
   }
   function load(doc) {
@@ -395,6 +406,6 @@
     dayParts: dayParts, dayList: dayList, section: section, select: select, sections: sections, countsByDay: countsByDay,
     readPins: readPins, writePins: writePins, togglePin: togglePin, prunePins: prunePins,
     scoreboardUrl: scoreboardUrl, liveFields: liveFields, merge: merge, relevant: relevant, plan: plan, Poller: Poller, parseQuery: parseQuery,
-    periodLabel: periodLabel, stateLabel: stateLabel, details: details, safeLinks: safeLinks, safeSchoolMap: safeSchoolMap, schoolLinks: schoolLinks
+    periodLabel: periodLabel, stateLabel: stateLabel, details: details, safeLinks: safeLinks, safeSchoolMap: safeSchoolMap, schoolLinks: schoolLinks, quickLinks: quickLinks
   }
 })
