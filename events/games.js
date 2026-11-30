@@ -62,13 +62,16 @@
       if (l.type === 'espn') {
         var m = /^https:\/\/www\.espn\.com\/([a-z-]+)\/game\/_\/gameId\/(\d{1,15})(\/[A-Za-z0-9-]*)?$/.exec(url)
         ok = !!m && m[1] === ESPN_PATH[leagueKey] && m[2] === eventId
-      } else if (l.type === 'statbroadcast') {
-        ok = /^https:\/\/([a-z0-9-]+\.)?statbroadcast\.com\/[^\s"'<>]*$/i.test(url)
+      } else if (l.type === 'statbroadcast') {     // college games only; same rule as the generator (an exact page, not the site root)
+        ok = SB_LEAGUES.indexOf(leagueKey) >= 0 && typeof l.url === 'string' && l.url === url && SB_URL.test(url)
       }
       if (ok && !out.some(function (x) { return x.type === l.type })) out.push({ type: l.type, label: LINK_LABEL[l.type], url: url })
     })
-    return out
+    return out.sort(function (a, b) { return LINK_ORDER.indexOf(a.type) - LINK_ORDER.indexOf(b.type) })   // ESPN first
   }
+  var SB_LEAGUES = ['ncaaf', 'ncaab'], LINK_ORDER = ['espn', 'statbroadcast']
+  // https; statbroadcast.com or one subdomain label (no userinfo, port or look-alike host); a path beyond "/"
+  var SB_URL = /^https:\/\/([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\.)?statbroadcast\.com\/[^\s"'<>\\`\x00-\x1f\x7f]+$/
   /** A stored event, checked field by field; null if it cannot be shown safely (one bad event never breaks the page). */
   function validate(e) {
     if (!e || typeof e !== 'object') return null

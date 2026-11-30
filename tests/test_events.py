@@ -192,6 +192,105 @@ class ExternalLinks(Base):
         self.assertEqual(self.s.read("nba.json")["dates"]["20261125"]["status"], "ok")
 
 
+SB = "https://stats.statbroadcast.com/broadcast/?id=123456"
+
+
+class StatBroadcastLinks(Base):
+    """StatBroadcast links come only from the hand-maintained mapping, keyed by ESPN event id; never fetched."""
+    def mapping(self, data):
+        self.s.m.OUT.mkdir(parents=True, exist_ok=True)
+        (self.s.m.OUT / "statbroadcast_links.json").write_text(data if isinstance(data, str) else json.dumps(data), encoding="utf-8")
+
+    def college(self, eid=7001):
+        self.s.espn.set(P["ncaab"], "20261125", [with_link(event(eid, "2026-11-26T00:30Z", DUKE, KU), f"https://www.espn.com/mens-college-basketball/game/_/gameId/{eid}/ku-duke")])
+        self.s.espn.set(P["ncaaf"], "20261125", [with_link(event(eid + 1, "2026-11-26T01:30Z", BAMA, FCS1), f"https://www.espn.com/college-football/game/_/gameId/{eid + 1}/sam-ala")])
+
+    def links(self, lg):
+        return self.s.events(lg)[0]["externalLinks"]
+
+    def types(self, lg):
+        return [l["type"] for l in self.links(lg)]
+
+    def assert_clean_run(self):
+        self.assertEqual(self.s.read("source_issues.json"), [])
+        self.assertTrue(all(i["status"] == "ok" for lg in ("ncaab", "ncaaf") for i in self.s.read(f"{lg}.json")["dates"].values()))
+
+    def test_valid_ncaab_and_ncaaf_mappings_append_after_espn(self):
+        self.college(); self.mapping({"7001": {"url": SB, "label": "StatBroadcast"}, "7002": {"url": "https://statbroadcast.com/events/game.php?id=9"}})
+        self.s.run()
+        self.assertEqual(self.links("ncaab"), [{"type": "espn", "label": "ESPN", "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/7001/ku-duke", "verified": True},
+                                               {"type": "statbroadcast", "label": "StatBroadcast", "url": SB, "verified": True}])
+        self.assertEqual(self.types("ncaaf"), ["espn", "statbroadcast"])
+        self.assertEqual(self.links("ncaaf")[1]["url"], "https://statbroadcast.com/events/game.php?id=9")
+        self.assert_clean_run()
+
+    def test_bare_www_and_subdomain_hosts_accepted(self):
+        for url in ("https://www.statbroadcast.com/broadcast/?id=1", "https://stats.statbroadcast.com/broadcast/?id=2", "https://statbroadcast.com/x"):
+            self.assertEqual(self.s.m.statbroadcast_url(url), url)
+
+    def test_missing_file_or_missing_entry_gives_espn_only_and_no_issue(self):
+        self.college(); self.s.run()
+        self.assertEqual(self.types("ncaab"), ["espn"])
+        self.mapping({"7002": {"url": SB}}); self.s.run()                     # only the football game is mapped
+        self.assertEqual(self.types("ncaab"), ["espn"])
+        self.assert_clean_run()
+
+    def test_wrong_espn_event_id_is_never_matched(self):
+        self.college(); self.mapping({"9999999": {"url": SB}, "7001x": {"url": SB}, " 7001": {"url": SB}}); self.s.run()
+        self.assertEqual(self.types("ncaab"), ["espn"])
+        self.assert_clean_run()
+
+    def test_invalid_urls_are_rejected(self):
+        bad = ["http://stats.statbroadcast.com/broadcast/?id=1", "javascript:alert(1)", "data:text/html,x", "file:///etc/passwd",
+               "https://statbroadcast.com.evil.io/broadcast/?id=1", "https://evilstatbroadcast.com/x", "https://evil.io/statbroadcast.com/x",
+               "https://user@statbroadcast.com/x", "https://statbroadcast.com:8443/x", "https://a.b.statbroadcast.com/x", "https://statbroadcast.com/",
+               "https://statbroadcast.com", "not a url", "", "https://statbroadcast.com/x y", "https://statbroadcast.com/x\n", "https://statbroadcast.com/\"><script>",
+               "https://STATBROADCAST.COM/x", "https://statbroadcast.com/" + "a" * 300, None, 42, ["https://statbroadcast.com/x"]]
+        for url in bad:
+            self.assertIsNone(self.s.m.statbroadcast_url(url), repr(url))
+        self.college(); self.mapping({"7001": {"url": "javascript:alert(1)"}, "7002": {"url": "http://statbroadcast.com/x"}}); self.s.run()
+        self.assertEqual([self.types(lg) for lg in ("ncaab", "ncaaf")], [["espn"], ["espn"]])
+        self.assert_clean_run()
+
+    def test_malformed_mapping_file_or_entries_never_fail_the_run(self):
+        for data in ("{not json", "[1, 2]", "null", json.dumps({"7001": "https://statbroadcast.com/x"}), json.dumps({"7001": {"href": SB}}), json.dumps({"7001": None})):
+            self.college(); self.mapping(data); self.s.run()
+            self.assertEqual(self.types("ncaab"), ["espn"], data)
+            self.assertEqual(len(self.s.events()), 2)
+            self.assert_clean_run()
+
+    def test_one_link_per_event_and_mapping_edits_replace_it(self):
+        self.college(); self.mapping({"7001": {"url": SB}}); self.s.run(); self.s.run()
+        self.assertEqual(self.types("ncaab"), ["espn", "statbroadcast"])                               # re-runs do not duplicate
+        self.mapping({"7001": {"url": "https://stats.statbroadcast.com/broadcast/?id=777"}}); self.s.run()
+        self.assertEqual([l["url"] for l in self.links("ncaab") if l["type"] == "statbroadcast"], ["https://stats.statbroadcast.com/broadcast/?id=777"])
+        self.mapping({}); self.s.run()
+        self.assertEqual(self.types("ncaab"), ["espn"])                                                # removed from the mapping -> removed
+
+    def test_mapping_applies_to_kept_events_when_espn_fails(self):
+        self.college(); self.s.run()
+        self.s.espn.fail.add((P["ncaab"], "20261125")); self.mapping({"7001": {"url": SB}}); self.s.run()
+        self.assertEqual(self.types("ncaab"), ["espn", "statbroadcast"])
+
+    def test_statbroadcast_without_an_espn_link_is_still_allowed(self):
+        self.s.espn.set(P["ncaab"], "20261125", [event(7001, "2026-11-26T00:30Z", DUKE, KU)])           # scoreboard gives no ESPN link
+        self.mapping({"7001": {"url": SB}}); self.s.run()
+        self.assertEqual(self.types("ncaab"), ["statbroadcast"])
+
+    def test_never_for_pro_leagues(self):
+        teams = {"nfl": (DAL, WSH), "nba": (NYK, BOS), "wnba": (team(17, "LV", "Las Vegas Aces"), team(18, "NYL", "New York Liberty")),
+                 "mlb": (team(10, "NYY", "New York Yankees"), team(2, "BOS", "Boston Red Sox")), "nhl": (NJD, LAK)}
+        for i, (lg, (h, a)) in enumerate(teams.items()):
+            self.s.espn.set(P[lg], "20261125", [with_link(event(6000 + i, "2026-11-26T00:30Z", h, a), f"https://www.espn.com/{PATHS[lg]}/game/_/gameId/{6000 + i}/x")])
+        self.mapping({str(6000 + i): {"url": SB} for i in range(len(teams))}); self.s.run()
+        for lg in teams:
+            self.assertEqual(self.types(lg), ["espn"], lg)
+
+    def test_statbroadcast_is_never_requested(self):
+        self.college(); self.mapping({"7001": {"url": SB}}); self.s.run()
+        self.assertTrue(self.s.espn.calls and all(u.startswith("https://site.api.espn.com/") for u in self.s.espn.calls))
+
+
 class Relevance(Base):
     def test_ncaab_d1_vs_d1_and_d1_vs_non_d1_included_non_d1_pair_excluded(self):
         self.s.espn.set(P["ncaab"], "20261125", [event(1, "2026-11-25T23:00Z", DUKE, KU), event(2, "2026-11-25T23:00Z", UK, NOND1),

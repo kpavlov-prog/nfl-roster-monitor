@@ -223,7 +223,7 @@ test('game details: only fields the page has; scheduled / live / final / neutral
   assert.equal(rows({ ...base, leagueKey: 'mlb', league: 'MLB', state: 'in', period: 5, detail: 'Top 5th' }).Inning, 'Top of the 5th')
 })
 
-test('external links: only verified https ESPN game pages of this exact event (and allow-listed StatBroadcast)', () => {
+test('external links: only verified https ESPN game pages of this exact event', () => {
   const espn = (url, verified = true) => ({ type: 'espn', url, verified })
   const ok = G.safeLinks([espn('https://www.espn.com/nba/game/_/gameId/401910061/wizards-hornets')], 'nba', '401910061')
   assert.deepEqual(ok, [{ type: 'espn', label: 'Open on ESPN', url: 'https://www.espn.com/nba/game/_/gameId/401910061/wizards-hornets' }])
@@ -234,7 +234,23 @@ test('external links: only verified https ESPN game pages of this exact event (a
     assert.deepEqual(G.safeLinks([espn(bad)], 'nba', '5'), [], String(bad))
   assert.deepEqual(G.safeLinks([espn('https://www.espn.com/nba/game/_/gameId/5', false)], 'nba', '5'), [])            // unverified: dropped
   assert.deepEqual(G.safeLinks([{ type: 'other', url: 'https://example.com', verified: true }], 'nba', '5'), [])     // unknown link type
-  assert.equal(G.safeLinks([{ type: 'statbroadcast', url: 'https://stats.statbroadcast.com/broadcast/?id=1', verified: true }], 'ncaab', '5').length, 1)
-  assert.equal(G.safeLinks([{ type: 'statbroadcast', url: 'https://statbroadcast.com.evil.io/x', verified: true }], 'ncaab', '5').length, 0)
   assert.deepEqual(G.safeLinks(null, 'nba', '5'), []); assert.deepEqual(G.validate(stored(5, 'nba', '2026-11-25T23:00:00Z')).links, [])   // events without links still load
+})
+
+test('StatBroadcast links: NCAAF / NCAAB only, exact https statbroadcast.com pages, ESPN first, one per type', () => {
+  const sb = (url, verified = true) => ({ type: 'statbroadcast', url, verified })
+  const espnNcaab = { type: 'espn', url: 'https://www.espn.com/mens-college-basketball/game/_/gameId/5/a-b', verified: true }
+  const SBU = 'https://stats.statbroadcast.com/broadcast/?id=123456'
+  assert.deepEqual(G.safeLinks([sb(SBU), espnNcaab], 'ncaab', '5'), [
+    { type: 'espn', label: 'Open on ESPN', url: espnNcaab.url }, { type: 'statbroadcast', label: 'Live stats on StatBroadcast', url: SBU }])   // ESPN first whatever the order
+  assert.equal(G.safeLinks([sb('https://www.statbroadcast.com/events/x?id=1')], 'ncaaf', '5').length, 1)
+  assert.equal(G.safeLinks([sb('https://statbroadcast.com/x')], 'ncaaf', '5').length, 1)
+  for (const lg of ['nfl', 'nba', 'wnba', 'mlb', 'nhl']) assert.deepEqual(G.safeLinks([sb(SBU)], lg, '5'), [], lg)
+  for (const bad of ['http://stats.statbroadcast.com/broadcast/?id=1', 'javascript:alert(1)', 'data:text/html,x', 'file:///etc/passwd', 'not a url', '',
+    'https://statbroadcast.com.evil.io/x', 'https://evilstatbroadcast.com/x', 'https://user@statbroadcast.com/x', 'https://statbroadcast.com:8443/x',
+    'https://a.b.statbroadcast.com/x', 'https://statbroadcast.com/', 'https://statbroadcast.com', 'https://statbroadcast.com/x y', 'https://statbroadcast.com/x\n',
+    'https://statbroadcast.com/"><script>', 'https://STATBROADCAST.COM/x', 'https://statbroadcast.com/' + 'a'.repeat(300), 42, null])
+    assert.deepEqual(G.safeLinks([sb(bad)], 'ncaab', '5'), [], String(bad))
+  assert.deepEqual(G.safeLinks([sb(SBU, false)], 'ncaab', '5'), [])                                                     // unverified: dropped
+  assert.equal(G.safeLinks([espnNcaab, sb(SBU), sb('https://statbroadcast.com/other'), espnNcaab], 'ncaab', '5').length, 2)   // no duplicates
 })

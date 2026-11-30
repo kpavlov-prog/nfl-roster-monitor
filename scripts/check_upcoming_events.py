@@ -25,6 +25,16 @@ Source safety (same philosophy as the roster monitors):
 
 Outputs (data/events/): <league>.json, upcoming.json (all leagues, what the page loads), status.json,
 source_issues.json.
+
+External links (externalLinks on each event):
+    - ESPN: the game page given by the scoreboard itself (see espn_link).
+    - StatBroadcast (NCAAF / NCAAB only): taken ONLY from the hand-maintained file
+      data/events/statbroadcast_links.json, keyed by ESPN event id:
+          {"401911381": {"url": "https://stats.statbroadcast.com/broadcast/?id=123456", "label": "StatBroadcast"}}
+      StatBroadcast is never fetched, scraped or matched by team names / dates. An entry is used only when its key
+      is the exact ESPN event id and its URL is https on statbroadcast.com (or one subdomain of it) with a path.
+      A missing file, bad JSON or a bad entry only means no StatBroadcast link: never a source issue, never fatal.
+      The label in the file is informational; the page always shows "Live stats on StatBroadcast".
 """
 
 import json
@@ -64,6 +74,10 @@ EVENT_ID = re.compile(r"^\d{1,15}$")
 # on www.espn.com, under that league's path, and with gameId equal to the event id (so it is this exact game).
 ESPN_PATH = {"nfl": "nfl", "ncaaf": "college-football", "nba": "nba", "wnba": "wnba", "ncaab": "mens-college-basketball", "mlb": "mlb", "nhl": "nhl"}
 CONTROL = re.compile(r"[\x00-\x1f\x7f]")
+STATBROADCAST_FILE = "statbroadcast_links.json"
+STATBROADCAST_LEAGUES = ("ncaaf", "ncaab")
+# https; host statbroadcast.com or one subdomain label (so no userinfo, port or look-alike host); a path beyond "/"
+STATBROADCAST_URL = re.compile(r"https://(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)?statbroadcast\.com/[^\s\"'<>\\`]+")
 
 
 class SourceError(Exception):
@@ -299,6 +313,44 @@ def espn_link(key, event, eid):
     return []
 
 
+def statbroadcast_url(value):
+    """The URL when it is an acceptable StatBroadcast event page, else None."""
+    if not isinstance(value, str) or len(value) > 300 or CONTROL.search(value):
+        return None
+    return value if STATBROADCAST_URL.fullmatch(value) else None
+
+
+def load_statbroadcast_links():
+    """{ESPN event id: url} from the hand-maintained mapping; bad or missing data gives no links, never an error."""
+    try:
+        raw = json.loads((OUT / STATBROADCAST_FILE).read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+    except (OSError, ValueError) as exc:
+        print(f"{STATBROADCAST_FILE} unreadable ({type(exc).__name__}); no StatBroadcast links this run")
+        return {}
+    if not isinstance(raw, dict):
+        print(f"{STATBROADCAST_FILE} is not an object; no StatBroadcast links this run")
+        return {}
+    out = {}
+    for eid, entry in raw.items():
+        url = statbroadcast_url(entry.get("url")) if isinstance(entry, dict) else None
+        if EVENT_ID.match(eid) and url:
+            out[eid] = url
+        else:
+            print(f"{STATBROADCAST_FILE}: entry {eid[:20]!r} ignored (needs an ESPN event id key and an https statbroadcast.com URL)")
+    return out
+
+
+def with_statbroadcast(key, ev, sb_links):
+    """The event with its StatBroadcast link set from the mapping (added, changed or removed); the ESPN link is untouched."""
+    links = [l for l in ev.get("externalLinks") or [] if isinstance(l, dict) and l.get("type") != "statbroadcast"]
+    url = sb_links.get(ev.get("eventId")) if key in STATBROADCAST_LEAGUES else None
+    if url:
+        links.append({"type": "statbroadcast", "label": "StatBroadcast", "url": url, "verified": True})
+    return dict(ev, externalLinks=links)
+
+
 def scoreboard_url(key, espn_date):
     params = dict(LEAGUES[key]["params"], dates=espn_date.strftime("%Y%m%d"))
     return f"{SITE}/{LEAGUES[key]['path']}/scoreboard?" + "&".join(f"{k}={v}" for k, v in params.items())
@@ -336,7 +388,7 @@ def same_event(a, b):
     return {k: v for k, v in a.items() if k not in STABLE_KEYS} == {k: v for k, v in b.items() if k not in STABLE_KEYS}
 
 
-def run_league(key, today, previous, pending, checked_at, issues):
+def run_league(key, today, previous, pending, checked_at, issues, sb_links=None):
     """New league document. `previous` = last written document (or None); `pending` = held empty dates."""
     start, end, espn_dates = window(today)
     prev_events = (previous or {}).get("events") or []
@@ -394,6 +446,7 @@ def run_league(key, today, previous, pending, checked_at, issues):
         t = parse_time(ev.get("startTimeUTC"))
         if t is None or not (start <= t < end):
             continue                                       # outside the rolling window: expires normally
+        ev = with_statbroadcast(key, ev, sb_links or {})   # kept events too, so a mapping edit applies to every game
         old = prev_by_id.get(ev["eventId"])
         if old and same_event(old, ev):
             ev = dict(ev, updatedAt=old.get("updatedAt", ev["updatedAt"]))   # unchanged event keeps its time
@@ -427,9 +480,10 @@ def run(today=None):
     status_prev = load_json(OUT / "status.json") or {}
     pending = dict(status_prev.get("pendingEmpty") or {})
     issues, docs, changed, requests_total = [], {}, False, 0
+    sb_links = load_statbroadcast_links()
     for key in LEAGUES:
         previous = load_json(OUT / f"{key}.json")
-        doc, n = run_league(key, today, previous, pending, checked_at, issues)
+        doc, n = run_league(key, today, previous, pending, checked_at, issues, sb_links)
         requests_total += n
         if previous is None or meaningful(previous) != meaningful(doc):
             doc["generatedAt"] = checked_at
