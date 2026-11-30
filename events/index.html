@@ -63,6 +63,10 @@ h1{margin:0;font-size:42px}.subtitle{margin-top:8px;color:#cbd5e1}
 .detail{grid-column:1/-1;margin:0 12px 12px 48px;padding:10px 14px;border-radius:12px;background:#f8fafc;border:1px solid var(--line)}
 .detail dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:0;font-size:13px}
 .detail dt{color:var(--muted);font-weight:800}.detail dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.ext{margin-top:10px;padding-top:8px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:13px}
+.ext-title{color:var(--muted);font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.ext a{display:inline-flex;align-items:center;min-height:36px;padding:6px 12px;border-radius:10px;border:1px solid #cbd5e1;background:#fff;color:#1e40af;font-weight:800;text-decoration:none}
+.ext a:hover{background:#eff6ff}.ext a:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
 .game.pinned{background:#fffbeb}
 .pin{width:44px;height:44px;margin:0 2px;border:none;background:none;font-size:22px;line-height:1;color:#94a3b8;cursor:pointer;border-radius:10px}
 .pin[aria-pressed="true"]{color:#d97706}
@@ -242,7 +246,13 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
       var d = el('div', 'detail'); d.id = 'detail-' + ev.eventId; var dl = el('dl')
       G.details(ev, { offset: offset(), zone: T ? T.get() : 'GMT', scheduleAt: state.doc && state.doc.generatedAt, pinned: pinned })
         .forEach(function (kv) { dl.appendChild(el('dt', null, kv[0])); dl.appendChild(el('dd', null, kv[1])) })
-      d.appendChild(dl); r.appendChild(d)
+      d.appendChild(dl)
+      if (ev.links.length) {   // verified external pages for this exact game; a new tab, no opener access
+        var ext = el('div', 'ext'); ext.appendChild(el('span', 'ext-title', 'External links'))
+        ev.links.forEach(function (l) { var a = el('a', null, l.label + ' ↗'); a.href = l.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.setAttribute('aria-label', l.label + ' (opens in a new tab)'); ext.appendChild(a) })
+        d.appendChild(ext)
+      }
+      r.appendChild(d)
     }
     return r
   }

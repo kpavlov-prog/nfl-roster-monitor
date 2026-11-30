@@ -60,6 +60,9 @@ ALIASES = {
 }
 
 EVENT_ID = re.compile(r"^\d{1,15}$")
+# ESPN's own game page for an event, as given in the scoreboard ("links" with rel summary+desktop). Accepted only
+# on www.espn.com, under that league's path, and with gameId equal to the event id (so it is this exact game).
+ESPN_PATH = {"nfl": "nfl", "ncaaf": "college-football", "nba": "nba", "wnba": "wnba", "ncaab": "mens-college-basketball", "mlb": "mlb", "nhl": "nhl"}
 CONTROL = re.compile(r"[\x00-\x1f\x7f]")
 
 
@@ -273,11 +276,27 @@ def normalize(key, event, espn_date, monitored, checked_at):
         "gameState": {"period": period if status["state"] != "pre" else None,
                       "clock": text(raw_status.get("displayClock"), 10) if live else None,
                       "display": status["detail"] or None},
+        "externalLinks": espn_link(key, event, eid),
         "seasonType": season.get("type") if isinstance(season.get("type"), int) else None,
         "week": week if isinstance(week, int) else None,
         "source": SOURCE,
         "updatedAt": checked_at,
     }
+
+
+def espn_link(key, event, eid):
+    """[{type, label, url, verified}] for ESPN's game page, or [] when the scoreboard gives no acceptable link."""
+    for link in event.get("links") or []:
+        if not isinstance(link, dict):
+            continue
+        rel = link.get("rel") or []
+        if not (isinstance(rel, list) and "summary" in rel and "desktop" in rel):
+            continue
+        url = text(link.get("href"), 300)
+        m = re.fullmatch(r"https://www\.espn\.com/([a-z-]+)/game/_/gameId/(\d{1,15})(/[A-Za-z0-9-]*)?", url)
+        if m and m.group(1) == ESPN_PATH[key] and m.group(2) == eid:
+            return [{"type": "espn", "label": "ESPN", "url": url, "verified": True}]
+    return []
 
 
 def scoreboard_url(key, espn_date):

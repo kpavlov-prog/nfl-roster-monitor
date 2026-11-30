@@ -222,3 +222,19 @@ test('game details: only fields the page has; scheduled / live / final / neutral
   assert.equal(rows({ ...base, state: 'pre', venue: '' }).Venue, 'Not provided by the scoreboard')
   assert.equal(rows({ ...base, leagueKey: 'mlb', league: 'MLB', state: 'in', period: 5, detail: 'Top 5th' }).Inning, 'Top of the 5th')
 })
+
+test('external links: only verified https ESPN game pages of this exact event (and allow-listed StatBroadcast)', () => {
+  const espn = (url, verified = true) => ({ type: 'espn', url, verified })
+  const ok = G.safeLinks([espn('https://www.espn.com/nba/game/_/gameId/401910061/wizards-hornets')], 'nba', '401910061')
+  assert.deepEqual(ok, [{ type: 'espn', label: 'Open on ESPN', url: 'https://www.espn.com/nba/game/_/gameId/401910061/wizards-hornets' }])
+  for (const [lg, path] of [['nfl', 'nfl'], ['ncaaf', 'college-football'], ['wnba', 'wnba'], ['ncaab', 'mens-college-basketball'], ['mlb', 'mlb'], ['nhl', 'nhl']])
+    assert.equal(G.safeLinks([espn(`https://www.espn.com/${path}/game/_/gameId/5/a-b`)], lg, '5').length, 1, lg)
+  for (const bad of ['javascript:alert(1)', 'data:text/html,x', 'file:///etc/passwd', 'http://www.espn.com/nba/game/_/gameId/5', 'https://espn.com.evil.io/nba/game/_/gameId/5',
+    'https://www.espn.com/nba/game/_/gameId/6', 'https://www.espn.com/nhl/game/_/gameId/5', 'not a url', 42])
+    assert.deepEqual(G.safeLinks([espn(bad)], 'nba', '5'), [], String(bad))
+  assert.deepEqual(G.safeLinks([espn('https://www.espn.com/nba/game/_/gameId/5', false)], 'nba', '5'), [])            // unverified: dropped
+  assert.deepEqual(G.safeLinks([{ type: 'other', url: 'https://example.com', verified: true }], 'nba', '5'), [])     // unknown link type
+  assert.equal(G.safeLinks([{ type: 'statbroadcast', url: 'https://stats.statbroadcast.com/broadcast/?id=1', verified: true }], 'ncaab', '5').length, 1)
+  assert.equal(G.safeLinks([{ type: 'statbroadcast', url: 'https://statbroadcast.com.evil.io/x', verified: true }], 'ncaab', '5').length, 0)
+  assert.deepEqual(G.safeLinks(null, 'nba', '5'), []); assert.deepEqual(G.validate(stored(5, 'nba', '2026-11-25T23:00:00Z')).links, [])   // events without links still load
+})

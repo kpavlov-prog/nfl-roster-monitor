@@ -124,7 +124,7 @@ class Schedule(Base):
             self.assertIsNotNone(self.s.read(f"{name}.json"), name)
         nba = self.s.events("nba")[0]
         self.assertEqual(set(nba), {"eventId", "league", "leagueKey", "sport", "startTimeUTC", "espnDate", "homeTeam", "awayTeam", "venue",
-                                    "neutralSite", "status", "score", "gameState", "seasonType", "week", "source", "updatedAt"})
+                                    "neutralSite", "status", "score", "gameState", "externalLinks", "seasonType", "week", "source", "updatedAt"})
         self.assertEqual((nba["startTimeUTC"], nba["espnDate"], nba["league"], nba["sport"]), ("2026-11-26T00:30:00Z", "20261125", "NBA", "basketball"))
         self.assertEqual(nba["score"], {"home": None, "away": None})       # no score before the game
         self.assertEqual(len(self.s.espn.calls), 70)                      # 7 leagues x 10 ESPN dates, one request each
@@ -152,6 +152,44 @@ class Schedule(Base):
         self.s.run()
         ev = self.s.events("nfl")[0]
         self.assertEqual((ev["seasonType"], ev["week"]), (2, 12))
+
+
+PATHS = {"nfl": "nfl", "ncaaf": "college-football", "nba": "nba", "wnba": "wnba", "ncaab": "mens-college-basketball", "mlb": "mlb", "nhl": "nhl"}
+
+
+def with_link(ev, href, rel=("summary", "desktop", "event")):
+    ev["links"] = [{"rel": ["pbp", "desktop"], "href": "https://www.espn.com/x/playbyplay/_/gameId/" + ev["id"]}, {"rel": list(rel), "href": href}]
+    return ev
+
+
+class ExternalLinks(Base):
+    def test_espn_game_page_for_every_league(self):
+        teams = {"nfl": (DAL, WSH), "ncaaf": (BAMA, FCS1), "nba": (NYK, BOS), "wnba": (team(17, "LV", "Las Vegas Aces"), team(18, "NYL", "New York Liberty")),
+                 "ncaab": (DUKE, KU), "mlb": (team(10, "NYY", "New York Yankees"), team(2, "BOS", "Boston Red Sox")), "nhl": (NJD, LAK)}
+        for i, (lg, (h, a)) in enumerate(teams.items()):
+            ev = event(5000 + i, "2026-11-26T00:30Z", h, a, state=["pre", "in", "post"][i % 3])
+            self.s.espn.set(P[lg], "20261125", [with_link(ev, f"https://www.espn.com/{PATHS[lg]}/game/_/gameId/{5000 + i}/away-home")])
+        self.s.run()
+        for i, lg in enumerate(teams):
+            ev = self.s.events(lg)[0]
+            self.assertEqual(ev["externalLinks"], [{"type": "espn", "label": "ESPN", "url": f"https://www.espn.com/{PATHS[lg]}/game/_/gameId/{5000 + i}/away-home", "verified": True}], lg)
+
+    def test_unsafe_or_mismatched_links_are_dropped(self):
+        bad = ["https://www.espn.com/nba/game/_/gameId/999/other-game",          # other event id
+               "https://www.espn.com/nhl/game/_/gameId/7",                       # other league's path
+               "https://evil.example/nba/game/_/gameId/7", "https://www.espn.com.evil.example/nba/game/_/gameId/7",
+               "javascript:alert(1)", "data:text/html,x", "http://www.espn.com/nba/game/_/gameId/7", "not a url", ""]
+        for j, href in enumerate(bad):
+            ev = with_link(event(7, "2026-11-26T00:30Z", NYK, BOS), href)
+            self.s.espn.set(P["nba"], "20261125", [ev]); self.s.run()
+            self.assertEqual(self.s.events("nba")[0]["externalLinks"], [], href)
+
+    def test_missing_links_or_wrong_rel_give_no_link_and_no_issue(self):
+        ev = with_link(event(7, "2026-11-26T00:30Z", NYK, BOS), "https://www.espn.com/nba/game/_/gameId/7", rel=("boxscore", "desktop"))
+        self.s.espn.set(P["nba"], "20261125", [ev, event(8, "2026-11-26T01:30Z", BOS, NYK)]); self.s.run()
+        self.assertEqual([e["externalLinks"] for e in self.s.events("nba")], [[], []])
+        self.assertEqual(self.s.read("source_issues.json"), [])
+        self.assertEqual(self.s.read("nba.json")["dates"]["20261125"]["status"], "ok")
 
 
 class Relevance(Base):

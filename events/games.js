@@ -51,6 +51,24 @@
              logo: /^https:\/\//.test(str(t.logo, 300)) ? str(t.logo, 300) : '', monitored: t.monitored === true,
              rosterCode: /^[A-Z0-9_]{1,12}$/.test(str(t.rosterCode, 12)) ? str(t.rosterCode, 12) : null }
   }
+  // external pages for an event: https only, allow-listed hosts, and for ESPN the game page of this exact event id
+  var ESPN_PATH = { nfl: 'nfl', ncaaf: 'college-football', nba: 'nba', wnba: 'wnba', ncaab: 'mens-college-basketball', mlb: 'mlb', nhl: 'nhl' }
+  var LINK_LABEL = { espn: 'Open on ESPN', statbroadcast: 'Live stats on StatBroadcast' }
+  function safeLinks(list, leagueKey, eventId) {
+    var out = []
+    ;(Array.isArray(list) ? list : []).forEach(function (l) {
+      if (!l || typeof l !== 'object' || l.verified !== true) return
+      var url = str(l.url, 300), ok = false
+      if (l.type === 'espn') {
+        var m = /^https:\/\/www\.espn\.com\/([a-z-]+)\/game\/_\/gameId\/(\d{1,15})(\/[A-Za-z0-9-]*)?$/.exec(url)
+        ok = !!m && m[1] === ESPN_PATH[leagueKey] && m[2] === eventId
+      } else if (l.type === 'statbroadcast') {
+        ok = /^https:\/\/([a-z0-9-]+\.)?statbroadcast\.com\/[^\s"'<>]*$/i.test(url)
+      }
+      if (ok && !out.some(function (x) { return x.type === l.type })) out.push({ type: l.type, label: LINK_LABEL[l.type], url: url })
+    })
+    return out
+  }
   /** A stored event, checked field by field; null if it cannot be shown safely (one bad event never breaks the page). */
   function validate(e) {
     if (!e || typeof e !== 'object') return null
@@ -65,6 +83,7 @@
       state: st.state, detail: str(st.detail, 60), completed: st.completed === true, postponed: st.postponed === true, cancelled: st.cancelled === true, delayed: st.delayed === true,
       score: { home: num(sc.home), away: num(sc.away) },
       period: num(gs.period), clock: gs.clock ? str(gs.clock, 10) : null, display: gs.display ? str(gs.display, 60) : null,
+      links: safeLinks(e.externalLinks, e.leagueKey, id),
       live: null     // set by the live overlay: { at: ms }
     }
   }
@@ -349,6 +368,6 @@
     dayParts: dayParts, dayList: dayList, section: section, select: select, sections: sections, countsByDay: countsByDay,
     readPins: readPins, writePins: writePins, togglePin: togglePin, prunePins: prunePins,
     scoreboardUrl: scoreboardUrl, liveFields: liveFields, merge: merge, relevant: relevant, plan: plan, Poller: Poller, parseQuery: parseQuery,
-    periodLabel: periodLabel, stateLabel: stateLabel, details: details
+    periodLabel: periodLabel, stateLabel: stateLabel, details: details, safeLinks: safeLinks
   }
 })
