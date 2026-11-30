@@ -370,19 +370,33 @@ class StatBroadcastUniversities(Base):
         self.assertTrue(self.s.run()["changed"])
         self.assertEqual(self.schools(), {})
 
-    def test_real_mapping_file_migrated_to_espn_ids(self):
-        real = json.loads((ROOT / "data" / "events" / "statbroadcast_teams.json").read_text(encoding="utf-8"))
-        self.assertEqual({k: (v["name"], v["url"]) for k, v in real.items()}, {
-            "84": ("Indiana", "https://www.statbroadcast.com/events/statmonitr.php?gid=ind"),
-            "228": ("Clemson", "https://www.statbroadcast.com/events/statmonitr.php?gid=clem"),
-            "251": ("Texas", "https://www.statbroadcast.com/events/statmonitr.php?gid=tex"),
-            "290": ("Georgia Southern", "https://www.statbroadcast.com/events/statmonitr.php?gid=geos")})
-        for lg in ("ncaaf", "ncaab"):                                                                    # the ids are these universities in both lists
-            teams = {r["teamId"]: r["teamName"] for r in json.loads((ROOT / "data" / lg / "status.json").read_text(encoding="utf-8"))}
-            self.assertEqual([teams.get(i) for i in ("84", "228", "251", "290")],
-                             ["Indiana Hoosiers", "Clemson Tigers", "Texas Longhorns", "Georgia Southern Eagles"], lg)
-        for v in real.values():
-            self.assertEqual(self.s.m.statbroadcast_url(v["url"]), v["url"])
+    def test_real_mapping_file_is_valid_and_keeps_the_first_mappings(self):
+        raw = (ROOT / "data" / "events" / "statbroadcast_teams.json").read_text(encoding="utf-8")
+        real = json.loads(raw)
+        first = {"84": ("Indiana", "https://www.statbroadcast.com/events/statmonitr.php?gid=ind"),
+                 "228": ("Clemson", "https://www.statbroadcast.com/events/statmonitr.php?gid=clem"),
+                 "251": ("Texas", "https://www.statbroadcast.com/events/statmonitr.php?gid=tex"),
+                 "290": ("Georgia Southern", "https://www.statbroadcast.com/events/statmonitr.php?gid=geos")}
+        self.assertEqual({k: (real[k]["name"], real[k]["url"]) for k in first}, first)                 # never lost or changed
+        names = {}                                                                                       # ESPN name for each id, from both team lists
+        for lg in ("ncaaf", "ncaab"):
+            for r in json.loads((ROOT / "data" / lg / "status.json").read_text(encoding="utf-8")):
+                self.assertEqual(names.setdefault(str(r["teamId"]), r["teamName"]), r["teamName"], r)   # same id, same university in both sports
+        self.assertEqual(raw.count('": {'), len(real))                                                  # no id written twice in the file
+        for tid, v in real.items():
+            self.assertIn(tid, names, tid)                                                               # a university in our team lists
+            self.assertTrue(names[tid].startswith(v["name"]), (tid, v["name"], names[tid]))             # the name matches ESPN's for that id
+            self.assertEqual(self.s.m.statbroadcast_url(v["url"]), v["url"], tid)                       # passes the URL rule
+        self.assertEqual(len(set(v["url"] for v in real.values())), len(real))                          # one page per university
+        self.assertNotIn("2382", real)                                                                   # Mercer: no verified page yet
+        # each committed id is exactly this ESPN university (e.g. Oregon 2483, not Oregon State 204; Virginia 258, not Virginia Tech 259)
+        self.assertEqual({tid: names[tid] for tid in real}, {
+            "6": "South Alabama Jaguars", "9": "Arizona State Sun Devils", "23": "San José State Spartans", "26": "UCLA Bruins",
+            "84": "Indiana Hoosiers", "87": "Notre Dame Fighting Irish", "97": "Louisville Cardinals", "156": "Creighton Bluejays",
+            "204": "Oregon State Beavers", "228": "Clemson Tigers", "232": "Charleston Cougars", "235": "Memphis Tigers",
+            "251": "Texas Longhorns", "258": "Virginia Cavaliers", "290": "Georgia Southern Eagles", "328": "Utah State Aggies",
+            "2011": "Alabama State Hornets", "2287": "Illinois State Redbirds", "2296": "Jackson State Tigers", "2426": "Navy Midshipmen",
+            "2483": "Oregon Ducks", "2509": "Purdue Boilermakers", "2856": "California Baptist Lancers"})
 
     def test_never_requested(self):
         self.teams({"150": {"url": SCHOOL}}); self.s.run()
