@@ -4,323 +4,83 @@
  "sport": "hockey",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-11-28T00:00:00Z",
-  "toUTC": "2026-12-07T05:00:00Z"
+  "fromUTC": "2026-11-29T00:00:00Z",
+  "toUTC": "2026-12-08T05:00:00Z"
  },
  "dates": {
-  "20261127": {
-   "status": "ok",
-   "checkedAt": "2026-11-29T20:50:42Z",
-   "lastSuccessAt": "2026-11-29T20:50:42Z",
-   "events": 15,
-   "skipped": 0
-  },
   "20261128": {
-   "status": "preserved",
-   "checkedAt": "2026-11-29T20:50:42Z",
-   "lastSuccessAt": "2026-11-29T07:54:31Z",
+   "status": "ok",
+   "checkedAt": "2026-11-30T04:28:30Z",
+   "lastSuccessAt": "2026-11-30T04:28:30Z",
    "events": 13,
-   "error": "SSLError: HTTPSConnectionPool(host='site.api.espn.com', port=443): Max retries exceeded with url: /apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261128 (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INT"
+   "skipped": 0
   },
   "20261129": {
    "status": "ok",
-   "checkedAt": "2026-11-29T20:50:42Z",
-   "lastSuccessAt": "2026-11-29T20:50:42Z",
+   "checkedAt": "2026-11-30T04:28:30Z",
+   "lastSuccessAt": "2026-11-30T04:28:30Z",
    "events": 2,
    "skipped": 0
   },
   "20261130": {
    "status": "ok",
-   "checkedAt": "2026-11-29T20:50:42Z",
-   "lastSuccessAt": "2026-11-29T20:50:42Z",
+   "checkedAt": "2026-11-30T04:28:30Z",
+   "lastSuccessAt": "2026-11-30T04:28:30Z",
    "events": 6,
    "skipped": 0
   },
   "20261201": {
    "status": "ok",
-   "checkedAt": "2026-11-29T20:50:42Z",
-   "lastSuccessAt": "2026-11-29T20:50:42Z",
+   "checkedAt": "2026-11-30T04:28:30Z",
+   "lastSuccessAt": "2026-11-30T04:28:30Z",
    "events": 9,
    "skipped": 0
   },
   "20261202": {
    "status": "ok",
-   "checkedAt": "2026-11-29T20:50:42Z",
-   "lastSuccessAt": "2026-11-29T20:50:42Z",
+   "checkedAt": "2026-11-30T04:28:30Z",
+   "lastSuccessAt": "2026-11-30T04:28:30Z",
    "events": 3,
    "skipped": 0
   },
   "20261203": {
    "status": "ok",
-   "checkedAt": "2026-11-29T20:50:42Z",
-   "lastSuccessAt": "2026-11-29T20:50:42Z",
+   "checkedAt": "2026-11-30T04:28:30Z",
+   "lastSuccessAt": "2026-11-30T04:28:30Z",
    "events": 12,
    "skipped": 0
   },
   "20261204": {
    "status": "ok",
-   "checkedAt": "2026-11-29T20:50:42Z",
-   "lastSuccessAt": "2026-11-29T20:50:42Z",
+   "checkedAt": "2026-11-30T04:28:30Z",
+   "lastSuccessAt": "2026-11-30T04:28:30Z",
    "events": 4,
    "skipped": 0
   },
   "20261205": {
    "status": "ok",
-   "checkedAt": "2026-11-29T20:50:42Z",
-   "lastSuccessAt": "2026-11-29T20:50:42Z",
+   "checkedAt": "2026-11-30T04:28:30Z",
+   "lastSuccessAt": "2026-11-30T04:28:30Z",
    "events": 12,
    "skipped": 0
   },
   "20261206": {
    "status": "ok",
-   "checkedAt": "2026-11-29T20:50:42Z",
-   "lastSuccessAt": "2026-11-29T20:50:42Z",
+   "checkedAt": "2026-11-30T04:28:30Z",
+   "lastSuccessAt": "2026-11-30T04:28:30Z",
    "events": 6,
+   "skipped": 0
+  },
+  "20261207": {
+   "status": "ok",
+   "checkedAt": "2026-11-30T04:28:30Z",
+   "lastSuccessAt": "2026-11-30T04:28:30Z",
+   "events": 4,
    "skipped": 0
   }
  },
- "eventCount": 70,
+ "eventCount": 69,
  "events": [
-  {
-   "eventId": "401892807",
-   "league": "NHL",
-   "leagueKey": "nhl",
-   "sport": "hockey",
-   "startTimeUTC": "2026-11-28T00:30:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "12",
-    "code": "NYI",
-    "name": "New York Islanders",
-    "shortName": "Islanders",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "28",
-    "code": "WPG",
-    "name": "Winnipeg Jets",
-    "shortName": "Jets",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
-    "monitored": true
-   },
-   "venue": "UBS Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 1,
-    "away": 3
-   },
-   "gameState": {
-    "period": 3,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T15:47:39Z"
-  },
-  {
-   "eventId": "401892808",
-   "league": "NHL",
-   "leagueKey": "nhl",
-   "sport": "hockey",
-   "startTimeUTC": "2026-11-28T01:00:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "2",
-    "code": "BUF",
-    "name": "Buffalo Sabres",
-    "shortName": "Sabres",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "16",
-    "code": "PIT",
-    "name": "Pittsburgh Penguins",
-    "shortName": "Penguins",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
-    "monitored": true
-   },
-   "venue": "KeyBank Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 3,
-    "away": 6
-   },
-   "gameState": {
-    "period": 3,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T15:47:39Z"
-  },
-  {
-   "eventId": "401892809",
-   "league": "NHL",
-   "leagueKey": "nhl",
-   "sport": "hockey",
-   "startTimeUTC": "2026-11-28T01:00:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "6",
-    "code": "EDM",
-    "name": "Edmonton Oilers",
-    "shortName": "Oilers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "124292",
-    "code": "SEA",
-    "name": "Seattle Kraken",
-    "shortName": "Kraken",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png",
-    "monitored": true
-   },
-   "venue": "Rogers Place",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 2,
-    "away": 4
-   },
-   "gameState": {
-    "period": 3,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T15:47:39Z"
-  },
-  {
-   "eventId": "401892810",
-   "league": "NHL",
-   "leagueKey": "nhl",
-   "sport": "hockey",
-   "startTimeUTC": "2026-11-28T21:00:00Z",
-   "espnDate": "20261128",
-   "homeTeam": {
-    "id": "37",
-    "code": "VGK",
-    "name": "Vegas Golden Knights",
-    "shortName": "Golden Knights",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "10",
-    "code": "MTL",
-    "name": "Montreal Canadiens",
-    "shortName": "Canadiens",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
-    "monitored": true
-   },
-   "venue": "T-Mobile Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 6,
-    "away": 2
-   },
-   "gameState": {
-    "period": 3,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T23:57:06Z"
-  },
-  {
-   "eventId": "401892811",
-   "league": "NHL",
-   "leagueKey": "nhl",
-   "sport": "hockey",
-   "startTimeUTC": "2026-11-28T23:00:00Z",
-   "espnDate": "20261128",
-   "homeTeam": {
-    "id": "26",
-    "code": "FLA",
-    "name": "Florida Panthers",
-    "shortName": "Panthers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "20",
-    "code": "TB",
-    "name": "Tampa Bay Lightning",
-    "shortName": "Lightning",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
-    "monitored": true
-   },
-   "venue": "Amerant Bank Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 1,
-    "away": 2
-   },
-   "gameState": {
-    "period": 3,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
-  },
   {
    "eventId": "401892812",
    "league": "NHL",
@@ -334,6 +94,7 @@
     "name": "Detroit Red Wings",
     "shortName": "Red Wings",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
+    "rosterCode": "DET",
     "monitored": true
    },
    "awayTeam": {
@@ -342,6 +103,7 @@
     "name": "Nashville Predators",
     "shortName": "Predators",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
+    "rosterCode": "NSH",
     "monitored": true
    },
    "venue": "Little Caesars Arena",
@@ -367,7 +129,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892813",
@@ -382,6 +144,7 @@
     "name": "New Jersey Devils",
     "shortName": "Devils",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
+    "rosterCode": "NJD",
     "monitored": true
    },
    "awayTeam": {
@@ -390,6 +153,7 @@
     "name": "Winnipeg Jets",
     "shortName": "Jets",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
+    "rosterCode": "WPG",
     "monitored": true
    },
    "venue": "Prudential Center",
@@ -415,7 +179,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892814",
@@ -430,6 +194,7 @@
     "name": "New York Rangers",
     "shortName": "Rangers",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
+    "rosterCode": "NYR",
     "monitored": true
    },
    "awayTeam": {
@@ -438,6 +203,7 @@
     "name": "Calgary Flames",
     "shortName": "Flames",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
+    "rosterCode": "CGY",
     "monitored": true
    },
    "venue": "Madison Square Garden",
@@ -463,7 +229,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892815",
@@ -478,6 +244,7 @@
     "name": "Pittsburgh Penguins",
     "shortName": "Penguins",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
+    "rosterCode": "PIT",
     "monitored": true
    },
    "awayTeam": {
@@ -486,6 +253,7 @@
     "name": "Toronto Maple Leafs",
     "shortName": "Maple Leafs",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
+    "rosterCode": "TOR",
     "monitored": true
    },
    "venue": "PPG Paints Arena",
@@ -511,7 +279,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892816",
@@ -526,6 +294,7 @@
     "name": "Carolina Hurricanes",
     "shortName": "Hurricanes",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png",
+    "rosterCode": "CAR",
     "monitored": true
    },
    "awayTeam": {
@@ -534,6 +303,7 @@
     "name": "Ottawa Senators",
     "shortName": "Senators",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
+    "rosterCode": "OTT",
     "monitored": true
    },
    "venue": "Lenovo Center",
@@ -559,7 +329,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892817",
@@ -574,6 +344,7 @@
     "name": "St. Louis Blues",
     "shortName": "Blues",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
+    "rosterCode": "STL",
     "monitored": true
    },
    "awayTeam": {
@@ -582,6 +353,7 @@
     "name": "Washington Capitals",
     "shortName": "Capitals",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+    "rosterCode": "WSH",
     "monitored": true
    },
    "venue": "Enterprise Center",
@@ -607,7 +379,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892818",
@@ -622,6 +394,7 @@
     "name": "Philadelphia Flyers",
     "shortName": "Flyers",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png",
+    "rosterCode": "PHI",
     "monitored": true
    },
    "awayTeam": {
@@ -630,6 +403,7 @@
     "name": "New York Islanders",
     "shortName": "Islanders",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
+    "rosterCode": "NYI",
     "monitored": true
    },
    "venue": "Xfinity Mobile Arena",
@@ -655,7 +429,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892819",
@@ -670,6 +444,7 @@
     "name": "Dallas Stars",
     "shortName": "Stars",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
+    "rosterCode": "DAL",
     "monitored": true
    },
    "awayTeam": {
@@ -678,6 +453,7 @@
     "name": "Utah Mammoth",
     "shortName": "Mammoth",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
+    "rosterCode": "UTA",
     "monitored": true
    },
    "venue": "American Airlines Center",
@@ -703,7 +479,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892820",
@@ -718,6 +494,7 @@
     "name": "Colorado Avalanche",
     "shortName": "Avalanche",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
+    "rosterCode": "COL",
     "monitored": true
    },
    "awayTeam": {
@@ -726,6 +503,7 @@
     "name": "San Jose Sharks",
     "shortName": "Sharks",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
+    "rosterCode": "SJS",
     "monitored": true
    },
    "venue": "Ball Arena",
@@ -751,7 +529,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892821",
@@ -766,6 +544,7 @@
     "name": "Los Angeles Kings",
     "shortName": "Kings",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
+    "rosterCode": "LAK",
     "monitored": true
    },
    "awayTeam": {
@@ -774,6 +553,7 @@
     "name": "Anaheim Ducks",
     "shortName": "Ducks",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
+    "rosterCode": "ANA",
     "monitored": true
    },
    "venue": "crypto.com Arena",
@@ -799,7 +579,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892822",
@@ -814,6 +594,7 @@
     "name": "Seattle Kraken",
     "shortName": "Kraken",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png",
+    "rosterCode": "SEA",
     "monitored": true
    },
    "awayTeam": {
@@ -822,6 +603,7 @@
     "name": "Edmonton Oilers",
     "shortName": "Oilers",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
+    "rosterCode": "EDM",
     "monitored": true
    },
    "venue": "Climate Pledge Arena",
@@ -847,7 +629,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892823",
@@ -862,6 +644,7 @@
     "name": "Chicago Blackhawks",
     "shortName": "Blackhawks",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
+    "rosterCode": "CHI",
     "monitored": true
    },
    "awayTeam": {
@@ -870,32 +653,33 @@
     "name": "Minnesota Wild",
     "shortName": "Wild",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
+    "rosterCode": "MIN",
     "monitored": true
    },
    "venue": "United Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_END_PERIOD",
-    "detail": "End of 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 2,
+    "home": 3,
     "away": 2
    },
    "gameState": {
-    "period": 2,
-    "clock": "0:00",
-    "display": "End of 2nd"
+    "period": 3,
+    "clock": null,
+    "display": "Final"
    },
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T20:50:42Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892824",
@@ -910,6 +694,7 @@
     "name": "Boston Bruins",
     "shortName": "Bruins",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
+    "rosterCode": "BOS",
     "monitored": true
    },
    "awayTeam": {
@@ -918,32 +703,33 @@
     "name": "Vancouver Canucks",
     "shortName": "Canucks",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+    "rosterCode": "VAN",
     "monitored": true
    },
    "venue": "TD Garden",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/29 - 5:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final/OT",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 4,
+    "away": 3
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "11/29 - 5:00 PM EST"
+    "display": "Final/OT"
    },
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892825",
@@ -958,6 +744,7 @@
     "name": "Nashville Predators",
     "shortName": "Predators",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
+    "rosterCode": "NSH",
     "monitored": true
    },
    "awayTeam": {
@@ -966,6 +753,7 @@
     "name": "Ottawa Senators",
     "shortName": "Senators",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
+    "rosterCode": "OTT",
     "monitored": true
    },
    "venue": "Bridgestone Arena",
@@ -991,7 +779,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892826",
@@ -1006,6 +794,7 @@
     "name": "New York Rangers",
     "shortName": "Rangers",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
+    "rosterCode": "NYR",
     "monitored": true
    },
    "awayTeam": {
@@ -1014,6 +803,7 @@
     "name": "Carolina Hurricanes",
     "shortName": "Hurricanes",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png",
+    "rosterCode": "CAR",
     "monitored": true
    },
    "venue": "Madison Square Garden",
@@ -1039,7 +829,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892827",
@@ -1054,6 +844,7 @@
     "name": "Pittsburgh Penguins",
     "shortName": "Penguins",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
+    "rosterCode": "PIT",
     "monitored": true
    },
    "awayTeam": {
@@ -1062,6 +853,7 @@
     "name": "Columbus Blue Jackets",
     "shortName": "Blue Jackets",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+    "rosterCode": "CBJ",
     "monitored": true
    },
    "venue": "PPG Paints Arena",
@@ -1087,7 +879,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892828",
@@ -1102,6 +894,7 @@
     "name": "Toronto Maple Leafs",
     "shortName": "Maple Leafs",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
+    "rosterCode": "TOR",
     "monitored": true
    },
    "awayTeam": {
@@ -1110,6 +903,7 @@
     "name": "Philadelphia Flyers",
     "shortName": "Flyers",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png",
+    "rosterCode": "PHI",
     "monitored": true
    },
    "venue": "Scotiabank Arena",
@@ -1135,7 +929,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892829",
@@ -1150,6 +944,7 @@
     "name": "Winnipeg Jets",
     "shortName": "Jets",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
+    "rosterCode": "WPG",
     "monitored": true
    },
    "awayTeam": {
@@ -1158,6 +953,7 @@
     "name": "Chicago Blackhawks",
     "shortName": "Blackhawks",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
+    "rosterCode": "CHI",
     "monitored": true
    },
    "venue": "Canada Life Centre",
@@ -1183,7 +979,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892830",
@@ -1198,6 +994,7 @@
     "name": "Utah Mammoth",
     "shortName": "Mammoth",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
+    "rosterCode": "UTA",
     "monitored": true
    },
    "awayTeam": {
@@ -1206,6 +1003,7 @@
     "name": "Montreal Canadiens",
     "shortName": "Canadiens",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
+    "rosterCode": "MTL",
     "monitored": true
    },
    "venue": "Delta Center",
@@ -1231,7 +1029,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892831",
@@ -1246,6 +1044,7 @@
     "name": "Detroit Red Wings",
     "shortName": "Red Wings",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
+    "rosterCode": "DET",
     "monitored": true
    },
    "awayTeam": {
@@ -1254,6 +1053,7 @@
     "name": "Calgary Flames",
     "shortName": "Flames",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
+    "rosterCode": "CGY",
     "monitored": true
    },
    "venue": "Little Caesars Arena",
@@ -1279,7 +1079,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892833",
@@ -1294,6 +1094,7 @@
     "name": "New York Islanders",
     "shortName": "Islanders",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
+    "rosterCode": "NYI",
     "monitored": true
    },
    "awayTeam": {
@@ -1302,6 +1103,7 @@
     "name": "Florida Panthers",
     "shortName": "Panthers",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
+    "rosterCode": "FLA",
     "monitored": true
    },
    "venue": "UBS Arena",
@@ -1327,7 +1129,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892834",
@@ -1342,6 +1144,7 @@
     "name": "Washington Capitals",
     "shortName": "Capitals",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+    "rosterCode": "WSH",
     "monitored": true
    },
    "awayTeam": {
@@ -1350,6 +1153,7 @@
     "name": "Vancouver Canucks",
     "shortName": "Canucks",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+    "rosterCode": "VAN",
     "monitored": true
    },
    "venue": "Capital One Arena",
@@ -1375,7 +1179,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892832",
@@ -1390,6 +1194,7 @@
     "name": "New Jersey Devils",
     "shortName": "Devils",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
+    "rosterCode": "NJD",
     "monitored": true
    },
    "awayTeam": {
@@ -1398,6 +1203,7 @@
     "name": "San Jose Sharks",
     "shortName": "Sharks",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
+    "rosterCode": "SJS",
     "monitored": true
    },
    "venue": "Prudential Center",
@@ -1423,7 +1229,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892835",
@@ -1438,6 +1244,7 @@
     "name": "Boston Bruins",
     "shortName": "Bruins",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
+    "rosterCode": "BOS",
     "monitored": true
    },
    "awayTeam": {
@@ -1446,6 +1253,7 @@
     "name": "Colorado Avalanche",
     "shortName": "Avalanche",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
+    "rosterCode": "COL",
     "monitored": true
    },
    "venue": "TD Garden",
@@ -1471,7 +1279,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892836",
@@ -1486,6 +1294,7 @@
     "name": "Edmonton Oilers",
     "shortName": "Oilers",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
+    "rosterCode": "EDM",
     "monitored": true
    },
    "awayTeam": {
@@ -1494,6 +1303,7 @@
     "name": "Buffalo Sabres",
     "shortName": "Sabres",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
+    "rosterCode": "BUF",
     "monitored": true
    },
    "venue": "Rogers Place",
@@ -1519,7 +1329,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892837",
@@ -1534,6 +1344,7 @@
     "name": "Seattle Kraken",
     "shortName": "Kraken",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png",
+    "rosterCode": "SEA",
     "monitored": true
    },
    "awayTeam": {
@@ -1542,6 +1353,7 @@
     "name": "Dallas Stars",
     "shortName": "Stars",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
+    "rosterCode": "DAL",
     "monitored": true
    },
    "venue": "Climate Pledge Arena",
@@ -1567,7 +1379,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892838",
@@ -1582,6 +1394,7 @@
     "name": "Anaheim Ducks",
     "shortName": "Ducks",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
+    "rosterCode": "ANA",
     "monitored": true
    },
    "awayTeam": {
@@ -1590,6 +1403,7 @@
     "name": "Minnesota Wild",
     "shortName": "Wild",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
+    "rosterCode": "MIN",
     "monitored": true
    },
    "venue": "Honda Center",
@@ -1615,7 +1429,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892839",
@@ -1630,6 +1444,7 @@
     "name": "Los Angeles Kings",
     "shortName": "Kings",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
+    "rosterCode": "LAK",
     "monitored": true
    },
    "awayTeam": {
@@ -1638,6 +1453,7 @@
     "name": "Vegas Golden Knights",
     "shortName": "Golden Knights",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
+    "rosterCode": "VGK",
     "monitored": true
    },
    "venue": "crypto.com Arena",
@@ -1663,7 +1479,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892840",
@@ -1678,6 +1494,7 @@
     "name": "Montreal Canadiens",
     "shortName": "Canadiens",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
+    "rosterCode": "MTL",
     "monitored": true
    },
    "awayTeam": {
@@ -1686,6 +1503,7 @@
     "name": "Tampa Bay Lightning",
     "shortName": "Lightning",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
+    "rosterCode": "TBL",
     "monitored": true
    },
    "venue": "Bell Centre",
@@ -1711,7 +1529,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892841",
@@ -1726,6 +1544,7 @@
     "name": "St. Louis Blues",
     "shortName": "Blues",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
+    "rosterCode": "STL",
     "monitored": true
    },
    "awayTeam": {
@@ -1734,6 +1553,7 @@
     "name": "Pittsburgh Penguins",
     "shortName": "Penguins",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
+    "rosterCode": "PIT",
     "monitored": true
    },
    "venue": "Enterprise Center",
@@ -1759,7 +1579,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892842",
@@ -1774,6 +1594,7 @@
     "name": "Utah Mammoth",
     "shortName": "Mammoth",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
+    "rosterCode": "UTA",
     "monitored": true
    },
    "awayTeam": {
@@ -1782,6 +1603,7 @@
     "name": "Winnipeg Jets",
     "shortName": "Jets",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
+    "rosterCode": "WPG",
     "monitored": true
    },
    "venue": "Delta Center",
@@ -1807,7 +1629,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892843",
@@ -1822,6 +1644,7 @@
     "name": "Toronto Maple Leafs",
     "shortName": "Maple Leafs",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
+    "rosterCode": "TOR",
     "monitored": true
    },
    "awayTeam": {
@@ -1830,6 +1653,7 @@
     "name": "Florida Panthers",
     "shortName": "Panthers",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
+    "rosterCode": "FLA",
     "monitored": true
    },
    "venue": "Scotiabank Arena",
@@ -1855,7 +1679,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-26T01:55:48Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892844",
@@ -1870,6 +1694,7 @@
     "name": "Ottawa Senators",
     "shortName": "Senators",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
+    "rosterCode": "OTT",
     "monitored": true
    },
    "awayTeam": {
@@ -1878,6 +1703,7 @@
     "name": "New Jersey Devils",
     "shortName": "Devils",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
+    "rosterCode": "NJD",
     "monitored": true
    },
    "venue": "Canadian Tire Centre",
@@ -1903,7 +1729,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-26T01:55:48Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892845",
@@ -1918,6 +1744,7 @@
     "name": "Detroit Red Wings",
     "shortName": "Red Wings",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
+    "rosterCode": "DET",
     "monitored": true
    },
    "awayTeam": {
@@ -1926,6 +1753,7 @@
     "name": "Colorado Avalanche",
     "shortName": "Avalanche",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
+    "rosterCode": "COL",
     "monitored": true
    },
    "venue": "Little Caesars Arena",
@@ -1951,7 +1779,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-26T01:55:48Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892846",
@@ -1966,6 +1794,7 @@
     "name": "New York Rangers",
     "shortName": "Rangers",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
+    "rosterCode": "NYR",
     "monitored": true
    },
    "awayTeam": {
@@ -1974,6 +1803,7 @@
     "name": "San Jose Sharks",
     "shortName": "Sharks",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
+    "rosterCode": "SJS",
     "monitored": true
    },
    "venue": "Madison Square Garden",
@@ -1999,7 +1829,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-26T01:55:48Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892848",
@@ -2014,6 +1844,7 @@
     "name": "Carolina Hurricanes",
     "shortName": "Hurricanes",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png",
+    "rosterCode": "CAR",
     "monitored": true
    },
    "awayTeam": {
@@ -2022,6 +1853,7 @@
     "name": "Columbus Blue Jackets",
     "shortName": "Blue Jackets",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+    "rosterCode": "CBJ",
     "monitored": true
    },
    "venue": "Lenovo Center",
@@ -2047,7 +1879,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-26T01:55:48Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892847",
@@ -2062,6 +1894,7 @@
     "name": "Philadelphia Flyers",
     "shortName": "Flyers",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png",
+    "rosterCode": "PHI",
     "monitored": true
    },
    "awayTeam": {
@@ -2070,6 +1903,7 @@
     "name": "New York Islanders",
     "shortName": "Islanders",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
+    "rosterCode": "NYI",
     "monitored": true
    },
    "venue": "Xfinity Mobile Arena",
@@ -2095,7 +1929,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-26T01:55:48Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892849",
@@ -2110,6 +1944,7 @@
     "name": "Nashville Predators",
     "shortName": "Predators",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
+    "rosterCode": "NSH",
     "monitored": true
    },
    "awayTeam": {
@@ -2118,6 +1953,7 @@
     "name": "Chicago Blackhawks",
     "shortName": "Blackhawks",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
+    "rosterCode": "CHI",
     "monitored": true
    },
    "venue": "Bridgestone Arena",
@@ -2143,7 +1979,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-26T01:55:48Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892850",
@@ -2158,6 +1994,7 @@
     "name": "Calgary Flames",
     "shortName": "Flames",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
+    "rosterCode": "CGY",
     "monitored": true
    },
    "awayTeam": {
@@ -2166,6 +2003,7 @@
     "name": "Buffalo Sabres",
     "shortName": "Sabres",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
+    "rosterCode": "BUF",
     "monitored": true
    },
    "venue": "Scotiabank Saddledome",
@@ -2191,7 +2029,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-26T01:55:48Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892851",
@@ -2206,6 +2044,7 @@
     "name": "Edmonton Oilers",
     "shortName": "Oilers",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
+    "rosterCode": "EDM",
     "monitored": true
    },
    "awayTeam": {
@@ -2214,6 +2053,7 @@
     "name": "Washington Capitals",
     "shortName": "Capitals",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+    "rosterCode": "WSH",
     "monitored": true
    },
    "venue": "Rogers Place",
@@ -2239,7 +2079,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-26T01:55:48Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892852",
@@ -2254,6 +2094,7 @@
     "name": "Seattle Kraken",
     "shortName": "Kraken",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png",
+    "rosterCode": "SEA",
     "monitored": true
    },
    "awayTeam": {
@@ -2262,6 +2103,7 @@
     "name": "Dallas Stars",
     "shortName": "Stars",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
+    "rosterCode": "DAL",
     "monitored": true
    },
    "venue": "Climate Pledge Arena",
@@ -2287,7 +2129,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-26T01:55:48Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892853",
@@ -2302,6 +2144,7 @@
     "name": "Vegas Golden Knights",
     "shortName": "Golden Knights",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
+    "rosterCode": "VGK",
     "monitored": true
    },
    "awayTeam": {
@@ -2310,6 +2153,7 @@
     "name": "Utah Mammoth",
     "shortName": "Mammoth",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
+    "rosterCode": "UTA",
     "monitored": true
    },
    "venue": "T-Mobile Arena",
@@ -2335,7 +2179,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-26T01:55:48Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892854",
@@ -2350,6 +2194,7 @@
     "name": "Los Angeles Kings",
     "shortName": "Kings",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
+    "rosterCode": "LAK",
     "monitored": true
    },
    "awayTeam": {
@@ -2358,6 +2203,7 @@
     "name": "Minnesota Wild",
     "shortName": "Wild",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
+    "rosterCode": "MIN",
     "monitored": true
    },
    "venue": "crypto.com Arena",
@@ -2383,7 +2229,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-26T01:55:48Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892855",
@@ -2398,6 +2244,7 @@
     "name": "New York Islanders",
     "shortName": "Islanders",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
+    "rosterCode": "NYI",
     "monitored": true
    },
    "awayTeam": {
@@ -2406,6 +2253,7 @@
     "name": "San Jose Sharks",
     "shortName": "Sharks",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
+    "rosterCode": "SJS",
     "monitored": true
    },
    "venue": "UBS Arena",
@@ -2431,7 +2279,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-27T01:54:19Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892856",
@@ -2446,6 +2294,7 @@
     "name": "St. Louis Blues",
     "shortName": "Blues",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
+    "rosterCode": "STL",
     "monitored": true
    },
    "awayTeam": {
@@ -2454,6 +2303,7 @@
     "name": "Chicago Blackhawks",
     "shortName": "Blackhawks",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
+    "rosterCode": "CHI",
     "monitored": true
    },
    "venue": "Enterprise Center",
@@ -2479,7 +2329,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-27T01:54:19Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892857",
@@ -2494,6 +2344,7 @@
     "name": "Vancouver Canucks",
     "shortName": "Canucks",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+    "rosterCode": "VAN",
     "monitored": true
    },
    "awayTeam": {
@@ -2502,6 +2353,7 @@
     "name": "Buffalo Sabres",
     "shortName": "Sabres",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
+    "rosterCode": "BUF",
     "monitored": true
    },
    "venue": "Rogers Arena",
@@ -2527,7 +2379,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-27T01:54:19Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892858",
@@ -2542,6 +2394,7 @@
     "name": "Anaheim Ducks",
     "shortName": "Ducks",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
+    "rosterCode": "ANA",
     "monitored": true
    },
    "awayTeam": {
@@ -2550,6 +2403,7 @@
     "name": "Seattle Kraken",
     "shortName": "Kraken",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png",
+    "rosterCode": "SEA",
     "monitored": true
    },
    "venue": "Honda Center",
@@ -2575,7 +2429,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-27T01:54:19Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892859",
@@ -2590,6 +2444,7 @@
     "name": "Boston Bruins",
     "shortName": "Bruins",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
+    "rosterCode": "BOS",
     "monitored": true
    },
    "awayTeam": {
@@ -2598,6 +2453,7 @@
     "name": "Detroit Red Wings",
     "shortName": "Red Wings",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
+    "rosterCode": "DET",
     "monitored": true
    },
    "venue": "TD Garden",
@@ -2623,7 +2479,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892860",
@@ -2638,6 +2494,7 @@
     "name": "Montreal Canadiens",
     "shortName": "Canadiens",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
+    "rosterCode": "MTL",
     "monitored": true
    },
    "awayTeam": {
@@ -2646,6 +2503,7 @@
     "name": "Florida Panthers",
     "shortName": "Panthers",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png",
+    "rosterCode": "FLA",
     "monitored": true
    },
    "venue": "Bell Centre",
@@ -2671,7 +2529,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892861",
@@ -2686,6 +2544,7 @@
     "name": "Nashville Predators",
     "shortName": "Predators",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
+    "rosterCode": "NSH",
     "monitored": true
    },
    "awayTeam": {
@@ -2694,6 +2553,7 @@
     "name": "Columbus Blue Jackets",
     "shortName": "Blue Jackets",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+    "rosterCode": "CBJ",
     "monitored": true
    },
    "venue": "Bridgestone Arena",
@@ -2719,7 +2579,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892862",
@@ -2734,6 +2594,7 @@
     "name": "Pittsburgh Penguins",
     "shortName": "Penguins",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
+    "rosterCode": "PIT",
     "monitored": true
    },
    "awayTeam": {
@@ -2742,6 +2603,7 @@
     "name": "New Jersey Devils",
     "shortName": "Devils",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
+    "rosterCode": "NJD",
     "monitored": true
    },
    "venue": "PPG Paints Arena",
@@ -2767,7 +2629,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892863",
@@ -2782,6 +2644,7 @@
     "name": "Calgary Flames",
     "shortName": "Flames",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png",
+    "rosterCode": "CGY",
     "monitored": true
    },
    "awayTeam": {
@@ -2790,6 +2653,7 @@
     "name": "Washington Capitals",
     "shortName": "Capitals",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+    "rosterCode": "WSH",
     "monitored": true
    },
    "venue": "Scotiabank Saddledome",
@@ -2815,7 +2679,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892864",
@@ -2830,6 +2694,7 @@
     "name": "Ottawa Senators",
     "shortName": "Senators",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
+    "rosterCode": "OTT",
     "monitored": true
    },
    "awayTeam": {
@@ -2838,6 +2703,7 @@
     "name": "Tampa Bay Lightning",
     "shortName": "Lightning",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
+    "rosterCode": "TBL",
     "monitored": true
    },
    "venue": "Canadian Tire Centre",
@@ -2863,7 +2729,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892865",
@@ -2878,6 +2744,7 @@
     "name": "New York Rangers",
     "shortName": "Rangers",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
+    "rosterCode": "NYR",
     "monitored": true
    },
    "awayTeam": {
@@ -2886,6 +2753,7 @@
     "name": "Colorado Avalanche",
     "shortName": "Avalanche",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
+    "rosterCode": "COL",
     "monitored": true
    },
    "venue": "Madison Square Garden",
@@ -2911,7 +2779,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892866",
@@ -2926,6 +2794,7 @@
     "name": "Carolina Hurricanes",
     "shortName": "Hurricanes",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png",
+    "rosterCode": "CAR",
     "monitored": true
    },
    "awayTeam": {
@@ -2934,6 +2803,7 @@
     "name": "Toronto Maple Leafs",
     "shortName": "Maple Leafs",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
+    "rosterCode": "TOR",
     "monitored": true
    },
    "venue": "Lenovo Center",
@@ -2959,7 +2829,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892867",
@@ -2974,6 +2844,7 @@
     "name": "Vegas Golden Knights",
     "shortName": "Golden Knights",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
+    "rosterCode": "VGK",
     "monitored": true
    },
    "awayTeam": {
@@ -2982,6 +2853,7 @@
     "name": "Winnipeg Jets",
     "shortName": "Jets",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
+    "rosterCode": "WPG",
     "monitored": true
    },
    "venue": "T-Mobile Arena",
@@ -3007,7 +2879,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892868",
@@ -3022,6 +2894,7 @@
     "name": "Minnesota Wild",
     "shortName": "Wild",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
+    "rosterCode": "MIN",
     "monitored": true
    },
    "awayTeam": {
@@ -3030,6 +2903,7 @@
     "name": "Philadelphia Flyers",
     "shortName": "Flyers",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png",
+    "rosterCode": "PHI",
     "monitored": true
    },
    "venue": "Grand Casino Arena",
@@ -3055,7 +2929,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892869",
@@ -3070,6 +2944,7 @@
     "name": "Los Angeles Kings",
     "shortName": "Kings",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
+    "rosterCode": "LAK",
     "monitored": true
    },
    "awayTeam": {
@@ -3078,6 +2953,7 @@
     "name": "Utah Mammoth",
     "shortName": "Mammoth",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
+    "rosterCode": "UTA",
     "monitored": true
    },
    "venue": "crypto.com Arena",
@@ -3103,7 +2979,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892870",
@@ -3118,6 +2994,7 @@
     "name": "Vancouver Canucks",
     "shortName": "Canucks",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+    "rosterCode": "VAN",
     "monitored": true
    },
    "awayTeam": {
@@ -3126,6 +3003,7 @@
     "name": "Dallas Stars",
     "shortName": "Stars",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
+    "rosterCode": "DAL",
     "monitored": true
    },
    "venue": "Rogers Arena",
@@ -3151,7 +3029,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T01:38:24Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892871",
@@ -3166,6 +3044,7 @@
     "name": "Pittsburgh Penguins",
     "shortName": "Penguins",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
+    "rosterCode": "PIT",
     "monitored": true
    },
    "awayTeam": {
@@ -3174,6 +3053,7 @@
     "name": "San Jose Sharks",
     "shortName": "Sharks",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
+    "rosterCode": "SJS",
     "monitored": true
    },
    "venue": "PPG Paints Arena",
@@ -3199,7 +3079,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892872",
@@ -3214,6 +3094,7 @@
     "name": "St. Louis Blues",
     "shortName": "Blues",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
+    "rosterCode": "STL",
     "monitored": true
    },
    "awayTeam": {
@@ -3222,6 +3103,7 @@
     "name": "Nashville Predators",
     "shortName": "Predators",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
+    "rosterCode": "NSH",
     "monitored": true
    },
    "venue": "Enterprise Center",
@@ -3247,7 +3129,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892873",
@@ -3262,6 +3144,7 @@
     "name": "Montreal Canadiens",
     "shortName": "Canadiens",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
+    "rosterCode": "MTL",
     "monitored": true
    },
    "awayTeam": {
@@ -3270,6 +3153,7 @@
     "name": "Ottawa Senators",
     "shortName": "Senators",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
+    "rosterCode": "OTT",
     "monitored": true
    },
    "venue": "Bell Centre",
@@ -3295,7 +3179,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892874",
@@ -3310,6 +3194,7 @@
     "name": "Chicago Blackhawks",
     "shortName": "Blackhawks",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
+    "rosterCode": "CHI",
     "monitored": true
    },
    "awayTeam": {
@@ -3318,6 +3203,7 @@
     "name": "Edmonton Oilers",
     "shortName": "Oilers",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
+    "rosterCode": "EDM",
     "monitored": true
    },
    "venue": "United Center",
@@ -3343,7 +3229,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892875",
@@ -3358,6 +3244,7 @@
     "name": "Anaheim Ducks",
     "shortName": "Ducks",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
+    "rosterCode": "ANA",
     "monitored": true
    },
    "awayTeam": {
@@ -3366,6 +3253,7 @@
     "name": "Winnipeg Jets",
     "shortName": "Jets",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
+    "rosterCode": "WPG",
     "monitored": true
    },
    "venue": "Honda Center",
@@ -3391,7 +3279,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401892876",
@@ -3406,6 +3294,7 @@
     "name": "Seattle Kraken",
     "shortName": "Kraken",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png",
+    "rosterCode": "SEA",
     "monitored": true
    },
    "awayTeam": {
@@ -3414,6 +3303,7 @@
     "name": "Buffalo Sabres",
     "shortName": "Sabres",
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
+    "rosterCode": "BUF",
     "monitored": true
    },
    "venue": "Climate Pledge Arena",
@@ -3439,8 +3329,208 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
+  },
+  {
+   "eventId": "401892877",
+   "league": "NHL",
+   "leagueKey": "nhl",
+   "sport": "hockey",
+   "startTimeUTC": "2026-12-07T18:00:00Z",
+   "espnDate": "20261207",
+   "homeTeam": {
+    "id": "12",
+    "code": "NYI",
+    "name": "New York Islanders",
+    "shortName": "Islanders",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
+    "rosterCode": "NYI",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "17",
+    "code": "COL",
+    "name": "Colorado Avalanche",
+    "shortName": "Avalanche",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
+    "rosterCode": "COL",
+    "monitored": true
+   },
+   "venue": "UBS Arena",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/7 - 1:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/7 - 1:00 PM EST"
+   },
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-11-30T04:28:30Z"
+  },
+  {
+   "eventId": "401892878",
+   "league": "NHL",
+   "leagueKey": "nhl",
+   "sport": "hockey",
+   "startTimeUTC": "2026-12-08T00:00:00Z",
+   "espnDate": "20261207",
+   "homeTeam": {
+    "id": "20",
+    "code": "TB",
+    "name": "Tampa Bay Lightning",
+    "shortName": "Lightning",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
+    "rosterCode": "TBL",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "29",
+    "code": "CBJ",
+    "name": "Columbus Blue Jackets",
+    "shortName": "Blue Jackets",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png",
+    "rosterCode": "CBJ",
+    "monitored": true
+   },
+   "venue": "Benchmark International Arena",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/7 - 7:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/7 - 7:00 PM EST"
+   },
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-11-30T04:28:30Z"
+  },
+  {
+   "eventId": "401892879",
+   "league": "NHL",
+   "leagueKey": "nhl",
+   "sport": "hockey",
+   "startTimeUTC": "2026-12-08T00:00:00Z",
+   "espnDate": "20261207",
+   "homeTeam": {
+    "id": "13",
+    "code": "NYR",
+    "name": "New York Rangers",
+    "shortName": "Rangers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
+    "rosterCode": "NYR",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "11",
+    "code": "NJ",
+    "name": "New Jersey Devils",
+    "shortName": "Devils",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
+    "rosterCode": "NJD",
+    "monitored": true
+   },
+   "venue": "Madison Square Garden",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/7 - 7:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/7 - 7:00 PM EST"
+   },
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-11-30T04:28:30Z"
+  },
+  {
+   "eventId": "401892880",
+   "league": "NHL",
+   "leagueKey": "nhl",
+   "sport": "hockey",
+   "startTimeUTC": "2026-12-08T02:00:00Z",
+   "espnDate": "20261207",
+   "homeTeam": {
+    "id": "22",
+    "code": "VAN",
+    "name": "Vancouver Canucks",
+    "shortName": "Canucks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+    "rosterCode": "VAN",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "23",
+    "code": "WSH",
+    "name": "Washington Capitals",
+    "shortName": "Capitals",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+    "rosterCode": "WSH",
+    "monitored": true
+   },
+   "venue": "Rogers Arena",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/7 - 9:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/7 - 9:00 PM EST"
+   },
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-11-30T04:28:30Z"
   }
  ],
- "generatedAt": "2026-11-29T20:50:42Z"
+ "generatedAt": "2026-11-30T04:28:30Z"
 }

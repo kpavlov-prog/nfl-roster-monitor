@@ -4,707 +4,83 @@
  "sport": "basketball",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-11-28T00:00:00Z",
-  "toUTC": "2026-12-07T05:00:00Z"
+  "fromUTC": "2026-11-29T00:00:00Z",
+  "toUTC": "2026-12-08T05:00:00Z"
  },
  "dates": {
-  "20261127": {
-   "status": "ok",
-   "checkedAt": "2026-11-29T20:50:42Z",
-   "lastSuccessAt": "2026-11-29T20:50:42Z",
-   "events": 11,
-   "skipped": 0
-  },
   "20261128": {
    "status": "ok",
-   "checkedAt": "2026-11-29T20:50:42Z",
-   "lastSuccessAt": "2026-11-29T20:50:42Z",
+   "checkedAt": "2026-11-30T04:28:30Z",
+   "lastSuccessAt": "2026-11-30T04:28:30Z",
    "events": 5,
    "skipped": 0
   },
   "20261129": {
    "status": "ok",
-   "checkedAt": "2026-11-29T20:50:42Z",
-   "lastSuccessAt": "2026-11-29T20:50:42Z",
+   "checkedAt": "2026-11-30T04:28:30Z",
+   "lastSuccessAt": "2026-11-30T04:28:30Z",
    "events": 10,
    "skipped": 0
   },
   "20261130": {
    "status": "ok",
-   "checkedAt": "2026-11-29T20:50:42Z",
-   "lastSuccessAt": "2026-11-29T20:50:42Z",
+   "checkedAt": "2026-11-30T04:28:30Z",
+   "lastSuccessAt": "2026-11-30T04:28:30Z",
    "events": 7,
    "skipped": 0
   },
   "20261201": {
    "status": "ok",
-   "checkedAt": "2026-11-29T20:50:42Z",
-   "lastSuccessAt": "2026-11-29T20:50:42Z",
+   "checkedAt": "2026-11-30T04:28:30Z",
+   "lastSuccessAt": "2026-11-30T04:28:30Z",
    "events": 8,
    "skipped": 0
   },
   "20261202": {
    "status": "ok",
-   "checkedAt": "2026-11-29T20:50:42Z",
-   "lastSuccessAt": "2026-11-29T20:50:42Z",
+   "checkedAt": "2026-11-30T04:28:30Z",
+   "lastSuccessAt": "2026-11-30T04:28:30Z",
    "events": 11,
    "skipped": 0
   },
   "20261203": {
    "status": "ok",
-   "checkedAt": "2026-11-29T20:50:42Z",
-   "lastSuccessAt": "2026-11-29T20:50:42Z",
+   "checkedAt": "2026-11-30T04:28:30Z",
+   "lastSuccessAt": "2026-11-30T04:28:30Z",
    "events": 3,
    "skipped": 0
   },
   "20261204": {
    "status": "ok",
-   "checkedAt": "2026-11-29T20:50:42Z",
-   "lastSuccessAt": "2026-11-29T20:50:42Z",
+   "checkedAt": "2026-11-30T04:28:30Z",
+   "lastSuccessAt": "2026-11-30T04:28:30Z",
    "events": 2,
    "skipped": 0
   },
   "20261205": {
    "status": "ok",
-   "checkedAt": "2026-11-29T20:50:42Z",
-   "lastSuccessAt": "2026-11-29T20:50:42Z",
+   "checkedAt": "2026-11-30T04:28:30Z",
+   "lastSuccessAt": "2026-11-30T04:28:30Z",
    "events": 2,
    "skipped": 0
   },
   "20261206": {
    "status": "ok",
-   "checkedAt": "2026-11-29T20:50:42Z",
-   "lastSuccessAt": "2026-11-29T20:50:42Z",
+   "checkedAt": "2026-11-30T04:28:30Z",
+   "lastSuccessAt": "2026-11-30T04:28:30Z",
    "events": 7,
+   "skipped": 0
+  },
+  "20261207": {
+   "status": "ok",
+   "checkedAt": "2026-11-30T04:28:30Z",
+   "lastSuccessAt": "2026-11-30T04:28:30Z",
+   "events": 4,
    "skipped": 0
   }
  },
- "eventCount": 66,
+ "eventCount": 57,
  "events": [
-  {
-   "eventId": "401909326",
-   "league": "NBA",
-   "leagueKey": "nba",
-   "sport": "basketball",
-   "startTimeUTC": "2026-11-28T00:00:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "18",
-    "code": "NY",
-    "name": "New York Knicks",
-    "shortName": "Knicks",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "14",
-    "code": "MIA",
-    "name": "Miami Heat",
-    "shortName": "Heat",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-    "monitored": true
-   },
-   "venue": "Madison Square Garden",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 105,
-    "away": 108
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T15:47:39Z"
-  },
-  {
-   "eventId": "401909327",
-   "league": "NBA",
-   "leagueKey": "nba",
-   "sport": "basketball",
-   "startTimeUTC": "2026-11-28T00:30:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "8",
-    "code": "DET",
-    "name": "Detroit Pistons",
-    "shortName": "Pistons",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "15",
-    "code": "MIL",
-    "name": "Milwaukee Bucks",
-    "shortName": "Bucks",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-    "monitored": true
-   },
-   "venue": "Little Caesars Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 113,
-    "away": 98
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T15:47:39Z"
-  },
-  {
-   "eventId": "401909328",
-   "league": "NBA",
-   "leagueKey": "nba",
-   "sport": "basketball",
-   "startTimeUTC": "2026-11-28T00:30:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "11",
-    "code": "IND",
-    "name": "Indiana Pacers",
-    "shortName": "Pacers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "20",
-    "code": "PHI",
-    "name": "Philadelphia 76ers",
-    "shortName": "76ers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-    "monitored": true
-   },
-   "venue": "Gainbridge Fieldhouse",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 87,
-    "away": 111
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T15:47:39Z"
-  },
-  {
-   "eventId": "401909329",
-   "league": "NBA",
-   "leagueKey": "nba",
-   "sport": "basketball",
-   "startTimeUTC": "2026-11-28T00:30:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "28",
-    "code": "TOR",
-    "name": "Toronto Raptors",
-    "shortName": "Raptors",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "17",
-    "code": "BKN",
-    "name": "Brooklyn Nets",
-    "shortName": "Nets",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-    "monitored": true
-   },
-   "venue": "Scotiabank Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 124,
-    "away": 100
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T15:47:39Z"
-  },
-  {
-   "eventId": "401909330",
-   "league": "NBA",
-   "leagueKey": "nba",
-   "sport": "basketball",
-   "startTimeUTC": "2026-11-28T01:00:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "2",
-    "code": "BOS",
-    "name": "Boston Celtics",
-    "shortName": "Celtics",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "1",
-    "code": "ATL",
-    "name": "Atlanta Hawks",
-    "shortName": "Hawks",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-    "monitored": true
-   },
-   "venue": "TD Garden",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 86,
-    "away": 87
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T15:47:39Z"
-  },
-  {
-   "eventId": "401909331",
-   "league": "NBA",
-   "leagueKey": "nba",
-   "sport": "basketball",
-   "startTimeUTC": "2026-11-28T01:30:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "16",
-    "code": "MIN",
-    "name": "Minnesota Timberwolves",
-    "shortName": "Timberwolves",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "29",
-    "code": "MEM",
-    "name": "Memphis Grizzlies",
-    "shortName": "Grizzlies",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-    "monitored": true
-   },
-   "venue": "Target Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 109,
-    "away": 114
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T15:47:39Z"
-  },
-  {
-   "eventId": "401909332",
-   "league": "NBA",
-   "leagueKey": "nba",
-   "sport": "basketball",
-   "startTimeUTC": "2026-11-28T02:00:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "21",
-    "code": "PHX",
-    "name": "Phoenix Suns",
-    "shortName": "Suns",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "6",
-    "code": "DAL",
-    "name": "Dallas Mavericks",
-    "shortName": "Mavericks",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-    "monitored": true
-   },
-   "venue": "Mortgage Matchup Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 109,
-    "away": 113
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T15:47:39Z"
-  },
-  {
-   "eventId": "401909333",
-   "league": "NBA",
-   "leagueKey": "nba",
-   "sport": "basketball",
-   "startTimeUTC": "2026-11-28T02:30:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "24",
-    "code": "SA",
-    "name": "San Antonio Spurs",
-    "shortName": "Spurs",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "13",
-    "code": "LAL",
-    "name": "Los Angeles Lakers",
-    "shortName": "Lakers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-    "monitored": true
-   },
-   "venue": "Frost Bank Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 99,
-    "away": 96
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T15:47:39Z"
-  },
-  {
-   "eventId": "401909334",
-   "league": "NBA",
-   "leagueKey": "nba",
-   "sport": "basketball",
-   "startTimeUTC": "2026-11-28T02:30:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "26",
-    "code": "UTAH",
-    "name": "Utah Jazz",
-    "shortName": "Jazz",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "7",
-    "code": "DEN",
-    "name": "Denver Nuggets",
-    "shortName": "Nuggets",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-    "monitored": true
-   },
-   "venue": "Delta Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 107,
-    "away": 120
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T15:47:39Z"
-  },
-  {
-   "eventId": "401909335",
-   "league": "NBA",
-   "leagueKey": "nba",
-   "sport": "basketball",
-   "startTimeUTC": "2026-11-28T02:30:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "12",
-    "code": "LAC",
-    "name": "LA Clippers",
-    "shortName": "Clippers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "3",
-    "code": "NO",
-    "name": "New Orleans Pelicans",
-    "shortName": "Pelicans",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-    "monitored": true
-   },
-   "venue": "Intuit Dome",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 104,
-    "away": 105
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T15:47:39Z"
-  },
-  {
-   "eventId": "401909336",
-   "league": "NBA",
-   "leagueKey": "nba",
-   "sport": "basketball",
-   "startTimeUTC": "2026-11-28T02:30:00Z",
-   "espnDate": "20261127",
-   "homeTeam": {
-    "id": "22",
-    "code": "POR",
-    "name": "Portland Trail Blazers",
-    "shortName": "Trail Blazers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "9",
-    "code": "GS",
-    "name": "Golden State Warriors",
-    "shortName": "Warriors",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-    "monitored": true
-   },
-   "venue": "Moda Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 116,
-    "away": 94
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-11-28T15:47:39Z"
-  },
-  {
-   "eventId": "401910046",
-   "league": "NBA",
-   "leagueKey": "nba",
-   "sport": "basketball",
-   "startTimeUTC": "2026-11-28T22:00:00Z",
-   "espnDate": "20261128",
-   "homeTeam": {
-    "id": "27",
-    "code": "WSH",
-    "name": "Washington Wizards",
-    "shortName": "Wizards",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "19",
-    "code": "ORL",
-    "name": "Orlando Magic",
-    "shortName": "Magic",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-    "monitored": true
-   },
-   "venue": "Capital One Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 91,
-    "away": 116
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
-  },
-  {
-   "eventId": "401910047",
-   "league": "NBA",
-   "leagueKey": "nba",
-   "sport": "basketball",
-   "startTimeUTC": "2026-11-28T23:00:00Z",
-   "espnDate": "20261128",
-   "homeTeam": {
-    "id": "30",
-    "code": "CHA",
-    "name": "Charlotte Hornets",
-    "shortName": "Hornets",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "17",
-    "code": "BKN",
-    "name": "Brooklyn Nets",
-    "shortName": "Nets",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-    "monitored": true
-   },
-   "venue": "Spectrum Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 116,
-    "away": 118
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
-  },
   {
    "eventId": "401910048",
    "league": "NBA",
@@ -718,6 +94,7 @@
     "name": "Chicago Bulls",
     "shortName": "Bulls",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+    "rosterCode": "CHI",
     "monitored": true
    },
    "awayTeam": {
@@ -726,6 +103,7 @@
     "name": "Indiana Pacers",
     "shortName": "Pacers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+    "rosterCode": "IND",
     "monitored": true
    },
    "venue": "United Center",
@@ -751,7 +129,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910049",
@@ -766,6 +144,7 @@
     "name": "Milwaukee Bucks",
     "shortName": "Bucks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+    "rosterCode": "MIL",
     "monitored": true
    },
    "awayTeam": {
@@ -774,6 +153,7 @@
     "name": "Oklahoma City Thunder",
     "shortName": "Thunder",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+    "rosterCode": "OKC",
     "monitored": true
    },
    "venue": "Fiserv Forum",
@@ -799,7 +179,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910050",
@@ -814,6 +194,7 @@
     "name": "Houston Rockets",
     "shortName": "Rockets",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+    "rosterCode": "HOU",
     "monitored": true
    },
    "awayTeam": {
@@ -822,6 +203,7 @@
     "name": "Philadelphia 76ers",
     "shortName": "76ers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+    "rosterCode": "PHI",
     "monitored": true
    },
    "venue": "Toyota Center (Houston)",
@@ -847,7 +229,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910054",
@@ -862,6 +244,7 @@
     "name": "Cleveland Cavaliers",
     "shortName": "Cavaliers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+    "rosterCode": "CLE",
     "monitored": true
    },
    "awayTeam": {
@@ -870,32 +253,33 @@
     "name": "Miami Heat",
     "shortName": "Heat",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+    "rosterCode": "MIA",
     "monitored": true
    },
    "venue": "Rocket Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "8:47 - 1st",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 7,
-    "away": 11
+    "home": 119,
+    "away": 124
    },
    "gameState": {
-    "period": 1,
-    "clock": "8:47",
-    "display": "8:47 - 1st"
+    "period": 4,
+    "clock": null,
+    "display": "Final"
    },
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T20:50:42Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910051",
@@ -910,6 +294,7 @@
     "name": "Memphis Grizzlies",
     "shortName": "Grizzlies",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+    "rosterCode": "MEM",
     "monitored": true
    },
    "awayTeam": {
@@ -918,32 +303,33 @@
     "name": "Los Angeles Lakers",
     "shortName": "Lakers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+    "rosterCode": "LAL",
     "monitored": true
    },
    "venue": "FedExForum",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/29 - 4:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 95,
+    "away": 103
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "11/29 - 4:00 PM EST"
+    "display": "Final"
    },
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910052",
@@ -958,6 +344,7 @@
     "name": "San Antonio Spurs",
     "shortName": "Spurs",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+    "rosterCode": "SA",
     "monitored": true
    },
    "awayTeam": {
@@ -966,32 +353,33 @@
     "name": "Boston Celtics",
     "shortName": "Celtics",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+    "rosterCode": "BOS",
     "monitored": true
    },
    "venue": "Frost Bank Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/29 - 4:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 126,
+    "away": 105
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "11/29 - 4:00 PM EST"
+    "display": "Final"
    },
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910053",
@@ -1006,6 +394,7 @@
     "name": "Utah Jazz",
     "shortName": "Jazz",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+    "rosterCode": "UTAH",
     "monitored": true
    },
    "awayTeam": {
@@ -1014,32 +403,33 @@
     "name": "Phoenix Suns",
     "shortName": "Suns",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+    "rosterCode": "PHX",
     "monitored": true
    },
    "venue": "Delta Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/29 - 5:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 112,
+    "away": 105
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "11/29 - 5:00 PM EST"
+    "display": "Final"
    },
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910055",
@@ -1054,6 +444,7 @@
     "name": "Detroit Pistons",
     "shortName": "Pistons",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+    "rosterCode": "DET",
     "monitored": true
    },
    "awayTeam": {
@@ -1062,32 +453,33 @@
     "name": "Orlando Magic",
     "shortName": "Magic",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+    "rosterCode": "ORL",
     "monitored": true
    },
    "venue": "Little Caesars Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/29 - 6:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 101,
+    "away": 108
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "11/29 - 6:00 PM EST"
+    "display": "Final"
    },
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910056",
@@ -1102,6 +494,7 @@
     "name": "New York Knicks",
     "shortName": "Knicks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+    "rosterCode": "NY",
     "monitored": true
    },
    "awayTeam": {
@@ -1110,32 +503,33 @@
     "name": "Atlanta Hawks",
     "shortName": "Hawks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+    "rosterCode": "ATL",
     "monitored": true
    },
    "venue": "Madison Square Garden",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/29 - 6:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 108,
+    "away": 132
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "11/29 - 6:00 PM EST"
+    "display": "Final"
    },
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910057",
@@ -1150,6 +544,7 @@
     "name": "Toronto Raptors",
     "shortName": "Raptors",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+    "rosterCode": "TOR",
     "monitored": true
    },
    "awayTeam": {
@@ -1158,32 +553,33 @@
     "name": "Denver Nuggets",
     "shortName": "Nuggets",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+    "rosterCode": "DEN",
     "monitored": true
    },
    "venue": "Scotiabank Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/29 - 6:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 118,
+    "away": 105
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "11/29 - 6:00 PM EST"
+    "display": "Final"
    },
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910058",
@@ -1198,6 +594,7 @@
     "name": "Portland Trail Blazers",
     "shortName": "Trail Blazers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+    "rosterCode": "POR",
     "monitored": true
    },
    "awayTeam": {
@@ -1206,32 +603,33 @@
     "name": "New Orleans Pelicans",
     "shortName": "Pelicans",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+    "rosterCode": "NO",
     "monitored": true
    },
    "venue": "Moda Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/29 - 6:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 112,
+    "away": 109
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "11/29 - 6:00 PM EST"
+    "display": "Final"
    },
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910059",
@@ -1246,6 +644,7 @@
     "name": "Golden State Warriors",
     "shortName": "Warriors",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+    "rosterCode": "GS",
     "monitored": true
    },
    "awayTeam": {
@@ -1254,32 +653,33 @@
     "name": "LA Clippers",
     "shortName": "Clippers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+    "rosterCode": "LAC",
     "monitored": true
    },
    "venue": "Chase Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/29 - 8:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 105,
+    "away": 103
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "11/29 - 8:30 PM EST"
+    "display": "Final"
    },
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910060",
@@ -1294,6 +694,7 @@
     "name": "Sacramento Kings",
     "shortName": "Kings",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+    "rosterCode": "SAC",
     "monitored": true
    },
    "awayTeam": {
@@ -1302,32 +703,33 @@
     "name": "Minnesota Timberwolves",
     "shortName": "Timberwolves",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+    "rosterCode": "MIN",
     "monitored": true
    },
    "venue": "Golden 1 Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/29 - 9:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 98,
+    "away": 116
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "11/29 - 9:00 PM EST"
+    "display": "Final"
    },
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910061",
@@ -1342,6 +744,7 @@
     "name": "Charlotte Hornets",
     "shortName": "Hornets",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+    "rosterCode": "CHA",
     "monitored": true
    },
    "awayTeam": {
@@ -1350,6 +753,7 @@
     "name": "Washington Wizards",
     "shortName": "Wizards",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+    "rosterCode": "WSH",
     "monitored": true
    },
    "venue": "Spectrum Center",
@@ -1375,7 +779,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910062",
@@ -1390,6 +794,7 @@
     "name": "Detroit Pistons",
     "shortName": "Pistons",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+    "rosterCode": "DET",
     "monitored": true
    },
    "awayTeam": {
@@ -1398,6 +803,7 @@
     "name": "Denver Nuggets",
     "shortName": "Nuggets",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+    "rosterCode": "DEN",
     "monitored": true
    },
    "venue": "Little Caesars Arena",
@@ -1423,7 +829,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910063",
@@ -1438,6 +844,7 @@
     "name": "Brooklyn Nets",
     "shortName": "Nets",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+    "rosterCode": "BKN",
     "monitored": true
    },
    "awayTeam": {
@@ -1446,6 +853,7 @@
     "name": "Oklahoma City Thunder",
     "shortName": "Thunder",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+    "rosterCode": "OKC",
     "monitored": true
    },
    "venue": "Barclays Center",
@@ -1471,7 +879,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910064",
@@ -1486,6 +894,7 @@
     "name": "Houston Rockets",
     "shortName": "Rockets",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+    "rosterCode": "HOU",
     "monitored": true
    },
    "awayTeam": {
@@ -1494,6 +903,7 @@
     "name": "Los Angeles Lakers",
     "shortName": "Lakers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+    "rosterCode": "LAL",
     "monitored": true
    },
    "venue": "Toyota Center (Houston)",
@@ -1519,7 +929,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910065",
@@ -1534,6 +944,7 @@
     "name": "Dallas Mavericks",
     "shortName": "Mavericks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+    "rosterCode": "DAL",
     "monitored": true
    },
    "awayTeam": {
@@ -1542,6 +953,7 @@
     "name": "Boston Celtics",
     "shortName": "Celtics",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+    "rosterCode": "BOS",
     "monitored": true
    },
    "venue": "American Airlines Center",
@@ -1567,7 +979,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910066",
@@ -1582,6 +994,7 @@
     "name": "Milwaukee Bucks",
     "shortName": "Bucks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+    "rosterCode": "MIL",
     "monitored": true
    },
    "awayTeam": {
@@ -1590,6 +1003,7 @@
     "name": "San Antonio Spurs",
     "shortName": "Spurs",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+    "rosterCode": "SA",
     "monitored": true
    },
    "venue": "Fiserv Forum",
@@ -1615,7 +1029,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910067",
@@ -1630,6 +1044,7 @@
     "name": "Sacramento Kings",
     "shortName": "Kings",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+    "rosterCode": "SAC",
     "monitored": true
    },
    "awayTeam": {
@@ -1638,6 +1053,7 @@
     "name": "New Orleans Pelicans",
     "shortName": "Pelicans",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+    "rosterCode": "NO",
     "monitored": true
    },
    "venue": "Golden 1 Center",
@@ -1663,7 +1079,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910068",
@@ -1678,6 +1094,7 @@
     "name": "Cleveland Cavaliers",
     "shortName": "Cavaliers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+    "rosterCode": "CLE",
     "monitored": true
    },
    "awayTeam": {
@@ -1686,6 +1103,7 @@
     "name": "Indiana Pacers",
     "shortName": "Pacers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+    "rosterCode": "IND",
     "monitored": true
    },
    "venue": "Rocket Arena",
@@ -1711,7 +1129,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910069",
@@ -1726,6 +1144,7 @@
     "name": "Philadelphia 76ers",
     "shortName": "76ers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+    "rosterCode": "PHI",
     "monitored": true
    },
    "awayTeam": {
@@ -1734,6 +1153,7 @@
     "name": "Memphis Grizzlies",
     "shortName": "Grizzlies",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+    "rosterCode": "MEM",
     "monitored": true
    },
    "venue": "Xfinity Mobile Arena",
@@ -1759,7 +1179,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910070",
@@ -1774,6 +1194,7 @@
     "name": "Miami Heat",
     "shortName": "Heat",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+    "rosterCode": "MIA",
     "monitored": true
    },
    "awayTeam": {
@@ -1782,6 +1203,7 @@
     "name": "Atlanta Hawks",
     "shortName": "Hawks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+    "rosterCode": "ATL",
     "monitored": true
    },
    "venue": "Kaseya Center",
@@ -1807,7 +1229,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910071",
@@ -1822,6 +1244,7 @@
     "name": "Chicago Bulls",
     "shortName": "Bulls",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+    "rosterCode": "CHI",
     "monitored": true
    },
    "awayTeam": {
@@ -1830,6 +1253,7 @@
     "name": "New York Knicks",
     "shortName": "Knicks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+    "rosterCode": "NY",
     "monitored": true
    },
    "venue": "United Center",
@@ -1855,7 +1279,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910072",
@@ -1870,6 +1294,7 @@
     "name": "Houston Rockets",
     "shortName": "Rockets",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+    "rosterCode": "HOU",
     "monitored": true
    },
    "awayTeam": {
@@ -1878,6 +1303,7 @@
     "name": "Toronto Raptors",
     "shortName": "Raptors",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+    "rosterCode": "TOR",
     "monitored": true
    },
    "venue": "Toyota Center (Houston)",
@@ -1903,7 +1329,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910073",
@@ -1918,6 +1344,7 @@
     "name": "Phoenix Suns",
     "shortName": "Suns",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+    "rosterCode": "PHX",
     "monitored": true
    },
    "awayTeam": {
@@ -1926,6 +1353,7 @@
     "name": "LA Clippers",
     "shortName": "Clippers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+    "rosterCode": "LAC",
     "monitored": true
    },
    "venue": "Mortgage Matchup Center",
@@ -1951,7 +1379,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910075",
@@ -1966,6 +1394,7 @@
     "name": "Golden State Warriors",
     "shortName": "Warriors",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+    "rosterCode": "GS",
     "monitored": true
    },
    "awayTeam": {
@@ -1974,6 +1403,7 @@
     "name": "Utah Jazz",
     "shortName": "Jazz",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+    "rosterCode": "UTAH",
     "monitored": true
    },
    "venue": "Chase Center",
@@ -1999,7 +1429,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910074",
@@ -2014,6 +1444,7 @@
     "name": "Portland Trail Blazers",
     "shortName": "Trail Blazers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+    "rosterCode": "POR",
     "monitored": true
    },
    "awayTeam": {
@@ -2022,6 +1453,7 @@
     "name": "Minnesota Timberwolves",
     "shortName": "Timberwolves",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+    "rosterCode": "MIN",
     "monitored": true
    },
    "venue": "Moda Center",
@@ -2047,7 +1479,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910076",
@@ -2062,6 +1494,7 @@
     "name": "Detroit Pistons",
     "shortName": "Pistons",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+    "rosterCode": "DET",
     "monitored": true
    },
    "awayTeam": {
@@ -2070,6 +1503,7 @@
     "name": "Memphis Grizzlies",
     "shortName": "Grizzlies",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+    "rosterCode": "MEM",
     "monitored": true
    },
    "venue": "Little Caesars Arena",
@@ -2095,7 +1529,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910077",
@@ -2110,6 +1544,7 @@
     "name": "Philadelphia 76ers",
     "shortName": "76ers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+    "rosterCode": "PHI",
     "monitored": true
    },
    "awayTeam": {
@@ -2118,6 +1553,7 @@
     "name": "Denver Nuggets",
     "shortName": "Nuggets",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+    "rosterCode": "DEN",
     "monitored": true
    },
    "venue": "Xfinity Mobile Arena",
@@ -2143,7 +1579,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910078",
@@ -2158,6 +1594,7 @@
     "name": "Boston Celtics",
     "shortName": "Celtics",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+    "rosterCode": "BOS",
     "monitored": true
    },
    "awayTeam": {
@@ -2166,6 +1603,7 @@
     "name": "Charlotte Hornets",
     "shortName": "Hornets",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+    "rosterCode": "CHA",
     "monitored": true
    },
    "venue": "TD Garden",
@@ -2191,7 +1629,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910079",
@@ -2206,6 +1644,7 @@
     "name": "Dallas Mavericks",
     "shortName": "Mavericks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+    "rosterCode": "DAL",
     "monitored": true
    },
    "awayTeam": {
@@ -2214,6 +1653,7 @@
     "name": "Orlando Magic",
     "shortName": "Magic",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+    "rosterCode": "ORL",
     "monitored": true
    },
    "venue": "American Airlines Center",
@@ -2239,7 +1679,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910080",
@@ -2254,6 +1694,7 @@
     "name": "Milwaukee Bucks",
     "shortName": "Bucks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+    "rosterCode": "MIL",
     "monitored": true
    },
    "awayTeam": {
@@ -2262,6 +1703,7 @@
     "name": "New York Knicks",
     "shortName": "Knicks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+    "rosterCode": "NY",
     "monitored": true
    },
    "venue": "Fiserv Forum",
@@ -2287,7 +1729,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910081",
@@ -2302,6 +1744,7 @@
     "name": "New Orleans Pelicans",
     "shortName": "Pelicans",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+    "rosterCode": "NO",
     "monitored": true
    },
    "awayTeam": {
@@ -2310,6 +1753,7 @@
     "name": "Los Angeles Lakers",
     "shortName": "Lakers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+    "rosterCode": "LAL",
     "monitored": true
    },
    "venue": "Smoothie King Center",
@@ -2335,7 +1779,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910082",
@@ -2350,6 +1794,7 @@
     "name": "Oklahoma City Thunder",
     "shortName": "Thunder",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+    "rosterCode": "OKC",
     "monitored": true
    },
    "awayTeam": {
@@ -2358,6 +1803,7 @@
     "name": "Brooklyn Nets",
     "shortName": "Nets",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+    "rosterCode": "BKN",
     "monitored": true
    },
    "venue": "Paycom Center",
@@ -2383,7 +1829,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910085",
@@ -2398,6 +1844,7 @@
     "name": "Atlanta Hawks",
     "shortName": "Hawks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+    "rosterCode": "ATL",
     "monitored": true
    },
    "awayTeam": {
@@ -2406,6 +1853,7 @@
     "name": "Indiana Pacers",
     "shortName": "Pacers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+    "rosterCode": "IND",
     "monitored": true
    },
    "venue": "State Farm Arena",
@@ -2431,7 +1879,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T15:47:39Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910088",
@@ -2446,6 +1894,7 @@
     "name": "San Antonio Spurs",
     "shortName": "Spurs",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+    "rosterCode": "SA",
     "monitored": true
    },
    "awayTeam": {
@@ -2454,6 +1903,7 @@
     "name": "Toronto Raptors",
     "shortName": "Raptors",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+    "rosterCode": "TOR",
     "monitored": true
    },
    "venue": "Frost Bank Center",
@@ -2479,7 +1929,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T15:47:39Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910083",
@@ -2494,6 +1944,7 @@
     "name": "Phoenix Suns",
     "shortName": "Suns",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+    "rosterCode": "PHX",
     "monitored": true
    },
    "awayTeam": {
@@ -2502,6 +1953,7 @@
     "name": "Sacramento Kings",
     "shortName": "Kings",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+    "rosterCode": "SAC",
     "monitored": true
    },
    "venue": "Mortgage Matchup Center",
@@ -2527,7 +1979,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910084",
@@ -2542,6 +1994,7 @@
     "name": "LA Clippers",
     "shortName": "Clippers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+    "rosterCode": "LAC",
     "monitored": true
    },
    "awayTeam": {
@@ -2550,6 +2003,7 @@
     "name": "Minnesota Timberwolves",
     "shortName": "Timberwolves",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+    "rosterCode": "MIN",
     "monitored": true
    },
    "venue": "Intuit Dome",
@@ -2575,7 +2029,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-25T16:03:26Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910086",
@@ -2590,6 +2044,7 @@
     "name": "Miami Heat",
     "shortName": "Heat",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+    "rosterCode": "MIA",
     "monitored": true
    },
    "awayTeam": {
@@ -2598,6 +2053,7 @@
     "name": "Washington Wizards",
     "shortName": "Wizards",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+    "rosterCode": "WSH",
     "monitored": true
    },
    "venue": "Kaseya Center",
@@ -2623,7 +2079,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-26T01:55:48Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910087",
@@ -2638,6 +2094,7 @@
     "name": "Chicago Bulls",
     "shortName": "Bulls",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+    "rosterCode": "CHI",
     "monitored": true
    },
    "awayTeam": {
@@ -2646,6 +2103,7 @@
     "name": "Cleveland Cavaliers",
     "shortName": "Cavaliers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+    "rosterCode": "CLE",
     "monitored": true
    },
    "venue": "United Center",
@@ -2671,7 +2129,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-26T01:55:48Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401910089",
@@ -2686,6 +2144,7 @@
     "name": "Portland Trail Blazers",
     "shortName": "Trail Blazers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+    "rosterCode": "POR",
     "monitored": true
    },
    "awayTeam": {
@@ -2694,6 +2153,7 @@
     "name": "Utah Jazz",
     "shortName": "Jazz",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+    "rosterCode": "UTAH",
     "monitored": true
    },
    "venue": "Moda Center",
@@ -2719,7 +2179,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-26T01:55:48Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401909450",
@@ -2734,6 +2194,7 @@
     "name": "Atlanta Hawks",
     "shortName": "Hawks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+    "rosterCode": "ATL",
     "monitored": true
    },
    "awayTeam": {
@@ -2742,6 +2203,7 @@
     "name": "Philadelphia 76ers",
     "shortName": "76ers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+    "rosterCode": "PHI",
     "monitored": true
    },
    "venue": "State Farm Arena",
@@ -2767,7 +2229,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T15:47:39Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401909451",
@@ -2782,6 +2244,7 @@
     "name": "Dallas Mavericks",
     "shortName": "Mavericks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+    "rosterCode": "DAL",
     "monitored": true
    },
    "awayTeam": {
@@ -2790,6 +2253,7 @@
     "name": "San Antonio Spurs",
     "shortName": "Spurs",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+    "rosterCode": "SA",
     "monitored": true
    },
    "venue": "American Airlines Center",
@@ -2815,7 +2279,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T15:47:39Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401909452",
@@ -2830,6 +2294,7 @@
     "name": "Detroit Pistons",
     "shortName": "Pistons",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+    "rosterCode": "DET",
     "monitored": true
    },
    "awayTeam": {
@@ -2838,6 +2303,7 @@
     "name": "Boston Celtics",
     "shortName": "Celtics",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+    "rosterCode": "BOS",
     "monitored": true
    },
    "venue": "Little Caesars Arena",
@@ -2863,7 +2329,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T15:47:39Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401909453",
@@ -2878,6 +2344,7 @@
     "name": "Portland Trail Blazers",
     "shortName": "Trail Blazers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+    "rosterCode": "POR",
     "monitored": true
    },
    "awayTeam": {
@@ -2886,6 +2353,7 @@
     "name": "Memphis Grizzlies",
     "shortName": "Grizzlies",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+    "rosterCode": "MEM",
     "monitored": true
    },
    "venue": "Moda Center",
@@ -2911,7 +2379,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-28T15:47:39Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401937096",
@@ -2926,6 +2394,7 @@
     "name": "Houston Rockets",
     "shortName": "Rockets",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+    "rosterCode": "HOU",
     "monitored": true
    },
    "awayTeam": {
@@ -2934,6 +2403,7 @@
     "name": "Phoenix Suns",
     "shortName": "Suns",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+    "rosterCode": "PHX",
     "monitored": true
    },
    "venue": "Toyota Center (Houston)",
@@ -2959,7 +2429,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401937097",
@@ -2974,6 +2444,7 @@
     "name": "Utah Jazz",
     "shortName": "Jazz",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+    "rosterCode": "UTAH",
     "monitored": true
    },
    "awayTeam": {
@@ -2982,6 +2453,7 @@
     "name": "Milwaukee Bucks",
     "shortName": "Bucks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+    "rosterCode": "MIL",
     "monitored": true
    },
    "venue": "Delta Center",
@@ -3007,7 +2479,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401937098",
@@ -3022,6 +2494,7 @@
     "name": "Cleveland Cavaliers",
     "shortName": "Cavaliers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+    "rosterCode": "CLE",
     "monitored": true
    },
    "awayTeam": {
@@ -3030,6 +2503,7 @@
     "name": "Orlando Magic",
     "shortName": "Magic",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+    "rosterCode": "ORL",
     "monitored": true
    },
    "venue": "Rocket Arena",
@@ -3055,7 +2529,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401937099",
@@ -3070,6 +2544,7 @@
     "name": "New York Knicks",
     "shortName": "Knicks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+    "rosterCode": "NY",
     "monitored": true
    },
    "awayTeam": {
@@ -3078,6 +2553,7 @@
     "name": "Washington Wizards",
     "shortName": "Wizards",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+    "rosterCode": "WSH",
     "monitored": true
    },
    "venue": "Madison Square Garden",
@@ -3103,7 +2579,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401937100",
@@ -3118,6 +2594,7 @@
     "name": "Minnesota Timberwolves",
     "shortName": "Timberwolves",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+    "rosterCode": "MIN",
     "monitored": true
    },
    "awayTeam": {
@@ -3126,6 +2603,7 @@
     "name": "LA Clippers",
     "shortName": "Clippers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+    "rosterCode": "LAC",
     "monitored": true
    },
    "venue": "Target Center",
@@ -3151,7 +2629,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401937101",
@@ -3166,6 +2644,7 @@
     "name": "Oklahoma City Thunder",
     "shortName": "Thunder",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+    "rosterCode": "OKC",
     "monitored": true
    },
    "awayTeam": {
@@ -3174,6 +2653,7 @@
     "name": "Los Angeles Lakers",
     "shortName": "Lakers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+    "rosterCode": "LAL",
     "monitored": true
    },
    "venue": "Paycom Center",
@@ -3199,7 +2679,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
   },
   {
    "eventId": "401937102",
@@ -3214,6 +2694,7 @@
     "name": "Denver Nuggets",
     "shortName": "Nuggets",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+    "rosterCode": "DEN",
     "monitored": true
    },
    "awayTeam": {
@@ -3222,6 +2703,7 @@
     "name": "Sacramento Kings",
     "shortName": "Kings",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+    "rosterCode": "SAC",
     "monitored": true
    },
    "venue": "Ball Arena",
@@ -3247,8 +2729,208 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-29T07:54:31Z"
+   "updatedAt": "2026-11-30T04:28:30Z"
+  },
+  {
+   "eventId": "401937103",
+   "league": "NBA",
+   "leagueKey": "nba",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-08T00:00:00Z",
+   "espnDate": "20261207",
+   "homeTeam": {
+    "id": "11",
+    "code": "IND",
+    "name": "Indiana Pacers",
+    "shortName": "Pacers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+    "rosterCode": "IND",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "14",
+    "code": "MIA",
+    "name": "Miami Heat",
+    "shortName": "Heat",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+    "rosterCode": "MIA",
+    "monitored": true
+   },
+   "venue": "Gainbridge Fieldhouse",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/7 - 7:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/7 - 7:00 PM EST"
+   },
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-11-30T04:28:30Z"
+  },
+  {
+   "eventId": "401937104",
+   "league": "NBA",
+   "leagueKey": "nba",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-08T00:30:00Z",
+   "espnDate": "20261207",
+   "homeTeam": {
+    "id": "28",
+    "code": "TOR",
+    "name": "Toronto Raptors",
+    "shortName": "Raptors",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+    "rosterCode": "TOR",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "30",
+    "code": "CHA",
+    "name": "Charlotte Hornets",
+    "shortName": "Hornets",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+    "rosterCode": "CHA",
+    "monitored": true
+   },
+   "venue": "Scotiabank Arena",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/7 - 7:30 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/7 - 7:30 PM EST"
+   },
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-11-30T04:28:30Z"
+  },
+  {
+   "eventId": "401937105",
+   "league": "NBA",
+   "leagueKey": "nba",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-08T01:00:00Z",
+   "espnDate": "20261207",
+   "homeTeam": {
+    "id": "4",
+    "code": "CHI",
+    "name": "Chicago Bulls",
+    "shortName": "Bulls",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+    "rosterCode": "CHI",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "17",
+    "code": "BKN",
+    "name": "Brooklyn Nets",
+    "shortName": "Nets",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+    "rosterCode": "BKN",
+    "monitored": true
+   },
+   "venue": "United Center",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/7 - 8:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/7 - 8:00 PM EST"
+   },
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-11-30T04:28:30Z"
+  },
+  {
+   "eventId": "401937106",
+   "league": "NBA",
+   "leagueKey": "nba",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-08T01:00:00Z",
+   "espnDate": "20261207",
+   "homeTeam": {
+    "id": "3",
+    "code": "NO",
+    "name": "New Orleans Pelicans",
+    "shortName": "Pelicans",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+    "rosterCode": "NO",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "9",
+    "code": "GS",
+    "name": "Golden State Warriors",
+    "shortName": "Warriors",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+    "rosterCode": "GS",
+    "monitored": true
+   },
+   "venue": "Smoothie King Center",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/7 - 8:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/7 - 8:00 PM EST"
+   },
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-11-30T04:28:30Z"
   }
  ],
- "generatedAt": "2026-11-29T20:50:42Z"
+ "generatedAt": "2026-11-30T04:28:30Z"
 }
