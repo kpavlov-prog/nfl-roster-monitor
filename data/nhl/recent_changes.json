@@ -1,10 +1,76 @@
 {
  "league": "nhl",
- "generatedAt": "2026-11-30T04:28:56.294374+00:00",
+ "generatedAt": "2026-11-30T21:34:59.942578+00:00",
  "windowDays": 14,
- "inWindow": 111,
+ "inWindow": 109,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-11-30T21:34:58.829083+00:00",
+   "teamCode": "WSH",
+   "teamName": "Washington Capitals",
+   "type": "added",
+   "playerName": "Justin Holl",
+   "position": "D",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-11-30T21:34:57.656154+00:00",
+   "teamCode": "VAN",
+   "teamName": "Vancouver Canucks",
+   "type": "added",
+   "playerName": "Kirill Kudryavtsev",
+   "position": "D",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-11-30T21:34:53.586755+00:00",
+   "teamCode": "PIT",
+   "teamName": "Pittsburgh Penguins",
+   "type": "removed",
+   "playerName": "Andrei Kuzmenko",
+   "position": "L",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-11-30T21:34:51.247692+00:00",
+   "teamCode": "NYI",
+   "teamName": "New York Islanders",
+   "type": "added",
+   "playerName": "Pierre Engvall",
+   "position": "L",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-11-30T21:34:48.851709+00:00",
+   "teamCode": "MIN",
+   "teamName": "Minnesota Wild",
+   "type": "added",
+   "playerName": "Tyler Pitlick",
+   "position": "C",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-11-30T21:34:41.511469+00:00",
+   "teamCode": "BOS",
+   "teamName": "Boston Bruins",
+   "type": "added",
+   "playerName": "Riley Duran",
+   "position": "C",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
   {
    "timestamp": "2026-11-30T04:28:51.740193+00:00",
    "teamCode": "STL",
@@ -1137,94 +1203,6 @@
    "oldValue": "ACTIVE",
    "newValue": "",
    "severity": "medium"
-  },
-  {
-   "timestamp": "2026-11-16T18:46:09.583193+00:00",
-   "teamCode": "UTA",
-   "teamName": "Utah Mammoth",
-   "type": "removed",
-   "playerName": "Gregor Biber",
-   "position": "D",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-11-16T18:46:09.583189+00:00",
-   "teamCode": "UTA",
-   "teamName": "Utah Mammoth",
-   "type": "added",
-   "playerName": "Zac Jones",
-   "position": "D",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-11-16T18:46:09.583184+00:00",
-   "teamCode": "UTA",
-   "teamName": "Utah Mammoth",
-   "type": "added",
-   "playerName": "Ben McCartney",
-   "position": "L",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-11-16T18:46:09.583175+00:00",
-   "teamCode": "UTA",
-   "teamName": "Utah Mammoth",
-   "type": "added",
-   "playerName": "Artem Duda",
-   "position": "D",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-11-16T18:45:59.424268+00:00",
-   "teamCode": "MTL",
-   "teamName": "Montreal Canadiens",
-   "type": "added",
-   "playerName": "David Reinbacher",
-   "position": "D",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-11-16T18:45:59.424260+00:00",
-   "teamCode": "MTL",
-   "teamName": "Montreal Canadiens",
-   "type": "added",
-   "playerName": "Brett Berard",
-   "position": "L",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-11-16T18:45:56.542724+00:00",
-   "teamCode": "EDM",
-   "teamName": "Edmonton Oilers",
-   "type": "removed",
-   "playerName": "Isaac Howard",
-   "position": "L",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-11-16T18:45:53.618696+00:00",
-   "teamCode": "COL",
-   "teamName": "Colorado Avalanche",
-   "type": "added",
-   "playerName": "Mike Reilly",
-   "position": "D",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
   }
  ]
 }

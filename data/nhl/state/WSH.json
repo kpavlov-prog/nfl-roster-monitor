@@ -3,7 +3,7 @@
   "team": "Washington Capitals",
   "source": "NHL Web API",
   "url": "https://api-web.nhle.com/v1/roster/WSH/current",
-  "checkedAt": "2026-11-30T04:28:55.200244+00:00",
+  "checkedAt": "2026-11-30T21:34:58.828279+00:00",
   "players": [
     {
       "name": "Alex Ovechkin",
@@ -107,6 +107,13 @@
       "name": "Jordan Kyrou",
       "position": "R",
       "number": "25",
+      "status": "ACTIVE",
+      "source": "NHL Web API"
+    },
+    {
+      "name": "Justin Holl",
+      "position": "D",
+      "number": "4",
       "status": "ACTIVE",
       "source": "NHL Web API"
     },
