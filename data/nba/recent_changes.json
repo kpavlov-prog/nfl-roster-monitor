@@ -1,8 +1,8 @@
 {
  "league": "nba",
- "generatedAt": "2026-11-30T04:28:52.872634+00:00",
+ "generatedAt": "2026-11-30T21:41:09.758502+00:00",
  "windowDays": 14,
- "inWindow": 11,
+ "inWindow": 8,
  "truncated": false,
  "changes": [
   {
@@ -92,39 +92,6 @@
    "oldValue": "ACTIVE",
    "newValue": "",
    "severity": "medium"
-  },
-  {
-   "timestamp": "2026-11-16T18:57:12.202621+00:00",
-   "teamCode": "SAC",
-   "teamName": "Sacramento Kings",
-   "type": "number changed",
-   "playerName": "Mason Plumlee",
-   "position": "C",
-   "oldValue": "",
-   "newValue": "24",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-11-16T18:56:57.633945+00:00",
-   "teamCode": "ATL",
-   "teamName": "Atlanta Hawks",
-   "type": "removed",
-   "playerName": "Keshon Gilbert",
-   "position": "G",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-11-16T18:56:57.633935+00:00",
-   "teamCode": "ATL",
-   "teamName": "Atlanta Hawks",
-   "type": "added",
-   "playerName": "Rafael Castro",
-   "position": "F",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
   }
  ]
 }
