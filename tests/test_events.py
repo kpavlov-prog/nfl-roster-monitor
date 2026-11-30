@@ -375,6 +375,72 @@ class StatBroadcastUniversities(Base):
         self.assertTrue(self.s.espn.calls and all(u.startswith("https://site.api.espn.com/") for u in self.s.espn.calls))
 
 
+class StatBroadcastChecklist(Base):
+    """scripts/statbroadcast_teams_report.py: one row per university, coverage per league and combined."""
+    def setUp(self):
+        super().setUp()
+        spec = importlib.util.spec_from_file_location("sb_report_under_test", ROOT / "scripts" / "statbroadcast_teams_report.py")
+        self.r = importlib.util.module_from_spec(spec); spec.loader.exec_module(self.r)
+        self.r.E = self.s.m
+        (self.s.m.DATA / "ncaaf" / "status.json").write_text(json.dumps([{"teamId": "333", "teamCode": "ALA", "teamName": "Alabama Crimson Tide"},
+                                                                          {"teamId": "2305", "teamCode": "KAN", "teamName": "Kansas Jayhawks"}]), encoding="utf-8")
+        (self.s.m.DATA / "ncaab" / "status.json").write_text(json.dumps([{"teamId": i, "teamCode": c, "teamName": n} for i, c, n in
+                                                                          (("150", "DUKE", "Duke Blue Devils"), ("2305", "KU", "Kansas Jayhawks"), ("96", "UK", "Kentucky Wildcats"))]), encoding="utf-8")
+        self.s.espn.set(P["ncaab"], "20261125", [event(7001, "2026-11-26T00:30Z", DUKE, KU), event(7002, "2026-11-26T02:30Z", UK, DUKE),
+                                                 event(7003, "2026-11-26T03:30Z", KU, NOND1)])                    # non-D1 opponent: no row
+        self.s.espn.set(P["ncaaf"], "20261125", [event(7004, "2026-11-26T01:30Z", BAMA, KU), event(7005, "2026-11-26T04:30Z", BAMA, FCS1)])
+        self.s.espn.set(P["nba"], "20261125", [event(7006, "2026-11-26T01:30Z", NYK, BOS)])                       # pro league: not counted
+
+    def teams(self, data):
+        self.s.m.OUT.mkdir(parents=True, exist_ok=True)
+        (self.s.m.OUT / "statbroadcast_teams.json").write_text(data if isinstance(data, str) else json.dumps(data), encoding="utf-8")
+
+    def run_report(self, *args):
+        self.s.run(); lines = []
+        return self.r.main(list(args), out=lines.append), lines
+
+    def test_one_row_per_university_across_both_sports(self):
+        self.teams({"2305": {"name": "Kansas", "url": KAN}})
+        csv_path = Path(self.tmp.name) / "checklist.csv"
+        code, lines = self.run_report("--current-games", "--csv", str(csv_path))
+        self.assertEqual(code, 0)
+        rows = csv_path.read_text(encoding="utf-8-sig").splitlines()
+        self.assertEqual(rows, ["ESPN team ID,University,NCAAF code,NCAAB code,NCAAF games,NCAAB games,StatBroadcast URL,Status,Notes",
+                                f"2305,Kansas Jayhawks,KAN,KU,1,2,{KAN},mapped,",                               # once, both codes
+                                "333,Alabama Crimson Tide,ALA,,2,0,,missing,", "150,Duke Blue Devils,,DUKE,0,2,,missing,",
+                                "96,Kentucky Wildcats,,UK,0,1,,missing,"])
+        self.assertIn("Mapped universities: 1 of 4 in our NCAAF / NCAAB team lists", lines)
+        self.assertIn("  Monitored universities in the window: 4; mapped 1, still missing 3", lines)
+
+    def test_coverage_per_league_and_combined(self):
+        self.teams({"2305": {"url": KAN}, "150": {"url": SCHOOL}})
+        _, lines = self.run_report("--current-games")
+        self.assertIn("  NCAAF games: 2; both university shortcuts 0, one 1, none 1", lines)       # ALA-KAN one; ALA-FCS none
+        self.assertIn("  NCAAB games: 3; both university shortcuts 1, one 2, none 0", lines)       # DUKE-KU both; UK-DUKE, KU-NOND1 one
+        self.assertIn("  Combined games: 5; both university shortcuts 1, one 3, none 1", lines)
+
+    def test_worksheet_selection_and_missing_list(self):
+        ws = Path(self.tmp.name) / "batch.csv"
+        code, lines = self.run_report("--current-games", "--worksheet", str(ws), "--min-games", "NCAAF=1", "--min-games", "NCAAB=2")
+        self.assertEqual([l.split(",")[1] for l in ws.read_text(encoding="utf-8-sig").splitlines()[1:]],
+                         ["Alabama Crimson Tide", "Duke Blue Devils", "Kansas Jayhawks"])                  # A-Z; Kentucky has 1 NCAAB game
+        _, lines = self.run_report("--missing")
+        self.assertEqual(len([l for l in lines if l.startswith("  missing ")]), 4)
+        with self.assertRaises(SystemExit):
+            with mock.patch("sys.stderr"):
+                self.r.main(["--current-games", "--worksheet", str(ws)])                                  # a worksheet needs a selection
+
+    def test_conflicts_name_mismatch_and_ignored_entries_are_reported(self):
+        self.teams({"150": {"name": "Duke", "url": SCHOOL}, "96": {"name": "Kentucky", "url": SCHOOL},   # one URL, two universities
+                    "2305": {"name": "Kentucky", "url": KAN},                                             # wrong id for that name
+                    "77": {"url": KAN}})                                                                  # unknown id
+        code, lines = self.run_report()
+        self.assertEqual(code, 1)
+        self.assertIn(f"CONFLICT {SCHOOL} is mapped to more than one university: 96 Kentucky Wildcats, 150 Duke Blue Devils", lines)
+        self.assertIn("WARNING 2305: name in the file 'Kentucky' does not match ESPN's 'Kansas Jayhawks'; check the id", lines)
+        self.assertIn("IGNORED 77: not in our NCAAF or NCAAB team list", lines)
+
+
 class Relevance(Base):
     def test_ncaab_d1_vs_d1_and_d1_vs_non_d1_included_non_d1_pair_excluded(self):
         self.s.espn.set(P["ncaab"], "20261125", [event(1, "2026-11-25T23:00Z", DUKE, KU), event(2, "2026-11-25T23:00Z", UK, NOND1),
