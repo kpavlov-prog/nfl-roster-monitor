@@ -370,6 +370,20 @@ class StatBroadcastUniversities(Base):
         self.assertTrue(self.s.run()["changed"])
         self.assertEqual(self.schools(), {})
 
+    def test_real_mapping_file_migrated_to_espn_ids(self):
+        real = json.loads((ROOT / "data" / "events" / "statbroadcast_teams.json").read_text(encoding="utf-8"))
+        self.assertEqual({k: (v["name"], v["url"]) for k, v in real.items()}, {
+            "84": ("Indiana", "https://www.statbroadcast.com/events/statmonitr.php?gid=ind"),
+            "228": ("Clemson", "https://www.statbroadcast.com/events/statmonitr.php?gid=clem"),
+            "251": ("Texas", "https://www.statbroadcast.com/events/statmonitr.php?gid=tex"),
+            "290": ("Georgia Southern", "https://www.statbroadcast.com/events/statmonitr.php?gid=geos")})
+        for lg in ("ncaaf", "ncaab"):                                                                    # the ids are these universities in both lists
+            teams = {r["teamId"]: r["teamName"] for r in json.loads((ROOT / "data" / lg / "status.json").read_text(encoding="utf-8"))}
+            self.assertEqual([teams.get(i) for i in ("84", "228", "251", "290")],
+                             ["Indiana Hoosiers", "Clemson Tigers", "Texas Longhorns", "Georgia Southern Eagles"], lg)
+        for v in real.values():
+            self.assertEqual(self.s.m.statbroadcast_url(v["url"]), v["url"])
+
     def test_never_requested(self):
         self.teams({"150": {"url": SCHOOL}}); self.s.run()
         self.assertTrue(self.s.espn.calls and all(u.startswith("https://site.api.espn.com/") for u in self.s.espn.calls))
