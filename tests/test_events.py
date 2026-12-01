@@ -391,12 +391,18 @@ class StatBroadcastUniversities(Base):
         self.assertNotIn("2382", real)                                                                   # Mercer: no verified page yet
         # each committed id is exactly this ESPN university (e.g. Oregon 2483, not Oregon State 204; Virginia 258, not Virginia Tech 259)
         self.assertEqual({tid: names[tid] for tid in real}, {
-            "6": "South Alabama Jaguars", "9": "Arizona State Sun Devils", "23": "San José State Spartans", "26": "UCLA Bruins",
-            "84": "Indiana Hoosiers", "87": "Notre Dame Fighting Irish", "97": "Louisville Cardinals", "156": "Creighton Bluejays",
-            "204": "Oregon State Beavers", "228": "Clemson Tigers", "232": "Charleston Cougars", "235": "Memphis Tigers",
-            "251": "Texas Longhorns", "258": "Virginia Cavaliers", "290": "Georgia Southern Eagles", "328": "Utah State Aggies",
-            "2011": "Alabama State Hornets", "2287": "Illinois State Redbirds", "2296": "Jackson State Tigers", "2426": "Navy Midshipmen",
-            "2483": "Oregon Ducks", "2509": "Purdue Boilermakers", "2856": "California Baptist Lancers"})
+            "2": "Auburn Tigers", "6": "South Alabama Jaguars", "8": "Arkansas Razorbacks", "9": "Arizona State Sun Devils",
+            "12": "Arizona Wildcats", "13": "Cal Poly Mustangs", "23": "San José State Spartans", "26": "UCLA Bruins", "36": "Colorado State Rams",
+            "68": "Boise State Broncos", "71": "Bradley Braves", "84": "Indiana Hoosiers", "87": "Notre Dame Fighting Irish",
+            "97": "Louisville Cardinals", "103": "Boston College Eagles", "156": "Creighton Bluejays", "204": "Oregon State Beavers",
+            "228": "Clemson Tigers", "232": "Charleston Cougars", "235": "Memphis Tigers", "236": "Chattanooga Mocs", "239": "Baylor Bears",
+            "251": "Texas Longhorns", "252": "BYU Cougars", "258": "Virginia Cavaliers", "290": "Georgia Southern Eagles",
+            "324": "Coastal Carolina Chanticleers", "328": "Utah State Aggies", "2000": "Abilene Christian Wildcats", "2005": "Air Force Falcons",
+            "2010": "Alabama A&M Bulldogs", "2011": "Alabama State Hornets", "2026": "App State Mountaineers", "2032": "Arkansas State Red Wolves",
+            "2046": "Austin Peay Governors", "2050": "Ball State Cardinals", "2057": "Belmont Bruins", "2086": "Butler Bulldogs",
+            "2097": "Campbell Fighting Camels", "2130": "Chicago State Cougars", "2132": "Cincinnati Bearcats", "2287": "Illinois State Redbirds",
+            "2296": "Jackson State Tigers", "2426": "Navy Midshipmen", "2429": "Charlotte 49ers", "2483": "Oregon Ducks",
+            "2509": "Purdue Boilermakers", "2856": "California Baptist Lancers"})
 
     def test_never_requested(self):
         self.teams({"150": {"url": SCHOOL}}); self.s.run()
