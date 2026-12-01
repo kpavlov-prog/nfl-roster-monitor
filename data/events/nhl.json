@@ -10,71 +10,71 @@
  "dates": {
   "20261129": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 2,
    "skipped": 0
   },
   "20261130": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 6,
    "skipped": 0
   },
   "20261201": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 9,
    "skipped": 0
   },
   "20261202": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 3,
    "skipped": 0
   },
   "20261203": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 12,
    "skipped": 0
   },
   "20261204": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 4,
    "skipped": 0
   },
   "20261205": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 12,
    "skipped": 0
   },
   "20261206": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 6,
    "skipped": 0
   },
   "20261207": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 4,
    "skipped": 0
   },
   "20261208": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 10,
    "skipped": 0
   }
@@ -283,10 +283,10 @@
    "venue": "Scotiabank Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "4:03 - 3rd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
@@ -297,14 +297,21 @@
    },
    "gameState": {
     "period": 3,
-    "clock": "4:03",
-    "display": "4:03 - 3rd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nhl/game/_/gameId/401892828/flyers-maple-leafs",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-01T03:04:58Z"
+   "updatedAt": "2026-12-01T06:45:03Z"
   },
   {
    "eventId": "401892829",
@@ -334,10 +341,10 @@
    "venue": "Canada Life Centre",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "1:53 - 3rd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
@@ -348,14 +355,21 @@
    },
    "gameState": {
     "period": 3,
-    "clock": "1:53",
-    "display": "1:53 - 3rd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nhl/game/_/gameId/401892829/blackhawks-jets",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-01T03:04:58Z"
+   "updatedAt": "2026-12-01T06:45:03Z"
   },
   {
    "eventId": "401892830",
@@ -385,28 +399,35 @@
    "venue": "Delta Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "5:23 - 1st",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final/OT",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 0,
+    "home": 1,
     "away": 0
    },
    "gameState": {
-    "period": 1,
-    "clock": "5:23",
-    "display": "5:23 - 1st"
+    "period": 4,
+    "clock": null,
+    "display": "Final/OT"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nhl/game/_/gameId/401892830/canadiens-mammoth",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-01T03:04:58Z"
+   "updatedAt": "2026-12-01T06:45:03Z"
   },
   {
    "eventId": "401892831",
@@ -3889,5 +3910,5 @@
    "updatedAt": "2026-12-01T03:04:58Z"
   }
  ],
- "generatedAt": "2026-12-01T03:04:58Z"
+ "generatedAt": "2026-12-01T06:45:03Z"
 }

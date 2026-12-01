@@ -10,71 +10,71 @@
  "dates": {
   "20261129": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 10,
    "skipped": 0
   },
   "20261130": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 1,
    "skipped": 0
   },
   "20261201": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 0,
    "skipped": 0
   },
   "20261202": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 0,
    "skipped": 0
   },
   "20261203": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 1,
    "skipped": 0
   },
   "20261204": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 0,
    "skipped": 0
   },
   "20261205": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 0,
    "skipped": 0
   },
   "20261206": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 12,
    "skipped": 0
   },
   "20261207": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 1,
    "skipped": 0
   },
   "20261208": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 0,
    "skipped": 0
   }
@@ -167,28 +167,35 @@
    "venue": "Raymond James Stadium",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "13:58 - 3rd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 14,
-    "away": 17
+    "home": 20,
+    "away": 38
    },
    "gameState": {
-    "period": 3,
-    "clock": "13:58",
-    "display": "13:58 - 3rd"
+    "period": 4,
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873094/panthers-buccaneers",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": 12,
    "source": "ESPN",
-   "updatedAt": "2026-12-01T03:04:58Z"
+   "updatedAt": "2026-12-01T06:45:03Z"
   },
   {
    "eventId": "401873096",
@@ -1003,5 +1010,5 @@
    "updatedAt": "2026-11-30T06:18:26Z"
   }
  ],
- "generatedAt": "2026-12-01T03:04:58Z"
+ "generatedAt": "2026-12-01T06:45:03Z"
 }

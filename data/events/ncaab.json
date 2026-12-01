@@ -10,71 +10,71 @@
  "dates": {
   "20261129": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 50,
    "skipped": 0
   },
   "20261130": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 15,
    "skipped": 0
   },
   "20261201": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 66,
    "skipped": 0
   },
   "20261202": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 71,
    "skipped": 0
   },
   "20261203": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 29,
    "skipped": 0
   },
   "20261204": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 21,
    "skipped": 0
   },
   "20261205": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 119,
    "skipped": 0
   },
   "20261206": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 41,
    "skipped": 0
   },
   "20261207": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 20,
    "skipped": 0
   },
   "20261208": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 56,
    "skipped": 0
   }
@@ -689,28 +689,35 @@
    "venue": "Ford Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "3:31 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 74,
-    "away": 72
+    "home": 85,
+    "away": 81
    },
    "gameState": {
     "period": 2,
-    "clock": "3:31",
-    "display": "3:31 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919737/chicago-st-evansville",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-01T03:04:58Z"
+   "updatedAt": "2026-12-01T06:45:03Z"
   },
   {
    "eventId": "401921010",
@@ -914,28 +921,35 @@
    "venue": "CFSB Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "1:16 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 74,
+    "home": 76,
     "away": 72
    },
    "gameState": {
     "period": 2,
-    "clock": "1:16",
-    "display": "1:16 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401927383/washington-st-murray-st",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-01T03:04:58Z"
+   "updatedAt": "2026-12-01T06:45:03Z"
   },
   {
    "eventId": "401928625",
@@ -1023,28 +1037,35 @@
    "venue": "Desert Financial Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "17:22 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 43,
-    "away": 29
+    "home": 72,
+    "away": 57
    },
    "gameState": {
     "period": 2,
-    "clock": "17:22",
-    "display": "17:22 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921735/montana-arizona-st",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-01T03:04:58Z"
+   "updatedAt": "2026-12-01T06:45:03Z"
   },
   {
    "eventId": "401917906",
@@ -25582,5 +25603,5 @@
    "updatedAt": "2026-12-01T03:04:58Z"
   }
  ],
- "generatedAt": "2026-12-01T03:04:58Z"
+ "generatedAt": "2026-12-01T06:45:03Z"
 }

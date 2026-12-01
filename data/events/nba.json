@@ -10,71 +10,71 @@
  "dates": {
   "20261129": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 10,
    "skipped": 0
   },
   "20261130": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 7,
    "skipped": 0
   },
   "20261201": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 8,
    "skipped": 0
   },
   "20261202": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 11,
    "skipped": 0
   },
   "20261203": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 3,
    "skipped": 0
   },
   "20261204": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 2,
    "skipped": 0
   },
   "20261205": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 2,
    "skipped": 0
   },
   "20261206": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 7,
    "skipped": 0
   },
   "20261207": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 4,
    "skipped": 0
   },
   "20261208": {
    "status": "ok",
-   "checkedAt": "2026-12-01T03:04:58Z",
-   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "checkedAt": "2026-12-01T06:45:03Z",
+   "lastSuccessAt": "2026-12-01T06:45:03Z",
    "events": 0,
    "skipped": 0
   }
@@ -399,28 +399,35 @@
    "venue": "Toyota Center (Houston)",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "20.7 - 4th",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 109,
-    "away": 102
+    "home": 110,
+    "away": 105
    },
    "gameState": {
     "period": 4,
-    "clock": "20.7",
-    "display": "20.7 - 4th"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910064/lakers-rockets",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-01T03:04:58Z"
+   "updatedAt": "2026-12-01T06:45:03Z"
   },
   {
    "eventId": "401910065",
@@ -450,28 +457,35 @@
    "venue": "American Airlines Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "9:18 - 4th",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 71,
-    "away": 101
+    "home": 101,
+    "away": 125
    },
    "gameState": {
     "period": 4,
-    "clock": "9:18",
-    "display": "9:18 - 4th"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910065/celtics-mavericks",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-01T03:04:58Z"
+   "updatedAt": "2026-12-01T06:45:03Z"
   },
   {
    "eventId": "401910066",
@@ -501,28 +515,35 @@
    "venue": "Fiserv Forum",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "1:41 - 4th",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 124,
-    "away": 118
+    "home": 132,
+    "away": 125
    },
    "gameState": {
     "period": 4,
-    "clock": "1:41",
-    "display": "1:41 - 4th"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910066/spurs-bucks",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-01T03:04:58Z"
+   "updatedAt": "2026-12-01T06:45:03Z"
   },
   {
    "eventId": "401910067",
@@ -552,22 +573,22 @@
    "venue": "Golden 1 Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "11/30 - 10:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 105,
+    "away": 113
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "11/30 - 10:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -580,7 +601,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-01T06:45:03Z"
   },
   {
    "eventId": "401910068",
@@ -2729,5 +2750,5 @@
    "updatedAt": "2026-11-30T06:18:26Z"
   }
  ],
- "generatedAt": "2026-12-01T03:04:58Z"
+ "generatedAt": "2026-12-01T06:45:03Z"
 }
