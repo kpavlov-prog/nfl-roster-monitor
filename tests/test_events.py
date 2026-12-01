@@ -388,21 +388,40 @@ class StatBroadcastUniversities(Base):
             self.assertTrue(names[tid].startswith(v["name"]), (tid, v["name"], names[tid]))             # the name matches ESPN's for that id
             self.assertEqual(self.s.m.statbroadcast_url(v["url"]), v["url"], tid)                       # passes the URL rule
         self.assertEqual(len(set(v["url"] for v in real.values())), len(real))                          # one page per university
-        self.assertNotIn("2382", real)                                                                   # Mercer: no verified page yet
         # each committed id is exactly this ESPN university (e.g. Oregon 2483, not Oregon State 204; Virginia 258, not Virginia Tech 259)
         self.assertEqual({tid: names[tid] for tid in real}, {
             "2": "Auburn Tigers", "6": "South Alabama Jaguars", "8": "Arkansas Razorbacks", "9": "Arizona State Sun Devils",
             "12": "Arizona Wildcats", "13": "Cal Poly Mustangs", "23": "San José State Spartans", "26": "UCLA Bruins", "36": "Colorado State Rams",
-            "68": "Boise State Broncos", "71": "Bradley Braves", "84": "Indiana Hoosiers", "87": "Notre Dame Fighting Irish",
-            "97": "Louisville Cardinals", "103": "Boston College Eagles", "156": "Creighton Bluejays", "204": "Oregon State Beavers",
-            "228": "Clemson Tigers", "232": "Charleston Cougars", "235": "Memphis Tigers", "236": "Chattanooga Mocs", "239": "Baylor Bears",
-            "251": "Texas Longhorns", "252": "BYU Cougars", "258": "Virginia Cavaliers", "290": "Georgia Southern Eagles",
-            "324": "Coastal Carolina Chanticleers", "328": "Utah State Aggies", "2000": "Abilene Christian Wildcats", "2005": "Air Force Falcons",
-            "2010": "Alabama A&M Bulldogs", "2011": "Alabama State Hornets", "2026": "App State Mountaineers", "2032": "Arkansas State Red Wolves",
-            "2046": "Austin Peay Governors", "2050": "Ball State Cardinals", "2057": "Belmont Bruins", "2086": "Butler Bulldogs",
-            "2097": "Campbell Fighting Camels", "2130": "Chicago State Cougars", "2132": "Cincinnati Bearcats", "2287": "Illinois State Redbirds",
-            "2296": "Jackson State Tigers", "2426": "Navy Midshipmen", "2429": "Charlotte 49ers", "2483": "Oregon Ducks",
-            "2509": "Purdue Boilermakers", "2856": "California Baptist Lancers"})
+            "46": "Georgetown Hoyas", "48": "Delaware Blue Hens", "52": "Florida State Seminoles", "55": "Jacksonville State Gamecocks",
+            "59": "Georgia Tech Yellow Jackets", "62": "Hawai'i Rainbow Warriors", "66": "Iowa State Cyclones", "68": "Boise State Broncos",
+            "71": "Bradley Braves", "77": "Northwestern Wildcats", "84": "Indiana Hoosiers", "87": "Notre Dame Fighting Irish",
+            "93": "Murray State Racers", "96": "Kentucky Wildcats", "97": "Louisville Cardinals", "99": "LSU Tigers", "103": "Boston College Eagles",
+            "111": "Northeastern Huskies", "120": "Maryland Terrapins", "127": "Michigan State Spartans", "135": "Minnesota Golden Gophers",
+            "142": "Missouri Tigers", "145": "Ole Miss Rebels", "147": "Montana State Bobcats", "149": "Montana Grizzlies",
+            "150": "Duke Blue Devils", "152": "NC State Wolfpack", "153": "North Carolina Tar Heels", "156": "Creighton Bluejays",
+            "158": "Nebraska Cornhuskers", "166": "New Mexico State Aggies", "167": "New Mexico Lobos", "171": "Columbia Lions",
+            "194": "Ohio State Buckeyes", "195": "Ohio Bobcats", "197": "Oklahoma State Cowboys", "201": "Oklahoma Sooners",
+            "204": "Oregon State Beavers", "228": "Clemson Tigers", "231": "Furman Paladins", "232": "Charleston Cougars", "235": "Memphis Tigers",
+            "236": "Chattanooga Mocs", "239": "Baylor Bears", "249": "North Texas Mean Green", "251": "Texas Longhorns", "252": "BYU Cougars",
+            "256": "James Madison Dukes", "258": "Virginia Cavaliers", "270": "Milwaukee Panthers", "276": "Marshall Thundering Herd",
+            "278": "Fresno State Bulldogs", "282": "Indiana State Sycamores", "288": "Lipscomb Bisons", "290": "Georgia Southern Eagles",
+            "295": "Old Dominion Monarchs", "304": "Idaho State Bengals", "305": "DePaul Blue Demons", "324": "Coastal Carolina Chanticleers",
+            "328": "Utah State Aggies", "338": "Kennesaw State Owls", "339": "Evansville Purple Aces", "344": "Mississippi State Bulldogs",
+            "2000": "Abilene Christian Wildcats", "2005": "Air Force Falcons", "2010": "Alabama A&M Bulldogs", "2011": "Alabama State Hornets",
+            "2026": "App State Mountaineers", "2031": "Little Rock Trojans", "2032": "Arkansas State Red Wolves", "2046": "Austin Peay Governors",
+            "2050": "Ball State Cardinals", "2057": "Belmont Bruins", "2086": "Butler Bulldogs", "2097": "Campbell Fighting Camels",
+            "2130": "Chicago State Cougars", "2132": "Cincinnati Bearcats", "2168": "Dayton Flyers", "2181": "Drake Bulldogs",
+            "2182": "Drexel Dragons", "2199": "Eastern Michigan Eagles", "2210": "Elon Phoenix", "2217": "Fairfield Stags",
+            "2226": "Florida Atlantic Owls", "2241": "Gardner-Webb Runnin' Bulldogs", "2244": "George Mason Patriots",
+            "2247": "Georgia State Panthers", "2250": "Gonzaga Bulldogs", "2261": "Hampton Pirates", "2275": "Hofstra Pride",
+            "2277": "Houston Christian Huskies", "2287": "Illinois State Redbirds", "2296": "Jackson State Tigers", "2305": "Kansas Jayhawks",
+            "2306": "Kansas State Wildcats", "2320": "Lamar Cardinals", "2335": "Liberty Flames", "2348": "Louisiana Tech Bulldogs",
+            "2350": "Loyola Chicago Ramblers", "2351": "Loyola Marymount Lions", "2377": "McNeese Cowboys", "2382": "Mercer Bears",
+            "2390": "Miami Hurricanes", "2405": "Monmouth Hawks", "2413": "Morehead State Eagles", "2426": "Navy Midshipmen",
+            "2428": "North Carolina Central Eagles", "2429": "Charlotte 49ers", "2440": "Nevada Wolf Pack", "2447": "Nicholls Colonels",
+            "2448": "North Carolina A&T Aggies", "2449": "North Dakota State Bison", "2453": "North Alabama Lions",
+            "2466": "Northwestern State Demons", "2473": "Oakland Golden Grizzlies", "2483": "Oregon Ducks", "2509": "Purdue Boilermakers",
+            "2623": "Missouri State Bears", "2837": "East Texas A&M Lions", "2856": "California Baptist Lancers"})
 
     def test_never_requested(self):
         self.teams({"150": {"url": SCHOOL}}); self.s.run()
