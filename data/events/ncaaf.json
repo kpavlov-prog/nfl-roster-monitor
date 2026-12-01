@@ -4,721 +4,83 @@
  "sport": "football",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-11-29T00:00:00Z",
-  "toUTC": "2026-12-08T05:00:00Z"
+  "fromUTC": "2026-11-30T00:00:00Z",
+  "toUTC": "2026-12-09T05:00:00Z"
  },
  "dates": {
-  "20261128": {
-   "status": "ok",
-   "checkedAt": "2026-11-30T06:18:26Z",
-   "lastSuccessAt": "2026-11-30T06:18:26Z",
-   "events": 53,
-   "skipped": 0
-  },
   "20261129": {
    "status": "ok",
-   "checkedAt": "2026-11-30T06:18:26Z",
-   "lastSuccessAt": "2026-11-30T06:18:26Z",
+   "checkedAt": "2026-12-01T03:04:58Z",
+   "lastSuccessAt": "2026-12-01T03:04:58Z",
    "events": 0,
    "skipped": 0
   },
   "20261130": {
    "status": "ok",
-   "checkedAt": "2026-11-30T06:18:26Z",
-   "lastSuccessAt": "2026-11-30T06:18:26Z",
+   "checkedAt": "2026-12-01T03:04:58Z",
+   "lastSuccessAt": "2026-12-01T03:04:58Z",
    "events": 0,
    "skipped": 0
   },
   "20261201": {
    "status": "ok",
-   "checkedAt": "2026-11-30T06:18:26Z",
-   "lastSuccessAt": "2026-11-30T06:18:26Z",
+   "checkedAt": "2026-12-01T03:04:58Z",
+   "lastSuccessAt": "2026-12-01T03:04:58Z",
    "events": 0,
    "skipped": 0
   },
   "20261202": {
    "status": "ok",
-   "checkedAt": "2026-11-30T06:18:26Z",
-   "lastSuccessAt": "2026-11-30T06:18:26Z",
+   "checkedAt": "2026-12-01T03:04:58Z",
+   "lastSuccessAt": "2026-12-01T03:04:58Z",
    "events": 0,
    "skipped": 0
   },
   "20261203": {
    "status": "ok",
-   "checkedAt": "2026-11-30T06:18:26Z",
-   "lastSuccessAt": "2026-11-30T06:18:26Z",
+   "checkedAt": "2026-12-01T03:04:58Z",
+   "lastSuccessAt": "2026-12-01T03:04:58Z",
    "events": 0,
    "skipped": 0
   },
   "20261204": {
    "status": "ok",
-   "checkedAt": "2026-11-30T06:18:26Z",
-   "lastSuccessAt": "2026-11-30T06:18:26Z",
+   "checkedAt": "2026-12-01T03:04:58Z",
+   "lastSuccessAt": "2026-12-01T03:04:58Z",
    "events": 5,
    "skipped": 0
   },
   "20261205": {
    "status": "ok",
-   "checkedAt": "2026-11-30T06:18:26Z",
-   "lastSuccessAt": "2026-11-30T06:18:26Z",
+   "checkedAt": "2026-12-01T03:04:58Z",
+   "lastSuccessAt": "2026-12-01T03:04:58Z",
    "events": 5,
    "skipped": 0
   },
   "20261206": {
    "status": "ok",
-   "checkedAt": "2026-11-30T06:18:26Z",
-   "lastSuccessAt": "2026-11-30T06:18:26Z",
+   "checkedAt": "2026-12-01T03:04:58Z",
+   "lastSuccessAt": "2026-12-01T03:04:58Z",
    "events": 0,
    "skipped": 0
   },
   "20261207": {
    "status": "ok",
-   "checkedAt": "2026-11-30T06:18:26Z",
-   "lastSuccessAt": "2026-11-30T06:18:26Z",
+   "checkedAt": "2026-12-01T03:04:58Z",
+   "lastSuccessAt": "2026-12-01T03:04:58Z",
+   "events": 0,
+   "skipped": 0
+  },
+  "20261208": {
+   "status": "ok",
+   "checkedAt": "2026-12-01T03:04:58Z",
+   "lastSuccessAt": "2026-12-01T03:04:58Z",
    "events": 0,
    "skipped": 0
   }
  },
- "eventCount": 21,
+ "eventCount": 10,
  "events": [
-  {
-   "eventId": "401856765",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-29T00:00:00Z",
-   "espnDate": "20261128",
-   "homeTeam": {
-    "id": "238",
-    "code": "VAN",
-    "name": "Vanderbilt Commodores",
-    "shortName": "Vanderbilt",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
-    "rosterCode": "VAN",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2633",
-    "code": "TENN",
-    "name": "Tennessee Volunteers",
-    "shortName": "Tennessee",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
-    "rosterCode": "TENN",
-    "monitored": true
-   },
-   "venue": "FirstBank Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 12,
-    "away": 26
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401856765/tennessee-vanderbilt",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
-  },
-  {
-   "eventId": "401858538",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-29T00:00:00Z",
-   "espnDate": "20261128",
-   "homeTeam": {
-    "id": "84",
-    "code": "IU",
-    "name": "Indiana Hoosiers",
-    "shortName": "Indiana",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
-    "rosterCode": "IU",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2509",
-    "code": "PUR",
-    "name": "Purdue Boilermakers",
-    "shortName": "Purdue",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
-    "rosterCode": "PUR",
-    "monitored": true
-   },
-   "venue": "Memorial Stadium (Bloomington, IN)",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 41,
-    "away": 14
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401858538/purdue-indiana",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
-  },
-  {
-   "eventId": "401856757",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-29T00:30:00Z",
-   "espnDate": "20261128",
-   "homeTeam": {
-    "id": "333",
-    "code": "ALA",
-    "name": "Alabama Crimson Tide",
-    "shortName": "Alabama",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
-    "rosterCode": "ALA",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2",
-    "code": "AUB",
-    "name": "Auburn Tigers",
-    "shortName": "Auburn",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
-    "rosterCode": "AUB",
-    "monitored": true
-   },
-   "venue": "Bryant-Denny Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 23,
-    "away": 30
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401856757/auburn-alabama",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
-  },
-  {
-   "eventId": "401858315",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-29T00:30:00Z",
-   "espnDate": "20261128",
-   "homeTeam": {
-    "id": "25",
-    "code": "CAL",
-    "name": "California Golden Bears",
-    "shortName": "California",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png",
-    "rosterCode": "CAL",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "221",
-    "code": "PITT",
-    "name": "Pittsburgh Panthers",
-    "shortName": "Pitt",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
-    "rosterCode": "PITT",
-    "monitored": true
-   },
-   "venue": "California Memorial Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 41,
-    "away": 17
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401858315/pitt-california",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
-  },
-  {
-   "eventId": "401858541",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-29T00:30:00Z",
-   "espnDate": "20261128",
-   "homeTeam": {
-    "id": "2483",
-    "code": "ORE",
-    "name": "Oregon Ducks",
-    "shortName": "Oregon",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
-    "rosterCode": "ORE",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "264",
-    "code": "WASH",
-    "name": "Washington Huskies",
-    "shortName": "Washington",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
-    "rosterCode": "WASH",
-    "monitored": true
-   },
-   "venue": "Autzen Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final/2OT",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 27,
-    "away": 33
-   },
-   "gameState": {
-    "period": 6,
-    "clock": null,
-    "display": "Final/2OT"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401858541/washington-oregon",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
-  },
-  {
-   "eventId": "401856873",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-29T02:00:00Z",
-   "espnDate": "20261128",
-   "homeTeam": {
-    "id": "12",
-    "code": "ARIZ",
-    "name": "Arizona Wildcats",
-    "shortName": "Arizona",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
-    "rosterCode": "ARIZ",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "9",
-    "code": "ASU",
-    "name": "Arizona State Sun Devils",
-    "shortName": "Arizona St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
-    "rosterCode": "ASU",
-    "monitored": true
-   },
-   "venue": "Casino Del Sol Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 42,
-    "away": 21
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401856873/arizona-st-arizona",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
-  },
-  {
-   "eventId": "401864548",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-29T02:00:00Z",
-   "espnDate": "20261128",
-   "homeTeam": {
-    "id": "2439",
-    "code": "UNLV",
-    "name": "UNLV Rebels",
-    "shortName": "UNLV",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png",
-    "rosterCode": "UNLV",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2440",
-    "code": "NEV",
-    "name": "Nevada Wolf Pack",
-    "shortName": "Nevada",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2440.png",
-    "rosterCode": "NEV",
-    "monitored": true
-   },
-   "venue": "Allegiant Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 34,
-    "away": 14
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401864548/nevada-unlv",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
-  },
-  {
-   "eventId": "401856874",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-29T02:30:00Z",
-   "espnDate": "20261128",
-   "homeTeam": {
-    "id": "248",
-    "code": "HOU",
-    "name": "Houston Cougars",
-    "shortName": "Houston",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
-    "rosterCode": "HOU",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "239",
-    "code": "BAY",
-    "name": "Baylor Bears",
-    "shortName": "Baylor",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
-    "rosterCode": "BAY",
-    "monitored": true
-   },
-   "venue": "TDECU Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 30,
-    "away": 27
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401856874/baylor-houston",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
-  },
-  {
-   "eventId": "401860928",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-29T02:30:00Z",
-   "espnDate": "20261128",
-   "homeTeam": {
-    "id": "328",
-    "code": "USU",
-    "name": "Utah State Aggies",
-    "shortName": "Utah State",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png",
-    "rosterCode": "USU",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "326",
-    "code": "TXST",
-    "name": "Texas State Bobcats",
-    "shortName": "Texas St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
-    "rosterCode": "TXST",
-    "monitored": true
-   },
-   "venue": "Maverik Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 37,
-    "away": 31
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401860928/texas-st-utah-state",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
-  },
-  {
-   "eventId": "401860927",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-29T03:00:00Z",
-   "espnDate": "20261128",
-   "homeTeam": {
-    "id": "278",
-    "code": "FRES",
-    "name": "Fresno State Bulldogs",
-    "shortName": "Fresno St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/278.png",
-    "rosterCode": "FRES",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "204",
-    "code": "ORST",
-    "name": "Oregon State Beavers",
-    "shortName": "Oregon St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
-    "rosterCode": "ORST",
-    "monitored": true
-   },
-   "venue": "Valley Children's Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 10,
-    "away": 38
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401860927/oregon-st-fresno-st",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
-  },
-  {
-   "eventId": "401864547",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-11-29T04:00:00Z",
-   "espnDate": "20261128",
-   "homeTeam": {
-    "id": "62",
-    "code": "HAW",
-    "name": "Hawai'i Rainbow Warriors",
-    "shortName": "Hawai'i",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/62.png",
-    "rosterCode": "HAW",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "16",
-    "code": "SAC",
-    "name": "Sacramento State Hornets",
-    "shortName": "Sacramento St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/16.png",
-    "rosterCode": "SACST",
-    "monitored": true
-   },
-   "venue": "Clarence T.C. Ching Athletics Complex",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 16,
-    "away": 13
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401864547/sacramento-st-hawaii",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
-  },
   {
    "eventId": "401869535",
    "league": "NCAAF",
@@ -1300,5 +662,5 @@
    "updatedAt": "2026-11-30T06:18:26Z"
   }
  ],
- "generatedAt": "2026-11-30T06:18:26Z"
+ "generatedAt": "2026-12-01T03:04:58Z"
 }
