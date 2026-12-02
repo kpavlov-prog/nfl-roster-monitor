@@ -1,6 +1,7 @@
-name: NBA Postgame Reports
+name: Postgame Reports (NBA, NFL)
 
-# Official NBA Game Books for Final NBA games (scripts/nba_postgame.py), outside the 6-hourly Events Check.
+# Official Game Books for Final NBA games (scripts/nba_postgame.py) and NFL games (scripts/nfl_postgame.py), outside the
+# 6-hourly Events Check. Both write only their own league's entries in data/events/postgame_reports.json.
 # Manual only for now ("Run workflow" in Actions, or the API). Events Check already runs the same step every 6 hours.
 # A frequent schedule (e.g. every 5 minutes during NBA game windows, so the first lookup comes ~2 minutes after Final)
 # is a separate decision and is deliberately NOT enabled here.
@@ -8,6 +9,12 @@ name: NBA Postgame Reports
 on:
   workflow_dispatch:
     inputs:
+      league:
+        description: "Which league(s) to process"
+        required: false
+        default: "both"
+        type: choice
+        options: [both, nba, nfl]
       schedule_source:
         description: "Official NBA schedule source: fixture (default) or live (NBA's schedule feed; any refusal = no mapping)"
         required: false
@@ -44,13 +51,19 @@ jobs:
           pip install requests
 
       - name: Look up official NBA Game Books
+        if: ${{ inputs.league != 'nfl' }}
         env:
           NBA_SCHEDULE_SOURCE: ${{ inputs.schedule_source }}
         run: |
           python scripts/nba_postgame.py
 
+      - name: Look up official NFL Game Books
+        if: ${{ inputs.league != 'nba' }}
+        run: |
+          python scripts/nfl_postgame.py
+
       - name: Commit postgame report changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          python scripts/commit_and_push.py --message "Update NBA postgame reports" --paths data/events      # only postgame_reports.json can have changed
+          python scripts/commit_and_push.py --message "Update postgame reports" --paths data/events      # only postgame_reports.json can have changed

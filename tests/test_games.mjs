@@ -339,10 +339,10 @@ test('postgame: only NBA Finals with a verified official game get a report; othe
   assert.equal(G.postgame(nbaWith('in', rep())), null)                                                             // live: no Game Book control
   assert.equal(G.postgame(nbaWith('post', rep(), 'nhl')), null)                                                    // other league
   assert.equal(nbaWith('post', rep(), 'nhl').report, null)
-  assert.deepEqual(G.postgame(nbaWith('post', null)), { state: 'unmatched', page: null, book: null, checkedMs: null })   // reports read, no official match: quiet, no NBA.com
+  assert.deepEqual(G.postgame(nbaWith('post', null)), { state: 'unmatched', page: null, book: null, checkedMs: null, league: 'nba' })   // reports read, no official match: quiet, no NBA.com
   assert.equal(G.postgame(G.load({ events: [stored(901, 'nba', '2026-12-02T00:00:00Z', 'post')] }).events[0]), null)   // no reports file
   const ok = G.postgame(nbaWith('post', rep()))
-  assert.deepEqual(ok, { state: 'available', page: 'https://www.nba.com/game/0022600319', book: 'https://statsdmz.nba.com/pdfs/20261201/20261201_INDCLE_book.pdf', checkedMs: Date.parse('2026-12-02T12:00:00Z') })
+  assert.deepEqual(ok, { state: 'available', page: 'https://www.nba.com/game/0022600319', book: 'https://statsdmz.nba.com/pdfs/20261201/20261201_INDCLE_book.pdf', checkedMs: Date.parse('2026-12-02T12:00:00Z'), league: 'nba' })
 })
 
 test('postgame: waiting / pending / error keep NBA.com and show no PDF; the game stays Final', () => {
@@ -392,8 +392,102 @@ test('postgame code on the page uses no ESPN link and never fetches NBA', async 
 
 test('postgame: a stored "unmatched" entry (no NBA game id) shows the quiet unmatched state, never NBA.com', () => {
   const ev = nbaWith('post', { league: 'NBA', eventId: '901', date: '2026-12-01', away: 'ATL', home: 'MIA', status: 'unmatched', reason: 'no official record', firstSeenAt: '2026-12-02T12:00:00Z' })
-  assert.deepEqual([ev.report, G.postgame(ev)], [null, { state: 'unmatched', page: null, book: null, checkedMs: null }])
+  assert.deepEqual([ev.report, G.postgame(ev)], [null, { state: 'unmatched', page: null, book: null, checkedMs: null, league: 'nba' }])
   // official-only entries are keyed "nba-official:<id>" and never attach to a schedule event
   const list = G.load({ events: [stored(901, 'nba', '2026-12-02T00:00:00Z', 'post')] }, { reports: { 'nba-official:0022600319': rep({ eventId: null }) } }).events
   assert.equal(G.postgame(list[0]).state, 'unmatched')
+})
+
+// ---------------------------------------------------------------- NFL official postgame Game Books (read-only on the page)
+const NFL_ID = 'abdfe629-4feb-11f1-abca-2c54536568a9'
+const NFL_BOOK = `https://static.www.nfl.com/image/upload/v1796125728/gamecenter/${NFL_ID}.pdf`
+const nflRep = (o = {}) => ({ league: 'NFL', eventId: '701', nflGameId: NFL_ID, gameCenterUrl: 'https://www.nfl.com/games/panthers-at-buccaneers-2026-reg-12',
+  identitySource: 'validated_historical_slug', status: 'available', gameBookUrl: NFL_BOOK, lastCheckedAt: '2026-12-02T12:00:00Z', ...o })
+const nflWith = (state, r, key = 'nfl:701', league = 'nfl') => G.load({ events: [stored(701, league, '2026-12-01T01:15:00Z', state)] }, { reports: { [key]: r } }).events[0]
+
+test('NFL postgame: verified Game Book + NFL.com; scheduled / live get nothing', () => {
+  assert.deepEqual(G.postgame(nflWith('post', nflRep())), { state: 'available', page: 'https://www.nfl.com/games/panthers-at-buccaneers-2026-reg-12', book: NFL_BOOK, checkedMs: Date.parse('2026-12-02T12:00:00Z'), league: 'nfl' })
+  assert.equal(G.postgame(nflWith('pre', nflRep({ status: 'not_applicable', gameBookUrl: undefined }))), null)
+  assert.equal(G.postgame(nflWith('in', nflRep())), null)
+  for (const [st, want] of [['pending', 'pending'], ['waiting', 'waiting'], ['error', 'error']])
+    assert.deepEqual([G.postgame(nflWith('post', nflRep({ status: st, gameBookUrl: undefined }))).state, G.postgame(nflWith('post', nflRep({ status: st, gameBookUrl: undefined }))).book], [want, null], st)
+})
+
+test('NFL postgame: not matched / invalid identity -> quiet unmatched, never NFL.com', () => {
+  const nm = G.postgame(nflWith('post', { league: 'NFL', eventId: '701', status: 'not_matched', reason: 'no Game Center at the candidate (HTTP 404)' }))
+  assert.deepEqual(nm, { state: 'unmatched', page: null, book: null, checkedMs: null, league: 'nfl' })
+  for (const bad of [{ nflGameId: 'abdfe629' }, { gameCenterUrl: 'http://www.nfl.com/games/panthers-at-buccaneers-2026-reg-12' }, { gameCenterUrl: 'https://www.nfl.com.evil.io/games/panthers-at-buccaneers-2026-reg-12' },
+    { gameCenterUrl: 'https://www.nfl.com/games/../teams' }, { gameCenterUrl: 'https://www.espn.com/nfl/game/_/gameId/701' }, { eventId: '702' }, { league: 'NBA' }])
+    assert.deepEqual([nflWith('post', nflRep(bad)).report, G.postgame(nflWith('post', nflRep(bad))).state, G.postgame(nflWith('post', nflRep(bad))).page], [null, 'unmatched', null], JSON.stringify(bad))
+})
+
+test('NFL postgame: Game Book shown only on static.www.nfl.com with the game\'s own UUID', () => {
+  for (const bad of [NFL_BOOK.replace(NFL_ID, 'a8fb0d78-4feb-11f1-abca-2c54536568a9'), NFL_BOOK.replace('https://', 'http://'), NFL_BOOK.replace('static.www.nfl.com', 'static.www.nfl.com.evil.io'),
+    'https://static.www.nfl.com/league/apps/league-site/media-guides/2026/2026-Record-and-Fact-Book.pdf', 'https://statsdmz.nba.com/pdfs/20261201/20261201_INDCLE_book.pdf'])
+    assert.deepEqual([G.postgame(nflWith('post', nflRep({ gameBookUrl: bad }))).state, G.postgame(nflWith('post', nflRep({ gameBookUrl: bad }))).book], ['pending', null], bad)
+})
+
+test('NFL and NBA reports never cross: keys and validators are per league', () => {
+  assert.equal(nflWith('post', nflRep(), '701').report, null)                                           // an NFL entry must be keyed "nfl:<id>"
+  assert.equal(G.load({ events: [stored(701, 'nba', '2026-12-01T01:15:00Z', 'post')] }, { reports: { 'nfl:701': nflRep() } }).events[0].report, null)
+  const mixed = G.load({ events: [stored(701, 'nfl', '2026-12-01T01:15:00Z', 'post'), stored(901, 'nba', '2026-12-02T00:00:00Z', 'post')] }, { reports: { 'nfl:701': nflRep(), '901': rep() } }).events
+  assert.deepEqual(G.postgameSummary(mixed), { total: 2, ready: 2, unmatched: 0 })
+  assert.equal(G.postgame(mixed[1]).league, 'nba')
+})
+
+// ---------------------------------------------------------------- Postgame Control Center (pure parts)
+const NOWPG = Date.parse('2026-12-02T20:00:00Z')
+const pgDoc = () => ({ reports: {
+  '901': rep({ eventId: '901', date: '2026-12-01' }),                                                                   // NBA ready
+  '902': rep({ eventId: '902', date: '2026-11-30', status: 'pending', gameBookUrl: undefined, nbaGameId: '0022600320', officialGameUrl: 'https://www.nba.com/game/0022600320' }),
+  '903': { league: 'NBA', eventId: '903', date: '2026-11-29', away: 'ATL', home: 'MIA', status: 'unmatched' },
+  'nfl:701': nflRep({ date: '2026-11-30' }),                                                                            // NFL ready
+  'nfl:official:abbf352d-4feb-11f1-abca-2c54536568a9': nflRep({ eventId: null, date: '2026-11-27', away: 'DEN', home: 'PIT', status: 'error', gameBookUrl: undefined,
+    nflGameId: 'abbf352d-4feb-11f1-abca-2c54536568a9', gameCenterUrl: 'https://www.nfl.com/games/broncos-at-steelers-2026-reg-12' }),
+  'nfl:702': nflRep({ eventId: '702', date: '2026-12-03', status: 'not_applicable', gameBookUrl: undefined }),        // not Final: not a report
+  '880': rep({ eventId: '880', date: '2026-10-20' }) } })                                                              // older than 30 days
+
+test('control center: counts per league, combined and attention; window and not-applicable excluded', () => {
+  const items = G.reportList(pgDoc(), [], NOWPG)
+  const c = G.reportCounts(items)
+  assert.deepEqual(c.leagues.nba, { total: 3, ready: 1, pending: 1, not_matched: 1, error: 0 })
+  assert.deepEqual(c.leagues.nfl, { total: 2, ready: 1, pending: 0, not_matched: 0, error: 1 })
+  assert.deepEqual([c.all.total, c.all.ready, c.attention], [5, 2, 3])
+  assert.ok(!items.some(i => i.key === '880' || i.key === 'nfl:702'))
+})
+
+test('control center: attention-first order, filters, all-ready and no-finals', () => {
+  const items = G.reportList(pgDoc(), [], NOWPG)
+  assert.deepEqual(items.map(i => i.state), ['error', 'not_matched', 'pending', 'ready', 'ready'])
+  assert.deepEqual(G.filterReports(items, { state: 'attention' }).map(i => i.key), ['nfl:official:abbf352d-4feb-11f1-abca-2c54536568a9', '903', '902'])
+  assert.deepEqual(G.filterReports(items, { state: 'ready' }).map(i => i.date), ['2026-12-01', '2026-11-30'])           // newest ready first
+  assert.deepEqual(G.filterReports(items, { state: 'all', league: 'nfl' }).length, 2)
+  assert.deepEqual(G.filterReports(items, { state: 'error' }).length, 1)
+  const ready = G.reportList({ reports: { '901': rep({ eventId: '901' }) } }, [], NOWPG)
+  assert.equal(G.reportCounts(ready).attention, 0)
+  assert.deepEqual(G.reportList({ reports: {} }, [], NOWPG), [])                                                        // no Finals in scope
+  assert.deepEqual(G.reportList(null, [], NOWPG), [])                                                                   // no reports file
+})
+
+test('control center: links re-checked; Finals of our schedule without a report count as not matched', () => {
+  const doc = pgDoc(); doc.reports['901'].gameBookUrl = 'https://evil.example/x.pdf'
+  const evs = G.load({ events: [stored(901, 'nba', '2026-12-02T00:00:00Z', 'post'), stored(905, 'nfl', '2026-12-01T01:15:00Z', 'post')] }, doc).events
+  const items = G.reportList(doc, evs, NOWPG)
+  assert.equal(items.find(i => i.key === '901').state, 'pending')
+  assert.equal(items.find(i => i.key === '901').book, null)
+  assert.deepEqual(items.find(i => i.key === 'nfl:905'), { key: 'nfl:905', league: 'nfl', state: 'not_matched', date: '2026-11-30', eventId: '905', away: 'Away Team', home: 'Home Team', page: null, book: null, gameId: null, timing: { finalMs: null, lookupMs: null, resolvedMs: null, fileMs: null, history: [] } })
+  assert.equal(items.find(i => i.key.startsWith('nfl:official')).page, 'https://www.nfl.com/games/broncos-at-steelers-2026-reg-12')
+})
+
+test('timing: real delay only; unknown stays unknown; audit events validated', () => {
+  const timed = rep({ eventId: '901', finalDetectedAt: '2026-12-02T02:20:00Z', firstLookupAt: '2026-12-02T02:22:00Z', resolvedAt: '2026-12-02T02:24:18Z',
+    gameBookLastModified: '2026-12-02T02:23:05Z', history: [{ at: '2026-12-02T02:20:00Z', event: 'final_detected' }, { at: '2026-12-02T02:24:18Z', event: 'available' }, { at: 'junk', event: 'available' }, { at: '2026-12-02T02:25:00Z', event: 'hacked' }] })
+  const items = G.reportList({ reports: { '901': timed, '904': rep({ eventId: '904' }) } }, [], NOWPG)
+  assert.deepEqual(G.delayStats(items), { n: 1, avgMs: 258000 })
+  assert.equal(G.durationLabel(258000), '4m 18s'); assert.equal(G.durationLabel(3720000), '1h 2m'); assert.equal(G.durationLabel(null), null)
+  assert.deepEqual(items.find(i => i.key === '901').timing.history.map(h => h.event), ['final_detected', 'available'])
+  assert.deepEqual(items.find(i => i.key === '904').timing, { finalMs: null, lookupMs: null, resolvedMs: null, fileMs: null, history: [] })
+  assert.equal(G.delayStats(items.filter(i => i.key === '904')), null)
+  assert.equal(G.readyToday(items, NOWPG, 0), 1)
+  assert.equal(G.safeReport(timed, '901').timing.finalMs, Date.parse('2026-12-02T02:20:00Z'))
 })

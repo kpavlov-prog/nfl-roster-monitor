@@ -543,6 +543,54 @@ class SevenNewMappings(unittest.TestCase):
         self.assertFalse(any("reason" in v for v in r.values()))
 
 
+class TimingAndAudit(unittest.TestCase):
+    """Observed facts only: a detection time only when the game was seen before Final; set-once lookup / resolve times."""
+
+    def lm_fetch(self, calls):
+        def f(url):
+            calls.append(url)
+            return 206, {"content-type": "application/pdf", "last-modified": "Wed, 02 Dec 2026 03:36:06 GMT"}, b"%PDF-1.4"
+        return f
+
+    def test_observed_final_then_available_with_server_timestamp(self):
+        only = Only("0022600319")
+        pre = dict(IND_CLE, status={"state": "pre", "completed": False}, score={"away": None, "home": None})
+        r0, _ = P.update([pre], {}, now=at("2026-12-01T22:00:00Z"), resolver=only, fetch=self.lm_fetch([]), pause=0, log=lambda *a: None)
+        self.assertEqual(r0["401910068"]["status"], "not_applicable")
+        calls = []
+        r1, _ = P.update([IND_CLE], r0, now=at("2026-12-02T02:20:00Z"), resolver=only, fetch=self.lm_fetch(calls), pause=0, log=lambda *a: None)
+        e1 = r1["401910068"]
+        self.assertEqual((e1["status"], e1["finalDetectedAt"], e1.get("firstLookupAt"), calls), ("waiting", "2026-12-02T02:20:00Z", None, []))
+        r2, _ = P.update([IND_CLE], r1, now=at("2026-12-02T02:22:00Z"), resolver=only, fetch=self.lm_fetch(calls), pause=0, log=lambda *a: None)
+        e2 = r2["401910068"]
+        self.assertEqual((e2["status"], e2["finalDetectedAt"], e2["firstLookupAt"], e2["resolvedAt"], e2["gameBookLastModified"]),
+                         ("available", "2026-12-02T02:20:00Z", "2026-12-02T02:22:00Z", "2026-12-02T02:22:00Z", "2026-12-02T03:36:06Z"))
+        self.assertEqual([h["event"] for h in e2["history"]], ["final_detected", "identity_confirmed", "waiting", "available"])
+        r3, _ = P.update([IND_CLE], r2, now=at("2026-12-02T08:00:00Z"), resolver=only, fetch=self.lm_fetch(calls), pause=0, log=lambda *a: None)
+        self.assertEqual((r3, len(calls)), (r2, 1))                                        # idempotent: no growth, no new request
+
+    def test_first_seen_already_final_has_no_detection_time(self):
+        r, _ = P.update([IND_CLE], {}, now=at("2026-12-02T12:00:00Z"), resolver=Only("0022600319"), fetch=self.lm_fetch([]), pause=0, log=lambda *a: None)
+        e = r["401910068"]
+        self.assertNotIn("finalDetectedAt", e)
+        self.assertEqual((e["firstLookupAt"], e["resolvedAt"]), ("2026-12-02T12:00:00Z", "2026-12-02T12:00:00Z"))
+
+    def test_not_matched_to_available_keeps_its_history(self):
+        prev = {"401910070": {"league": "NBA", "eventId": "401910070", "date": "2026-12-01", "away": "ATL", "home": "MIA", "status": "unmatched",
+                              "reason": "no official record", "firstSeenAt": "2026-12-02T03:30:00Z", "history": [{"at": "2026-12-02T03:30:00Z", "event": "not_matched"}]}}
+        rec = {"gameId": "0022699901", "date": "2026-12-01", "away": "ATL", "home": "MIA", "status": "Final", "finalScore": (100, 105)}   # synthetic test id
+        r, _ = P.update([ATL_MIA], prev, now=at("2026-12-02T12:00:00Z"), resolver=Only(extra=[rec]), fetch=self.lm_fetch([]), pause=0, log=lambda *a: None)
+        self.assertEqual([h["event"] for h in r["401910070"]["history"]], ["not_matched", "identity_confirmed", "available"])
+
+    def test_stored_records_without_timing_stay_unknown(self):
+        stored = json.loads(FIXTURE.parent.joinpath(P.REPORTS_FILE).read_text(encoding="utf-8"))["reports"]
+        old = {k: v for k, v in stored.items() if not k.startswith("nfl:")}
+        r, s = P.update([OKC_BKN, IND_CLE, MEM_PHI], old, now=at("2026-12-02T20:00:00Z"), resolver=fixture(), fetch=lambda u: self.fail("network"), pause=0, log=lambda *a: None)
+        for k in ("401910063", "401910068", "401910069"):
+            self.assertEqual(r[k], old[k])                                                  # nothing invented for records made before timing existed
+            self.assertNotIn("finalDetectedAt", r[k]); self.assertNotIn("firstLookupAt", r[k])
+
+
 class EventsIntegration(unittest.TestCase):
     def test_events_check_runs_the_postgame_step_and_survives_its_failure(self):
         E = load("events_t", "check_upcoming_events.py")

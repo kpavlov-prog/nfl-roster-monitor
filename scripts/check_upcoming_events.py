@@ -24,8 +24,9 @@ Source safety (same philosophy as the roster monitors):
     - files are written atomically and only when the content meaningfully changed
 
 Outputs (data/events/): <league>.json, upcoming.json (all leagues, what the page loads), status.json,
-source_issues.json; and postgame_reports.json from the NBA postgame step (scripts/nba_postgame.py: official NBA
-Game Books, NBA sources only, written only when it changes; a failure there never affects the schedule files).
+source_issues.json; and postgame_reports.json from the postgame steps (scripts/nba_postgame.py: official NBA Game Books,
+NBA sources only; scripts/nfl_postgame.py: official NFL Game Books, NFL.com only). Each writes only its own league's
+entries and only when they change; a failure there never affects the schedule files.
 
 External links (externalLinks on each event):
     - ESPN: the game page given by the scoreboard itself (see espn_link).
@@ -569,9 +570,10 @@ def run(today=None):
     if (load_json(OUT / "upcoming.json") or {}).get("statbroadcastSchools") != sb_teams:
         changed = True                                             # a shortcut edit alone rewrites upcoming.json
     postgame = nba_postgame_step(docs.get("nba"))
+    postgame_nfl = nfl_postgame_step(docs.get("nfl"))
     if not changed:
         print("No meaningful change: nothing written")
-        return {"changed": False, "requests": requests_total, "issues": issues, "postgame": postgame}
+        return {"changed": False, "requests": requests_total, "issues": issues, "postgame": postgame, "postgame_nfl": postgame_nfl}
 
     for key, doc in docs.items():
         write_json_atomic(OUT / f"{key}.json", doc)
@@ -596,10 +598,11 @@ def run(today=None):
         "issuesThisRun": len(issues), "openIssues": open_issues, "pendingEmpty": pending,
     })
     print(f"Wrote data/events ({len(all_events)} events, {requests_total} requests, {len(issues)} issues)")
-    return {"changed": True, "requests": requests_total, "issues": issues, "postgame": postgame}
+    return {"changed": True, "requests": requests_total, "issues": issues, "postgame": postgame, "postgame_nfl": postgame_nfl}
 
 
 POSTGAME_FETCH = None   # tests replace this with a fake Game Book fetch (None = the real ranged GET)
+NFL_POSTGAME_GET = None  # tests replace this with a fake NFL.com getter (None = the real one)
 
 
 def nba_postgame_step(nba_doc):
@@ -615,6 +618,22 @@ def nba_postgame_step(nba_doc):
         return nba_postgame.run(out_dir=OUT, events=nba_doc.get("events") or [], fetch=POSTGAME_FETCH)
     except Exception as e:                  # pragma: no cover - defensive
         print(f"nba postgame: skipped ({type(e).__name__}: {str(e)[:120]})")
+        return None
+
+
+def nfl_postgame_step(nfl_doc):
+    """Official NFL Game Books for the NFL games just written / kept (see scripts/nfl_postgame.py). Isolated like the
+    NBA step: any error here is printed and ignored."""
+    if not nfl_doc:
+        return None
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("nfl_postgame", Path(__file__).resolve().parent / "nfl_postgame.py")
+        nfl_postgame = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(nfl_postgame)
+        return nfl_postgame.run(out_dir=OUT, events=nfl_doc.get("events") or [], get=NFL_POSTGAME_GET)
+    except Exception as e:                  # pragma: no cover - defensive
+        print(f"nfl postgame: skipped ({type(e).__name__}: {str(e)[:120]})")
         return None
 
 

@@ -79,6 +79,11 @@ class Site:
         m.REQUEST_PAUSE = 0
         self.espn = FakeESPN()
         m.get_json = self.espn.get
+        self.postgame_calls = []
+        def no_network(*a, **k):                     # the postgame steps must never reach NBA / NFL from a unit test
+            self.postgame_calls.append(a[0] if a else None)
+            raise RuntimeError("postgame network is disabled in tests")
+        m.POSTGAME_FETCH = m.NFL_POSTGAME_GET = no_network
         teams = {"nfl": [("teamCode", c) for c in ("WAS", "DAL")], "nba": [("teamCode", c) for c in ("BOS", "NY")],
                  "wnba": [("teamCode", "LV")], "mlb": [("teamCode", "NYY")], "nhl": [("teamCode", c) for c in ("LAK", "NJD")],
                  "ncaaf": [("teamId", "333", "ALA")], "ncaab": [("teamId", "150", "DUKE"), ("teamId", "2305", "KU"), ("teamId", "96", "UK")]}

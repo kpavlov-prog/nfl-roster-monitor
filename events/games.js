@@ -143,8 +143,21 @@
   var REPORT_STATUS = ['not_applicable', 'waiting', 'pending', 'available', 'error']
   /** One stored report, re-checked for this event (null if it is not safe to show). The Game Book is kept only when
    *  its URL is the statsdmz path of this report's own date and teams; otherwise the report shows as pending. */
+  // timing + audit history as stored by the backend (scripts/postgame_audit.py): real ISO times only, known events only
+  var HIST_EVENTS = ['final_detected', 'identity_confirmed', 'waiting', 'pending', 'available', 'error', 'not_matched']
+  function isoMs(v) { if (typeof v !== 'string' || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(v)) return null; var t = Date.parse(v); return isNaN(t) ? null : t }
+  function timing(raw) {
+    var h = (Array.isArray(raw.history) ? raw.history : []).slice(-12).filter(function (x) { return x && HIST_EVENTS.indexOf(x.event) >= 0 && isoMs(x.at) !== null })
+      .map(function (x) { return { ms: isoMs(x.at), event: x.event } })
+    return { finalMs: isoMs(raw.finalDetectedAt), lookupMs: isoMs(raw.firstLookupAt), resolvedMs: isoMs(raw.resolvedAt), fileMs: isoMs(raw.gameBookLastModified), history: h }
+  }
   function safeReport(raw, eventId) {
-    if (!raw || typeof raw !== 'object' || raw.eventId !== eventId || raw.league !== 'NBA') return null
+    if (!raw || typeof raw !== 'object' || raw.eventId !== eventId) return null
+    return nbaCore(raw)
+  }
+  /** An NBA report's official identity and links, re-checked (no event-id check: also used for official-only reports). */
+  function nbaCore(raw) {
+    if (!raw || typeof raw !== 'object' || raw.league !== 'NBA') return null
     var gid = str(raw.nbaGameId, 12), page = typeof raw.officialGameUrl === 'string' ? raw.officialGameUrl : '', m = NBA_PAGE.exec(page)
     if (!NBA_GAME_ID.test(gid) || !m || m[1] !== gid) return null
     var status = REPORT_STATUS.indexOf(raw.status) >= 0 ? raw.status : 'waiting', book = null
@@ -154,24 +167,120 @@
       else status = 'pending'
     }
     var checked = Date.parse(raw.lastCheckedAt)
-    return { gameId: gid, page: page, status: status, book: book, checkedMs: isNaN(checked) ? null : checked }
+    return { gameId: gid, page: page, status: status, book: book, checkedMs: isNaN(checked) ? null : checked, timing: timing(raw), site: 'NBA.com' }
   }
-  /** What a row shows for its official postgame report, or null (not NBA / not Final / no reports file loaded):
-   *  { state: waiting | pending | available | error | unmatched, page, book }. unmatched = no official NBA game is known
-   *  for this Final: no NBA.com page and nothing to watch. A Final game stays Final whatever this says. */
+  // NFL (keys "nfl:<event id>"): the Game Center is www.nfl.com/games/<slug>; the Game Book is on static.www.nfl.com
+  // and its file name is the game's own official UUID - a link for any other UUID is never shown.
+  var NFL_UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/
+  var NFL_PAGE = /^https:\/\/www\.nfl\.com\/games\/[a-z0-9]+-at-[a-z0-9]+-\d{4}-(pre|reg|post)-\d{1,2}$/
+  var NFL_BOOK = /^https:\/\/static\.www\.nfl\.com\/image\/upload\/v\d{1,12}\/gamecenter\/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\.pdf$/
+  function safeNflReport(raw, eventId) {
+    if (!raw || typeof raw !== 'object' || raw.eventId !== eventId) return null
+    return nflCore(raw)
+  }
+  function nflCore(raw) {
+    if (!raw || typeof raw !== 'object' || raw.league !== 'NFL' || raw.status === 'not_matched') return null
+    var gid = str(raw.nflGameId, 40), page = typeof raw.gameCenterUrl === 'string' ? raw.gameCenterUrl : ''
+    if (!NFL_UUID.test(gid) || !NFL_PAGE.test(page)) return null
+    var status = REPORT_STATUS.indexOf(raw.status) >= 0 ? raw.status : 'waiting', book = null
+    if (status === 'available') {
+      var g = NFL_BOOK.exec(typeof raw.gameBookUrl === 'string' ? raw.gameBookUrl : '')
+      if (g && g[1] === gid) book = raw.gameBookUrl
+      else status = 'pending'
+    }
+    var checked = Date.parse(raw.lastCheckedAt)
+    return { gameId: gid, page: page, status: status, book: book, checkedMs: isNaN(checked) ? null : checked, timing: timing(raw), site: 'NFL.com' }
+  }
+  var POSTGAME_LEAGUES = ['nba', 'nfl']
+  /** What a row shows for its official postgame report, or null (not NBA / NFL, not Final, or no reports file loaded):
+   *  { state: waiting | pending | available | error | unmatched, page, book, league }. unmatched = no official game is
+   *  known for this Final: no NBA.com / NFL.com page and nothing to watch. A Final game stays Final whatever this says. */
   function postgame(ev) {
-    if (!ev || ev.leagueKey !== 'nba' || section(ev) !== 'finished') return null
-    if (!ev.report) return ev.reportsLoaded ? { state: 'unmatched', page: null, book: null, checkedMs: null } : null
+    if (!ev || POSTGAME_LEAGUES.indexOf(ev.leagueKey) < 0 || section(ev) !== 'finished') return null
+    if (!ev.report) return ev.reportsLoaded ? { state: 'unmatched', page: null, book: null, checkedMs: null, league: ev.leagueKey } : null
     var r = ev.report
-    if (r.book) return { state: 'available', page: r.page, book: r.book, checkedMs: r.checkedMs }
-    return { state: r.status === 'error' ? 'error' : r.status === 'pending' ? 'pending' : 'waiting', page: r.page, book: null, checkedMs: r.checkedMs }
+    if (r.book) return { state: 'available', page: r.page, book: r.book, checkedMs: r.checkedMs, league: ev.leagueKey }
+    return { state: r.status === 'error' ? 'error' : r.status === 'pending' ? 'pending' : 'waiting', page: r.page, book: null, checkedMs: r.checkedMs, league: ev.leagueKey }
   }
-  /** "Postgame reports: ready / total" over the visible rows: NBA Finals only; null when there are none. */
+  /** "Postgame reports: ready / total" over the visible rows: NBA and NFL Finals only; null when there are none. */
   function postgameSummary(rows) {
-    var finals = rows.filter(function (ev) { return ev.leagueKey === 'nba' && section(ev) === 'finished' })
+    var finals = rows.filter(function (ev) { return POSTGAME_LEAGUES.indexOf(ev.leagueKey) >= 0 && section(ev) === 'finished' })
     if (!finals.length) return null
     var p = finals.map(postgame)
     return { total: finals.length, ready: p.filter(function (x) { return x && x.state === 'available' }).length, unmatched: p.filter(function (x) { return !x || x.state === 'unmatched' }).length }
+  }
+
+  // ---------------------------------------------------------------- Postgame Control Center (read-only, from the stored reports)
+  var PG_STATES = ['error', 'not_matched', 'pending', 'ready']          // attention-first order
+  var PG_DAYS = 30
+  /** Every Final NBA / NFL report the backend knows in the rolling window (today + the previous 30 days, US Eastern
+   *  dates), plus Finals of our schedule that have no report at all (not matched). One item per game:
+   *  { key, league, state: ready | pending | not_matched | error, date, away, home, eventId, page, book, timing }.
+   *  Links are re-checked exactly as on the rows; a report that claims a Game Book with a bad link is "pending". */
+  function reportList(reportsDoc, events, nowMs) {
+    var reports = reportsDoc && reportsDoc.reports && typeof reportsDoc.reports === 'object' && !Array.isArray(reportsDoc.reports) ? reportsDoc.reports : null
+    if (!reports) return []
+    var cutoff = addDays(dayKey(nowMs, -300), -PG_DAYS), out = [], seen = {}
+    var byId = {}; (events || []).forEach(function (ev) { byId[ev.leagueKey + ':' + ev.eventId] = ev })
+    Object.keys(reports).forEach(function (key) {
+      var raw = reports[key]; if (!raw || typeof raw !== 'object') return
+      var league = raw.league === 'NBA' ? 'nba' : raw.league === 'NFL' ? 'nfl' : null
+      if (!league || raw.status === 'not_applicable' || ['waiting', 'pending', 'available', 'error', 'unmatched', 'not_matched'].indexOf(raw.status) < 0) return
+      if (league === 'nfl' ? key.indexOf('nfl:') !== 0 : key.indexOf('nfl:') === 0) return
+      var date = /^\d{4}-\d{2}-\d{2}$/.test(raw.date) ? raw.date : null
+      if (!date || date < cutoff) return
+      var eid = typeof raw.eventId === 'string' && EVENT_ID.test(raw.eventId) ? raw.eventId : null
+      var core = raw.status === 'unmatched' || raw.status === 'not_matched' ? null : league === 'nba' ? nbaCore(raw) : nflCore(raw)
+      var state = !core ? 'not_matched' : core.book ? 'ready' : core.status === 'error' ? 'error' : 'pending'
+      var ev = eid ? byId[league + ':' + eid] : null
+      var tc = function (v) { return /^[A-Z]{2,4}$/.test(v) ? v : '' }
+      out.push({ key: key, league: league, state: state, date: date, eventId: eid, away: ev ? ev.away.name : tc(raw.away), home: ev ? ev.home.name : tc(raw.home),
+                 page: core ? core.page : null, book: core ? core.book : null, gameId: core ? core.gameId : null, timing: core ? core.timing : timing(raw) })
+      if (eid) seen[league + ':' + eid] = true
+    })
+    ;(events || []).forEach(function (ev) {                          // Finals with no report at all
+      if (POSTGAME_LEAGUES.indexOf(ev.leagueKey) < 0 || section(ev) !== 'finished' || seen[ev.leagueKey + ':' + ev.eventId]) return
+      var date = dayKey(ev.startMs, -300); if (date < cutoff) return
+      out.push({ key: ev.leagueKey + ':' + ev.eventId, league: ev.leagueKey, state: 'not_matched', date: date, eventId: ev.eventId, away: ev.away.name, home: ev.home.name, page: null, book: null, gameId: null, timing: timing({}) })
+    })
+    return orderReports(out)
+  }
+  /** Attention first: error, not matched, pending - oldest first; then ready, newest first. */
+  function orderReports(items) {
+    return items.slice().sort(function (a, b) {
+      var r = PG_STATES.indexOf(a.state) - PG_STATES.indexOf(b.state); if (r) return r
+      if (a.state === 'ready') return a.date < b.date ? 1 : a.date > b.date ? -1 : (a.key < b.key ? -1 : 1)
+      return a.date < b.date ? -1 : a.date > b.date ? 1 : (a.key < b.key ? -1 : 1)
+    })
+  }
+  /** { leagues: { nba: {total, ready, pending, not_matched, error}, nfl: ... }, all: {...}, attention } - leagues without Finals omitted. */
+  function reportCounts(items) {
+    var z = function () { return { total: 0, ready: 0, pending: 0, not_matched: 0, error: 0 } }, leagues = {}, all = z()
+    items.forEach(function (it) { var l = leagues[it.league] || (leagues[it.league] = z()); l.total++; l[it.state]++; all.total++; all[it.state]++ })
+    return { leagues: leagues, all: all, attention: all.total - all.ready }
+  }
+  function filterReports(items, f) {
+    return items.filter(function (it) {
+      if (f.league && it.league !== f.league) return false
+      if (f.state === 'attention') return it.state !== 'ready'
+      if (f.state && f.state !== 'all') return it.state === f.state
+      return true
+    })
+  }
+  /** Real publication delays only: reports whose Final was observed (finalDetectedAt) and later verified. */
+  function delayStats(items) {
+    var d = items.map(function (it) { var t = it.timing || {}; return t.finalMs !== null && t.resolvedMs !== null && t.resolvedMs >= t.finalMs ? t.resolvedMs - t.finalMs : null })
+      .filter(function (x) { return x !== null })
+    return d.length ? { n: d.length, avgMs: Math.round(d.reduce(function (a, b) { return a + b }, 0) / d.length) } : null
+  }
+  function readyToday(items, nowMs, offsetMin) {
+    var today = dayKey(nowMs, offsetMin)
+    return items.filter(function (it) { return it.state === 'ready' && it.timing && it.timing.resolvedMs !== null && dayKey(it.timing.resolvedMs, offsetMin) === today }).length
+  }
+  function durationLabel(ms) {
+    if (ms === null || ms === undefined || ms < 0) return null
+    var s = Math.round(ms / 1000), h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), x = s % 60
+    return h ? h + 'h ' + m + 'm' : m ? m + 'm' + (x ? ' ' + x + 's' : '') : x + 's'
   }
 
   function load(doc, reportsDoc) {
@@ -185,7 +294,8 @@
       if (seen[ev.eventId]) continue           // event id is the identity: never two rows for one game
       ev.schoolLinks = schoolLinks(ev, schools)
       ev.sbSides = mappedSides(ev, schools)
-      ev.report = ev.leagueKey === 'nba' && Object.prototype.hasOwnProperty.call(reports, ev.eventId) ? safeReport(reports[ev.eventId], ev.eventId) : null
+      ev.report = ev.leagueKey === 'nba' && Object.prototype.hasOwnProperty.call(reports, ev.eventId) ? safeReport(reports[ev.eventId], ev.eventId)
+        : ev.leagueKey === 'nfl' && Object.prototype.hasOwnProperty.call(reports, 'nfl:' + ev.eventId) ? safeNflReport(reports['nfl:' + ev.eventId], ev.eventId) : null
       ev.reportsLoaded = !!(reportsDoc && reportsDoc.reports)        // the reports file was read: no entry means "not matched"
       seen[ev.eventId] = true; out.push(ev)
     }
@@ -462,6 +572,7 @@
     readPins: readPins, writePins: writePins, togglePin: togglePin, prunePins: prunePins,
     scoreboardUrl: scoreboardUrl, liveFields: liveFields, merge: merge, relevant: relevant, plan: plan, Poller: Poller, parseQuery: parseQuery,
     periodLabel: periodLabel, stateLabel: stateLabel, details: details, safeLinks: safeLinks, safeSchoolMap: safeSchoolMap, schoolLinks: schoolLinks, quickLinks: quickLinks,
-    safeReport: safeReport, postgame: postgame, postgameSummary: postgameSummary
+    safeReport: safeReport, safeNflReport: safeNflReport, postgame: postgame, reportList: reportList, orderReports: orderReports, reportCounts: reportCounts,
+    filterReports: filterReports, delayStats: delayStats, readyToday: readyToday, durationLabel: durationLabel, postgameSummary: postgameSummary
   }
 })

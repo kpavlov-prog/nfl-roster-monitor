@@ -67,6 +67,11 @@ import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
+import importlib.util as _ilu
+
+_aspec = _ilu.spec_from_file_location("postgame_audit_nba", Path(__file__).resolve().parent / "postgame_audit.py")
+AUDIT = _ilu.module_from_spec(_aspec)
+_aspec.loader.exec_module(AUDIT)          # timing + audit history (observed facts only; additive fields)
 
 try:
     from zoneinfo import ZoneInfo
@@ -275,7 +280,7 @@ def http_head_bytes(url):   # replaced in tests: (status, headers{lower: value},
         return r.status_code, {k.lower(): v for k, v in r.headers.items()}, body[:1024]
 
 
-def verify_gamebook(url, record, fetch=None):
+def verify_gamebook(url, record, fetch=None, meta=None):
     """("available", url) | ("pending", None) | ("error", reason). Accepts only a real PDF on statsdmz.nba.com for
     exactly this official game (date + away + home in the path), reached without leaving the allow-listed hosts."""
     fetch = fetch or http_head_bytes
@@ -304,6 +309,8 @@ def verify_gamebook(url, record, fetch=None):
         ctype = headers.get("content-type", "").split(";")[0].strip().lower()
         if ctype != "application/pdf" or not body.startswith(b"%PDF-"):
             return "error", "not a PDF"
+        if meta is not None:
+            meta["lastModified"] = AUDIT.last_modified_iso(headers)        # the PDF server's own timestamp
         return "available", current
     return "error", "too many redirects"
 
@@ -442,16 +449,25 @@ def update(events, previous, now=None, resolver=None, fetch=None, pause=REQUEST_
         if not rec:
             out[key] = {"league": "NBA", "eventId": c.get("eventId"), "date": c["date"], "away": c["away"], "home": c["home"], "status": "unmatched",
                         "reason": why, "firstSeenAt": old.get("firstSeenAt") or iso(now)}
+            if old.get("history"):
+                out[key]["history"] = old["history"]
+            AUDIT.note(out[key], "not_matched", iso(now))
             summary["unmatched"] += 1
             summary["unmatchedGames"].append(f"{c['date']} {c['away'] or '?'}@{c['home'] or '?'}: {why}")
             continue
+        prior_status, prior_history = old.get("status"), old.get("history")   # e.g. a former "unmatched" entry: its history carries over
         if old.get("nbaGameId") != rec["gameId"]:
             old = {}
         entry = {"league": "NBA", "eventId": c.get("eventId"), "nbaGameId": rec["gameId"], "date": rec["date"], "away": rec["away"], "home": rec["home"],
                  "officialGameUrl": official_page(rec["gameId"]), "mappingSource": resolver.source}
-        for k in ("status", "gameBookUrl", "firstFinalAt", "lastCheckedAt", "resolvedAt", "attempts", "lastError"):
+        for k in ("status", "gameBookUrl", "firstFinalAt", "finalDetectedAt", "firstLookupAt", "lastCheckedAt", "resolvedAt", "gameBookLastModified", "attempts", "lastError", "history"):
             if old.get(k) is not None:
                 entry[k] = old[k]
+        if prior_history and "history" not in entry:
+            entry["history"] = prior_history
+        AUDIT.final_observed(entry, prior_status, iso(now))
+        if prior_status in (None, "not_applicable", "unmatched"):
+            AUDIT.note(entry, "identity_confirmed", iso(now))
         if entry.get("status") in (None, "not_applicable", "unmatched"):
             entry["status"] = "waiting"
         entry.setdefault("firstFinalAt", iso(now))
@@ -461,11 +477,16 @@ def update(events, previous, now=None, resolver=None, fetch=None, pause=REQUEST_
             if lookups and pause:
                 time.sleep(pause)                                       # sequential and paced: never parallel
             lookups += 1
-            result, value = verify_gamebook(gamebook_candidate(rec), rec, fetch)
+            AUDIT.lookup_started(entry, iso(now))
+            meta = {}
+            result, value = verify_gamebook(gamebook_candidate(rec), rec, fetch, meta)
             entry["attempts"] = int(entry["attempts"]) + 1
             entry["lastCheckedAt"] = iso(now)
             if result == "available":
-                entry.update(status="available", gameBookUrl=value, resolvedAt=iso(now))
+                entry.update(status="available", gameBookUrl=value)
+                entry.setdefault("resolvedAt", iso(now))
+                if meta.get("lastModified"):
+                    entry["gameBookLastModified"] = meta["lastModified"]
                 entry.pop("lastError", None)
             elif result == "pending":
                 entry["status"] = "pending"
@@ -473,6 +494,7 @@ def update(events, previous, now=None, resolver=None, fetch=None, pause=REQUEST_
             else:
                 entry.update(status="error", lastError=value)
             log(f"nba postgame: {rec['date']} {rec['away']}@{rec['home']} {rec['gameId']}: {entry['status']}" + (f" ({value})" if result == "error" else ""))
+        AUDIT.note(entry, {"unmatched": "not_matched"}.get(entry["status"], entry["status"]), iso(now))
         summary[entry["status"]] = summary.get(entry["status"], 0) + 1
         out[key] = entry
     summary["lookups"] = lookups
@@ -522,7 +544,9 @@ def run(now=None, resolver=None, fetch=None, dry_run=False, log=print, out_dir=N
         old_doc = json.loads((out / REPORTS_FILE).read_text(encoding="utf-8"))
     except (FileNotFoundError, ValueError):
         old_doc = None
-    previous = (old_doc or {}).get("reports") if isinstance(old_doc, dict) else {}
+    all_prev = (old_doc or {}).get("reports") if isinstance(old_doc, dict) and isinstance((old_doc or {}).get("reports"), dict) else {}
+    others = {k: v for k, v in all_prev.items() if k.startswith("nfl:")}       # other leagues' entries: kept exactly as they are
+    previous = {k: v for k, v in all_prev.items() if not k.startswith("nfl:")}
     reports, summary = update(events, previous, now=now, resolver=resolver, fetch=counted_fetch, log=log, network=network, days_back=days_back, max_lookups=max_lookups)
     summary["requests"] = dict(counts)
     log("nba postgame: window {w[0]} .. {w[1]} ({daysBack} days back): {finals} NBA finals, {mapped} mapped, {available} available "
@@ -530,7 +554,8 @@ def run(now=None, resolver=None, fetch=None, dry_run=False, log=print, out_dir=N
         "kept outside the window: {keptOutsideWindow}; requests: statsdmz {r[statsdmz]}, schedule {r[schedule]}".format(w=summary["window"], r=counts, **summary))
     for u in summary["unmatchedGames"]:
         log("  not matched " + u)
-    changed = reports != (previous or {}) and not (old_doc is None and not reports)
+    merged = dict(others, **reports)
+    changed = merged != (all_prev or {}) and not (old_doc is None and not reports)
     if not network:
         mode = "no network: zero external requests, " + ("fixture-only output written" if do_write else "nothing written")
     elif dry_run:
@@ -540,9 +565,9 @@ def run(now=None, resolver=None, fetch=None, dry_run=False, log=print, out_dir=N
     if mode:
         log("nba postgame: " + mode + (" (would change postgame_reports.json)" if changed and not do_write else ""))
     if changed and do_write:
-        write_json_atomic(out / REPORTS_FILE, {"generatedAt": iso(now or now_utc()), "league": "NBA",
-                                               "note": "Official NBA postgame Game Books: verified links only (no PDFs stored).",
-                                               "reports": reports})
+        write_json_atomic(out / REPORTS_FILE, {"generatedAt": iso(now or now_utc()), "leagues": ["NBA", "NFL"],
+                                               "note": "Official postgame Game Books (NBA, NFL): verified links only (no PDFs stored).",
+                                               "reports": merged})
     return {"changed": changed, "written": bool(changed and do_write), "summary": summary}
 
 
