@@ -118,6 +118,9 @@ a.ops-player{color:var(--text);text-decoration:none}
 .ops-health th{text-align:left;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.04em;padding:4px 6px}
 .ops-health td{padding:6px;border-top:1px solid #eef2f7;vertical-align:top}
 .ops-why{color:var(--muted);font-size:12px}
+.ops-review{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border-radius:10px;background:#f59e0b;color:#1c1917;font-weight:900;font-size:13px;letter-spacing:.02em;text-decoration:none;border:1px solid #fbbf24}
+.ops-review:hover{background:#fbbf24}.ops-review:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.ops-review.clear{background:rgba(255,255,255,.08);color:#bbf7d0;border-color:rgba(255,255,255,.16)}
 /* summary: KPI cards (ops-metrics.js) + Needs attention; data the Hub already loads, nothing extra */
 .ops-summary{display:grid;gap:12px;margin-bottom:12px}
 .ops-kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
@@ -394,6 +397,7 @@ a.ops-player{color:var(--text);text-decoration:none}
     <div class="ops-head">
       <h2 id="ops-title">Operations</h2>
       <span id="opsStatus" class="ops-status" aria-live="polite">Loading operations data...</span>
+      <a id="opsReview" class="ops-review" href="changes/">Review changes</a>
       <span class="tz-control"><label for="tzSelect">Time zone</label><select id="tzSelect" data-tz-select><option value="GMT">GMT</option><option value="EST">EST</option></select></span>
     </div>
     <noscript><div class="ops-card">The Operations view needs JavaScript. The league pages below work as usual.</div></noscript>

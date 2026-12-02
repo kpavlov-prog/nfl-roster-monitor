@@ -185,6 +185,16 @@
       c.appendChild(el('span', 'kpi-label', k.label)); c.appendChild(el('span', 'kpi-value', k.value)); c.appendChild(el('span', 'kpi-sub', k.sub))
       c.setAttribute('aria-label', k.label + ': ' + k.value + ' (' + k.sub + ')'); kbox.appendChild(c)
     })
+    // the Quest Journal entry point: every unchecked change in the recent-changes files (the journal's own set)
+    var rv = document.getElementById('opsReview')
+    if (rv) {
+      var open = 0, have = false
+      KEYS.forEach(function (k) { var d = st.recent[k]; if (!d || !Array.isArray(d.changes)) return; have = true; var seen = {}
+        d.changes.forEach(function (c) { var id = W.changeId(c); if (!seen[id] && !checked[k].has(id)) open++; seen[id] = 1 }) })
+      rv.textContent = !have ? 'Quest Journal' : open ? 'Review ' + open + ' change' + (open === 1 ? '' : 's') : 'Quest Journal ✓'
+      rv.className = 'ops-review' + (have && !open ? ' clear' : ''); rv.dataset.open = String(open)
+      rv.setAttribute('aria-label', have ? (open ? 'Review ' + open + ' unchecked roster changes in the Quest Journal' : 'Quest Journal: all recent changes reviewed') : 'Open the Quest Journal')
+    }
     abox.textContent = ''
     if (!out.attention.length) { abox.appendChild(el('div', 'ops-allclear', '✓ No operational issues detected')); return out }
     var list = el('div', 'ops-list'); list.setAttribute('role', 'list')

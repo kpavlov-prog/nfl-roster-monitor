@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- PWA: manifest, icons and service worker (paths relative to this page) -->
+<link rel="manifest" href="../manifest.webmanifest" />
+<meta name="theme-color" content="#4f46e5" />
+<link rel="icon" href="../icons/icon.svg" type="image/svg+xml" />
+<link rel="icon" href="../icons/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="Roster Monitor" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+<script src="../pwa.js" defer></script>
+<script src="../timezone.js"></script>
+<script src="../watchlist.js"></script>
+<script src="../severity.js"></script>
+<script src="journal.js"></script>
+<title>Roster Quest Journal - Roster Monitor</title>
+<style>
+:root{--bg:#081226;--text:#111827;--muted:#64748b;--line:#eef2f7;--amber:#f59e0b}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:radial-gradient(circle at top left,rgba(37,99,235,.22),transparent 32%),var(--bg);color:#fff;min-height:100vh}
+.container{max-width:1500px;margin:0 auto;padding:28px 24px 40px}
+.top-nav{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.journal{max-width:1120px}
+/* header: the quest log */
+.j-eyebrow{display:inline-block;padding:4px 9px;border-radius:6px;background:rgba(245,158,11,.14);color:#fcd34d;font-size:11px;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+h1{margin:8px 0 0;font-size:30px;letter-spacing:.04em;text-transform:uppercase}
+.j-flavor{margin-top:4px;color:#94a3b8;font-size:14px;letter-spacing:.04em}
+.j-stats{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 28px;margin-top:14px}
+.j-count b{display:block;font-size:26px;line-height:1.1;font-variant-numeric:tabular-nums}.j-count span{color:#94a3b8;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.j-count.remaining b{color:#fcd34d}.j-count.done b{color:#86efac}
+.j-progress{flex:1 1 320px;min-width:240px}
+.j-progress .lbl{display:flex;justify-content:space-between;gap:10px;color:#cbd5e1;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.bar{margin-top:6px;height:10px;border-radius:6px;background:rgba(255,255,255,.10);overflow:hidden;border:1px solid rgba(255,255,255,.08)}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#16a34a,#22c55e);transition:width .3s ease-out}
+.j-scope{margin-top:6px;color:#94a3b8;font-size:12px}
+.j-scope.filtered{color:#fde68a}
+.j-note{margin-top:8px;color:#94a3b8;font-size:12px}
+/* sticky journal toolbar */
+.j-toolbar{position:sticky;top:0;z-index:30;margin:14px -10px 0;padding:8px 10px;display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:rgba(8,18,38,.94);border-bottom:1px solid rgba(255,255,255,.10)}
+@supports (backdrop-filter:blur(6px)){.j-toolbar{background:rgba(8,18,38,.82);backdrop-filter:blur(8px)}}
+.seg{display:inline-flex;border:1px solid rgba(255,255,255,.18);border-radius:10px;overflow:hidden}
+.seg button{min-height:40px;padding:6px 9px;border:none;border-right:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06);color:#e2e8f0;font:800 13px Arial,sans-serif;cursor:pointer}
+.seg button:last-child{border-right:none}.seg button[aria-pressed="true"]{background:#fff;color:#0f172a}
+.j-toolbar select{min-height:40px;padding:6px 8px;border-radius:10px;border:none;font:700 13px Arial,sans-serif;color:var(--text);background:#fff;max-width:136px}
+.j-toolbar select:disabled{opacity:.55}
+.j-toolbar label.chk{display:inline-flex;align-items:center;gap:6px;color:#e2e8f0;font-size:13px;font-weight:700;min-height:40px}
+.j-toolbar .spacer{flex:1}
+.kbd-btn{margin-left:10px;min-height:30px;padding:3px 10px;vertical-align:1px;border-radius:10px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#e2e8f0;font:800 13px Arial,sans-serif;cursor:pointer}
+.seg button:focus-visible,.j-toolbar select:focus-visible,.kbd-btn:focus-visible,.j-toolbar input:focus-visible{outline:3px solid #fcd34d;outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.kbd-help{margin-top:8px;padding:10px 14px;border-radius:12px;background:#0f172a;border:1px solid rgba(255,255,255,.12);color:#cbd5e1;font-size:13px}
+.kbd-help kbd{display:inline-block;min-width:22px;padding:1px 6px;margin-right:4px;border-radius:5px;border:1px solid #475569;background:#1e293b;color:#fff;font:800 12px Arial,sans-serif;text-align:center}
+.kbd-help ul{margin:4px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px}
+/* board + groups */
+.board{margin-top:12px;background:#fff;color:var(--text);border-radius:14px;overflow:hidden;border:1px solid #e5e7eb}
+.grp-head{display:flex;align-items:center;gap:8px;padding:8px 14px;background:#f1f5f9;border-top:1px solid #e5e7eb;font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#334155}
+.board>.grp-head:first-child{border-top:none}
+.grp-head .n{color:var(--muted);font-weight:700}
+.grp-head.priority{color:#9f1239;background:#fff5f6}
+details.completed{border-top:1px solid #e5e7eb}
+details.completed>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:9px 14px;background:#f8fafc;font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#166534}
+details.completed>summary::-webkit-details-marker{display:none}
+details.completed>summary::after{content:"▾";margin-left:auto;color:#64748b}details.completed[open]>summary::after{content:"▴"}
+details.completed>summary:focus-visible{outline:3px solid #2563eb;outline-offset:-3px}
+/* quest entry: compact (two lines + actions on the right) */
+.quest{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:4px 14px;align-items:center;padding:9px 14px 9px 16px;border-top:1px solid var(--line);border-left:3px solid #cbd5e1;transition:opacity .2s,background-color .2s;scroll-margin-top:var(--jt-h,64px)}
+.quest.lv-high{border-left-color:#e11d48}.quest.lv-important{border-left-color:#f59e0b}.quest.lv-info{border-left-color:#64748b}
+.quest.active{background:#fffbeb;box-shadow:inset 0 0 0 1px rgba(245,158,11,.55)}
+.quest:focus{outline:none}.quest:focus-visible{box-shadow:inset 0 0 0 2px #f59e0b}
+.q-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;min-width:0;font-size:12px;color:#475569}
+.q-kind{font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:#64748b}
+.q-lg{padding:1px 7px;border-radius:999px;background:#eef2ff;color:#3730a3;font-size:11px;font-weight:900}
+.q-team{display:inline-flex;align-items:center;gap:6px;min-width:0;font-weight:800;color:#334155;max-width:320px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.q-team img,.q-noimg{width:18px;height:18px;object-fit:contain;flex:none}
+.q-noimg{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#e2e8f0;color:#475569;font:900 10px/1 Arial,sans-serif}
+.q-time{margin-left:auto;color:#64748b;font-variant-numeric:tabular-nums;white-space:nowrap}
+.q-main{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px;min-width:0;margin-top:3px}
+.q-pos{color:#64748b;font-size:12px;font-weight:700;margin-left:6px}
+.q-actions{grid-column:2;grid-row:1/3;display:flex;align-items:center;justify-content:flex-end;gap:6px}
+.q-btn{display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:0 10px;border-radius:8px;border:1px solid #cbd5e1;background:#fff;color:#1e3a8a;font:800 12px Arial,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+.q-btn:hover{background:#f1f5f9}.q-btn:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+.q-btn.complete{border-color:#86efac;color:#166534;background:#f0fdf4}.q-btn.complete:hover{background:#dcfce7}
+.q-btn.next{border-color:#15803d;background:#16a34a;color:#fff}.q-btn.next:hover{background:#15803d}
+.q-btn.restore{color:#475569}
+/* the primary workflow button lives on the active quest only; other rows keep a quiet Complete */
+.quest .q-btn.next{display:none}.quest.active:not(.done) .q-btn.next{display:inline-flex}.quest.active:not(.done) .q-btn.complete{display:none}
+.q-btn.link{border-color:transparent;background:none;color:#1d4ed8;padding:0 6px}.q-btn.link:hover{background:#eff6ff}
+/* the journal scratch: a tapered, slightly slanted pen stroke drawn across the name and the description */
+.q-strike{position:relative;display:inline-block;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;vertical-align:bottom;padding:0 2px}
+.q-name{font-size:15px;font-weight:900;color:#0f172a}
+.q-desc{font-size:13px;color:#334155}
+.q-strike::after{content:"";position:absolute;left:0;right:0;top:calc(50% - 1px);height:3px;border-radius:2px;background:#475569;
+  clip-path:polygon(0 45%,8% 25%,55% 10%,100% 0,100% 85%,60% 100%,6% 80%,0 70%);transform-origin:left center;transform:rotate(-1.2deg) scaleX(0);transition:transform .22s ease-out}
+.q-desc.q-strike::after{height:2px;background:#64748b;transform:rotate(.6deg) scaleX(0)}
+.quest.done .q-strike::after{transform:rotate(-1.2deg) scaleX(1)}
+.quest.done .q-desc.q-strike::after{transform:rotate(.6deg) scaleX(1)}
+.quest.done{opacity:.62;filter:saturate(.35)}
+.quest.done .q-name,.quest.done .q-desc{color:#64748b}
+.q-stamp{display:none;align-items:center;gap:4px;padding:2px 8px;border:1.5px solid #16a34a;border-radius:6px;color:#15803d;font:900 11px/1.35 Arial,sans-serif;letter-spacing:.08em;transform:rotate(-2deg) scale(.9);opacity:0;transition:opacity .2s,transform .2s}
+.quest.done .q-stamp{display:inline-flex;opacity:.9;transform:rotate(-2deg) scale(1)}
+.cleared{padding:34px 18px;text-align:center;color:#166534}
+.cleared .emblem{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:2px solid #16a34a;font-size:22px;font-weight:900}
+.cleared h2{margin:10px 0 4px;font-size:18px;letter-spacing:.1em}.cleared p{margin:0;color:#475569;font-size:14px}
+.empty{padding:16px 14px;color:var(--muted);font-size:14px}
+/* team progress cards */
+.teams-sum{margin-top:14px}
+.ts-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;color:#cbd5e1;font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
+.ts-head .seg button{min-height:28px;padding:2px 9px;font-size:12px}
+.ts-head .ts-scope{text-transform:none;letter-spacing:0;font-weight:700;color:#94a3b8}
+.ts-grid{margin-top:8px;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
+.tcard{position:relative;display:flex;flex-direction:column;gap:3px;min-width:0;padding:7px 10px 7px 12px;border-radius:10px;border:1px solid #e5e7eb;background:#fff;color:var(--text);text-align:left;font:inherit;cursor:pointer}
+.tcard:hover{border-color:#cbd5e1}.tcard:focus-visible{outline:3px solid #fcd34d;outline-offset:2px}
+.tcard.on{border-color:#f59e0b;box-shadow:0 0 0 1px #f59e0b inset;background:#fffbeb}
+.tc-top{display:flex;align-items:center;gap:6px;min-width:0;font-size:13px;font-weight:900}
+.tc-top img,.tc-top .q-noimg{width:18px;height:18px;flex:none}
+.tc-name{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.tc-lg{margin-left:auto;flex:none;padding:0 6px;border-radius:999px;background:#eef2ff;color:#3730a3;font-size:10px;font-weight:900}
+.tc-line{display:flex;justify-content:space-between;gap:6px;font-size:12px;color:#475569;white-space:nowrap}.tc-n,.tc-pct{font-variant-numeric:tabular-nums}.tc-pct{color:#64748b;font-weight:700}
+.tcard.has-att::before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:3px;border-radius:0 3px 3px 0;background:#f59e0b}
+.tc-att::before{content:"";display:inline-block;width:6px;height:6px;margin-right:5px;border-radius:50%;background:#f59e0b;vertical-align:1px}
+.tc-att{font-weight:800;color:#b45309}.tc-clear{color:#64748b}
+.tc-bar{height:6px;border-radius:4px;background:#eef2f7;overflow:hidden}.tc-bar i{display:block;height:100%;background:#22c55e;transition:width .3s}
+.tcard.complete{background:#f0fdf4;border-color:#bbf7d0}.tcard.complete .tc-name{color:#166534}
+.tc-done{color:#15803d;font-weight:900;letter-spacing:.06em}
+.ts-more{margin-top:6px;min-height:30px;padding:3px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#e2e8f0;font:800 12px Arial,sans-serif;cursor:pointer}
+/* attention reason badges + source pill */
+.q-reason{display:inline-flex;align-items:center;padding:1px 6px;border-radius:6px;border:1px solid #fcd34d;background:#fffbeb;color:#92400e;font:900 10px/1.4 Arial,sans-serif;letter-spacing:.05em}
+.q-reason.r-new{border-color:#bfdbfe;background:#eff6ff;color:#1e40af}.q-reason.r-unverified,.q-reason.r-sourceIssue{border-color:#fda4af;background:#fff1f2;color:#9f1239}
+.q-reason.r-watched{border-color:#e2e8f0;background:#f8fafc;color:#475569}
+.q-src{display:inline-flex;align-items:center;gap:3px;min-height:22px;padding:0 7px;border-radius:999px;border:1px solid #bfdbfe;background:#eff6ff;color:#1d4ed8;font:900 11px Arial,sans-serif;letter-spacing:.03em;text-decoration:none;vertical-align:2px;margin-left:6px}
+.q-src.espn{border-color:#fecaca;background:#fff1f2;color:#b91c1c}
+.q-src:hover{filter:brightness(.96)}.q-src:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+.quest.done .q-src{opacity:.7}
+.q-raw{margin-left:6px;color:#64748b;font:700 11px Arial,sans-serif;text-decoration:underline dotted;text-underline-offset:2px;vertical-align:1px}
+.q-raw:hover{color:#334155}.q-raw:focus-visible{outline:2px solid #2563eb;outline-offset:2px}
+.cleared .continue{margin-top:12px;min-height:36px;padding:0 14px;border-radius:10px;border:1px solid #15803d;background:#16a34a;color:#fff;font:900 13px Arial,sans-serif;cursor:pointer}
+.cleared .continue:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+.team-chip{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px;padding:7px 10px;border-radius:10px;border:1px solid #f59e0b;background:#fffbeb;color:#78350f;font-size:13px;font-weight:700}
+.team-chip[hidden]{display:none}.team-chip b{color:#0f172a}.team-chip button{margin-left:auto;min-height:30px;padding:2px 12px;border-radius:8px;border:1px solid #d97706;background:#fff;color:#92400e;font:900 12px Arial,sans-serif;cursor:pointer}
+.team-chip button:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+@media (prefers-reduced-motion: reduce){.q-strike::after,.bar i,.quest,.q-stamp{transition:none}}
+@media(max-width:1000px){.quest{grid-template-columns:minmax(0,1fr) auto}}
+@media(max-width:700px){
+  .container{padding:20px 12px 32px}h1{font-size:24px}
+  .j-toolbar{position:static;margin:12px 0 0;padding:0;background:none;border:none;backdrop-filter:none}
+  .quest{grid-template-columns:minmax(0,1fr)}.q-actions{grid-column:1;grid-row:auto;flex-wrap:wrap;margin-top:4px}
+  .q-team{max-width:180px}
+  .ts-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.tcard{padding:6px 8px 6px 10px}.tc-top{font-size:12px}.tc-lg{display:none}
+}
+</style>
+<link rel="stylesheet" href="../theme.css" />
+</head>
+
+<body>
+<div class="container">
+<nav class="top-nav" aria-label="Roster Monitor" data-nav-root="../" data-nav-current="">
+  <a class="nav-card" href="../">Sports Hub</a>
+  <a class="nav-card" href="../lookup/">Player Lookup</a>
+</nav>
+<script src="../nav.js"></script>
+
+<main class="journal">
+  <span class="j-eyebrow">Roster review</span>
+  <h1>Roster Quest Journal</h1>
+  <div class="j-flavor">Investigate. Verify. Complete. <button type="button" class="kbd-btn" id="kbdBtn" aria-expanded="false" aria-controls="kbdHelp" title="Keyboard shortcuts" aria-label="Keyboard shortcuts">Keyboard shortcuts ?</button></div>
+  <div class="j-stats" aria-live="polite">
+    <div class="j-count remaining"><b id="jRemaining">–</b><span>quests remaining</span></div>
+    <div class="j-count done"><b id="jDone">–</b><span>completed</span></div>
+    <div class="j-progress">
+      <div class="lbl"><span>Quest progress</span><span id="jPct">–</span></div>
+      <div class="bar" role="progressbar" aria-label="Quest progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="jBar"><i></i></div>
+      <div class="j-scope" id="jScope">Loading…</div>
+    </div>
+  </div>
+  <div class="j-note" id="jNote"></div>
+
+  <section class="teams-sum" aria-labelledby="tsTitle">
+    <div class="ts-head"><span id="tsTitle">Today's team progress</span>
+      <div class="seg" role="group" aria-label="Team progress scope"><button type="button" data-board="">Today</button><button type="button" data-board="14d">Last 14 days</button></div>
+      <span class="ts-scope" id="tsNote"></span></div>
+    <div class="ts-grid" id="teamGrid" role="list"></div>
+  </section>
+
+  <div class="j-toolbar" id="jToolbar" role="group" aria-label="Journal filters">
+    <div class="seg" role="group" aria-label="Show">
+      <button type="button" data-status="attention">Needs attention</button><button type="button" data-status="unchecked">All unchecked</button><button type="button" data-status="completed">Completed</button><button type="button" data-status="all">All</button>
+    </div>
+    <label class="sr-only" for="fLeague">League</label><select id="fLeague"><option value="">All leagues</option></select>
+    <label class="sr-only" for="fLevel">Severity</label><select id="fLevel"><option value="">All severities</option><option value="high">HIGH</option><option value="important">IMPORTANT</option><option value="info">INFO</option></select>
+    <label class="sr-only" for="fTeam">Team</label><select id="fTeam" title="Choose a league first"><option value="">All teams</option></select>
+    <label class="sr-only" for="fType">Change type</label><select id="fType"><option value="">All change types</option></select>
+    <label class="chk" title="Watched teams only"><input type="checkbox" id="fWatched" aria-label="Watched teams only" /> Watched only</label>
+    <span class="spacer"></span>
+    <span class="tz-control"><label for="tzSelect" class="sr-only">Time zone</label><select id="tzSelect" data-tz-select title="Time zone"><option value="GMT">GMT</option><option value="EST">EST</option></select></span>
+  </div>
+  <div class="kbd-help" id="kbdHelp" hidden>
+    <strong>Keyboard shortcuts</strong> (not while typing in a field)
+    <ul><li><kbd>C</kbd>Complete &amp; next</li><li><kbd>J</kbd><kbd>↓</kbd>Next quest</li><li><kbd>K</kbd><kbd>↑</kbd>Previous quest</li><li><kbd>Enter</kbd>Investigate</li><li><kbd>U</kbd>Undo last completion</li><li><kbd>?</kbd>Show / hide this help</li></ul>
+  </div>
+
+  <div class="team-chip" id="teamChip" hidden></div>
+  <div class="board" id="board" aria-live="off"><div class="empty">Loading roster changes…</div></div>
+</main>
+</div>
+
+<script>
+(function () {
+  'use strict'
+  var W = window.RosterWatch, S = window.RosterSeverity, J = window.RosterJournal, T = window.RosterTime
+  var BASE = '../', HOLD_MS = 650
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  var st = { quests: [], f: J.readFilters(location.search), active: null, undo: [], missing: [], truncated: [], loaded: false }
+  var perf = document.documentElement.dataset
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined && text !== null) e.textContent = text; return e }
+  function offset() { return T && T.offsetMinutes ? T.offsetMinutes() : 0 }
+  function zone() { return T ? T.get() : 'GMT' }
+  function getJson(p) { return fetch(p + '?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error(p + ' ' + r.status); return r.json() }) }
+
+  // ---------------------------------------------------------------- checked state: the league pages' own storage
+  function setChecked(q, value) {
+    var set = W.readChecked(localStorage, q.league)
+    if (value) set.add(q.id); else set.delete(q.id)
+    try { localStorage.setItem(W.checkedKey(q.league), JSON.stringify(Array.from(set))) } catch (e) { /* storage full / blocked: state stays as shown */ }
+    q.checked = value
+  }
+  function refreshChecked() {
+    var sets = {}; J.KEYS.forEach(function (k) { sets[k] = W.readChecked(localStorage, k) })
+    st.quests.forEach(function (q) { q.checked = sets[q.league].has(q.id) })
+  }
+
+  // ---------------------------------------------------------------- filters
+  function filterArgs() { var f = st.f; return { league: f.league, level: f.level, team: f.league ? f.team : '', type: f.type, watchedOnly: f.watchedOnly, watched: W.read(localStorage) } }
+  function scoped() { return J.scope(st.quests, filterArgs()) }
+  function saveFilters() { history.replaceState(history.state, '', location.pathname + J.writeFilters(st.f)) }
+  function fillSelect(sel, options, value) {
+    var keep = sel.options[0]; sel.textContent = ''; sel.appendChild(keep)
+    options.forEach(function (o) { var op = el('option', null, o[1]); op.value = o[0]; sel.appendChild(op) })
+    sel.value = options.some(function (o) { return o[0] === value }) ? value : ''
+  }
+  function buildFilters() {
+    var f = st.f
+    fillSelect(document.getElementById('fLeague'), J.KEYS.filter(function (k) { return st.quests.some(function (q) { return q.league === k }) }).map(function (k) { return [k, J.LABEL[k]] }), f.league)
+    f.league = document.getElementById('fLeague').value
+    var teams = {}; st.quests.forEach(function (q) { if (q.league === f.league && q.teamCode) teams[q.teamCode] = q.teamName })
+    var tSel = document.getElementById('fTeam')
+    fillSelect(tSel, Object.keys(teams).sort(function (a, b) { return teams[a].localeCompare(teams[b]) }).map(function (c) { return [c, teams[c]] }), f.team)
+    tSel.disabled = !f.league; tSel.title = f.league ? 'Team' : 'Choose a league first'; f.team = f.league ? tSel.value : ''
+    var types = {}; st.quests.forEach(function (q) { if (q.type) types[q.type] = 1 })
+    fillSelect(document.getElementById('fType'), Object.keys(types).sort().map(function (t) { return [t, t.charAt(0).toUpperCase() + t.slice(1)] }), f.type)
+    f.type = document.getElementById('fType').value
+    document.getElementById('fLevel').value = f.level
+    document.getElementById('fWatched').checked = f.watchedOnly
+    document.querySelectorAll('.seg button[data-status]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.status === f.status)) })
+    document.querySelectorAll('.seg button[data-board]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.board === (f.board || ''))) })
+  }
+  function onFilter() { st.f.league = document.getElementById('fLeague').value; st.f.team = document.getElementById('fTeam').value; st.f.level = document.getElementById('fLevel').value
+    st.f.type = document.getElementById('fType').value; st.f.watchedOnly = document.getElementById('fWatched').checked; buildFilters(); saveFilters(); st.active = null; render() }
+  ;['fLeague', 'fTeam', 'fLevel', 'fType', 'fWatched'].forEach(function (id) { document.getElementById(id).addEventListener('change', function () { if (id === 'fLeague') st.f.team = ''; onFilter() }) })
+  document.querySelectorAll('.seg button[data-status]').forEach(function (b) { b.addEventListener('click', function () { st.f.status = b.dataset.status; buildFilters(); saveFilters(); st.active = null; render() }) })
+  document.querySelectorAll('.seg button[data-board]').forEach(function (b) { b.addEventListener('click', function () { st.f.board = b.dataset.board; buildFilters(); saveFilters(); renderTeams() }) })   // board only: the list is unchanged
+  function clearTeam() { st.f.team = ''; buildFilters(); saveFilters(); st.active = null; render() }
+
+  // ---------------------------------------------------------------- header: counts + progress (for the filtered set when filters are on)
+  function renderHeader() {
+    var list = scoped(), p = J.progress(list), all = J.progress(st.quests)
+    document.getElementById('jRemaining').textContent = String(p.remaining)
+    document.getElementById('jDone').textContent = String(p.done)
+    document.getElementById('jPct').textContent = p.pct + '% reviewed'
+    var bar = document.getElementById('jBar'); bar.firstElementChild.style.width = p.pct + '%'; bar.setAttribute('aria-valuenow', String(p.pct)); bar.setAttribute('aria-valuetext', p.done + ' of ' + p.total + ' reviewed')
+    var sc = document.getElementById('jScope')
+    if (J.filtersActive(filterArgs())) {
+      var parts = []; if (st.f.league) parts.push(J.LABEL[st.f.league]); if (st.f.team) parts.push(document.getElementById('fTeam').selectedOptions[0].textContent)
+      if (st.f.level) parts.push(st.f.level.toUpperCase()); if (st.f.type) parts.push(st.f.type); if (st.f.watchedOnly) parts.push('watched teams')
+      sc.className = 'j-scope filtered'; sc.textContent = 'Reviewed ' + p.done + ' / ' + p.total + ' in the filtered set (' + parts.join(' · ') + ') — all changes: ' + all.done + ' / ' + all.total
+    } else { sc.className = 'j-scope'; sc.textContent = 'Reviewed ' + p.done + ' / ' + p.total + ' · all leagues, last 14 days' }
+    perf.jRemaining = String(p.remaining); perf.jDone = String(p.done); perf.jTotal = String(p.total)
+  }
+
+  // ---------------------------------------------------------------- quest cards (textContent only)
+  function card(q) {
+    var a = el('article', 'quest lv-' + q.level + (q.checked ? ' done' : '') + (q.key === st.active ? ' active' : ''))
+    a.dataset.key = q.key; a.tabIndex = -1; a.setAttribute('aria-label', q.player + ': ' + q.desc + ', ' + q.teamName + ' (' + q.leagueLabel + '), ' + S.label(q.level) + (q.checked ? ', completed' : ', open'))
+    a.addEventListener('click', function (e) { if (!e.target.closest('a,button')) setActive(q.key, false) })
+    var top = el('div', 'q-top')
+    top.appendChild(el('span', 'ui-badge ' + (q.level === 'high' ? 'high' : q.level === 'important' ? 'warn' : 'info'), S.label(q.level)))
+    q.reasons.filter(function (r) { return r !== 'high' }).slice(0, 2).forEach(function (r) { var b = el('span', 'q-reason r-' + r, J.REASON_LABEL[r]); b.title = REASON_TIP[r]; top.appendChild(b) })   // HIGH is already the severity badge
+    top.appendChild(el('span', 'q-kind', q.checked ? 'Quest' : q.attention ? 'Priority quest' : 'Quest'))
+    top.appendChild(el('span', 'q-lg', q.leagueLabel))
+    var team = el('span', 'q-team')
+    var initial = function () { var x = el('span', 'q-noimg', ((q.teamName || '').match(/[A-Za-z0-9]/) || [''])[0].toUpperCase()); x.setAttribute('aria-hidden', 'true'); return x }
+    if (q.logo) { var img = el('img'); img.alt = ''; img.loading = 'lazy'; img.width = 18; img.height = 18; img.addEventListener('error', function () { if (img.parentNode) img.replaceWith(initial()) }); img.src = q.logo; team.appendChild(img) } else team.appendChild(initial())
+    team.appendChild(document.createTextNode(q.teamName)); team.title = q.teamName; top.appendChild(team)
+    var stamp = el('span', 'q-stamp', '✓ COMPLETE'); top.appendChild(stamp)
+    top.appendChild(el('span', 'q-time', J.when(q.ms, offset(), zone())))
+    a.appendChild(top)
+    var main = el('div', 'q-main')
+    var name = el('span', 'q-strike q-name', q.player || '(no name)'); name.title = q.player
+    main.appendChild(name)
+    var srcSlot = el('span', 'q-srcslot'); srcSlot.dataset.team = q.league + '|' + q.teamCode; main.appendChild(srcSlot); fillSource(srcSlot, q)
+    if (q.position) main.appendChild(el('span', 'q-pos', q.position))
+    var desc = el('span', 'q-strike q-desc', q.desc); desc.title = q.desc; main.appendChild(desc)
+    a.appendChild(main)
+    var act = el('div', 'q-actions')
+    var inv = el('a', 'q-btn link', 'Investigate'); inv.href = J.lookupHref(BASE, q); inv.addEventListener('click', function () { if (!q.checked) { st.active = q.key; remember(q.key) } }); inv.setAttribute('aria-label', 'Investigate ' + q.player + ' in Player Lookup'); act.appendChild(inv)
+    var ros = el('a', 'q-btn link', 'Team Roster'); ros.href = J.rosterHref(BASE, q); ros.addEventListener('click', function () { if (!q.checked) { st.active = q.key; remember(q.key) } }); ros.setAttribute('aria-label', q.teamName + ' roster'); act.appendChild(ros)
+    if (q.checked) {
+      var re = el('button', 'q-btn restore', 'Restore'); re.type = 'button'; re.setAttribute('aria-label', 'Mark ' + q.player + ' unchecked'); re.addEventListener('click', function () { restore(q) }); act.appendChild(re)
+    } else {
+      var c1 = el('button', 'q-btn complete', '✓ Complete'); c1.type = 'button'; c1.setAttribute('aria-label', 'Complete: ' + q.player); c1.addEventListener('click', function () { complete(q, false) }); act.appendChild(c1)
+      var c2 = el('button', 'q-btn next', '✓ Complete & Next'); c2.type = 'button'; c2.setAttribute('aria-label', 'Complete ' + q.player + ' and go to the next quest'); c2.addEventListener('click', function () { complete(q, true) }); act.appendChild(c2)
+    }
+    a.appendChild(act)
+    return a
+  }
+  var REASON_TIP = { new: 'New addition to the roster', availability: 'Roster status changed to or from a non-active status', statusMissing: 'The source gave no status for this player',
+    unverified: 'The team\'s last check is held for verification (suspicious drop)', sourceIssue: 'The team\'s last roster check reported a source issue', watched: 'On your watched teams' }
+  // ---------------- recorded roster source per team (data/<league>/latest/<TEAM>.json "url"): loaded when a quest of the team is on screen
+  var sources = {}, sourceWaits = {}, srcQueue = [], srcBusy = 0
+  function fillSource(slot, q) {
+    var k = q.league + '|' + q.teamCode, s = sources[k]
+    if (s === undefined) { if (q.teamCode) srcObserver && srcObserver.observe(slot); return }
+    slot.textContent = ''; if (!s) return
+    // team-level source (the roster this team was checked against) - labelled as such, never as a player page
+    // a human page is the review button; a machine-readable feed is only a quiet "Raw source" link (never called a roster / team page)
+    var a = s.raw ? el('a', 'q-raw', 'Raw source') : el('a', 'q-src' + (s.provider === 'ESPN' ? ' espn' : ''), s.label + ' ↗'); a.href = s.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.dataset.level = s.level
+    a.title = s.raw ? 'Raw roster data (machine-readable ' + (s.name || 'feed') + ') the monitor checks ' + q.teamName + ' against - for debugging, not a review page'
+      : (s.provider === 'Official' ? 'Official team roster page' : 'ESPN team page') + (s.name ? ' - ' + s.name : '') + ' - ' + q.teamName + '. Team-level source, not a ' + q.player + ' profile'
+    a.setAttribute('aria-label', (s.raw ? 'Open raw roster data for ' : s.provider === 'Official' ? 'Open official roster for ' : 'Open ESPN team page for ') + q.teamName + (s.raw ? ' (opens in a new tab)' : ' (team source for ' + q.player + ', opens in a new tab)'))
+    // opening the source selects this quest (so C on return completes the one just verified) - it never completes, advances or filters
+    a.addEventListener('click', function (e) { e.stopPropagation(); if (!q.checked && st.active !== q.key) setActive(q.key, false); remember(q.key) })
+    slot.appendChild(a)
+  }
+  function wantSource(k) {
+    if (sources[k] !== undefined || sourceWaits[k]) return
+    sourceWaits[k] = true; srcQueue.push(k); pumpSources()
+  }
+  function pumpSources() {
+    while (srcBusy < 4 && srcQueue.length) {
+      var k = srcQueue.shift(), parts = k.split('|'); srcBusy++
+      getJson(BASE + 'data/' + parts[0] + '/latest/' + encodeURIComponent(parts[1]) + '.json').then(function (k) { return function (d) {
+        var s = d && J.source(d.url); sources[k] = s ? { url: s.url, provider: s.provider, label: s.label, level: s.level, raw: s.raw, name: String(d.source || '').slice(0, 60) } : null } }(k))
+        .catch(function (k) { return function () { sources[k] = null } }(k))
+        .then(function (k) { return function () { srcBusy--; document.querySelectorAll('.q-srcslot[data-team="' + CSS.escape(k) + '"]').forEach(function (slot) { var q = byKey()[slot.closest('.quest').dataset.key]; if (q) fillSource(slot, q) }); perf.jSources = String(Object.keys(sources).length); pumpSources() } }(k))
+    }
+  }
+  var srcObserver = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { srcObserver.unobserve(e.target); wantSource(e.target.dataset.team) } }) }, { rootMargin: '300px' }) : null
+  function byKey() { var m = {}; st.quests.forEach(function (q) { m[q.key] = q }); return m }
+
+  // ---------------- team progress cards
+  var showAllTeams = false
+  function renderTeams() {
+    // the board counts every change of the day (site time zone), whatever the list filters are: "8 / 12 checked" is always the team's whole day
+    var day = st.f.board !== '14d', from = day ? J.todayStart(Date.now(), offset()) : 0
+    var grid = document.getElementById('teamGrid'), list = day ? J.scope(st.quests, { fromMs: from }) : st.quests, teams = J.teamProgress(list), on = st.f.league && st.f.team ? st.f.league + '|' + st.f.team : ''
+    grid.textContent = ''
+    document.getElementById('tsTitle').textContent = day ? 'Today\'s team progress' : 'Team progress · last 14 days'
+    var p = J.progress(list)
+    document.getElementById('tsNote').textContent = day ? (teams.length ? J.when(from, offset(), zone()).replace(/ \d\d:\d\d /, ' · from 00:00 ') + ' · ' + teams.length + ' team' + (teams.length === 1 ? '' : 's') + ' · ' + p.done + ' / ' + p.total + ' checked today' : 'No roster changes yet today (' + zone() + ')')
+      : teams.length + ' teams · ' + p.done + ' / ' + p.total + ' checked'
+    perf.jDayTotal = String(p.total); perf.jDayDone = String(p.done)
+    var first = window.matchMedia && window.matchMedia('(max-width: 700px)').matches ? 6 : 12   // phones: one screen of cards, then "Show all"
+    var shown = showAllTeams ? teams : teams.slice(0, first)
+    if (on && !shown.some(function (t) { return t.key === on })) shown = shown.concat(teams.filter(function (t) { return t.key === on }))   // the filtered team stays on the board while its % changes
+    shown.forEach(function (t) {
+      var b = el('button', 'tcard' + (t.complete ? ' complete' : '') + (t.attention ? ' has-att' : '') + (t.key === on ? ' on' : '')); b.type = 'button'; b.setAttribute('role', 'listitem'); b.dataset.team = t.key
+      b.setAttribute('aria-pressed', String(t.key === on))
+      b.setAttribute('aria-label', t.teamName + ' (' + t.leagueLabel + '): ' + t.done + ' of ' + t.total + ' checked ' + (day ? 'today' : 'in 14 days') + (t.complete ? ', complete' : ', ' + (t.attention ? t.attention + ' need attention' : 'priority clear')) + (t.key === on ? '. Journal filtered to this team; press to clear the team filter' : '. Press to filter the journal to this team'))
+      var top = el('div', 'tc-top')
+      if (t.logo) { var img = el('img'); img.alt = ''; img.loading = 'lazy'; img.width = 18; img.height = 18; img.src = t.logo; img.addEventListener('error', function () { img.remove() }); top.appendChild(img) }
+      top.appendChild(el('span', 'tc-name', (t.complete ? '✓ ' : '') + t.teamName)); top.appendChild(el('span', 'tc-lg', t.leagueLabel)); b.appendChild(top)
+      var l1 = el('div', 'tc-line'); l1.appendChild(el('span', 'tc-n', t.done + ' / ' + t.total + ' checked')); l1.appendChild(el('span', 'tc-pct', t.pct + '%')); b.appendChild(l1)
+      var bar = el('div', 'tc-bar'), fill = el('i'); fill.style.width = t.pct + '%'; bar.appendChild(fill); b.appendChild(bar)
+      var l2 = el('div', 'tc-line tc-state'); l2.appendChild(t.complete ? el('span', 'tc-done', 'COMPLETE') : t.attention ? el('span', 'tc-att', t.attention + ' need attention') : el('span', 'tc-clear', 'Priority clear')); b.appendChild(l2)
+      b.addEventListener('click', function () {
+        if (t.key === on) { clearTeam(); return }
+        st.f.league = t.league; st.f.team = t.teamCode   // a team code only means something within its league; status, severity, type and watched stay as they are
+        buildFilters(); saveFilters(); st.active = null; render()
+      })
+      grid.appendChild(b)
+    })
+    if (teams.length > first) { var m = el('button', 'ts-more', showAllTeams ? 'Show fewer teams' : 'Show all ' + teams.length + ' teams'); m.type = 'button'; m.addEventListener('click', function () { showAllTeams = !showAllTeams; renderTeams() }); grid.appendChild(m) }
+    perf.jTeams = String(teams.length)
+    renderChip()
+  }
+  function renderChip() {
+    var chip = document.getElementById('teamChip'), q = st.f.league && st.f.team ? st.quests.filter(function (x) { return x.league === st.f.league && x.teamCode === st.f.team })[0] : null
+    chip.textContent = ''; chip.hidden = !(st.f.league && st.f.team); if (chip.hidden) return
+    chip.appendChild(document.createTextNode('Team filter: ')); chip.appendChild(el('b', null, (q ? q.teamName : st.f.team) + ' (' + J.LABEL[st.f.league] + ')'))
+    var b = el('button', null, '✕ Clear team filter'); b.type = 'button'; b.id = 'clearTeam'; b.setAttribute('aria-label', 'Clear team filter (keeps the other filters)'); b.addEventListener('click', clearTeam); chip.appendChild(b)
+  }
+  function group(box, cls, title, list) {
+    var h = el('div', 'grp-head ' + cls); h.appendChild(document.createTextNode(title)); h.appendChild(el('span', 'n', '(' + list.length + ')')); box.appendChild(h)
+    var l = el('div'); l.setAttribute('role', 'list'); l.setAttribute('aria-label', title)
+    list.forEach(function (q) { var c = card(q); c.setAttribute('role', 'listitem'); l.appendChild(c) }); box.appendChild(l)
+  }
+  function completedSection(box, list, open) {
+    var d = el('details', 'completed'); d.open = !!open
+    var s = el('summary', null, '✓ Completed quests'); s.appendChild(el('span', 'n', '(' + list.length + ')')); d.appendChild(s)
+    var filled = false, fill = function () { if (filled) return; filled = true; var l = el('div'); l.setAttribute('role', 'list'); l.setAttribute('aria-label', 'Completed quests'); list.forEach(function (q) { var c = card(q); c.setAttribute('role', 'listitem'); l.appendChild(c) }); d.appendChild(l) }
+    if (open) fill(); d.addEventListener('toggle', function () { if (d.open) fill() })   // built only when opened: hundreds of rows stay cheap
+    box.appendChild(d)
+  }
+  function render() {
+    var t0 = performance.now(), box = document.getElementById('board'), list = scoped(), g = J.groups(list), f = st.f
+    box.textContent = ''
+    renderHeader()
+    if (!st.loaded) { box.appendChild(el('div', 'empty', 'Loading roster changes…')); return }
+    if (!st.quests.length) { box.appendChild(el('div', 'empty', 'No roster changes in the last 14 days' + (st.missing.length ? ' (could not load: ' + st.missing.join(', ') + ')' : '') + '.')); return }
+    renderTeams()
+    var cleared = function (title, text, cont) {
+      var c = el('div', 'cleared'); c.appendChild(el('span', 'emblem', '✓')); c.appendChild(el('h2', null, title)); c.appendChild(el('p', null, text))
+      if (cont) { var b = el('button', 'continue', 'Continue with All Unchecked (' + g.active.length + ')'); b.id = 'continueUnchecked'; b.type = 'button'; b.addEventListener('click', function () { st.f.status = 'unchecked'; buildFilters(); saveFilters(); st.active = null; render() }); c.appendChild(b) }
+      box.appendChild(c)
+    }
+    if (f.status === 'completed') {
+      if (!g.completed.length) box.appendChild(el('div', 'empty', 'No completed quests in this view yet.'))
+      else completedSection(box, g.completed, true)
+    } else if (f.status === 'attention') {
+      if (g.priority.length) group(box, 'priority', 'Needs attention', g.priority)
+      else if (g.active.length) cleared('PRIORITY QUESTS CLEARED', 'All high-priority roster changes have been reviewed. ' + g.active.length + ' ordinary unchecked quest' + (g.active.length === 1 ? ' remains' : 's remain') + '.', true)
+      else cleared('JOURNAL CLEARED', 'All visible roster changes have been reviewed.')
+      if (g.completed.length) completedSection(box, g.completed, false)
+    } else {
+      if (!g.priority.length && !g.active.length) cleared('JOURNAL CLEARED', 'All visible roster changes have been reviewed.')
+      if (g.priority.length) group(box, 'priority', 'Priority quests · needs attention', g.priority)
+      if (g.active.length) group(box, 'active', 'Active quests', g.active)
+      if (g.completed.length) completedSection(box, g.completed, false)
+    }
+    // the active quest: kept if still shown and open, else the first open one
+    var order = rendered()
+    if (!st.active || !order.some(function (q) { return q.key === st.active && (f.status === 'completed' || !q.checked) })) st.active = (order.filter(function (q) { return !q.checked })[0] || order[0] || {}).key || null
+    markActive()
+    perf.jRenderMs = (performance.now() - t0).toFixed(1); perf.jReady = '1'
+  }
+  function rendered() { var byKey = {}; st.quests.forEach(function (q) { byKey[q.key] = q }); return Array.prototype.map.call(document.querySelectorAll('#board .quest'), function (c) { return byKey[c.dataset.key] }) }
+  function cardOf(key) { return key ? document.querySelector('#board .quest[data-key="' + CSS.escape(key) + '"]') : null }
+  function markActive() { document.querySelectorAll('#board .quest.active').forEach(function (c) { c.classList.remove('active') }); var c = cardOf(st.active); if (c) c.classList.add('active'); perf.jActive = st.active || '' }
+  function setActive(key, focus) {
+    if (!key) return
+    st.active = key; markActive()
+    var c = cardOf(key); if (c && focus) { c.focus({ preventScroll: true }); c.scrollIntoView({ block: 'nearest', behavior: reduced ? 'auto' : 'smooth' }) }
+  }
+
+  // ---------------------------------------------------------------- complete / restore
+  var pending = null
+  function complete(q, next) {
+    if (q.checked) return
+    var order = rendered(), nextKey = next ? J.nextUnchecked(order, q.key) : null
+    setChecked(q, true); st.undo.push(q.key)
+    var c = cardOf(q.key), slot = c ? c.getBoundingClientRect().top : null   // where this quest sits on screen: the next one takes this place
+    if (c) { c.classList.add('done'); c.setAttribute('aria-label', c.getAttribute('aria-label').replace(/, open$/, ', completed')); c.querySelectorAll('.q-btn.complete,.q-btn.next').forEach(function (b) { b.disabled = true }) }
+    renderHeader(); renderTeams()
+    if (next) { if (nextKey) { setActive(nextKey, false); var nc = cardOf(nextKey); if (nc) nc.focus({ preventScroll: true }) } } else if (st.active === q.key) { st.active = J.nextUnchecked(order, q.key) || q.key; markActive() }
+    clearTimeout(pending); pending = setTimeout(function () { render(); if (next) anchor(slot) }, reduced ? 0 : HOLD_MS)   // the crossed-out entry stays a moment, then moves to Completed
+  }
+  // keep the active quest (and its Complete & Next button) where the completed one was, so the next click / C needs no mouse travel
+  function anchor(slot) {
+    var c = cardOf(st.active); if (!c) return
+    if (document.activeElement === document.body || !document.activeElement || document.activeElement.closest('.quest')) c.focus({ preventScroll: true })
+    var top = c.getBoundingClientRect().top, h = c.offsetHeight, minTop = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--jt-h')) || 0
+    var want = slot === null ? top : Math.max(minTop, Math.min(slot, innerHeight - h - 8))
+    if (Math.abs(top - want) > 1) window.scrollBy(0, top - want)
+  }
+  function restore(q) { setChecked(q, false); clearTimeout(pending); st.active = q.key; render(); setActive(q.key, true) }
+  function undo() { var key = st.undo.pop(); if (!key) return; var q = st.quests.filter(function (x) { return x.key === key })[0]; if (q && q.checked) restore(q) }
+  function investigate(key) { var q = st.quests.filter(function (x) { return x.key === key })[0]; if (q) { remember(q.key); location.href = J.lookupHref(BASE, q) } }
+  // remembered in this history entry only (no storage): returning with Back makes the same quest active again
+  function remember(key) { try { history.replaceState({ active: key }, '', location.href) } catch (e) { /* ignore */ } }
+
+  // ---------------------------------------------------------------- keyboard (never while typing or in a control)
+  document.addEventListener('keydown', function (e) {
+    if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || e.isComposing) return
+    var t = e.target; if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return
+    var k = e.key, order = rendered()
+    if (k === '?') { toggleHelp(); e.preventDefault(); return }
+    if (!order.length) return
+    if (k === 'c' || k === 'C') { var q = order.filter(function (x) { return x.key === st.active })[0]; if (q && !q.checked) { e.preventDefault(); complete(q, true) } }
+    else if (k === 'j' || k === 'J' || k === 'ArrowDown') { e.preventDefault(); setActive(J.step(order, st.active, 1), true) }
+    else if (k === 'k' || k === 'K' || k === 'ArrowUp') { e.preventDefault(); setActive(J.step(order, st.active, -1), true) }
+    else if (k === 'Enter') { if (t && t.closest && t.closest('a,button,summary')) return; e.preventDefault(); investigate(st.active) }
+    else if (k === 'u' || k === 'U') { e.preventDefault(); undo() }
+  })
+  function toggleHelp() { var h = document.getElementById('kbdHelp'), b = document.getElementById('kbdBtn'); h.hidden = !h.hidden; b.setAttribute('aria-expanded', String(!h.hidden)) }
+  document.getElementById('kbdBtn').addEventListener('click', toggleHelp)
+  ;(function () { var bar = document.getElementById('jToolbar'), setH = function () { document.documentElement.style.setProperty('--jt-h', (getComputedStyle(bar).position === 'sticky' ? bar.offsetHeight + 8 : 8) + 'px') }; setH(); window.addEventListener('resize', setH) })()
+
+  // ---------------------------------------------------------------- load: 7 recent-changes files + 7 team lists (logos, names); nothing else
+  var t0 = performance.now(), docs = {}, status = {}, jobs = []
+  J.KEYS.forEach(function (k) {
+    jobs.push(getJson(BASE + 'data/' + k + '/recent_changes.json').then(function (d) { docs[k] = d; if (d && d.truncated) st.truncated.push(J.LABEL[k] + ' (newest ' + d.changes.length + ' of ' + d.inWindow + ')') }).catch(function () { st.missing.push(J.LABEL[k]) }))
+    jobs.push(getJson(BASE + 'data/' + k + '/status.json').then(function (d) { status[k] = d }).catch(function () { /* logos / names fall back */ }))
+  })
+  render()
+  Promise.all(jobs).then(function () {
+    var checked = {}; J.KEYS.forEach(function (k) { checked[k] = W.readChecked(localStorage, k) })
+    st.quests = J.build(docs, checked, status, { level: S.level, changeId: W.changeId }, W.read(localStorage)); st.loaded = true
+    var notes = []
+    if (st.truncated.length) notes.push('Recent-changes files hold each league\'s newest changes: ' + st.truncated.join(', ') + ' - older ones are on the league pages.')
+    if (st.missing.length) notes.push('Could not load: ' + st.missing.join(', ') + '.')
+    document.getElementById('jNote').textContent = notes.join(' ')
+    var back = history.state && history.state.active; if (back && st.quests.some(function (q) { return q.key === back && !q.checked })) st.active = back
+    buildFilters(); render(); perf.jLoadMs = (performance.now() - t0).toFixed(1)
+  })
+  window.addEventListener('storage', function (e) { if (st.loaded && /checked/i.test(e.key || '')) { refreshChecked(); render() } })
+  window.addEventListener('roster-timezone-change', function () { if (st.loaded) render() })   // also moves "today" on the team board
+  window.addEventListener('pageshow', function (e) { if (e.persisted && st.loaded) { refreshChecked(); render() } })   // back from a source / Investigate (bfcache)
+})()
+</script>
+</body>
+</html>

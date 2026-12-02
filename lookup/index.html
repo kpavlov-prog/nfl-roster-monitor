@@ -209,6 +209,17 @@ const ready=(async()=>{
   document.documentElement.dataset.dataRequests=String(dataRequests)
   return index
 })().catch(e=>{setStatus('Could not load the current rosters: '+e.message);throw e})
+// prefill from a link (the Quest Journal's Investigate): ?name=<player>[&league=<LEAGUE>&team=<CODE>] -> search it once rosters are ready
+;(function(){
+  let p; try{p=new URLSearchParams(location.search)}catch(e){return}
+  const name=(p.get('name')||'').replace(/[\x00-\x1f\x7f]/g,'').trim().slice(0,80); if(!name)return
+  const lg=(p.get('league')||'').toUpperCase().replace(/[^A-Z]/g,'').slice(0,6), team=(p.get('team')||'').toUpperCase().replace(/[^A-Z0-9_]/g,'').slice(0,12)
+  document.getElementById('names').value=name
+  const n=document.createElement('div'); n.className='notice'; n.id='lookupContext'
+  n.textContent='Investigating '+name+(lg?' ('+lg+(team?' · '+team:'')+')':'')+' - results cover every league.'
+  document.getElementById('resultsTitle').insertAdjacentElement('afterend',n)
+  ready.then(()=>findPlayers()).catch(()=>{})
+})()
 
 function renderFreshness(){
   const rows=leagueInfo.map(l=>{
