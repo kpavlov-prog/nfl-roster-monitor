@@ -1,5 +1,29 @@
 [
   {
+    "timestamp": "2026-12-02T06:10:31.864944+00:00",
+    "teamCode": "UTAH",
+    "teamName": "Utah Jazz",
+    "type": "added",
+    "playerName": "Cam Thomas",
+    "position": "G",
+    "oldValue": "",
+    "newValue": "ACTIVE",
+    "source": "ESPN NBA API",
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-02T06:10:31.864958+00:00",
+    "teamCode": "UTAH",
+    "teamName": "Utah Jazz",
+    "type": "removed",
+    "playerName": "Tony Bradley",
+    "position": "C",
+    "oldValue": "ACTIVE",
+    "newValue": "",
+    "source": "ESPN NBA API",
+    "severity": "medium"
+  },
+  {
     "timestamp": "2026-11-28T17:12:33.971884+00:00",
     "teamCode": "MEM",
     "teamName": "Memphis Grizzlies",

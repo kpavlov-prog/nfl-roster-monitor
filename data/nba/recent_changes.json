@@ -1,10 +1,32 @@
 {
  "league": "nba",
- "generatedAt": "2026-11-30T21:41:09.758502+00:00",
+ "generatedAt": "2026-12-02T06:10:32.979937+00:00",
  "windowDays": 14,
- "inWindow": 8,
+ "inWindow": 9,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-02T06:10:31.864958+00:00",
+   "teamCode": "UTAH",
+   "teamName": "Utah Jazz",
+   "type": "removed",
+   "playerName": "Tony Bradley",
+   "position": "C",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-02T06:10:31.864944+00:00",
+   "teamCode": "UTAH",
+   "teamName": "Utah Jazz",
+   "type": "added",
+   "playerName": "Cam Thomas",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
   {
    "timestamp": "2026-11-28T17:12:33.971884+00:00",
    "teamCode": "MEM",
@@ -81,17 +103,6 @@
    "oldValue": "",
    "newValue": "ACTIVE",
    "severity": "low"
-  },
-  {
-   "timestamp": "2026-11-17T17:54:58.786461+00:00",
-   "teamCode": "UTAH",
-   "teamName": "Utah Jazz",
-   "type": "removed",
-   "playerName": "Trey Alexander",
-   "position": "G",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
   }
  ]
 }
