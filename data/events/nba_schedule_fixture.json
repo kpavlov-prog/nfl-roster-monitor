@@ -1,10 +1,17 @@
 {
  "about": "Frozen official NBA schedule records for the postgame Game Book feature (scripts/nba_postgame.py). Used until a live official schedule source is confirmed to work from GitHub Actions. Each record was checked by the operator on NBA.com (official game page + its Game Book control) on 2026-12-02; the NBA game ids are NBA's own, never derived from another source. Add a record only from an official NBA page or feed. date = the NBA game date (US Eastern); away / home = NBA tricodes.",
- "source": "operator-verified NBA.com game pages (2026-12-02)",
+ "source": "operator-verified official NBA.com game pages (2026-12-02): 4 with page URLs recorded, 7 more verified via NBA.com game pages / NBA game search",
  "games": [
   {"gameId": "0022600064", "date": "2026-11-27", "away": "MIA", "home": "NYK", "status": "Final", "verifiedPage": "https://www.nba.com/game/MIA-vs-NYK-0022600064", "finalScore": "108-105"},
+  {"gameId": "0022600312", "date": "2026-11-30", "away": "WAS", "home": "CHA", "status": "Final", "finalScore": "103-115", "verifiedBy": "operator: official NBA.com game pages / NBA game search (2026-12-02)"},
+  {"gameId": "0022600313", "date": "2026-11-30", "away": "DEN", "home": "DET", "status": "Final", "finalScore": "99-112", "verifiedBy": "operator: official NBA.com game pages / NBA game search (2026-12-02)"},
   {"gameId": "0022600314", "date": "2026-11-30", "away": "OKC", "home": "BKN", "status": "Final", "verifiedPage": "https://www.nba.com/game/bkn-vs-okc-0022600314", "finalScore": "109-101"},
+  {"gameId": "0022600315", "date": "2026-11-30", "away": "LAL", "home": "HOU", "status": "Final", "finalScore": "105-110", "verifiedBy": "operator: official NBA.com game pages / NBA game search (2026-12-02)"},
+  {"gameId": "0022600316", "date": "2026-11-30", "away": "BOS", "home": "DAL", "status": "Final", "finalScore": "125-101", "verifiedBy": "operator: official NBA.com game pages / NBA game search (2026-12-02)"},
+  {"gameId": "0022600317", "date": "2026-11-30", "away": "SAS", "home": "MIL", "status": "Final", "finalScore": "125-132", "verifiedBy": "operator: official NBA.com game pages / NBA game search (2026-12-02)"},
+  {"gameId": "0022600318", "date": "2026-11-30", "away": "NOP", "home": "SAC", "status": "Final", "finalScore": "113-105", "verifiedBy": "operator: official NBA.com game pages / NBA game search (2026-12-02)"},
   {"gameId": "0022600319", "date": "2026-12-01", "away": "IND", "home": "CLE", "status": "Final", "verifiedPage": "https://www.nba.com/game/ind-vs-cle-0022600319", "finalScore": "124-107"},
-  {"gameId": "0022600320", "date": "2026-12-01", "away": "MEM", "home": "PHI", "status": "Final", "verifiedPage": "https://www.nba.com/game/mem-vs-phi-0022600320", "finalScore": "97-103"}
+  {"gameId": "0022600320", "date": "2026-12-01", "away": "MEM", "home": "PHI", "status": "Final", "verifiedPage": "https://www.nba.com/game/mem-vs-phi-0022600320", "finalScore": "97-103"},
+  {"gameId": "0022600321", "date": "2026-12-01", "away": "ATL", "home": "MIA", "status": "Final", "finalScore": "100-105", "verifiedBy": "operator: official NBA.com game pages / NBA game search (2026-12-02)"}
  ]
 }

@@ -31,6 +31,12 @@ P = load("nba_postgame_t", "nba_postgame.py")
 FIXTURE = ROOT / "data" / "events" / P.FIXTURE_FILE
 UTC = timezone.utc
 PDF_SIZES = {"20261127_MIANYK": 144529, "20261130_OKCBKN": 141961, "20261201_INDCLE": 143598, "20261201_MEMPHI": 150272}
+# the seven games added to the fixture later (operator-verified NBA ids); their Game Books answered 206 application/pdf on 2026-12-02
+NEW7 = {"401910061": ("0022600312", "2026-11-30", "WAS", "CHA", (103, 115)), "401910062": ("0022600313", "2026-11-30", "DEN", "DET", (99, 112)),
+        "401910064": ("0022600315", "2026-11-30", "LAL", "HOU", (105, 110)), "401910065": ("0022600316", "2026-11-30", "BOS", "DAL", (125, 101)),
+        "401910066": ("0022600317", "2026-11-30", "SAS", "MIL", (125, 132)), "401910067": ("0022600318", "2026-11-30", "NOP", "SAC", (113, 105)),
+        "401910070": ("0022600321", "2026-12-01", "ATL", "MIA", (100, 105))}
+PDF_SIZES.update({v[1].replace("-", "") + "_" + v[2] + v[3]: 140000 for v in NEW7.values()})
 
 
 def statsdmz(published=None, calls=None):
@@ -67,8 +73,10 @@ def fixture():
 class Resolver(unittest.TestCase):
     def test_fixture_records_are_the_verified_official_games(self):
         r = fixture().records()
-        self.assertEqual([(x["gameId"], x["date"], x["away"], x["home"]) for x in r],
-                         [("0022600064", "2026-11-27", "MIA", "NYK"), ("0022600314", "2026-11-30", "OKC", "BKN"), ("0022600319", "2026-12-01", "IND", "CLE"), ("0022600320", "2026-12-01", "MEM", "PHI")])
+        got = {(x["gameId"], x["date"], x["away"], x["home"]) for x in r}
+        first4 = {("0022600064", "2026-11-27", "MIA", "NYK"), ("0022600314", "2026-11-30", "OKC", "BKN"), ("0022600319", "2026-12-01", "IND", "CLE"), ("0022600320", "2026-12-01", "MEM", "PHI")}
+        self.assertEqual(got, first4 | {(v[0], v[1], v[2], v[3]) for v in NEW7.values()})          # the original 4 kept, the 7 added
+        self.assertEqual(len(r), 11)
 
     def test_exact_match_only(self):
         rec, why = fixture().resolve("2026-12-01", "IND", "CLE")
@@ -238,10 +246,10 @@ class States(unittest.TestCase):
 
     def test_available_games_are_skipped_without_network_and_kept(self):
         r, s, calls = self.run_update([IND_CLE, MEM_PHI, OKC_BKN])
-        self.assertEqual(len(calls), 4)                                                 # the 3 events + MIA @ NYK from the official record
+        self.assertEqual(len(calls), 11)                                                # the 3 events + the 8 other official Finals in the window
         for later in ("2026-12-02T13:00:00Z", "2026-12-20T12:00:00Z"):
             r2, s2, calls = self.run_update([IND_CLE, MEM_PHI, OKC_BKN], prev=r, now=later, published=[])
-            self.assertEqual((calls, r2, s2["skippedResolved"], s2["available"]), ([], r, 4, 4))
+            self.assertEqual((calls, r2, s2["skippedResolved"], s2["available"]), ([], r, 11, 11))
 
     def test_transient_failure_never_removes_a_result(self):
         r, _, _ = self.run_update([IND_CLE, MEM_PHI], published=["20261201_INDCLE"], resolver=Only("0022600319", "0022600320"))
@@ -333,8 +341,8 @@ class Window(unittest.TestCase):
         r1, s1, c1 = self.go(evs, resolver=fixture())
         r2, s2, c2 = self.go(evs, prev=r1, resolver=fixture())
         r3, s3, c3 = self.go(evs, prev=r2, resolver=fixture())
-        self.assertEqual((len(c1), c2, c3, r2, r3), (4, [], [], r1, r1))
-        self.assertEqual((s2["finals"], s2["available"], s2["skippedResolved"], s2["unmatched"]), (5, 4, 4, 1))
+        self.assertEqual((len(c1), c2, c3, r2, r3), (11, [], [], r1, r1))
+        self.assertEqual((s2["finals"], s2["available"], s2["skippedResolved"], s2["unmatched"]), (11, 11, 11, 0))
 
     def test_resolved_game_book_stays_after_leaving_the_window(self):
         r, _, _ = self.go([IND_CLE])
@@ -368,11 +376,12 @@ class Files(unittest.TestCase):
         self.assertTrue(self.go(dry_run=True)["changed"])
         self.assertFalse((self.out / P.REPORTS_FILE).exists())
         res = self.go()
-        self.assertEqual((res["changed"], res["summary"]["requests"]), (True, {"statsdmz": 4, "schedule": 0}))
+        self.assertEqual((res["changed"], res["summary"]["requests"]), (True, {"statsdmz": 11, "schedule": 0}))
         doc = json.loads((self.out / P.REPORTS_FILE).read_text(encoding="utf-8"))
-        self.assertEqual(sorted(doc["reports"]), ["401910068", "401910070", "nba-official:0022600064", "nba-official:0022600314", "nba-official:0022600320"])
+        self.assertEqual(sorted(doc["reports"]), sorted(["401910068", "401910070"] + ["nba-official:" + g for g in
+                         ("0022600064", "0022600312", "0022600313", "0022600314", "0022600315", "0022600316", "0022600317", "0022600318", "0022600320")]))
         self.assertEqual(doc["reports"]["401910068"]["gameBookUrl"], "https://statsdmz.nba.com/pdfs/20261201/20261201_INDCLE_book.pdf")
-        self.assertEqual(doc["reports"]["401910070"]["status"], "unmatched")
+        self.assertEqual((doc["reports"]["401910070"]["status"], doc["reports"]["401910070"]["nbaGameId"]), ("available", "0022600321"))
         before = (self.out / P.REPORTS_FILE).read_bytes()
         res = self.go()
         self.assertEqual((res["changed"], res["summary"]["requests"]["statsdmz"]), (False, 0))
@@ -411,7 +420,7 @@ class Cli(unittest.TestCase):
     def test_dry_run_does_real_discovery_but_writes_nothing(self):
         before = self.files()
         r = self.main("--dry-run")
-        self.assertEqual((len(self.calls), r["summary"]["requests"]), (4, {"statsdmz": 4, "schedule": 0}))   # mocked lookups did happen
+        self.assertEqual((len(self.calls), r["summary"]["requests"]), (11, {"statsdmz": 11, "schedule": 0}))   # mocked lookups did happen
         self.assertEqual((r["changed"], r["written"]), (True, False))
         self.assertEqual(self.files(), before)
         self.assertTrue(any("dry run: discovery with network requests, nothing written" in l for l in self.logs))
@@ -425,13 +434,14 @@ class Cli(unittest.TestCase):
             r = self.main("--no-network", "--write")                        # fixture-only output, explicitly requested
         self.assertTrue(r["written"])
         doc = json.loads((self.out / P.REPORTS_FILE).read_text(encoding="utf-8"))
-        self.assertEqual({k: v["status"] for k, v in doc["reports"].items()},
-                         {"401910063": "waiting", "401910068": "waiting", "401910069": "waiting", "401910070": "unmatched", "nba-official:0022600064": "waiting"})
+        want = {k: "waiting" for k in ("401910063", "401910068", "401910069", "401910070")}
+        want.update({"nba-official:" + g: "waiting" for g in ("0022600064", "0022600312", "0022600313", "0022600315", "0022600316", "0022600317", "0022600318")})
+        self.assertEqual({k: v["status"] for k, v in doc["reports"].items()}, want)
         self.assertEqual((self.calls, self.schedule_calls), ([], []))
 
     def test_no_network_keeps_stored_game_books_untouched(self):
         self.main()
-        self.assertEqual(len(self.calls), 4)
+        self.assertEqual(len(self.calls), 11)
         stored = (self.out / P.REPORTS_FILE).read_bytes()
         with mock.patch.object(P, "http_head_bytes", lambda u: self.fail("network used")):
             r = self.main("--no-network", "--write")
@@ -439,7 +449,7 @@ class Cli(unittest.TestCase):
 
     def test_normal_run_writes_and_write_needs_no_network(self):
         r = self.main()
-        self.assertEqual((r["written"], len(self.calls)), (True, 4))
+        self.assertEqual((r["written"], len(self.calls)), (True, 11))
         for bad in (["--write"], ["--days-back", "-1"], ["--max-lookups", "-2"]):
             with self.assertRaises(SystemExit), mock.patch("sys.stderr"):
                 self.main(*bad)
@@ -468,11 +478,69 @@ class VerifiedRegressionFixtures(unittest.TestCase):
 
     def test_verified_cases(self):
         r, s = P.update([OKC_BKN, IND_CLE, MEM_PHI, ATL_MIA], {}, now=datetime(2026, 12, 2, 12, tzinfo=UTC), resolver=fixture(), fetch=statsdmz(), pause=0, log=lambda *a: None)
-        fx = {g["gameId"]: g["verifiedPage"] for g in json.loads(FIXTURE.read_text(encoding="utf-8"))["games"]}
+        fx = {g["gameId"]: g.get("verifiedPage") for g in json.loads(FIXTURE.read_text(encoding="utf-8"))["games"]}
         for key, (gid, page, book) in self.VERIFIED.items():
             self.assertEqual((r[key]["nbaGameId"], r[key]["officialGameUrl"], r[key]["gameBookUrl"], r[key]["status"]), (gid, P.official_page(gid), book, "available"))
             self.assertEqual(fx[gid], page)                                  # the operator-verified official page reference is kept
-        self.assertEqual((s["finals"], s["mapped"], s["available"], s["unmatched"]), (5, 4, 4, 1))
+        self.assertEqual((s["finals"], s["mapped"], s["available"], s["unmatched"]), (11, 11, 11, 0))
+        for eid, (gid, day, a, h, _) in NEW7.items():
+            key = eid if eid == "401910070" else "nba-official:" + gid                   # ATL @ MIA is an event here; the others come from the record
+            ymd = day.replace("-", "")
+            self.assertEqual((r[key]["nbaGameId"], r[key]["status"], r[key]["gameBookUrl"], r[key]["officialGameUrl"]),
+                             (gid, "available", f"https://statsdmz.nba.com/pdfs/{ymd}/{ymd}_{a}{h}_book.pdf", "https://www.nba.com/game/" + gid))
+
+
+class SevenNewMappings(unittest.TestCase):
+    """The seven Finals that were NOT MATCHED until their official NBA ids were added to the fixture."""
+
+    @staticmethod
+    def ev(eid):
+        gid, day, a, h, score = NEW7[eid]
+        nxt = (datetime.fromisoformat(day) + timedelta(days=1)).date().isoformat()
+        back = {"WAS": "WSH", "SAS": "SA", "NOP": "NO"}                                    # our schedule's codes for those teams
+        return event(eid, f"{nxt}T00:30:00Z", back.get(a, a), back.get(h, h), score=score)
+
+    def update(self, events, prev=None, published=None, calls=None):
+        calls = [] if calls is None else calls
+        return P.update(events, prev or {}, now=datetime(2026, 12, 2, 12, tzinfo=UTC), resolver=Only(*[v[0] for v in NEW7.values()]),
+                        fetch=statsdmz(published, calls), pause=0, log=lambda *a: None) + (calls,)
+
+    def test_each_maps_to_its_exact_official_id_and_wrong_matchups_do_not(self):
+        r = Only(*[v[0] for v in NEW7.values()])
+        for eid, (gid, day, a, h, score) in NEW7.items():
+            rec, _ = r.resolve(day, a, h)
+            self.assertEqual((rec["gameId"], rec["finalScore"]), (gid, score), eid)
+            self.assertIsNone(r.resolve(day, h, a)[0], "swapped " + eid)                 # wrong matchup
+            other = (datetime.fromisoformat(day) - timedelta(days=1)).date().isoformat()
+            self.assertIsNone(r.resolve(other, a, h)[0], "wrong date " + eid)            # wrong date
+            self.assertIsNone(r.resolve(day, a, "PHX")[0], "wrong opponent " + eid)
+
+    def test_game_book_only_after_real_pdf_validation(self):
+        evs = [self.ev(e) for e in NEW7]
+        r, s, calls = self.update(evs, published=[])                                       # nothing published: 404 everywhere
+        self.assertEqual((len(calls), {v["status"] for v in r.values()}, any("gameBookUrl" in v for v in r.values())), (7, {"pending"}, False))
+        html = lambda u: (200, {"content-type": "text/html"}, b"<html>")                    # an answer that is not a PDF
+        r2, _ = P.update(evs, {}, now=datetime(2026, 12, 2, 12, tzinfo=UTC), resolver=Only(*[v[0] for v in NEW7.values()]), fetch=html, pause=0, log=lambda *a: None)
+        self.assertEqual(({v["status"] for v in r2.values()}, any("gameBookUrl" in v for v in r2.values())), ({"error"}, False))
+
+    def test_verified_and_idempotent(self):
+        evs = [self.ev(e) for e in NEW7]
+        r, s, calls = self.update(evs)
+        self.assertEqual((len(calls), s["available"], s["unmatched"]), (7, 7, 0))
+        for eid, (gid, day, a, h, _) in NEW7.items():
+            ymd = day.replace("-", "")
+            self.assertEqual((r[eid]["nbaGameId"], r[eid]["eventId"], r[eid]["officialGameUrl"], r[eid]["gameBookUrl"]),
+                             (gid, eid, "https://www.nba.com/game/" + gid, f"https://statsdmz.nba.com/pdfs/{ymd}/{ymd}_{a}{h}_book.pdf"))
+            self.assertTrue(r[eid]["gameBookUrl"].startswith("https://statsdmz.nba.com/"))
+        r2, s2, calls2 = self.update(evs, prev=r)
+        self.assertEqual((calls2, r2, s2["skippedResolved"]), ([], r, 7))                 # second run: no lookup at all
+
+    def test_previously_unmatched_entries_upgrade_in_place(self):
+        prev = {eid: {"league": "NBA", "eventId": eid, "date": v[1], "away": v[2], "home": v[3], "status": "unmatched", "reason": "no official record",
+                      "firstSeenAt": "2026-12-02T18:19:02Z"} for eid, v in NEW7.items()}
+        r, s, calls = self.update([self.ev(e) for e in NEW7], prev=prev)
+        self.assertEqual((len(calls), {v["status"] for v in r.values()}, set(r)), (7, {"available"}, set(NEW7)))
+        self.assertFalse(any("reason" in v for v in r.values()))
 
 
 class EventsIntegration(unittest.TestCase):
