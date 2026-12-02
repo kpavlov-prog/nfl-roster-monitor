@@ -1,6 +1,6 @@
 /*
- * Sports Hub "Operations" section: My Teams, Live / starting soon, Latest important changes, Source issues,
- * Data health. Read-only: it only shows what the league data and the Games schedule already say.
+ * Sports Hub "Operations" section: KPI cards and Needs attention (ops-metrics.js), My Teams, Live / starting soon,
+ * Latest important changes, Source issues, Data health. Read-only: it only shows what the league data and the Games schedule already say.
  *
  * Requests (all network-only; the service worker never caches data/ or logs/):
  *   data/<league>/status.json + summary.json   x7   teams, source issues, last run (small; NCAAB's is ~17 KB gz)
@@ -40,9 +40,10 @@
   // ---------------------------------------------------------------- My Teams
   function renderTeams() {
     var box = body('opsTeams'), watched = W.read(localStorage)
-    if (!watched.length) { empty(box, 'No watched teams yet. Open a team on any league page and tap ☆ next to its name.'); return }
+    if (!watched.length) { st.teamRows = []; empty(box, 'No watched teams yet. Open a team on any league page and tap ☆ next to its name.'); return }
     var checked = {}; KEYS.forEach(function (k) { checked[k] = W.readChecked(localStorage, k) })
     var rows = W.aggregate(watched, { status: st.status, summary: st.summary, events: st.events, changes: st.teamLogs, checked: checked, nowMs: Date.now() })
+    st.teamRows = rows
     var list = el('div', 'ops-list'); list.setAttribute('role', 'list')
     rows.forEach(function (t) {
       var r = el('div', 'ops-team'); r.setAttribute('role', 'listitem')
@@ -63,7 +64,7 @@
       if (t.found) main.appendChild(el('div', 'ops-sub', 'Last roster check: ' + stamp(t.checkedAt)))
       r.appendChild(main)
       var un = el('button', 'ops-unwatch', '★'); un.type = 'button'; un.setAttribute('aria-pressed', 'true'); un.setAttribute('aria-label', 'Stop watching ' + t.teamName)
-      un.addEventListener('click', function () { W.write(localStorage, W.toggle(W.read(localStorage), t.league, t.teamCode, Date.now())); renderTeams(); renderLive() })
+      un.addEventListener('click', function () { W.write(localStorage, W.toggle(W.read(localStorage), t.league, t.teamCode, Date.now())); renderTeams(); renderLive(); renderSummary() })
       r.appendChild(un)
       list.appendChild(r)
     })
@@ -170,9 +171,36 @@
     return worst
   }
 
+  // ---------------------------------------------------------------- summary: KPI cards + Needs attention
+  function renderSummary() {
+    var M = window.RosterOpsMetrics, kbox = document.getElementById('opsKpis'), abox = document.querySelector('#opsAttention .ops-body')
+    if (!M || !kbox || !abox) return
+    var checked = {}; KEYS.forEach(function (k) { checked[k] = W.readChecked(localStorage, k) })
+    var out = M.compute({ events: st.events, eventsDoc: st.eventsDoc, recent: st.recent, summary: st.summary, status: st.status, watched: W.read(localStorage),
+      checked: checked, teamRows: st.teamRows || [], failed: st.failed, now: Date.now(), offset: offset() },
+      { dayKey: G.dayKey, section: G.section, level: S.level, changeId: W.changeId, fresh: F.state })
+    kbox.textContent = ''
+    out.kpis.forEach(function (k) {
+      var c = link(k.href, null, 'ops-kpi kpi-' + k.level); c.dataset.kpi = k.id
+      c.appendChild(el('span', 'kpi-label', k.label)); c.appendChild(el('span', 'kpi-value', k.value)); c.appendChild(el('span', 'kpi-sub', k.sub))
+      c.setAttribute('aria-label', k.label + ': ' + k.value + ' (' + k.sub + ')'); kbox.appendChild(c)
+    })
+    abox.textContent = ''
+    if (!out.attention.length) { abox.appendChild(el('div', 'ops-allclear', '✓ No operational issues detected')); return out }
+    var list = el('div', 'ops-list'); list.setAttribute('role', 'list')
+    out.attention.slice(0, 8).forEach(function (a) {
+      var r = el('div', 'ops-alert'); r.setAttribute('role', 'listitem')
+      r.appendChild(el('span', 'ui-badge ' + (a.level === 'high' ? 'high' : a.level === 'warn' ? 'warn' : 'info'), a.level === 'high' ? 'High' : a.level === 'warn' ? 'Check' : 'Note'))
+      r.appendChild(a.href ? link(a.href, a.text, 'ops-alert-text') : el('span', 'ops-alert-text', a.text)); list.appendChild(r)
+    })
+    abox.appendChild(list)
+    if (out.attention.length > 8) abox.appendChild(el('div', 'ops-sub', out.attention.length - 8 + ' more below.'))
+    return out
+  }
+
   function renderAll() {
     var t0 = performance.now()
-    renderTeams(); renderLive(); renderChanges(); renderIssues(); var worst = renderHealth()
+    renderTeams(); renderLive(); renderChanges(); renderIssues(); var worst = renderHealth(); renderSummary()
     var s = document.getElementById('opsStatus')
     s.textContent = st.failed.length ? '⚠ Some data could not be loaded: ' + st.failed.join(', ') : worst === 'ok' ? 'All data up to date' : worst === 'overdue' ? '⚠ A scheduled refresh is overdue (see Data health)' : '⚠ A scheduled refresh is late (see Data health)'
     perf.opsRenderMs = (performance.now() - t0).toFixed(1); perf.opsRequests = String(requests)
@@ -205,7 +233,7 @@
       now: Date.now, fetchJson: function (u) { return fetch(u, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json() }) },
       setTimer: function (f, ms) { return setTimeout(f, ms) }, clearTimer: function (h) { clearTimeout(h) },
       hidden: function () { return document.visibilityState === 'hidden' }, events: function () { return liveRows().map(function (x) { return x.ev }) },
-      pins: function () { return {} }, onUpdate: function (info) { if (info.changed) { renderLive(); renderTeams() } perf.opsLiveRequests = String(st.poller.requests) }
+      pins: function () { return {} }, onUpdate: function (info) { if (info.changed) { renderLive(); renderTeams(); renderSummary() } perf.opsLiveRequests = String(st.poller.requests) }
     })
     st.poller.start()
     document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') st.poller.wake() })

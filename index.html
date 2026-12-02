@@ -50,46 +50,46 @@ body{
 }
 
 .header{
-  margin-bottom:34px;
+  margin-bottom:18px;
 }
 
 .badge{
   display:inline-block;
-  padding:7px 12px;
+  padding:5px 10px;
   border-radius:999px;
   background:rgba(255,255,255,.10);
   color:#dbeafe;
   font-size:13px;
   font-weight:800;
-  margin-bottom:14px;
+  margin-bottom:10px;
 }
 
 h1{
-  font-size:42px;
-  line-height:1;
+  font-size:32px;
+  line-height:1.05;
   margin:0;
-  letter-spacing:-.05em;
+  letter-spacing:-.03em;
 }
 
 .subtitle{
   max-width:780px;
-  margin-top:8px;
+  margin-top:6px;
   color:#cbd5e1;
-  font-size:17px;
-  line-height:1.5;
+  font-size:15px;
+  line-height:1.45;
 }
 
 /* Operations: what needs attention now (read-only; built by operations.js from the league + Games data) */
-.ops{margin-top:4px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:16px}
+.ops{margin-top:4px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.10);border-radius:16px;padding:14px}
 .ops-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 4px 12px}
-.ops-head h2{margin:0;font-size:22px}
+.ops-head h2{margin:0;font-size:18px;letter-spacing:.01em}
 .ops-status{color:#cbd5e1;font-size:13px;font-weight:700}
 .ops-head .tz-control{margin-left:auto;display:inline-flex;align-items:center;gap:6px;color:#e2e8f0;font-size:13px;font-weight:700}
 .ops-head select{padding:6px 8px;border-radius:10px;border:none;font:700 13px Arial,sans-serif}
 .ops-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;align-items:start}
 .ops-col{display:grid;gap:14px;min-width:0}
-.ops-card{background:#fff;color:var(--text);border-radius:18px;padding:14px 16px;min-width:0}
-.ops-card h3{margin:0 0 10px;font-size:15px;text-transform:uppercase;letter-spacing:.05em;color:#334155}
+.ops-card{background:#fff;color:var(--text);border-radius:12px;padding:12px 14px;min-width:0;border:1px solid #e5e7eb}
+.ops-card h3{margin:0 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:#475569}
 .ops-list{display:grid;gap:8px}
 .ops-empty{color:var(--muted);font-size:14px;font-style:italic}
 .ops-sub{color:var(--muted);font-size:12px;margin-top:4px}
@@ -118,6 +118,22 @@ a.ops-player{color:var(--text);text-decoration:none}
 .ops-health th{text-align:left;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.04em;padding:4px 6px}
 .ops-health td{padding:6px;border-top:1px solid #eef2f7;vertical-align:top}
 .ops-why{color:var(--muted);font-size:12px}
+/* summary: KPI cards (ops-metrics.js) + Needs attention; data the Hub already loads, nothing extra */
+.ops-summary{display:grid;gap:12px;margin-bottom:12px}
+.ops-kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.ops-kpi{display:flex;flex-direction:column;gap:2px;min-width:0;padding:10px 12px 9px;border-radius:12px;background:#fff;color:var(--text);border:1px solid #e5e7eb;border-top:3px solid #cbd5e1;text-decoration:none}
+.ops-kpi:hover{border-color:#cbd5e1;box-shadow:0 2px 8px rgba(15,23,42,.08)}.ops-kpi:focus-visible{outline:3px solid #93c5fd;outline-offset:2px}
+.kpi-label{font-size:11px;font-weight:900;letter-spacing:.07em;text-transform:uppercase;color:#64748b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kpi-value{font-size:26px;line-height:1.1;font-weight:900;font-variant-numeric:tabular-nums;color:#0f172a}
+.kpi-sub{font-size:12px;color:#64748b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ops-kpi.kpi-live{border-top-color:#e11d48}.ops-kpi.kpi-live .kpi-value{color:#be123c}
+.ops-kpi.kpi-high{border-top-color:#e11d48}.ops-kpi.kpi-high .kpi-value{color:#9f1239}
+.ops-kpi.kpi-ok{border-top-color:#16a34a}.ops-kpi.kpi-late{border-top-color:#d97706}.ops-kpi.kpi-warn{border-top-color:#d97706}.ops-kpi.kpi-warn .kpi-value{color:#92400e}
+.ops-attention .ops-list{gap:0}
+.ops-alert{display:flex;align-items:center;gap:10px;padding:6px 0;border-top:1px solid #eef2f7;font-size:14px;min-width:0}
+.ops-alert-text{flex:1;min-width:0;color:var(--text);text-decoration:none;overflow-wrap:anywhere}a.ops-alert-text:hover{text-decoration:underline}
+.ops-alert .ui-badge{flex:none;min-width:52px;justify-content:center}
+.ops-allclear{color:#166534;font-weight:800;font-size:14px}
 .sev-filter{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
 .sev-filter button{min-height:36px;padding:6px 12px;border-radius:999px;border:1px solid #cbd5e1;background:#fff;color:#334155;font:800 12px Arial,sans-serif;cursor:pointer}
 .sev-filter button[aria-pressed="true"]{background:#0f172a;border-color:#0f172a;color:#fff}
@@ -344,12 +360,14 @@ a.ops-player{color:var(--text);text-decoration:none}
 
 @media(max-width:1050px){
   .ops-grid{grid-template-columns:1fr}
+  .ops-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
   .sport-grid{grid-template-columns:repeat(2,1fr)}
   .tool-grid{grid-template-columns:1fr}
 }
 
 @media(max-width:650px){
   .ops{padding:10px}.ops-card{padding:12px}
+  .ops-kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.kpi-value{font-size:22px}
   .ops-change{flex-wrap:wrap;gap:4px 8px}.ops-change .ops-main{flex-basis:100%}
   .ops-game{flex-wrap:wrap;gap:4px 8px}.ops-game .ops-matchup{flex-basis:calc(100% - 60px)}
   .ops-health th:nth-child(2),.ops-health td:nth-child(2){display:none}
@@ -358,6 +376,7 @@ a.ops-player{color:var(--text);text-decoration:none}
   .lookup-card .open,.games-card .open{width:100%}
 }
 </style>
+<link rel="stylesheet" href="theme.css" />
 </head>
 
 <body>
@@ -378,6 +397,10 @@ a.ops-player{color:var(--text);text-decoration:none}
       <span class="tz-control"><label for="tzSelect">Time zone</label><select id="tzSelect" data-tz-select><option value="GMT">GMT</option><option value="EST">EST</option></select></span>
     </div>
     <noscript><div class="ops-card">The Operations view needs JavaScript. The league pages below work as usual.</div></noscript>
+    <div class="ops-summary">
+      <div class="ops-kpis" id="opsKpis" role="group" aria-label="Key figures"></div>
+      <div class="ops-card ops-attention" id="opsAttention"><h3>Needs attention</h3><div class="ops-body"><div class="ops-empty">Loading...</div></div></div>
+    </div>
     <div class="ops-grid">
       <div class="ops-col">
         <div class="ops-card" id="opsTeams"><h3>My Teams</h3><div class="ops-body"><div class="ops-empty">Loading...</div></div></div>
@@ -471,6 +494,7 @@ a.ops-player{color:var(--text);text-decoration:none}
 <script src="freshness.js"></script>
 <script src="events/games.js"></script>
 <script src="player/player.js"></script>
+<script src="ops-metrics.js"></script>
 <script src="operations.js"></script>
 </body>
 </html>

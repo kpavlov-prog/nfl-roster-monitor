@@ -28,6 +28,19 @@ body{margin:0;font-family:Arial,sans-serif;background:radial-gradient(circle at 
 h1{margin:0;font-size:42px}.subtitle{margin-top:8px;color:#cbd5e1}
 .status{margin-top:14px;color:#dbeafe;font-size:13px}
 .status .stale{color:#fde68a;font-weight:700}
+/* sticky toolbar (desktop): the existing filters, day strip and time zone, kept visible while scrolling */
+.toolbar{position:sticky;top:0;z-index:40;margin:12px -10px 0;padding:8px 10px 10px;border-radius:0 0 14px 14px;background:rgba(8,18,38,.94);border-bottom:1px solid transparent;transition:box-shadow .15s,border-color .15s}
+@supports (backdrop-filter:blur(6px)){.toolbar{background:rgba(8,18,38,.82);backdrop-filter:blur(8px)}}
+.toolbar.stuck{border-bottom-color:rgba(255,255,255,.12);box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.toolbar .filters{margin-top:0;padding:8px 10px;gap:8px;flex-wrap:nowrap}.toolbar .days{margin-top:8px}
+.toolbar .chip{padding:6px 12px;font-size:13px}
+.toolbar #leagueSelect{padding:6px 10px;font-size:13px;flex:0 1 250px}
+.toolbar .day{min-height:44px;padding:4px}.toolbar .daynav{width:40px}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.filters .tz-control{margin-left:0;display:inline-flex;align-items:center;gap:6px;color:#e2e8f0;font-size:13px;font-weight:700}
+.filters .tz-control select{min-height:40px;padding:6px 8px;border-radius:12px;border:none;font:700 14px Arial,sans-serif;color:var(--text);background:#fff}
+@media(max-width:900px){.toolbar .filters{flex-wrap:wrap}}
+@media(max-width:600px){.toolbar{position:static;margin:12px 0 0;padding:0;background:none;backdrop-filter:none}.toolbar.stuck{box-shadow:none}.toolbar .filters{padding:10px}.filters .tz-control{width:100%}}
 /* filter bar */
 .filters{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:rgba(255,255,255,.08);padding:12px;border-radius:16px}
 .seg{display:flex;flex-wrap:wrap;gap:6px}
@@ -56,10 +69,11 @@ h1{margin:0;font-size:42px}.subtitle{margin-top:8px;color:#cbd5e1}
 .sec-head{display:flex;align-items:center;gap:8px;padding:8px 16px;background:#f1f5f9;border-top:1px solid var(--line);font-size:12px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:#334155}
 .sec-head .n{color:var(--muted);font-weight:700}
 .sec-head.live{color:var(--live);background:var(--live-bg)}
-.game{display:grid;grid-template-columns:48px 104px minmax(0,560px) 96px 48px;align-items:center;border-top:1px solid var(--line);min-height:62px}
+.game{display:grid;grid-template-columns:48px 120px minmax(0,560px) 96px 48px;align-items:center;border-top:1px solid #eef2f7;min-height:62px;scroll-margin-top:var(--toolbar-h,0px)}
+.game:hover{background:#fafcff}
 /* quick links on the row: SB next to each team (that university's StatBroadcast page), game links (exact live stats, ESPN) in their own column */
 .qlink{display:inline-flex;align-items:center;justify-content:center;gap:3px;flex:none;min-height:24px;min-width:24px;box-sizing:border-box;padding:0 8px;border-radius:999px;border:1px solid #bfdbfe;background:#eff6ff;color:#1d4ed8;font-size:11px;font-weight:900;line-height:1;text-decoration:none;white-space:nowrap}
-.qlink:hover{background:#dbeafe}.qlink:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+.qlink{letter-spacing:.04em}.qlink:hover{background:#dbeafe}.qlink:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
 .qlink.espn{border-color:#fecaca;background:#fff1f2;color:#b91c1c}.qlink.espn:hover{background:#ffe4e6}
 .qlink.exact{border-color:#bbf7d0;background:#f0fdf4;color:#15803d}.qlink.exact:hover{background:#dcfce7}
 .glinks{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:6px 4px}
@@ -76,18 +90,22 @@ h1{margin:0;font-size:42px}.subtitle{margin-top:8px;color:#cbd5e1}
 .ext a:hover{background:#eff6ff}.ext a:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
 .ext a{max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}
 .ext-note{flex-basis:100%;color:var(--muted);font-size:12px}
-.game.pinned{background:#fffbeb}
+.game.pinned{background:#fffbeb;box-shadow:inset 3px 0 0 #f59e0b}.game.pinned:hover{background:#fef7e0}
 .pin{width:44px;height:44px;margin:0 2px;border:none;background:none;font-size:22px;line-height:1;color:#94a3b8;cursor:pointer;border-radius:10px}
 .pin[aria-pressed="true"]{color:#d97706}
 .pin:hover{background:#f1f5f9}
-.when{padding:6px 4px;font-size:13px;font-weight:800;color:#334155;line-height:1.3}
-.when .lg{display:inline-block;margin-top:3px;padding:1px 7px;border-radius:999px;background:#eef2ff;color:#3730a3;font-size:11px;font-weight:900}
+.when{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:6px 2px;font-size:13px;font-weight:800;color:#334155;line-height:1.3}
+.when .st.ui-badge{font-size:11px}
+.when-top{display:flex;flex-wrap:wrap;align-items:center;gap:4px}.when-top .ui-badge{padding:2px 5px}.when-top .lg{padding:1px 6px}
+@media(min-width:601px){.when.live .st{max-width:100%;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+.when .lg{display:inline-block;padding:1px 7px;border-radius:999px;background:#eef2ff;color:#3730a3;font-size:11px;font-weight:900}
 .when.live .st{color:var(--live)}
 .when.off .st{color:#92400e}
 .teams{padding:6px 14px 6px 4px;min-width:0}
 .side{display:flex;align-items:center;gap:8px;min-height:24px}
-.side img{width:20px;height:20px;object-fit:contain;flex:none}
-.side .noimg{width:20px;height:20px;flex:none}
+.side img{width:24px;height:24px;object-fit:contain;flex:none}
+/* no / broken logo: a neutral circle with the team's initial, same footprint as a logo */
+.side .noimg{width:24px;height:24px;flex:none;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#e2e8f0;color:#475569;font:900 11px/1 Arial,sans-serif}
 .tname{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px;font-weight:700}
 .tname .short{display:none}
 a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underline}a.tname:focus-visible{outline:3px solid #2563eb;outline-offset:2px;border-radius:4px}
@@ -111,6 +129,7 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
   .game>.detail{grid-row:3}
   .qlink{min-height:28px;min-width:32px;padding:0 4px;font-size:10.5px}.qlink .arr,.qlink .ex-live{display:none}
   .side{gap:6px}.score:empty{min-width:0}
+  .side img,.side .noimg{width:20px;height:20px}   /* phones keep the smaller logo so team names keep their width */
   .detail{margin:0 8px 10px 8px}.detail dl{grid-template-columns:1fr;gap:0}.detail dd{margin-bottom:6px}
   .tname .full{display:none}.tname .short{display:inline}
   .teams{padding-right:6px}
@@ -134,8 +153,9 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
 <h1>Games</h1>
 <div class="subtitle">Scheduled, live and recent games for every monitored league. Times in <span class="tz-label">GMT</span>.</div>
 
-<div class="status-row"><div id="status" class="status" aria-live="polite">Loading games...</div><span class="tz-control"><label for="tzSelect">Time zone</label><select id="tzSelect" data-tz-select><option value="GMT">GMT</option><option value="EST">EST</option></select></span></div>
+<div class="status-row"><div id="status" class="status" aria-live="polite">Loading games...</div></div>
 
+<div class="toolbar" id="toolbar">
 <div class="filters" role="group" aria-label="Filters">
   <div class="seg" id="sportFilter" role="group" aria-label="Sport"></div>
   <select id="leagueSelect" aria-label="League"></select>
@@ -143,6 +163,7 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
     <button type="button" class="chip" id="modePinned" aria-pressed="false">★ My Games</button>
     <button type="button" class="chip" id="modeLive" aria-pressed="false"><span class="live-dot" aria-hidden="true"></span>Live</button>
   </div>
+  <span class="tz-control"><label for="tzSelect" class="sr-only">Time zone</label><select id="tzSelect" data-tz-select title="Time zone"><option value="GMT">GMT</option><option value="EST">EST</option></select></span>
 </div>
 
 <div class="days" id="days">
@@ -150,6 +171,8 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
   <div class="day-list" id="dayList" role="group" aria-label="Date"></div>
   <button type="button" class="daynav" id="dayNext" aria-label="Next day">›</button>
 </div>
+</div>
+<div id="toolbarEnd" aria-hidden="true"></div>
 
 <div class="board" id="board" aria-live="off"><div class="board-note">Loading games...</div></div>
 </div>
@@ -164,6 +187,13 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
   var state = { events: [], doc: null, sport: 'all', league: 'all', mode: 'all', day: null, pins: G.readPins(localStorage), loadError: null, lastLive: null, poll: null, open: {} }
   var perf = document.documentElement.dataset
   function offset() { return T ? T.offsetMinutes() : 0 }
+  // sticky toolbar: shadow once it is stuck; its height lets a focused row scroll into view below it, not under it
+  ;(function () {
+    var bar = document.getElementById('toolbar'), end = document.getElementById('toolbarEnd'); if (!bar || !end) return
+    var setH = function () { document.documentElement.style.setProperty('--toolbar-h', (getComputedStyle(bar).position === 'sticky' ? bar.offsetHeight + 8 : 0) + 'px') }
+    setH(); window.addEventListener('resize', setH); if ('ResizeObserver' in window) new ResizeObserver(setH).observe(bar)
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { bar.classList.toggle('stuck', !e[0].isIntersecting && e[0].boundingClientRect.top < 0) }, { threshold: 0 }).observe(end)
+  })()
   function now() { return Date.now() }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined && text !== null) e.textContent = text; return e }
 
@@ -220,11 +250,12 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
   // ---------------------------------------------------------------- rows
   function statusCell(ev) {
     var w = el('div', 'when'), sec = G.section(ev), st
-    if (sec === 'off') { w.classList.add('off'); st = el('div', 'st', ev.cancelled ? 'Cancelled' : 'Postponed') }
-    else if (sec === 'live') { w.classList.add('live'); st = el('div', 'st'); st.appendChild(el('span', 'live-dot')); st.lastChild.setAttribute('aria-hidden', 'true')
-      st.appendChild(document.createTextNode(ev.display || (ev.period ? 'P' + ev.period + (ev.clock ? ' ' + ev.clock : '') : 'Live'))) }
-    else if (sec === 'finished') st = el('div', 'st', ev.detail || 'Final')
-    else { st = el('div', 'st', G.timeLabel(ev.startMs, offset())); if (ev.delayed) { st.appendChild(document.createTextNode(' ')); st.appendChild(el('span', null, 'Delayed')) } }
+    if (sec === 'off') { w.classList.add('off'); st = el('div', 'st ui-badge off', ev.cancelled ? 'Cancelled' : 'Postponed') }
+    else if (sec === 'live') {                      // live: [LIVE][league] on one line, the clock below (two lines, as before)
+      w.classList.add('live'); var top = el('div', 'when-top'); top.appendChild(el('span', 'ui-badge live', 'Live')); top.appendChild(el('span', 'lg', ev.league)); w.appendChild(top)
+      var clock = el('div', 'st', ev.display || (ev.period ? 'P' + ev.period + (ev.clock ? ' ' + ev.clock : '') : 'Live')); clock.title = clock.textContent; w.appendChild(clock); return w }
+    else if (sec === 'finished') st = el('div', 'st ui-badge final', ev.detail || 'Final')
+    else { st = el('div', 'st', G.timeLabel(ev.startMs, offset())); if (ev.delayed) { st.appendChild(document.createTextNode(' ')); st.appendChild(el('span', 'ui-badge delayed', 'Delayed')) } }
     w.appendChild(st); w.appendChild(el('span', 'lg', ev.league))
     return w
   }
@@ -237,8 +268,10 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
   }
   function side(t, score, cls, sec, isHome, neutral, leagueKey, sb) {
     var s = el('div', 'side ' + cls)
-    if (t.logo) { var img = el('img'); img.src = t.logo; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.width = 20; img.height = 20; s.appendChild(img) }
-    else s.appendChild(el('span', 'noimg'))
+    var initial = function () { var x = el('span', 'noimg', ((t.shortName || t.name || '').match(/[A-Za-z0-9]/) || [''])[0].toUpperCase()); x.setAttribute('aria-hidden', 'true'); return x }
+    if (t.logo) { var img = el('img'); img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.width = 24; img.height = 24
+      img.addEventListener('error', function () { if (img.parentNode) img.replaceWith(initial()) }); img.src = t.logo; s.appendChild(img) }
+    else s.appendChild(initial())
     if (isHome) { var at = el('span', 'at', neutral ? 'vs' : '@'); at.title = neutral ? 'Neutral site' : 'Home team'; s.appendChild(at) }
     // a monitored team links to its roster page (by its roster code); an unmonitored opponent stays plain text
     var n = t.rosterCode ? el('a', 'tname') : el('span', 'tname')
@@ -292,10 +325,11 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
     return r
   }
   var SEC_LABEL = { live: 'Live', upcoming: 'Upcoming', finished: 'Finished', off: 'Postponed / cancelled' }
+  var SEC_BADGE = { live: 'live', upcoming: 'upcoming', finished: 'final', off: 'off' }
   function appendSections(box, rows) {
     G.sections(rows).forEach(function (s) {
-      var h = el('div', 'sec-head ' + s.section); if (s.section === 'live') { var d = el('span', 'live-dot'); d.setAttribute('aria-hidden', 'true'); h.appendChild(d) }
-      h.appendChild(document.createTextNode(SEC_LABEL[s.section])); h.appendChild(el('span', 'n', '(' + s.events.length + ')'))
+      var h = el('div', 'sec-head ' + s.section)
+      h.appendChild(el('span', 'ui-badge ' + (SEC_BADGE[s.section] || 'final'), SEC_LABEL[s.section])); h.appendChild(el('span', 'n', '(' + s.events.length + ')'))
       box.appendChild(h)
       var list = el('div'); list.setAttribute('role', 'list'); list.setAttribute('aria-label', SEC_LABEL[s.section] + ' games')
       s.events.forEach(function (ev) { list.appendChild(row(ev)) }); box.appendChild(list)

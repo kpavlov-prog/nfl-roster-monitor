@@ -40,7 +40,7 @@
   if (typeof document !== 'undefined' && document.head && !document.getElementById('sev-style')) {
     var st = document.createElement('style'); st.id = 'sev-style'
     // its own palette: not the error red / warning amber used for source issues (text label always present)
-    st.textContent = '.sev{display:inline-block;padding:1px 7px;border-radius:999px;font-size:11px;font-weight:900;letter-spacing:.03em;vertical-align:1px;border:1px solid}' +
+    st.textContent = '.sev{display:inline-block;padding:2px 7px;border-radius:6px;font:900 11px/1.35 Arial,sans-serif;letter-spacing:.04em;vertical-align:1px;border:1px solid}' +
       '.sev-high{color:#9f1239;background:#fff1f2;border-color:#fda4af}.sev-important{color:#92400e;background:#fffbeb;border-color:#fcd34d}.sev-info{color:#1e40af;background:#eff6ff;border-color:#bfdbfe}'
     document.head.appendChild(st)
   }
