@@ -117,13 +117,13 @@
     var map = schools || {}, at = function (t) { return /^[1-9]\d{0,9}$/.test(t.id) && Object.prototype.hasOwnProperty.call(map, t.id) ? map[t.id] : null }
     return SB_LEAGUES.indexOf(ev.leagueKey) < 0 ? { away: null, home: null } : { away: at(ev.away), home: at(ev.home) }
   }
-  /** The compact row's quick links. Live and upcoming NCAAF / NCAAB games: an SB link only for a team whose university
-   *  has a verified direct StatBroadcast page (never a generic page), plus the ESPN game page. An exact StatBroadcast
-   *  game link replaces both SB links. Finished / postponed / cancelled games and other leagues: ESPN only.
+  /** The compact row's quick links. Live, upcoming and finished NCAAF / NCAAB games: an SB link only for a team whose
+   *  university has a verified direct StatBroadcast page (never a generic page), plus the ESPN game page. An exact
+   *  StatBroadcast game link replaces both SB links. Postponed / cancelled games and other leagues: ESPN only.
    *  away / home: { url } or null. */
   function quickLinks(ev) {
     var find = function (type) { var l = ev.links.filter(function (x) { return x.type === type })[0]; return l ? l.url : null }
-    var sec = section(ev), active = sec === 'live' || sec === 'upcoming', out = { away: null, home: null, exact: null, espn: find('espn') }
+    var sec = section(ev), active = sec === 'live' || sec === 'upcoming' || sec === 'finished', out = { away: null, home: null, exact: null, espn: find('espn') }
     if (!active || SB_LEAGUES.indexOf(ev.leagueKey) < 0) return out
     out.exact = find('statbroadcast')
     if (out.exact) return out

@@ -294,7 +294,7 @@ test('StatBroadcast university shortcuts: by ESPN team id in NCAAF and NCAAB, aw
   assert.deepEqual(plain(G.safeSchoolMap([MEM])), {}); assert.deepEqual(plain(G.safeSchoolMap('x')), {})
 })
 
-test('row quick links: SB only for a team with a verified direct university page (no generic fallback); ESPN always; exact link replaces SB', () => {
+test('row quick links: SB only for a team with a verified direct university page (no generic fallback) on live, upcoming and finished college games; ESPN always; exact link replaces SB', () => {
   const MEM = 'https://www.statbroadcast.com/events/statmonitr.php?gid=mem', MER = 'https://www.statbroadcast.com/events/statmonitr.php?gid=mer'
   const EX = 'https://stats.statbroadcast.com/broadcast/?id=7'
   assert.equal(G.SB_DIRECTORY, undefined)                                                              // the generic directory fallback is gone
@@ -305,17 +305,16 @@ test('row quick links: SB only for a team with a verified direct university page
     homeTeam: side(235, 'MEM', 'Memphis'), awayTeam: side(2382, 'MER', 'Mercer'), externalLinks: [{ type: 'espn', url: espn(lg), verified: true }], ...extra })
   const q = (ev, schools) => G.quickLinks(G.load({ events: [ev], statbroadcastSchools: schools }).events[0])
   for (const lg of ['ncaaf', 'ncaab']) {
-    for (const st of ['pre', 'in']) {
+    for (const st of ['pre', 'in', 'post']) {
       assert.deepEqual(q(game(lg, st), { 235: MEM, 2382: MER }), { away: { url: MER }, home: { url: MEM }, exact: null, espn: espn(lg) }, lg + st + ' both mapped')
       assert.deepEqual(q(game(lg, st), { 2382: MER }), { away: { url: MER }, home: null, exact: null, espn: espn(lg) }, lg + st + ' only away mapped')
       assert.deepEqual(q(game(lg, st), { 235: MEM }), { away: null, home: { url: MEM }, exact: null, espn: espn(lg) }, lg + st + ' only home mapped')
       assert.deepEqual(q(game(lg, st), {}), { away: null, home: null, exact: null, espn: espn(lg) }, lg + st + ' neither mapped: ESPN only')
       assert.deepEqual(q(game(lg, st), undefined), { away: null, home: null, exact: null, espn: espn(lg) }, lg + st + ' schedule without the block')
     }
-    assert.deepEqual(q(game(lg, 'post'), { 235: MEM, 2382: MER }), { away: null, home: null, exact: null, espn: espn(lg) }, lg + ' finished: ESPN only')
     const exact = game(lg, 'in', { externalLinks: [{ type: 'espn', url: espn(lg), verified: true }, { type: 'statbroadcast', url: EX, verified: true }] })
     assert.deepEqual(q(exact, { 235: MEM, 2382: MER }), { away: null, home: null, exact: EX, espn: espn(lg) }, lg + ' exact replaces both SB')
-    assert.deepEqual(q({ ...exact, status: { ...exact.status, state: 'post', completed: true } }, {}).exact, null, lg + ' finished: no Live Stats')
+    assert.deepEqual(q({ ...exact, status: { ...exact.status, state: 'post', completed: true } }, { 235: MEM, 2382: MER }), { away: null, home: null, exact: EX, espn: espn(lg) }, lg + ' finished: exact link still replaces SB')
   }
   assert.deepEqual(q(game('ncaab', 'pre'), { 235: MEM, 2382: MEM }), { away: { url: MEM }, home: { url: MEM }, exact: null, espn: espn('ncaab') })   // same URL both sides
   assert.deepEqual(q(game('ncaab', 'pre', { awayTeam: side(-1, null, 'TBD') }), { 235: MEM, '-1': MER }), { away: null, home: { url: MEM }, exact: null, espn: espn('ncaab') })   // TBD slot
