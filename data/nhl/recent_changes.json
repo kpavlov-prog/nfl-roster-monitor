@@ -1,10 +1,65 @@
 {
  "league": "nhl",
- "generatedAt": "2026-11-30T21:34:59.942578+00:00",
+ "generatedAt": "2026-12-02T05:59:59.720023+00:00",
  "windowDays": 14,
- "inWindow": 109,
+ "inWindow": 108,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-02T05:59:56.423229+00:00",
+   "teamCode": "TOR",
+   "teamName": "Toronto Maple Leafs",
+   "type": "removed",
+   "playerName": "Cole McWard",
+   "position": "D",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-02T05:59:56.423227+00:00",
+   "teamCode": "TOR",
+   "teamName": "Toronto Maple Leafs",
+   "type": "removed",
+   "playerName": "Brendan Brisson",
+   "position": "C",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-02T05:59:56.423218+00:00",
+   "teamCode": "TOR",
+   "teamName": "Toronto Maple Leafs",
+   "type": "removed",
+   "playerName": "Artur Akhtyamov",
+   "position": "G",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-02T05:59:54.233395+00:00",
+   "teamCode": "SEA",
+   "teamName": "Seattle Kraken",
+   "type": "added",
+   "playerName": "Jani Nyman",
+   "position": "R",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-02T05:59:54.233389+00:00",
+   "teamCode": "SEA",
+   "teamName": "Seattle Kraken",
+   "type": "added",
+   "playerName": "Jagger Firkus",
+   "position": "R",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
   {
    "timestamp": "2026-11-30T21:34:58.829083+00:00",
    "teamCode": "WSH",
@@ -1137,72 +1192,6 @@
    "oldValue": "",
    "newValue": "ACTIVE",
    "severity": "low"
-  },
-  {
-   "timestamp": "2026-11-17T17:44:48.208851+00:00",
-   "teamCode": "WPG",
-   "teamName": "Winnipeg Jets",
-   "type": "added",
-   "playerName": "Danil Zhilkin",
-   "position": "C",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-11-17T17:44:46.124838+00:00",
-   "teamCode": "VAN",
-   "teamName": "Vancouver Canucks",
-   "type": "removed",
-   "playerName": "Nikita Tolopilo",
-   "position": "G",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-11-17T17:44:43.430878+00:00",
-   "teamCode": "STL",
-   "teamName": "St. Louis Blues",
-   "type": "added",
-   "playerName": "Nathan Walker",
-   "position": "L",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-11-17T17:44:42.869132+00:00",
-   "teamCode": "SJS",
-   "teamName": "San Jose Sharks",
-   "type": "added",
-   "playerName": "Brett Leason",
-   "position": "R",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-11-17T17:44:39.834560+00:00",
-   "teamCode": "NYR",
-   "teamName": "New York Rangers",
-   "type": "removed",
-   "playerName": "Marc Del Gaizo",
-   "position": "D",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-11-17T17:44:29.246991+00:00",
-   "teamCode": "CGY",
-   "teamName": "Calgary Flames",
-   "type": "removed",
-   "playerName": "William Stromgren",
-   "position": "L",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
   }
  ]
 }
