@@ -4,141 +4,83 @@
  "sport": "hockey",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-11-30T00:00:00Z",
-  "toUTC": "2026-12-09T05:00:00Z"
+  "fromUTC": "2026-12-01T00:00:00Z",
+  "toUTC": "2026-12-10T05:00:00Z"
  },
  "dates": {
-  "20261129": {
-   "status": "ok",
-   "checkedAt": "2026-12-01T06:45:03Z",
-   "lastSuccessAt": "2026-12-01T06:45:03Z",
-   "events": 2,
-   "skipped": 0
-  },
   "20261130": {
    "status": "ok",
-   "checkedAt": "2026-12-01T06:45:03Z",
-   "lastSuccessAt": "2026-12-01T06:45:03Z",
+   "checkedAt": "2026-12-02T03:26:46Z",
+   "lastSuccessAt": "2026-12-02T03:26:46Z",
    "events": 6,
    "skipped": 0
   },
   "20261201": {
    "status": "ok",
-   "checkedAt": "2026-12-01T06:45:03Z",
-   "lastSuccessAt": "2026-12-01T06:45:03Z",
+   "checkedAt": "2026-12-02T03:26:46Z",
+   "lastSuccessAt": "2026-12-02T03:26:46Z",
    "events": 9,
    "skipped": 0
   },
   "20261202": {
    "status": "ok",
-   "checkedAt": "2026-12-01T06:45:03Z",
-   "lastSuccessAt": "2026-12-01T06:45:03Z",
+   "checkedAt": "2026-12-02T03:26:46Z",
+   "lastSuccessAt": "2026-12-02T03:26:46Z",
    "events": 3,
    "skipped": 0
   },
   "20261203": {
    "status": "ok",
-   "checkedAt": "2026-12-01T06:45:03Z",
-   "lastSuccessAt": "2026-12-01T06:45:03Z",
+   "checkedAt": "2026-12-02T03:26:46Z",
+   "lastSuccessAt": "2026-12-02T03:26:46Z",
    "events": 12,
    "skipped": 0
   },
   "20261204": {
    "status": "ok",
-   "checkedAt": "2026-12-01T06:45:03Z",
-   "lastSuccessAt": "2026-12-01T06:45:03Z",
+   "checkedAt": "2026-12-02T03:26:46Z",
+   "lastSuccessAt": "2026-12-02T03:26:46Z",
    "events": 4,
    "skipped": 0
   },
   "20261205": {
    "status": "ok",
-   "checkedAt": "2026-12-01T06:45:03Z",
-   "lastSuccessAt": "2026-12-01T06:45:03Z",
+   "checkedAt": "2026-12-02T03:26:46Z",
+   "lastSuccessAt": "2026-12-02T03:26:46Z",
    "events": 12,
    "skipped": 0
   },
   "20261206": {
    "status": "ok",
-   "checkedAt": "2026-12-01T06:45:03Z",
-   "lastSuccessAt": "2026-12-01T06:45:03Z",
+   "checkedAt": "2026-12-02T03:26:46Z",
+   "lastSuccessAt": "2026-12-02T03:26:46Z",
    "events": 6,
    "skipped": 0
   },
   "20261207": {
    "status": "ok",
-   "checkedAt": "2026-12-01T06:45:03Z",
-   "lastSuccessAt": "2026-12-01T06:45:03Z",
+   "checkedAt": "2026-12-02T03:26:46Z",
+   "lastSuccessAt": "2026-12-02T03:26:46Z",
    "events": 4,
    "skipped": 0
   },
   "20261208": {
    "status": "ok",
-   "checkedAt": "2026-12-01T06:45:03Z",
-   "lastSuccessAt": "2026-12-01T06:45:03Z",
+   "checkedAt": "2026-12-02T03:26:46Z",
+   "lastSuccessAt": "2026-12-02T03:26:46Z",
    "events": 10,
+   "skipped": 0
+  },
+  "20261209": {
+   "status": "ok",
+   "checkedAt": "2026-12-02T03:26:46Z",
+   "lastSuccessAt": "2026-12-02T03:26:46Z",
+   "events": 3,
    "skipped": 0
   }
  },
- "eventCount": 66,
+ "eventCount": 68,
  "events": [
-  {
-   "eventId": "401892825",
-   "league": "NHL",
-   "leagueKey": "nhl",
-   "sport": "hockey",
-   "startTimeUTC": "2026-11-30T18:00:00Z",
-   "espnDate": "20261130",
-   "homeTeam": {
-    "id": "27",
-    "code": "NSH",
-    "name": "Nashville Predators",
-    "shortName": "Predators",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png",
-    "rosterCode": "NSH",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "14",
-    "code": "OTT",
-    "name": "Ottawa Senators",
-    "shortName": "Senators",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
-    "rosterCode": "OTT",
-    "monitored": true
-   },
-   "venue": "Bridgestone Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 2,
-    "away": 3
-   },
-   "gameState": {
-    "period": 3,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nhl/game/_/gameId/401892825/senators-predators",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-01T03:04:58Z"
-  },
   {
    "eventId": "401892826",
    "league": "NHL",
@@ -457,22 +399,22 @@
    "venue": "Little Caesars Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/1 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 3
    },
    "gameState": {
-    "period": null,
+    "period": 3,
     "clock": null,
-    "display": "12/1 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -485,7 +427,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-02T03:26:46Z"
   },
   {
    "eventId": "401892833",
@@ -515,22 +457,22 @@
    "venue": "UBS Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/1 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 3,
+    "away": 6
    },
    "gameState": {
-    "period": null,
+    "period": 3,
     "clock": null,
-    "display": "12/1 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -543,7 +485,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-02T03:26:46Z"
   },
   {
    "eventId": "401892834",
@@ -573,22 +515,22 @@
    "venue": "Capital One Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/1 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 3,
+    "away": 0
    },
    "gameState": {
-    "period": null,
+    "period": 3,
     "clock": null,
-    "display": "12/1 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -601,7 +543,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-02T03:26:46Z"
   },
   {
    "eventId": "401892832",
@@ -631,22 +573,22 @@
    "venue": "Prudential Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/1 - 7:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 5,
+    "away": 2
    },
    "gameState": {
-    "period": null,
+    "period": 3,
     "clock": null,
-    "display": "12/1 - 7:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -659,7 +601,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-02T03:26:46Z"
   },
   {
    "eventId": "401892835",
@@ -689,35 +631,28 @@
    "venue": "TD Garden",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/1 - 8:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "5:53 - 3rd",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 3,
+    "away": 4
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/1 - 8:00 PM EST"
+    "period": 3,
+    "clock": "5:53",
+    "display": "5:53 - 3rd"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nhl/game/_/gameId/401892835/avalanche-bruins",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-02T03:26:46Z"
   },
   {
    "eventId": "401892836",
@@ -747,35 +682,28 @@
    "venue": "Rogers Place",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/1 - 8:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "3:27 - 3rd",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 2
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/1 - 8:00 PM EST"
+    "period": 3,
+    "clock": "3:27",
+    "display": "3:27 - 3rd"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nhl/game/_/gameId/401892836/sabres-oilers",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-02T03:26:46Z"
   },
   {
    "eventId": "401892837",
@@ -805,35 +733,28 @@
    "venue": "Climate Pledge Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/1 - 9:40 PM EST",
+    "state": "in",
+    "name": "STATUS_END_PERIOD",
+    "detail": "End of 1st",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 2
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/1 - 9:40 PM EST"
+    "period": 1,
+    "clock": "0:00",
+    "display": "End of 1st"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nhl/game/_/gameId/401892837/stars-kraken",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-02T03:26:46Z"
   },
   {
    "eventId": "401892838",
@@ -863,35 +784,28 @@
    "venue": "Honda Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/1 - 10:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "8:58 - 1st",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 0
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/1 - 10:00 PM EST"
+    "period": 1,
+    "clock": "8:58",
+    "display": "8:58 - 1st"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nhl/game/_/gameId/401892838/wild-ducks",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-02T03:26:46Z"
   },
   {
    "eventId": "401892839",
@@ -921,35 +835,28 @@
    "venue": "crypto.com Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/1 - 10:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "9:37 - 1st",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/1 - 10:00 PM EST"
+    "period": 1,
+    "clock": "9:37",
+    "display": "9:37 - 1st"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nhl/game/_/gameId/401892839/golden-knights-kings",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-02T03:26:46Z"
   },
   {
    "eventId": "401892840",
@@ -3908,7 +3815,181 @@
    "week": null,
    "source": "ESPN",
    "updatedAt": "2026-12-01T03:04:58Z"
+  },
+  {
+   "eventId": "401892891",
+   "league": "NHL",
+   "leagueKey": "nhl",
+   "sport": "hockey",
+   "startTimeUTC": "2026-12-10T00:00:00Z",
+   "espnDate": "20261209",
+   "homeTeam": {
+    "id": "11",
+    "code": "NJ",
+    "name": "New Jersey Devils",
+    "shortName": "Devils",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png",
+    "rosterCode": "NJD",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "5",
+    "code": "DET",
+    "name": "Detroit Red Wings",
+    "shortName": "Red Wings",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png",
+    "rosterCode": "DET",
+    "monitored": true
+   },
+   "venue": "Prudential Center",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/9 - 7:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/9 - 7:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nhl/game/_/gameId/401892891/red-wings-devils",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-02T03:26:46Z"
+  },
+  {
+   "eventId": "401892892",
+   "league": "NHL",
+   "leagueKey": "nhl",
+   "sport": "hockey",
+   "startTimeUTC": "2026-12-10T00:30:00Z",
+   "espnDate": "20261209",
+   "homeTeam": {
+    "id": "9",
+    "code": "DAL",
+    "name": "Dallas Stars",
+    "shortName": "Stars",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
+    "rosterCode": "DAL",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "21",
+    "code": "TOR",
+    "name": "Toronto Maple Leafs",
+    "shortName": "Maple Leafs",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
+    "rosterCode": "TOR",
+    "monitored": true
+   },
+   "venue": "American Airlines Center",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/9 - 7:30 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/9 - 7:30 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nhl/game/_/gameId/401892892/maple-leafs-stars",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-02T03:26:46Z"
+  },
+  {
+   "eventId": "401892893",
+   "league": "NHL",
+   "leagueKey": "nhl",
+   "sport": "hockey",
+   "startTimeUTC": "2026-12-10T02:30:00Z",
+   "espnDate": "20261209",
+   "homeTeam": {
+    "id": "8",
+    "code": "LA",
+    "name": "Los Angeles Kings",
+    "shortName": "Kings",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png",
+    "rosterCode": "LAK",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "18",
+    "code": "SJ",
+    "name": "San Jose Sharks",
+    "shortName": "Sharks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
+    "rosterCode": "SJS",
+    "monitored": true
+   },
+   "venue": "crypto.com Arena",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/9 - 9:30 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/9 - 9:30 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nhl/game/_/gameId/401892893/sharks-kings",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-02T03:26:46Z"
   }
  ],
- "generatedAt": "2026-12-01T06:45:03Z"
+ "generatedAt": "2026-12-02T03:26:46Z"
 }
