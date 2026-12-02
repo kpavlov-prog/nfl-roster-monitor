@@ -328,3 +328,72 @@ test('row quick links: SB only for a team with a verified direct university page
   for (const m of [{}, { 235: MEM }, { 2382: MER }, { 235: MEM, 2382: MER }])
     for (const s of ['away', 'home']) { const x = q(game('ncaab', 'in'), m)[s]; assert.ok(x === null || Object.values(m).includes(x.url), JSON.stringify(m)) }
 })
+
+// ---------------------------------------------------------------- NBA official postgame Game Books (read-only on the page)
+const rep = (o = {}) => ({ league: 'NBA', eventId: '901', nbaGameId: '0022600319', date: '2026-12-01', away: 'IND', home: 'CLE', officialGameUrl: 'https://www.nba.com/game/0022600319',
+  status: 'available', gameBookUrl: 'https://statsdmz.nba.com/pdfs/20261201/20261201_INDCLE_book.pdf', lastCheckedAt: '2026-12-02T12:00:00Z', ...o })
+const nbaWith = (state, r, league = 'nba') => G.load({ events: [stored(901, league, '2026-12-02T00:00:00Z', state)] }, { reports: { '901': r } }).events[0]
+
+test('postgame: only NBA Finals with a verified official game get a report; others are untouched', () => {
+  assert.equal(G.postgame(nbaWith('pre', rep({ status: 'not_applicable', gameBookUrl: undefined }))), null)         // scheduled
+  assert.equal(G.postgame(nbaWith('in', rep())), null)                                                             // live: no Game Book control
+  assert.equal(G.postgame(nbaWith('post', rep(), 'nhl')), null)                                                    // other league
+  assert.equal(nbaWith('post', rep(), 'nhl').report, null)
+  assert.deepEqual(G.postgame(nbaWith('post', null)), { state: 'unmatched', page: null, book: null, checkedMs: null })   // reports read, no official match: quiet, no NBA.com
+  assert.equal(G.postgame(G.load({ events: [stored(901, 'nba', '2026-12-02T00:00:00Z', 'post')] }).events[0]), null)   // no reports file
+  const ok = G.postgame(nbaWith('post', rep()))
+  assert.deepEqual(ok, { state: 'available', page: 'https://www.nba.com/game/0022600319', book: 'https://statsdmz.nba.com/pdfs/20261201/20261201_INDCLE_book.pdf', checkedMs: Date.parse('2026-12-02T12:00:00Z') })
+})
+
+test('postgame: waiting / pending / error keep NBA.com and show no PDF; the game stays Final', () => {
+  for (const [st, want] of [['not_applicable', 'waiting'], ['waiting', 'waiting'], ['pending', 'pending'], ['error', 'error'], ['bogus', 'waiting']]) {
+    const ev = nbaWith('post', rep({ status: st, gameBookUrl: undefined }))
+    const p = G.postgame(ev)
+    assert.deepEqual([p.state, p.book, p.page, G.section(ev)], [want, null, 'https://www.nba.com/game/0022600319', 'finished'], st)
+  }
+})
+
+test('postgame: every stored link is re-checked (no guessed, foreign, http or mismatched URL is shown)', () => {
+  for (const bad of ['https://statsdmz.nba.com/pdfs/20261201/20261201_CLEIND_book.pdf', 'https://statsdmz.nba.com/pdfs/20261130/20261130_INDCLE_book.pdf',
+    'https://statsdmz.nba.com/pdfs/20261201/20261130_INDCLE_book.pdf', 'http://statsdmz.nba.com/pdfs/20261201/20261201_INDCLE_book.pdf',
+    'https://statsdmz.nba.com.evil.io/pdfs/20261201/20261201_INDCLE_book.pdf', 'https://www.espn.com/nba/game/_/gameId/901', 'javascript:alert(1)', 42])
+    assert.deepEqual([G.postgame(nbaWith('post', rep({ gameBookUrl: bad }))).state, G.postgame(nbaWith('post', rep({ gameBookUrl: bad }))).book], ['pending', null], String(bad))
+  for (const badPage of ['https://www.nba.com/game/0022600320', 'https://www.nba.com/game/ind-vs-cle-0022600319', 'http://www.nba.com/game/0022600319', 'https://nba.com/game/0022600319', 'https://www.espn.com/nba/game/_/gameId/901'])
+    { const ev = nbaWith('post', rep({ officialGameUrl: badPage })); assert.deepEqual([ev.report, G.postgame(ev).state, G.postgame(ev).page], [null, 'unmatched', null], badPage) }
+  assert.equal(nbaWith('post', rep({ nbaGameId: '401910068', officialGameUrl: 'https://www.nba.com/game/401910068' })).report, null)   // an ESPN id is not an NBA id
+  assert.equal(nbaWith('post', rep({ eventId: '902' })).report, null)                                                // a report for another event
+  assert.equal(nbaWith('post', rep({ league: 'WNBA' })).report, null)
+})
+
+test('postgame summary: NBA Finals in the view only; unmatched counted honestly; hidden without NBA Finals', () => {
+  const mk = (id, state, r, lg = 'nba') => ({ ...stored(id, lg, '2026-12-02T00:00:00Z', state) })
+  const list = G.load({ events: [mk(1, 'post'), mk(2, 'post'), mk(3, 'post'), mk(4, 'in'), mk(5, 'post', null, 'nhl')] },
+    { reports: { 1: rep({ eventId: '1' }), 2: rep({ eventId: '2', status: 'pending', gameBookUrl: undefined }) } }).events
+  assert.deepEqual(G.postgameSummary(list), { total: 3, ready: 1, unmatched: 1 })
+  assert.equal(G.postgameSummary(list.filter(e => e.leagueKey === 'nhl' || e.state === 'in')), null)
+  assert.deepEqual(G.postgameSummary(list.slice(0, 1)), { total: 1, ready: 1, unmatched: 0 })
+})
+
+test('postgame: a live overlay that ends the game keeps the stored report (Final first, report as stored)', () => {
+  const ev = nbaWith('in', rep({ status: 'not_applicable', gameBookUrl: undefined }))
+  assert.equal(G.postgame(ev), null)
+  G.merge(ev, G.liveFields(espnEvent(901, 'post', 107, 124, { name: 'STATUS_FINAL', detail: 'Final' })), T0)
+  assert.deepEqual([G.section(ev), G.postgame(ev).state, G.postgame(ev).page], ['finished', 'waiting', 'https://www.nba.com/game/0022600319'])
+})
+
+test('postgame code on the page uses no ESPN link and never fetches NBA', async () => {
+  const fs = await import('node:fs')
+  const src = fs.readFileSync(new URL('../events/games.js', import.meta.url), 'utf8')
+  const block = src.slice(src.indexOf('NBA official postgame Game Books (read-only here)'), src.indexOf('function load(doc, reportsDoc)'))
+  assert.ok(block.length > 500 && !/espn/i.test(block) && !/fetch\(|XMLHttpRequest/.test(block))
+  const page = fs.readFileSync(new URL('../events/index.html', import.meta.url), 'utf8')
+  assert.ok(!/fetch(Json)?\([^)]*nba\.com/.test(page))
+})
+
+test('postgame: a stored "unmatched" entry (no NBA game id) shows the quiet unmatched state, never NBA.com', () => {
+  const ev = nbaWith('post', { league: 'NBA', eventId: '901', date: '2026-12-01', away: 'ATL', home: 'MIA', status: 'unmatched', reason: 'no official record', firstSeenAt: '2026-12-02T12:00:00Z' })
+  assert.deepEqual([ev.report, G.postgame(ev)], [null, { state: 'unmatched', page: null, book: null, checkedMs: null }])
+  // official-only entries are keyed "nba-official:<id>" and never attach to a schedule event
+  const list = G.load({ events: [stored(901, 'nba', '2026-12-02T00:00:00Z', 'post')] }, { reports: { 'nba-official:0022600319': rep({ eventId: null }) } }).events
+  assert.equal(G.postgame(list[0]).state, 'unmatched')
+})

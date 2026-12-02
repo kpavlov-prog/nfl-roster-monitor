@@ -1,0 +1,56 @@
+name: NBA Postgame Reports
+
+# Official NBA Game Books for Final NBA games (scripts/nba_postgame.py), outside the 6-hourly Events Check.
+# Manual only for now ("Run workflow" in Actions, or the API). Events Check already runs the same step every 6 hours.
+# A frequent schedule (e.g. every 5 minutes during NBA game windows, so the first lookup comes ~2 minutes after Final)
+# is a separate decision and is deliberately NOT enabled here.
+
+on:
+  workflow_dispatch:
+    inputs:
+      schedule_source:
+        description: "Official NBA schedule source: fixture (default) or live (NBA's schedule feed; any refusal = no mapping)"
+        required: false
+        default: "fixture"
+        type: choice
+        options: [fixture, live]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: events-check          # same group as Events Check: both write data/events, never at the same time
+  cancel-in-progress: false
+
+jobs:
+  nba-postgame:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          pip install requests
+
+      - name: Look up official NBA Game Books
+        env:
+          NBA_SCHEDULE_SOURCE: ${{ inputs.schedule_source }}
+        run: |
+          python scripts/nba_postgame.py
+
+      - name: Commit postgame report changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          python scripts/commit_and_push.py --message "Update NBA postgame reports" --paths data/events      # only postgame_reports.json can have changed

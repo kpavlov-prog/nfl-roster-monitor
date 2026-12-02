@@ -12,7 +12,12 @@
  * Everything that comes from ESPN is treated as untrusted text: rows are built with createElement /
  * textContent, never innerHTML.
  *
- * Pure parts (validate, dayKey, filters, pins, live merge, poll planning) are exported for Node tests.
+ * NBA postgame Game Books (data/events/postgame_reports.json, written by scripts/nba_postgame.py from official NBA
+ * sources only): the page only reads the stored, verified result - it never looks anything up on NBA.com, and nothing
+ * in this part uses ESPN. Every stored link is re-checked here (the NBA.com id route for that exact NBA game id; the
+ * statsdmz.nba.com Game Book path for that game's date and teams); anything else is dropped.
+ *
+ * Pure parts (validate, dayKey, filters, pins, live merge, poll planning, postgame state) are exported for Node tests.
  */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory()
@@ -131,8 +136,47 @@
     ;['away', 'home'].forEach(function (s) { if (m[s]) out[s] = { url: m[s] } })
     return out
   }
-  function load(doc) {
+  // ---------------------------------------------------------------- NBA official postgame Game Books (read-only here)
+  var NBA_GAME_ID = /^00\d{8}$/
+  var NBA_PAGE = /^https:\/\/www\.nba\.com\/game\/(00\d{8})$/
+  var GAMEBOOK = /^https:\/\/statsdmz\.nba\.com\/pdfs\/(\d{8})\/\1_([A-Z]{3})([A-Z]{3})_book\.pdf$/
+  var REPORT_STATUS = ['not_applicable', 'waiting', 'pending', 'available', 'error']
+  /** One stored report, re-checked for this event (null if it is not safe to show). The Game Book is kept only when
+   *  its URL is the statsdmz path of this report's own date and teams; otherwise the report shows as pending. */
+  function safeReport(raw, eventId) {
+    if (!raw || typeof raw !== 'object' || raw.eventId !== eventId || raw.league !== 'NBA') return null
+    var gid = str(raw.nbaGameId, 12), page = typeof raw.officialGameUrl === 'string' ? raw.officialGameUrl : '', m = NBA_PAGE.exec(page)
+    if (!NBA_GAME_ID.test(gid) || !m || m[1] !== gid) return null
+    var status = REPORT_STATUS.indexOf(raw.status) >= 0 ? raw.status : 'waiting', book = null
+    if (status === 'available') {
+      var g = GAMEBOOK.exec(typeof raw.gameBookUrl === 'string' ? raw.gameBookUrl : '')
+      if (g && g[1] === str(raw.date, 10).replace(/-/g, '') && g[2] === raw.away && g[3] === raw.home) book = raw.gameBookUrl
+      else status = 'pending'
+    }
+    var checked = Date.parse(raw.lastCheckedAt)
+    return { gameId: gid, page: page, status: status, book: book, checkedMs: isNaN(checked) ? null : checked }
+  }
+  /** What a row shows for its official postgame report, or null (not NBA / not Final / no reports file loaded):
+   *  { state: waiting | pending | available | error | unmatched, page, book }. unmatched = no official NBA game is known
+   *  for this Final: no NBA.com page and nothing to watch. A Final game stays Final whatever this says. */
+  function postgame(ev) {
+    if (!ev || ev.leagueKey !== 'nba' || section(ev) !== 'finished') return null
+    if (!ev.report) return ev.reportsLoaded ? { state: 'unmatched', page: null, book: null, checkedMs: null } : null
+    var r = ev.report
+    if (r.book) return { state: 'available', page: r.page, book: r.book, checkedMs: r.checkedMs }
+    return { state: r.status === 'error' ? 'error' : r.status === 'pending' ? 'pending' : 'waiting', page: r.page, book: null, checkedMs: r.checkedMs }
+  }
+  /** "Postgame reports: ready / total" over the visible rows: NBA Finals only; null when there are none. */
+  function postgameSummary(rows) {
+    var finals = rows.filter(function (ev) { return ev.leagueKey === 'nba' && section(ev) === 'finished' })
+    if (!finals.length) return null
+    var p = finals.map(postgame)
+    return { total: finals.length, ready: p.filter(function (x) { return x && x.state === 'available' }).length, unmatched: p.filter(function (x) { return !x || x.state === 'unmatched' }).length }
+  }
+
+  function load(doc, reportsDoc) {
     var out = [], bad = 0, seen = {}
+    var reports = reportsDoc && reportsDoc.reports && typeof reportsDoc.reports === 'object' && !Array.isArray(reportsDoc.reports) ? reportsDoc.reports : {}
     var list = doc && Array.isArray(doc.events) ? doc.events : []
     var schools = safeSchoolMap(doc && doc.statbroadcastSchools)
     for (var i = 0; i < list.length; i++) {
@@ -141,6 +185,8 @@
       if (seen[ev.eventId]) continue           // event id is the identity: never two rows for one game
       ev.schoolLinks = schoolLinks(ev, schools)
       ev.sbSides = mappedSides(ev, schools)
+      ev.report = ev.leagueKey === 'nba' && Object.prototype.hasOwnProperty.call(reports, ev.eventId) ? safeReport(reports[ev.eventId], ev.eventId) : null
+      ev.reportsLoaded = !!(reportsDoc && reportsDoc.reports)        // the reports file was read: no entry means "not matched"
       seen[ev.eventId] = true; out.push(ev)
     }
     return { events: out, skipped: bad }
@@ -415,6 +461,7 @@
     dayParts: dayParts, dayList: dayList, section: section, select: select, sections: sections, countsByDay: countsByDay,
     readPins: readPins, writePins: writePins, togglePin: togglePin, prunePins: prunePins,
     scoreboardUrl: scoreboardUrl, liveFields: liveFields, merge: merge, relevant: relevant, plan: plan, Poller: Poller, parseQuery: parseQuery,
-    periodLabel: periodLabel, stateLabel: stateLabel, details: details, safeLinks: safeLinks, safeSchoolMap: safeSchoolMap, schoolLinks: schoolLinks, quickLinks: quickLinks
+    periodLabel: periodLabel, stateLabel: stateLabel, details: details, safeLinks: safeLinks, safeSchoolMap: safeSchoolMap, schoolLinks: schoolLinks, quickLinks: quickLinks,
+    safeReport: safeReport, postgame: postgame, postgameSummary: postgameSummary
   }
 })

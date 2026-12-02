@@ -24,7 +24,8 @@ Source safety (same philosophy as the roster monitors):
     - files are written atomically and only when the content meaningfully changed
 
 Outputs (data/events/): <league>.json, upcoming.json (all leagues, what the page loads), status.json,
-source_issues.json.
+source_issues.json; and postgame_reports.json from the NBA postgame step (scripts/nba_postgame.py: official NBA
+Game Books, NBA sources only, written only when it changes; a failure there never affects the schedule files).
 
 External links (externalLinks on each event):
     - ESPN: the game page given by the scoreboard itself (see espn_link).
@@ -567,9 +568,10 @@ def run(today=None):
         print(f"{STATBROADCAST_TEAMS_FILE}: entry {tid!r} ignored ({reason})")
     if (load_json(OUT / "upcoming.json") or {}).get("statbroadcastSchools") != sb_teams:
         changed = True                                             # a shortcut edit alone rewrites upcoming.json
+    postgame = nba_postgame_step(docs.get("nba"))
     if not changed:
         print("No meaningful change: nothing written")
-        return {"changed": False, "requests": requests_total, "issues": issues}
+        return {"changed": False, "requests": requests_total, "issues": issues, "postgame": postgame}
 
     for key, doc in docs.items():
         write_json_atomic(OUT / f"{key}.json", doc)
@@ -594,7 +596,26 @@ def run(today=None):
         "issuesThisRun": len(issues), "openIssues": open_issues, "pendingEmpty": pending,
     })
     print(f"Wrote data/events ({len(all_events)} events, {requests_total} requests, {len(issues)} issues)")
-    return {"changed": True, "requests": requests_total, "issues": issues}
+    return {"changed": True, "requests": requests_total, "issues": issues, "postgame": postgame}
+
+
+POSTGAME_FETCH = None   # tests replace this with a fake Game Book fetch (None = the real ranged GET)
+
+
+def nba_postgame_step(nba_doc):
+    """Official NBA Game Books for the NBA games just written / kept (see scripts/nba_postgame.py). Isolated: any
+    error here is printed and ignored, so the schedule itself is never held back by the postgame lookup."""
+    if not nba_doc:
+        return None
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("nba_postgame", Path(__file__).resolve().parent / "nba_postgame.py")
+        nba_postgame = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(nba_postgame)
+        return nba_postgame.run(out_dir=OUT, events=nba_doc.get("events") or [], fetch=POSTGAME_FETCH)
+    except Exception as e:                  # pragma: no cover - defensive
+        print(f"nba postgame: skipped ({type(e).__name__}: {str(e)[:120]})")
+        return None
 
 
 if __name__ == "__main__":

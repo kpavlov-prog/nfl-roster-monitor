@@ -69,7 +69,7 @@ h1{margin:0;font-size:42px}.subtitle{margin-top:8px;color:#cbd5e1}
 .sec-head{display:flex;align-items:center;gap:8px;padding:8px 16px;background:#f1f5f9;border-top:1px solid var(--line);font-size:12px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:#334155}
 .sec-head .n{color:var(--muted);font-weight:700}
 .sec-head.live{color:var(--live);background:var(--live-bg)}
-.game{display:grid;grid-template-columns:48px 120px minmax(0,560px) 96px 48px;align-items:center;border-top:1px solid #eef2f7;min-height:62px;scroll-margin-top:var(--toolbar-h,0px)}
+.game{display:grid;grid-template-columns:48px 120px minmax(0,560px) 132px 48px;align-items:center;border-top:1px solid #eef2f7;min-height:62px;scroll-margin-top:var(--toolbar-h,0px)}
 .game:hover{background:#fafcff}
 /* quick links on the row: SB next to each team (that university's StatBroadcast page), game links (exact live stats, ESPN) in their own column */
 .qlink{display:inline-flex;align-items:center;justify-content:center;gap:3px;flex:none;min-height:24px;min-width:24px;box-sizing:border-box;padding:0 8px;border-radius:999px;border:1px solid #bfdbfe;background:#eff6ff;color:#1d4ed8;font-size:11px;font-weight:900;line-height:1;text-decoration:none;white-space:nowrap}
@@ -77,6 +77,20 @@ h1{margin:0;font-size:42px}.subtitle{margin-top:8px;color:#cbd5e1}
 .qlink.espn{border-color:#fecaca;background:#fff1f2;color:#b91c1c}.qlink.espn:hover{background:#ffe4e6}
 .qlink.exact{border-color:#bbf7d0;background:#f0fdf4;color:#15803d}.qlink.exact:hover{background:#dcfce7}
 .glinks{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:6px 4px}
+/* NBA official postgame report: the Game Book is the prominent postgame action, NBA.com the official page */
+.qlink.gamebook{border-color:#15803d;background:#16a34a;color:#fff}.qlink.gamebook:hover{background:#15803d}
+.qlink.nbacom{border-color:#c7d2fe;background:#eef2ff;color:#1e3a8a}.qlink.nbacom:hover{background:#e0e7ff}
+.qlink .sh,.pg .sh{display:none}
+.pg{display:inline-block;padding:1px 5px;border-radius:5px;font-size:10px;font-weight:900;letter-spacing:.04em;white-space:nowrap}
+.pg.ok{background:#dcfce7;color:#166534}.pg.wait{background:#fef3c7;color:#92400e}.pg.none{background:#f1f5f9;color:#64748b}
+.pg-note{font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
+.pg-sum{padding:7px 16px;border-bottom:1px solid var(--line);background:#f8fafc;color:#334155;font-size:12px;font-weight:800}
+.pg-sum.all{color:#166534}
+.pgr{margin-top:10px;padding-top:8px;border-top:1px solid var(--line)}
+.pgr dl{margin-top:6px}.pgr .ok{color:#166534;font-weight:800}.pgr .wait{color:#92400e;font-weight:800}
+.pgr a.pg-dl{display:inline-flex;align-items:center;margin-top:8px;min-height:36px;padding:6px 14px;border-radius:10px;border:1px solid #15803d;background:#16a34a;color:#fff;font-weight:900;text-decoration:none}
+.pgr a.pg-dl:hover{background:#15803d}.pgr a.pg-dl:focus-visible,.pgr a.pg-page:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+.pgr a.pg-page{color:#1e40af;font-weight:800}
 .glinks:empty{padding:0}
 .more{width:44px;height:44px;border:none;background:none;border-radius:10px;color:#64748b;font-size:18px;cursor:pointer;justify-self:start}
 .more:hover{background:#f1f5f9}.more:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
@@ -128,6 +142,7 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
   .game>.glinks:empty{display:none}.game>.glinks:empty+.more{grid-row:1/3;align-self:center;height:44px}
   .game>.detail{grid-row:3}
   .qlink{min-height:28px;min-width:32px;padding:0 4px;font-size:10.5px}.qlink .arr,.qlink .ex-live{display:none}
+  .qlink .lg-txt,.pg .lg-txt{display:none}.qlink .sh,.pg .sh{display:inline}   /* phones: "📄" and "NBA" (the accessible names keep the full text) */
   .side{gap:6px}.score:empty{min-width:0}
   .side img,.side .noimg{width:20px;height:20px}   /* phones keep the smaller logo so team names keep their width */
   .detail{margin:0 8px 10px 8px}.detail dl{grid-template-columns:1fr;gap:0}.detail dd{margin-bottom:6px}
@@ -254,11 +269,21 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
     else if (sec === 'live') {                      // live: [LIVE][league] on one line, the clock below (two lines, as before)
       w.classList.add('live'); var top = el('div', 'when-top'); top.appendChild(el('span', 'ui-badge live', 'Live')); top.appendChild(el('span', 'lg', ev.league)); w.appendChild(top)
       var clock = el('div', 'st', ev.display || (ev.period ? 'P' + ev.period + (ev.clock ? ' ' + ev.clock : '') : 'Live')); clock.title = clock.textContent; w.appendChild(clock); return w }
-    else if (sec === 'finished') st = el('div', 'st ui-badge final', ev.detail || 'Final')
+    else if (sec === 'finished') {
+      st = el('div', 'st ui-badge final', ev.detail || 'Final')
+      var pg = G.postgame(ev)       // a separate fact: the game is Final whatever the report state is
+      if (pg) { w.appendChild(st); var b = el('span', 'pg ' + (pg.state === 'available' ? 'ok' : pg.state === 'unmatched' ? 'none' : 'wait')); if (pg.state === 'available') b.textContent = 'PDF ✓'; else { b.appendChild(el('span', 'lg-txt', pg.state === 'unmatched' ? 'NOT MATCHED' : 'REPORT PENDING')); b.appendChild(el('span', 'sh', pg.state === 'unmatched' ? 'NO MATCH' : 'PENDING')) }
+        b.title = PG_TEXT[pg.state]; w.appendChild(b); w.appendChild(el('span', 'lg', ev.league)); return w }
+    }
     else { st = el('div', 'st', G.timeLabel(ev.startMs, offset())); if (ev.delayed) { st.appendChild(document.createTextNode(' ')); st.appendChild(el('span', 'ui-badge delayed', 'Delayed')) } }
     w.appendChild(st); w.appendChild(el('span', 'lg', ev.league))
     return w
   }
+  var PG_TEXT = { waiting: 'Report preparing… Official NBA game reports may take a few minutes to publish after Final; the next scheduled check looks for it.',
+    pending: 'Official NBA Game Book not published yet.', error: 'Report lookup temporarily unavailable; it is retried on a later check.', available: 'Official NBA Game Book available.',
+    unmatched: 'Official NBA report could not yet be matched: no confirmed official NBA game id for this game yet.' }
+  var PG_ROW = { waiting: 'Report preparing…', pending: 'Official NBA Game Book not published yet', error: 'Report lookup temporarily unavailable', unmatched: 'Official NBA report could not yet be matched.' }
+  function matchup(ev) { return ev.away.name + (ev.neutralSite ? ' vs ' : ' at ') + ev.home.name }
   /** A compact quick-link pill: new tab, no opener; never toggles the row (the teams block ignores clicks on links). */
   function qlink(cls, text, url, label) {
     var a = el('a', 'qlink ' + cls, text); a.appendChild(el('span', 'arr', '↗')); a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'
@@ -293,8 +318,14 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
     teams.appendChild(side(ev.away, as, done ? (as > hs ? 'win' : 'lose') : '', sec, false, ev.neutralSite, ev.leagueKey, q.away))
     teams.appendChild(side(ev.home, hs, done ? (hs > as ? 'win' : 'lose') : '', sec, true, ev.neutralSite, ev.leagueKey, q.home))
     if (ev.neutralSite && ev.venue) teams.appendChild(el('div', 'venue', ev.venue))
+    var pg = G.postgame(ev)
+    if (pg && pg.state !== 'available') { var note = el('div', 'pg-note', PG_ROW[pg.state]); note.title = PG_TEXT[pg.state]; teams.appendChild(note) }
     r.appendChild(teams)
-    var gl = el('div', 'glinks')               // links for the game itself, apart from either team
+    var gl = el('div', 'glinks')
+    if (pg && pg.book) { var gb = qlink('gamebook', '', pg.book, 'Download official NBA Game Book PDF for ' + matchup(ev)); gb.title = 'Download official NBA Game Book PDF'
+      gb.insertBefore(el('span', 'lg-txt', '📄 GAME BOOK'), gb.firstChild); gb.insertBefore(el('span', 'sh', '📄'), gb.firstChild); gl.appendChild(gb) }
+    if (pg && pg.page) { var nb = qlink('nbacom', '', pg.page, 'Open official NBA game page for ' + matchup(ev)); nb.title = 'Open official NBA game page'
+      nb.insertBefore(el('span', 'lg-txt', 'NBA.com'), nb.firstChild); nb.insertBefore(el('span', 'sh', 'NBA'), nb.firstChild); gl.appendChild(nb) }               // links for the game itself, apart from either team
     if (q.exact) { var ex = qlink('exact', 'Stats', q.exact, 'Open live stats for this game on StatBroadcast'); ex.insertBefore(el('span', 'ex-live', 'Live'), ex.firstChild); gl.appendChild(ex) }
     if (q.espn) gl.appendChild(qlink('espn', 'ESPN', q.espn, 'Open game on ESPN'))
     r.appendChild(gl)
@@ -311,6 +342,7 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
       G.details(ev, { offset: offset(), zone: T ? T.get() : 'GMT', scheduleAt: state.doc && state.doc.generatedAt, pinned: pinned })
         .forEach(function (kv) { dl.appendChild(el('dt', null, kv[0])); dl.appendChild(el('dd', null, kv[1])) })
       d.appendChild(dl)
+      if (pg) d.appendChild(postgameDetail(ev, pg))
       var schools = ev.schoolLinks || []
       if (ev.links.length || schools.length) {   // verified external pages (exact game first, then school shortcuts); a new tab, no opener access
         var ext = el('div', 'ext'); ext.appendChild(el('span', 'ext-title', 'External links'))
@@ -323,6 +355,26 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
       r.appendChild(d)
     }
     return r
+  }
+  function postgameDetail(ev, pg) {
+    var box = el('div', 'pgr'); box.appendChild(el('span', 'ext-title', 'Postgame report'))
+    var dl = el('dl'), row2 = function (k, v, cls, node) { dl.appendChild(el('dt', null, k)); var dd = el('dd', cls, v); if (node) { dd.appendChild(document.createTextNode(' · ')); dd.appendChild(node) } dl.appendChild(dd) }
+    row2('Final result', '✓ Confirmed', 'ok')
+    if (pg.state === 'unmatched') {          // no official NBA game id known: no NBA.com page, no report to watch (quiet, not an error)
+      row2('Official NBA game', 'Not matched yet', 'wait'); row2('Game Book', '—')
+      box.appendChild(dl); box.appendChild(el('div', 'ext-note', 'Official NBA report could not yet be matched. This game has no confirmed official NBA game id yet, so no NBA.com page or Game Book is shown for it.'))
+      return box
+    }
+    var page = el('a', 'pg-page', 'Open on NBA.com ↗'); page.href = pg.page; page.target = '_blank'; page.rel = 'noopener noreferrer'; page.setAttribute('aria-label', 'Open official NBA game page for ' + matchup(ev) + ' (opens in a new tab)')
+    page.addEventListener('click', function (e) { e.stopPropagation() })
+    row2('Official NBA page', '✓ Available', 'ok', page)
+    row2(pg.state === 'available' ? 'Official NBA Game Book' : 'Game Book', pg.state === 'available' ? '✓ Available' : pg.state === 'pending' ? '⏳ Not published yet' : pg.state === 'error' ? '⚠ Lookup temporarily unavailable' : '⏳ Preparing', pg.state === 'available' ? 'ok' : 'wait')
+    if (pg.checkedMs) row2('Last checked', G.timeLabel(pg.checkedMs, offset()) + ' ' + (T ? T.get() : 'GMT'))
+    box.appendChild(dl)
+    if (pg.book) { var a = el('a', 'pg-dl', '📄 Download Game Book PDF'); a.href = pg.book; a.target = '_blank'; a.rel = 'noopener noreferrer'
+      a.setAttribute('aria-label', 'Download official NBA Game Book PDF for ' + matchup(ev) + ' (opens in a new tab)'); a.title = 'Download official NBA Game Book PDF'; a.addEventListener('click', function (e) { e.stopPropagation() }); box.appendChild(a) }
+    else box.appendChild(el('div', 'ext-note', pg.state === 'waiting' ? 'Official NBA game reports may take a few minutes to publish after Final. The scheduled check looks for the official Game Book and the button appears here once it is verified.' : PG_TEXT[pg.state] + ' NBA.com has the official game page meanwhile.'))
+    return box
   }
   var SEC_LABEL = { live: 'Live', upcoming: 'Upcoming', finished: 'Finished', off: 'Postponed / cancelled' }
   var SEC_BADGE = { live: 'live', upcoming: 'upcoming', finished: 'final', off: 'off' }
@@ -341,6 +393,9 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
     if (state.loadError) { board.appendChild(el('div', 'board-note warn', state.loadError)); return }
     var rows = G.select(state.events, filterArgs())
     issueNote(board)
+    var ps = state.reportsOk ? G.postgameSummary(rows) : null   // no reports file: say nothing rather than "0 ready"
+    if (ps) { var sum = el('div', 'pg-sum' + (ps.ready === ps.total ? ' all' : ''), 'Postgame reports: ' + ps.ready + ' / ' + ps.total + ' ready' + (ps.ready === ps.total ? ' ✓' : '') + (ps.unmatched ? ' · ' + ps.unmatched + ' not matched to an official NBA game' : ''))
+      sum.title = 'NBA Finals in this view with a verified official NBA Game Book'; board.appendChild(sum); perf.pgReady = ps.ready + '/' + ps.total }
     if (!rows.length) {
       board.appendChild(el('div', 'board-note', state.mode === 'pinned' ? 'No pinned games in the loaded schedule. Tap ☆ on a game to pin it.' :
         state.mode === 'live' ? 'No live games right now for these filters.' : 'No games for these filters on ' + dayLabel(state.day) + '.'))
@@ -410,9 +465,10 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
   window.addEventListener('roster-timezone-change', function () { if (!state.doc && !state.loadError) return; var d = days(); if (d.indexOf(state.day) < 0) state.day = G.dayKey(now(), offset()); update(); renderStatus() })
   window.addEventListener('storage', function (e) { if (e.key === G.PIN_KEY) { state.pins = G.readPins(localStorage); render() } })
   var t0 = performance.now()
-  fetchJson('../data/events/upcoming.json?v=' + Date.now()).then(function (doc) {
-    state.doc = doc
-    var loaded = G.load(doc); state.events = loaded.events; perf.skipped = String(loaded.skipped); perf.events = String(loaded.events.length)
+  var reportsReq = fetchJson('../data/events/postgame_reports.json?v=' + Date.now()).catch(function () { return null })   // verified NBA Game Books; never fetched from NBA here
+  fetchJson('../data/events/upcoming.json?v=' + Date.now()).then(function (doc) { return reportsReq.then(function (rep) { return [doc, rep] }) }).then(function (both) {
+    var doc = both[0]; state.doc = doc; state.reportsOk = !!(both[1] && both[1].reports)
+    var loaded = G.load(doc, both[1]); perf.reports = both[1] ? String(Object.keys(both[1].reports || {}).length) : 'none'; state.events = loaded.events; perf.skipped = String(loaded.skipped); perf.events = String(loaded.events.length)
     state.pins = G.prunePins(state.pins, state.events, now()); G.writePins(localStorage, state.pins)
     update(); renderStatus(); perf.loadMs = (performance.now() - t0).toFixed(1); perf.ready = '1'
     startPolling()
