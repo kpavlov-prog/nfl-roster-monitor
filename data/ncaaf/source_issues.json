@@ -1,5 +1,27 @@
 [
   {
+    "timestamp": "2026-12-03T11:56:12.989466+00:00",
+    "teamCode": "UTSA",
+    "teamName": "UTSA Roadrunners",
+    "kind": "fetch_error",
+    "message": "Both ESPN roster APIs failed. Site API: 503 Server Error: Service Unavailable for url: https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2636/roster?limit=100&page=1 | Core API: 503 Server Error: Backend fetch failed for url: http://sports.core.api.espn.com/v2/sports/football/leagues/college-football/seasons/2026/athletes/5207798?lang=en&region=us",
+    "previousCount": 117,
+    "fetchedCount": null,
+    "lastSuccessfulCheckedAt": "2026-12-02T07:12:54.576070+00:00",
+    "source": "ESPN College Football API"
+  },
+  {
+    "timestamp": "2026-12-03T11:56:10.535590+00:00",
+    "teamCode": "UTEP",
+    "teamName": "UTEP Miners",
+    "kind": "fetch_error",
+    "message": "Both ESPN roster APIs failed. Site API: 503 Server Error: Service Unavailable for url: https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2638/roster?limit=100&page=2 | Core API: 503 Server Error: Backend fetch failed for url: http://sports.core.api.espn.com/v2/sports/football/leagues/college-football/seasons/2026/athletes/5151181?lang=en&region=us",
+    "previousCount": 110,
+    "fetchedCount": null,
+    "lastSuccessfulCheckedAt": "2026-12-02T07:12:46.237193+00:00",
+    "source": "ESPN College Football API"
+  },
+  {
     "timestamp": "2026-11-24T20:10:21.989169+00:00",
     "teamCode": "ARST",
     "teamName": "Arkansas State Red Wolves",
