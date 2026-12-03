@@ -86,14 +86,26 @@ h1{
 .ops-status{color:#cbd5e1;font-size:13px;font-weight:700}
 .ops-head .tz-control{margin-left:auto;display:inline-flex;align-items:center;gap:6px;color:#e2e8f0;font-size:13px;font-weight:700}
 .ops-head select{padding:6px 8px;border-radius:10px;border:none;font:700 13px Arial,sans-serif}
-.ops-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;align-items:start}
-.ops-col{display:grid;gap:14px;min-width:0}
+.ops-top{padding:12px 14px}.ops-top .ops-head{margin-bottom:10px}
+.ops-detail{margin-top:18px;display:grid;gap:12px}
+.ops-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+/* collapsible cards (Latest important changes, Data health): a real button with aria-expanded; the summary stays visible */
+.fold-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.fold-head h3{margin:0}
+.fold-sum{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;font-weight:800;color:#334155}
+.fold-btn{margin-left:auto;min-height:34px;padding:4px 14px;border-radius:999px;border:1px solid #cbd5e1;background:#f8fafc;color:#1e293b;font:800 12px Arial,sans-serif;cursor:pointer;white-space:nowrap}
+.fold-btn:hover{background:#eef2f7}.fold-btn:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+.ops-fold .ops-body{margin-top:10px}
+.ops-compact .ops-empty{font-style:normal;font-size:13px}
+.ops-ok{color:#166534;font-weight:800;font-size:13px}
+.ops-act{flex:none;min-height:30px;display:inline-flex;align-items:center;padding:2px 12px;border-radius:999px;border:1px solid #cbd5e1;background:#f8fafc;color:#1e3a8a;font-size:12px;font-weight:900;text-decoration:none}
+.ops-act:hover{background:#eef2ff}
 .ops-card{background:#fff;color:var(--text);border-radius:12px;padding:12px 14px;min-width:0;border:1px solid #e5e7eb}
 .ops-card h3{margin:0 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:#475569}
 .ops-list{display:grid;gap:8px}
 .ops-empty{color:var(--muted);font-size:14px;font-style:italic}
-.ops-sub{color:var(--muted);font-size:12px;margin-top:4px}
-.ops-more{display:inline-block;margin-top:8px;font-weight:800;color:#2563eb}
+.ops-sub{color:var(--muted);font-size:12px;margin-top:4px;overflow-wrap:anywhere}
+.ops-more{display:inline-block;margin-top:8px;font-size:13px;font-weight:800;color:#2563eb}
 .ops-team,.ops-change,.ops-game{display:flex;align-items:center;gap:10px;min-width:0;padding:8px 0;border-top:1px solid #eef2f7}
 .ops-list>:first-child{border-top:none}
 .ops-team img,.ops-noimg{width:28px;height:28px;object-fit:contain;flex:none}
@@ -113,14 +125,13 @@ a.ops-player{color:var(--text);text-decoration:none}
 .ops-matchup{flex:1;min-width:0;color:var(--text);font-size:14px;font-weight:700;text-decoration:none;overflow-wrap:anywhere}
 .ops-score{flex:none;font-weight:900;font-variant-numeric:tabular-nums}
 .ops-issue{padding:6px 0;border-top:1px solid #eef2f7}
-.ops-issue summary{display:flex;flex-wrap:wrap;align-items:center;gap:6px;cursor:pointer;min-height:32px}
+.ops-issue summary{display:flex;flex-wrap:wrap;align-items:center;gap:6px;cursor:pointer;min-height:32px;font-size:14px}
+.ops-issue .ops-name{font-size:14px}
+.ops-issue{padding:2px 0}
 .ops-health{width:100%;border-collapse:collapse;font-size:13px}
 .ops-health th{text-align:left;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.04em;padding:4px 6px}
 .ops-health td{padding:6px;border-top:1px solid #eef2f7;vertical-align:top}
 .ops-why{color:var(--muted);font-size:12px}
-.ops-review{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border-radius:10px;background:#f59e0b;color:#1c1917;font-weight:900;font-size:13px;letter-spacing:.02em;text-decoration:none;border:1px solid #fbbf24}
-.ops-review:hover{background:#fbbf24}.ops-review:focus-visible{outline:3px solid #fff;outline-offset:2px}
-.ops-review.clear{background:rgba(255,255,255,.08);color:#bbf7d0;border-color:rgba(255,255,255,.16)}
 /* summary: KPI cards (ops-metrics.js) + Needs attention; data the Hub already loads, nothing extra */
 .ops-summary{display:grid;gap:12px;margin-bottom:12px}
 .ops-kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
@@ -145,8 +156,8 @@ a.ops-player{color:var(--text);text-decoration:none}
 .sport-grid{
   display:grid;
   grid-template-columns:repeat(4,1fr);
-  gap:18px;
-  margin-top:30px;
+  gap:14px;
+  margin-top:18px;
   align-items:stretch;
 }
 
@@ -156,9 +167,9 @@ a.ops-player{color:var(--text);text-decoration:none}
   --sport-tint:rgba(37,99,235,.06);
   background:white;
   color:var(--text);
-  border-radius:24px;
-  padding:24px 22px 22px;
-  box-shadow:0 18px 40px rgba(0,0,0,.25);
+  border-radius:18px;
+  padding:16px;
+  box-shadow:0 12px 28px rgba(0,0,0,.22);
   position:relative;
   overflow:hidden;
   display:flex;
@@ -178,8 +189,12 @@ a.ops-player{color:var(--text);text-decoration:none}
 
 .sport-head{
   position:relative;
-  margin:-24px -22px 0;
-  padding:30px 22px 16px;
+  margin:-16px -16px 0;
+  padding:20px 16px 10px;
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr);
+  column-gap:10px;
+  align-items:center;
   background:linear-gradient(180deg,var(--sport-tint),transparent);
 }
 
@@ -208,38 +223,44 @@ a.ops-player{color:var(--text);text-decoration:none}
   --sport-pattern:radial-gradient(circle at 88% 30%,transparent 0 34px,rgba(3,105,161,.16) 34px 36px,transparent 36px)}
 
 .icon{
-  font-size:42px;
-  margin-bottom:12px;
+  font-size:30px;
+  line-height:1;
 }
 
 .sport-card h2{
   margin:0;
-  font-size:25px;
+  font-size:20px;
 }
 
 .sport-card p{
-  margin:8px 0 0;
+  grid-column:1/-1;
+  margin:6px 0 0;
   color:var(--muted);
-  line-height:1.45;
-  font-size:14px;
+  line-height:1.4;
+  font-size:13px;
 }
+/* what the data says about this sport right now (operations.js; nothing shown that the data cannot back) */
+.sport-ctx{grid-column:1/-1;list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:5px}
+.sport-ctx:empty{display:none}
+.sport-ctx li{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:999px;background:#f1f5f9;color:#334155;font-size:12px;font-weight:800}
+.sport-ctx li.ok{background:#dcfce7;color:#166534}.sport-ctx li.warn{background:#fef3c7;color:#92400e}
 
 .league-links{
   list-style:none;
-  margin:16px 0 0;
+  margin:12px 0 0;
   padding:0;
   display:flex;
   flex-direction:column;
-  gap:10px;
+  gap:8px;
 }
 
 .league-link{
   display:flex;
   align-items:center;
   gap:12px;
-  min-height:56px;
-  padding:10px 14px;
-  border-radius:14px;
+  min-height:44px;
+  padding:6px 12px;
+  border-radius:12px;
   border:2px solid #e5e7eb;
   background:#f8fafc;
   color:var(--text);
@@ -284,22 +305,22 @@ a.ops-player{color:var(--text);text-decoration:none}
 
 /* Games and Player Lookup: separate tools, not part of any sport */
 .tool-grid{
-  margin-top:18px;
+  margin-top:14px;
   display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:18px;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;
 }
 
-.lookup-card,.games-card{
+.lookup-card,.games-card,.journal-card{
   display:flex;
   align-items:center;
-  gap:18px;
-  padding:20px 24px;
-  border-radius:24px;
+  gap:14px;
+  padding:16px 18px 16px 22px;
+  border-radius:18px;
   background:white;
   color:var(--text);
   text-decoration:none;
-  box-shadow:0 18px 40px rgba(0,0,0,.25);
+  box-shadow:0 12px 28px rgba(0,0,0,.22);
   border:2px solid transparent;
   position:relative;
   overflow:hidden;
@@ -315,9 +336,23 @@ a.ops-player{color:var(--text);text-decoration:none}
   background:linear-gradient(180deg,var(--blue),var(--purple));
 }
 
-.lookup-card:hover,.games-card:hover{
+.lookup-card:hover,.games-card:hover,.journal-card:hover{
   border-color:#7c3aed;
 }
+
+.journal-card:before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  width:7px;
+  height:100%;
+  background:linear-gradient(180deg,#f59e0b,#d97706);
+}
+.journal-card:focus-visible,.games-card:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.lookup-card p.tool-ctx,.games-card p.tool-ctx,.journal-card p.tool-ctx{margin-top:6px;color:#0f172a;font-weight:800;font-size:13px}
+.tool-ctx:empty{display:none}
+.journal-card.clear p.tool-ctx{color:#166534}
 
 .games-card:before{
   content:"";
@@ -329,7 +364,7 @@ a.ops-player{color:var(--text);text-decoration:none}
   background:linear-gradient(180deg,#e11d48,#7c3aed);
 }
 
-.lookup-card .icon,.games-card .icon{
+.lookup-card .icon,.games-card .icon,.journal-card .icon{
   margin:0;
 }
 
@@ -337,13 +372,13 @@ a.ops-player{color:var(--text);text-decoration:none}
   flex:1;
 }
 
-.lookup-card h2,.games-card h2{
+.lookup-card h2,.games-card h2,.journal-card h2{
   margin:0;
-  font-size:24px;
+  font-size:20px;
 }
 
-.lookup-card p,.games-card p{
-  margin:6px 0 0;
+.lookup-card p,.games-card p,.journal-card p{
+  margin:4px 0 0;
   color:var(--muted);
   line-height:1.45;
   font-size:14px;
@@ -361,6 +396,9 @@ a.ops-player{color:var(--text);text-decoration:none}
   font-size:13px;
 }
 
+@media(min-width:1051px){
+  .tool-grid .open{display:none}   /* three across: the whole card is the link; the label returns when the cards stack */
+}
 @media(max-width:1050px){
   .ops-grid{grid-template-columns:1fr}
   .ops-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -375,8 +413,8 @@ a.ops-player{color:var(--text);text-decoration:none}
   .ops-game{flex-wrap:wrap;gap:4px 8px}.ops-game .ops-matchup{flex-basis:calc(100% - 60px)}
   .ops-health th:nth-child(2),.ops-health td:nth-child(2){display:none}
   .sport-grid{grid-template-columns:1fr}
-  .lookup-card,.games-card{flex-wrap:wrap;gap:12px}
-  .lookup-card .open,.games-card .open{width:100%}
+  .lookup-card,.games-card,.journal-card{flex-wrap:wrap;gap:10px}
+  .tool-grid .open{width:100%}
 }
 </style>
 <link rel="stylesheet" href="theme.css" />
@@ -393,29 +431,14 @@ a.ops-player{color:var(--text);text-decoration:none}
     </div>
   </div>
 
-  <section class="ops" id="ops" aria-labelledby="ops-title">
+  <section class="ops ops-top" id="ops" aria-labelledby="ops-title">
     <div class="ops-head">
       <h2 id="ops-title">Operations</h2>
       <span id="opsStatus" class="ops-status" aria-live="polite">Loading operations data...</span>
-      <a id="opsReview" class="ops-review" href="changes/">Review changes</a>
       <span class="tz-control"><label for="tzSelect">Time zone</label><select id="tzSelect" data-tz-select><option value="GMT">GMT</option><option value="EST">EST</option></select></span>
     </div>
     <noscript><div class="ops-card">The Operations view needs JavaScript. The league pages below work as usual.</div></noscript>
-    <div class="ops-summary">
-      <div class="ops-kpis" id="opsKpis" role="group" aria-label="Key figures"></div>
-      <div class="ops-card ops-attention" id="opsAttention"><h3>Needs attention</h3><div class="ops-body"><div class="ops-empty">Loading...</div></div></div>
-    </div>
-    <div class="ops-grid">
-      <div class="ops-col">
-        <div class="ops-card" id="opsTeams"><h3>My Teams</h3><div class="ops-body"><div class="ops-empty">Loading...</div></div></div>
-        <div class="ops-card" id="opsChanges"><h3>Latest important changes</h3><div class="ops-body"><div class="ops-empty">Loading...</div></div></div>
-      </div>
-      <div class="ops-col">
-        <div class="ops-card" id="opsLive"><h3>Live / starting soon</h3><div class="ops-body"><div class="ops-empty">Loading...</div></div></div>
-        <div class="ops-card" id="opsIssues"><h3>Source issues</h3><div class="ops-body"><div class="ops-empty">Loading...</div></div></div>
-        <div class="ops-card" id="opsHealth"><h3>Data health</h3><div class="ops-body"><div class="ops-empty">Loading...</div></div></div>
-      </div>
-    </div>
+    <div class="ops-kpis" id="opsKpis" role="group" aria-label="Key figures"></div>
   </section>
 
   <div class="sport-grid">
@@ -425,6 +448,7 @@ a.ops-player{color:var(--text);text-decoration:none}
         <div class="icon" aria-hidden="true">🏈</div>
         <h2 id="sport-football">American Football</h2>
         <p>Official roster changes, player movement, statuses and team history.</p>
+        <ul class="sport-ctx" data-sport-ctx="football" aria-label="football status"></ul>
       </div>
       <ul class="league-links">
           <li><a class="league-link" href="leagues/nfl/"><span class="league-code">NFL</span><span class="league-name">National Football League</span><span class="league-arrow" aria-hidden="true">→</span></a></li>
@@ -437,6 +461,7 @@ a.ops-player{color:var(--text);text-decoration:none}
         <div class="icon" aria-hidden="true">🏀</div>
         <h2 id="sport-basketball">Basketball</h2>
         <p>Roster tracking, change history and CSV reconciliation for pro and college basketball.</p>
+        <ul class="sport-ctx" data-sport-ctx="basketball" aria-label="basketball status"></ul>
       </div>
       <ul class="league-links">
           <li><a class="league-link" href="leagues/nba/"><span class="league-code">NBA</span><span class="league-name">National Basketball Association</span><span class="league-arrow" aria-hidden="true">→</span></a></li>
@@ -450,6 +475,7 @@ a.ops-player{color:var(--text);text-decoration:none}
         <div class="icon" aria-hidden="true">⚾</div>
         <h2 id="sport-baseball">Baseball</h2>
         <p>Roster monitoring with permanent logs and CSV checks against official sources.</p>
+        <ul class="sport-ctx" data-sport-ctx="baseball" aria-label="baseball status"></ul>
       </div>
       <ul class="league-links">
           <li><a class="league-link" href="leagues/mlb/"><span class="league-code">MLB</span><span class="league-name">Major League Baseball</span><span class="league-arrow" aria-hidden="true">→</span></a></li>
@@ -461,6 +487,7 @@ a.ops-player{color:var(--text);text-decoration:none}
         <div class="icon" aria-hidden="true">🏒</div>
         <h2 id="sport-hockey">Ice Hockey</h2>
         <p>Roster checks, player changes, team history and imported roster validation.</p>
+        <ul class="sport-ctx" data-sport-ctx="hockey" aria-label="hockey status"></ul>
       </div>
       <ul class="league-links">
           <li><a class="league-link" href="leagues/nhl/"><span class="league-code">NHL</span><span class="league-name">National Hockey League</span><span class="league-arrow" aria-hidden="true">→</span></a></li>
@@ -474,6 +501,7 @@ a.ops-player{color:var(--text);text-decoration:none}
     <div class="lookup-text">
       <h2>Games</h2>
       <p>Scheduled, live and recent games for all seven leagues, with live scores and pinned games.</p>
+      <p class="tool-ctx" id="toolGamesCtx" aria-live="polite"></p>
     </div>
     <div class="open">Open Games →</div>
   </a>
@@ -486,7 +514,39 @@ a.ops-player{color:var(--text);text-decoration:none}
     </div>
     <div class="open">Open Player Lookup →</div>
   </a>
+
+  <a class="journal-card" id="opsReview" href="changes/">
+    <div class="icon" aria-hidden="true">📜</div>
+    <div class="lookup-text">
+      <h2>Quest Journal</h2>
+      <p>Review every recent roster change, team by team, and mark it complete.</p>
+      <p class="tool-ctx" id="opsReviewText" aria-live="polite">Loading...</p>
+    </div>
+    <div class="open">Open Journal →</div>
+  </a>
   </div>
+
+  <!-- operational detail: compact alerts first; history and the full health table only when asked for -->
+  <section class="ops ops-detail" aria-label="Operations details">
+    <div class="ops-card ops-attention" id="opsAttention"><h3>Needs attention</h3><div class="ops-body"><div class="ops-empty">Loading...</div></div></div>
+    <div class="ops-grid">
+      <div class="ops-card" id="opsTeams"><h3>My Teams</h3><div class="ops-body"><div class="ops-empty">Loading...</div></div></div>
+      <div class="ops-card" id="opsLive"><h3>Live / starting soon</h3><div class="ops-body"><div class="ops-empty">Loading...</div></div></div>
+    </div>
+    <div class="ops-card ops-fold" id="opsChanges">
+      <div class="fold-head"><h3 id="opsChangesTitle">Latest important changes</h3><span class="fold-sum" id="opsChangesSum"></span>
+        <button type="button" class="fold-btn" id="opsChangesBtn" aria-expanded="false" aria-controls="opsChangesBody">Show changes ▾</button></div>
+      <div class="ops-body" id="opsChangesBody" role="region" aria-labelledby="opsChangesTitle" hidden><div class="ops-empty">Loading...</div></div>
+    </div>
+    <div class="ops-grid">
+      <div class="ops-card" id="opsIssues"><h3>Source issues</h3><div class="ops-body"><div class="ops-empty">Loading...</div></div></div>
+      <div class="ops-card ops-fold" id="opsHealth">
+        <div class="fold-head"><h3 id="opsHealthTitle">Data health</h3><span class="fold-sum" id="opsHealthSum"></span>
+          <button type="button" class="fold-btn" id="opsHealthBtn" aria-expanded="false" aria-controls="opsHealthBody">View details ▾</button></div>
+        <div class="ops-body" id="opsHealthBody" role="region" aria-labelledby="opsHealthTitle" hidden><div class="ops-empty">Loading...</div></div>
+      </div>
+    </div>
+  </section>
 
   <div class="footer">
     Powered by GitHub Actions, GitHub Pages, official roster sources, and permanent JSON history logs.

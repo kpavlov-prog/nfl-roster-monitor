@@ -78,3 +78,33 @@ test('source issues counted from the status files', () => {
   const g = M.compute(base({ status: { ncaab: [{ teamCode: 'UL', sourceIssue: 'x' }, { teamCode: 'DUKE' }], nfl: [{ teamCode: 'KC', lastError: 'HTTP 500' }] } }), deps)
   assert.ok(g.attention.some(a => a.text === '2 teams with a source issue in the last roster check' && a.href === '#opsIssues'))
 })
+
+test('attention rows carry an action that goes to the right place', () => {
+  const high = { timestamp: iso(NOW - H), teamCode: 'BOS', playerName: 'A', type: 'removed', oldValue: 'ACTIVE', newValue: '' }
+  const g = M.compute(base({ recent: { nba: { windowDays: 14, truncated: false, changes: [high] } }, status: { nfl: [{ teamCode: 'KC', lastError: 'HTTP 500' }] } }), deps)
+  const h = g.attention.find(a => a.level === 'high'), s = g.attention.find(a => /source issue/.test(a.text))
+  assert.deepEqual([h.href, h.action], ['changes/?level=high', 'Review'])
+  assert.deepEqual([s.href, s.action], ['#opsIssues', 'Inspect'])
+})
+
+test('postgame reports: one attention row only while some are unresolved', () => {
+  assert.ok(!M.compute(base(), deps).attention.some(a => /postgame/.test(a.text)))                                   // no reports passed in
+  assert.ok(!M.compute(base({ postgame: { attention: 0, leagues: {} } }), deps).attention.some(a => /postgame/.test(a.text)))
+  const g = M.compute(base({ postgame: { attention: 3, leagues: {} } }), deps), p = g.attention.find(a => /postgame/.test(a.text))
+  assert.deepEqual([p.level, p.text, p.href, p.action], ['warn', '3 postgame reports need attention', 'events/#pgc', 'Open'])
+  assert.equal(M.compute(base({ postgame: { attention: 1, leagues: {} } }), deps).attention.find(a => /postgame/.test(a.text)).text, '1 postgame report needs attention')
+})
+
+test('sport cards: per-sport changes today, feed state, source issues and postgame readiness - nothing the data lacks', () => {
+  const groups = [{ id: 'football', leagues: ['nfl', 'ncaaf'] }, { id: 'basketball', leagues: ['nba', 'wnba', 'ncaab'] }, { id: 'baseball', leagues: ['mlb'] }, { id: 'hockey', leagues: ['nhl'] }]
+  const c = (ms, code) => ({ timestamp: iso(ms), teamCode: code, playerName: 'P', type: 'added', oldValue: '', newValue: 'ACTIVE' })
+  const summary = fresh(); summary.mlb = { lastRunFinished: iso(NOW - 45 * H) }; delete summary.nhl
+  const recent = { nfl: { truncated: false, changes: [c(NOW - H, 'KC'), c(NOW - 30 * H, 'KC')] }, nba: { truncated: true, changes: [c(NOW - H, 'BOS'), c(NOW - 2 * H, 'BOS')] } }
+  const out = M.sports(base({ summary, recent, status: { ncaab: [{ teamCode: 'UL', sourceIssue: 'x' }] }, postgame: { attention: 1, leagues: { nba: { ready: 2, total: 3 }, nfl: { ready: 0, total: 0 } } } }), deps, groups)
+  const by = Object.fromEntries(out.map(x => [x.id, x]))
+  assert.deepEqual([by.football.changesToday, by.football.exact, by.football.feeds.ok, by.football.feeds.total, by.football.postgame], [1, true, 2, 2, []])   // NFL total 0: no postgame line
+  assert.deepEqual([by.basketball.changesToday, by.basketball.exact, by.basketball.issues, by.basketball.postgame], [2, false, 1, [{ league: 'NBA', ready: 2, total: 3 }]])
+  assert.equal(by.baseball.changesToday, null)                                                                       // no recent-changes file: no count shown
+  assert.deepEqual(by.baseball.feeds.notOk, [{ league: 'MLB', state: 'overdue' }])
+  assert.deepEqual(by.hockey.feeds.notOk, [{ league: 'NHL', state: 'unknown' }])
+})

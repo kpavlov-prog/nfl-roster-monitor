@@ -604,6 +604,7 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
   }
 
   // ---------------------------------------------------------------- start
+  var fromReportsLink = location.hash === '#pgc'     // the Hub's "Open" (read now: syncing the URL drops the hash)
   buildFilters()
   var q = G.parseQuery(location.search, GROUPS, days())
   state.sport = q.sport; state.league = q.league; state.mode = q.mode; state.day = q.day || G.dayKey(now(), offset())
@@ -623,7 +624,10 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
     var doc = both[0]; state.doc = doc; state.reportsOk = !!(both[1] && both[1].reports); state.reportsDoc = both[1]
     var loaded = G.load(doc, both[1]); perf.reports = both[1] ? String(Object.keys(both[1].reports || {}).length) : 'none'; state.events = loaded.events; perf.skipped = String(loaded.skipped); perf.events = String(loaded.events.length)
     state.pins = G.prunePins(state.pins, state.events, now()); G.writePins(localStorage, state.pins)
-    update(); renderStatus(); renderPgc(); perf.loadMs = (performance.now() - t0).toFixed(1); perf.ready = '1'
+    update(); renderStatus(); renderPgc()
+    // arriving from a link to the reports (the Hub's "Open"): show them for this visit only (not remembered)
+    if (fromReportsLink && !state.pgcOpen) { state.pgcOpen = true; renderPgc(); var pb = document.getElementById('pgc'); if (!pb.hidden) pb.scrollIntoView({ block: 'start' }) }
+    perf.loadMs = (performance.now() - t0).toFixed(1); perf.ready = '1'
     startPolling()
   }).catch(function (err) {
     state.loadError = navigator.onLine === false
