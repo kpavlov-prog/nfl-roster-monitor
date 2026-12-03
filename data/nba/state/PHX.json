@@ -3,12 +3,19 @@
   "team": "Phoenix Suns",
   "source": "ESPN NBA API",
   "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/PHX/roster",
-  "checkedAt": "2026-12-02T06:10:28.976877+00:00",
+  "checkedAt": "2026-12-03T10:42:28.817752+00:00",
   "players": [
     {
       "name": "Collin Gillespie",
       "position": "G",
       "number": "12",
+      "status": "ACTIVE",
+      "source": "ESPN NBA API"
+    },
+    {
+      "name": "Dejounte Murray",
+      "position": "G",
+      "number": "",
       "status": "ACTIVE",
       "source": "ESPN NBA API"
     },
@@ -37,13 +44,6 @@
       "name": "Duop Reath",
       "position": "C",
       "number": "26",
-      "status": "ACTIVE",
-      "source": "ESPN NBA API"
-    },
-    {
-      "name": "Jalen Green",
-      "position": "G",
-      "number": "4",
       "status": "ACTIVE",
       "source": "ESPN NBA API"
     },
