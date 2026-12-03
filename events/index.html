@@ -89,20 +89,24 @@ h1{margin:0;font-size:42px}.subtitle{margin-top:8px;color:#cbd5e1}
 .pgc-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
 .pgc-title{font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#334155}
 .pgc-lg{font-size:13px;font-weight:900;color:#0f172a;white-space:nowrap}.pgc-lg .ok{color:#166534}
-.pgc-att{font-size:13px;font-weight:800;color:#92400e}.pgc-all{font-size:13px;font-weight:900;color:#166534}
+.pgc-att{display:inline-block;padding:2px 10px;border-radius:999px;background:#fef3c7;font-size:13px;font-weight:900;color:#92400e}
+.pgc-all{display:inline-block;padding:2px 10px;border-radius:999px;background:#dcfce7;font-size:13px;font-weight:900;color:#166534}
 .pgc-metrics{margin-top:4px;font-size:12px;color:var(--muted)}
 .pgc-filters{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px}
 .pgc-filters button{min-height:30px;padding:3px 10px;border-radius:999px;border:1px solid #cbd5e1;background:#f8fafc;color:#334155;font:800 12px Arial,sans-serif;cursor:pointer}
 .pgc-filters button[aria-pressed="true"]{background:#0f172a;border-color:#0f172a;color:#fff}.pgc-filters button:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
 .pgc-filters .sep{width:1px;background:#e2e8f0;margin:0 4px}
 .pgc-list{margin-top:8px;border-top:1px solid var(--line)}
-.pgc-item{display:grid;grid-template-columns:118px 46px 64px minmax(0,1fr) auto;align-items:center;gap:6px 10px;padding:6px 2px;border-bottom:1px solid #eef2f7;font-size:13px}
+.pgc-item{display:grid;grid-template-columns:92px 40px 56px minmax(0,1fr) auto;align-items:center;gap:2px 10px;padding:7px 2px;border-bottom:1px solid #eef2f7;font-size:13px}
+.pgc-item .pg{justify-self:start}   /* badge hugs its text; the column only keeps the queue aligned */
+.pgc-item .lg{font-size:12px;font-weight:800;color:#334155}
 .pgc-item .m{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:700}
-.pgc-item .d{color:var(--muted);font-variant-numeric:tabular-nums}.pgc-item .lnk{display:flex;gap:4px}
-.pgc-item .why{grid-column:4/-1;font-size:11px;color:var(--muted)}
-.pgc-empty{padding:8px 2px;font-weight:900;color:#166534}
+.pgc-item .d{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}.pgc-item .lnk{display:flex;gap:4px;justify-self:end}
+.pgc-item .why{grid-column:4/-1;font-size:11px;color:var(--muted);min-width:0}
+.pgc-empty{padding:8px 2px;font-size:13px;font-weight:700;color:#166534}
 .pgc-more{margin-top:6px;min-height:30px;padding:3px 10px;border-radius:8px;border:1px solid #cbd5e1;background:#fff;font:800 12px Arial,sans-serif;cursor:pointer}
-.pgr .aud{margin:6px 0 0;padding:0;list-style:none;font-size:12px;color:#334155}.pgr .aud li{display:flex;gap:10px}.pgr .aud time{color:var(--muted);font-variant-numeric:tabular-nums;min-width:86px}
+.pgr .aud-title{display:block;margin-top:10px;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.pgr .aud{margin:4px 0 0;padding:0;list-style:none;font-size:12px;color:#475569}.pgr .aud li{display:flex;gap:10px}.pgr .aud time{color:var(--muted);font-variant-numeric:tabular-nums;min-width:86px}
 .pg-note{font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
 .pg-sum{padding:7px 16px;border-bottom:1px solid var(--line);background:#f8fafc;color:#334155;font-size:12px;font-weight:800}
 .pg-sum.all{color:#166534}
@@ -162,7 +166,10 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
   .game>.glinks:empty{display:none}.game>.glinks:empty+.more{grid-row:1/3;align-self:center;height:44px}
   .game>.detail{grid-row:3}
   .qlink{min-height:28px;min-width:32px;padding:0 4px;font-size:10.5px}.qlink .arr,.qlink .ex-live{display:none}
-  .pgc-item{grid-template-columns:96px 40px minmax(0,1fr)}.pgc-item .d{display:none}.pgc-item .lnk{grid-column:2/-1}.pgc-item .why{grid-column:1/-1}
+  /* phones: badge · league · date and the links on line 1, the full-width matchup on line 2, the reason below */
+  .pgc-item{grid-template-columns:auto auto auto minmax(0,1fr) auto;gap:3px 8px}
+  .pgc-item .lnk{grid-column:5;grid-row:1}.pgc-item .m{grid-column:1/-1;grid-row:2}.pgc-item .why{grid-column:1/-1}
+  .pgc-filters .sep{display:none}
   .qlink .lg-txt,.pg .lg-txt{display:none}.qlink .sh,.pg .sh{display:inline}   /* phones: "📄" and "NBA" (the accessible names keep the full text) */
   .side{gap:6px}.score:empty{min-width:0}
   .side img,.side .noimg{width:20px;height:20px}   /* phones keep the smaller logo so team names keep their width */
@@ -412,21 +419,23 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
     page.addEventListener('click', function (e) { e.stopPropagation() })
     row2(L(pg).detailPage, '✓ Available', 'ok', page)
     row2(pg.state === 'available' ? L(pg).bookAvail : L(pg).bookOther, pg.state === 'available' ? '✓ Available' : pg.state === 'pending' ? L(pg).pendingWord : pg.state === 'error' ? '⚠ Lookup temporarily unavailable' : '⏳ Preparing', pg.state === 'available' ? 'ok' : 'wait')
-    if (pg.checkedMs) row2('Last checked', G.timeLabel(pg.checkedMs, offset()) + ' ' + (T ? T.get() : 'GMT'))
+    // identity first (what this report is), then real timing (only values the backend recorded), then the action,
+    // then the audit history as secondary detail
+    row2('Official source', L(pg).site); if (ev.report && ev.report.gameId) row2('Game ID', ev.report.gameId)
+    if (pg.book) row2('Validation', 'Official PDF ✓', 'ok')
     var tm = (ev.report && ev.report.timing) || {}, at = function (ms) { return ms === null || ms === undefined ? null : G.timeLabel(ms, offset()) + ' ' + (T ? T.get() : 'GMT') }
     if (at(tm.finalMs)) row2('Final detected', at(tm.finalMs))                 // only when the backend saw the game before Final
     if (at(tm.lookupMs)) row2('First report check', at(tm.lookupMs))
     if (pg.book && at(tm.resolvedMs)) row2('Report verified', at(tm.resolvedMs))
     if (pg.book && tm.finalMs !== null && tm.resolvedMs !== null && tm.resolvedMs >= tm.finalMs) row2('Publication delay', G.durationLabel(tm.resolvedMs - tm.finalMs) + ' after Final was detected')
     if (pg.book && at(tm.fileMs)) row2('Official file time', at(tm.fileMs))
-    row2('Source', L(pg).site); if (ev.report && ev.report.gameId) row2('Game ID', ev.report.gameId)
-    if (pg.book) row2('Validation', 'Official PDF ✓', 'ok')
+    if (pg.checkedMs) row2('Last checked', G.timeLabel(pg.checkedMs, offset()) + ' ' + (T ? T.get() : 'GMT'))
     box.appendChild(dl)
-    if (tm.history && tm.history.length) { var aud = el('ul', 'aud'); aud.setAttribute('aria-label', 'Report history')
-      tm.history.forEach(function (h) { var li = el('li'); li.appendChild(el('time', null, at(h.ms))); li.appendChild(el('span', null, AUD[h.event] || h.event)); aud.appendChild(li) }); box.appendChild(aud) }
     if (pg.book) { var a = el('a', 'pg-dl', '📄 Download Game Book PDF'); a.href = pg.book; a.target = '_blank'; a.rel = 'noopener noreferrer'
       a.setAttribute('aria-label', L(pg).bookTitle + ' for ' + matchup(ev) + ' (opens in a new tab)'); a.title = L(pg).bookTitle; a.addEventListener('click', function (e) { e.stopPropagation() }); box.appendChild(a) }
     else box.appendChild(el('div', 'ext-note', pg.state === 'waiting' ? L(pg).waitNote : L(pg).text[pg.state] + L(pg).meanwhile))
+    if (tm.history && tm.history.length) { box.appendChild(el('span', 'aud-title', 'Report history')); var aud = el('ul', 'aud'); aud.setAttribute('aria-label', 'Report history')
+      tm.history.forEach(function (h) { var li = el('li'); li.appendChild(el('time', null, at(h.ms))); li.appendChild(el('span', null, AUD[h.event] || h.event)); aud.appendChild(li) }); box.appendChild(aud) }
     return box
   }
   var SEC_LABEL = { live: 'Live', upcoming: 'Upcoming', finished: 'Finished', off: 'Postponed / cancelled' }
@@ -486,7 +495,7 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
       var t = el('span', 'pgc-lg', lg.toUpperCase() + '  ' + x.ready + ' / ' + x.total + ' ready'); if (x.ready === x.total) t.appendChild(el('span', 'ok', ' ✓')); t.dataset.league = lg; head.appendChild(t) })
     head.appendChild(c.attention ? el('span', 'pgc-att', c.attention + (c.attention === 1 ? ' needs attention' : ' need attention')) : el('span', 'pgc-all', '✓ ALL POSTGAME REPORTS READY'))
     box.appendChild(head)
-    var bits = ['Ready today ' + G.readyToday(items, now(), offset()), 'Missing ' + c.attention]
+    var bits = ['Verified today ' + G.readyToday(items, now(), offset()), 'Missing ' + c.attention]
     var d = G.delayStats(items); if (d) bits.push('Average publication delay ' + G.durationLabel(d.avgMs) + ' (' + d.n + (d.n === 1 ? ' report' : ' reports') + ' with real timing)')
     box.appendChild(el('div', 'pgc-metrics', bits.join(' · ')))
     var fl = el('div', 'pgc-filters'); fl.setAttribute('role', 'group'); fl.setAttribute('aria-label', 'Postgame report filters')
@@ -497,7 +506,7 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
         b.setAttribute('aria-pressed', String(state.pgf.league === f[0])); b.addEventListener('click', function () { state.pgf.league = f[0]; state.pgf.all = false; renderPgc() }); fl.appendChild(b) }) }
     box.appendChild(fl)
     var list = G.filterReports(items, state.pgf), wrap = el('div', 'pgc-list'); wrap.setAttribute('role', 'list'); wrap.setAttribute('aria-label', 'Postgame reports')
-    if (!list.length) wrap.appendChild(el('div', 'pgc-empty', state.pgf.state === 'attention' ? '✓ ALL POSTGAME REPORTS READY' : 'No reports in this view.'))
+    if (!list.length) wrap.appendChild(el('div', 'pgc-empty', state.pgf.state === 'attention' ? 'Nothing needs attention: every report in this view is ready.' : 'No reports in this view.'))
     var shown = state.pgf.all ? list : list.slice(0, 12)
     shown.forEach(function (it) {
       var r = el('div', 'pgc-item'); r.setAttribute('role', 'listitem'); r.dataset.key = it.key; r.dataset.state = it.state

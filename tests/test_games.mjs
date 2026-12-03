@@ -215,6 +215,7 @@ test('game details: only fields the page has; scheduled / live / final / neutral
   assert.equal(noClock.Clock, 'Not provided by the scoreboard')
   const fin = rows({ ...base, state: 'post', period: 4, detail: 'Final/OT', score: { home: 101, away: 99 } })
   assert.deepEqual([fin.Status, fin.Clock], ['Final · Final/OT', 'Game over'])
+  assert.equal(rows({ ...base, state: 'post', period: 4, detail: 'Final', score: { home: 101, away: 99 } }).Status, 'Final')   // never "Final · Final"
   const neutral = rows({ ...base, state: 'pre', neutralSite: true, venue: 'Barclays Center' })
   assert.deepEqual([neutral['Home team'], neutral.Venue], ['Knicks (listed home; neutral site)', 'Barclays Center · neutral site'])
   assert.equal(rows({ ...base, state: 'pre', postponed: true }).Status, 'Postponed')

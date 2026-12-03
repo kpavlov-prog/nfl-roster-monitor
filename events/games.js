@@ -538,7 +538,7 @@
     var NA = 'Not provided by the scoreboard', live = ev.state === 'in', played = ev.state === 'in' || ev.state === 'post'
     var rows = [
       ['League', ev.league],
-      ['Status', stateLabel(ev) + (ev.detail && ev.state !== 'pre' ? ' · ' + ev.detail : '')],
+      ['Status', stateLabel(ev) + (ev.detail && ev.state !== 'pre' && ev.detail.toLowerCase() !== stateLabel(ev).toLowerCase() ? ' · ' + ev.detail : '')],   // never "Final · Final"
       [PERIOD[ev.leagueKey] || 'Period', periodLabel(ev) || (played ? NA : 'Not started')],
       ['Clock', live ? (ev.clock || NA) : played ? 'Game over' : 'Not started'],
       ['Score', played ? ev.away.name + ' ' + (ev.score.away === null ? '–' : ev.score.away) + ', ' + ev.home.name + ' ' + (ev.score.home === null ? '–' : ev.score.home) : 'No score yet'],

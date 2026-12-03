@@ -146,6 +146,7 @@ details.completed>summary:focus-visible{outline:3px solid #2563eb;outline-offset
 @media (prefers-reduced-motion: reduce){.q-strike::after,.bar i,.quest,.q-stamp{transition:none}}
 @media(max-width:1000px){.quest{grid-template-columns:minmax(0,1fr) auto}}
 @media(max-width:700px){
+  .q-main .q-desc{flex-basis:100%}   /* phones: the change always on its own line, whether or not a source pill is shown */
   .container{padding:20px 12px 32px}h1{font-size:24px}
   .j-toolbar{position:static;margin:12px 0 0;padding:0;background:none;border:none;backdrop-filter:none}
   .quest{grid-template-columns:minmax(0,1fr)}.q-actions{grid-column:1;grid-row:auto;flex-wrap:wrap;margin-top:4px}

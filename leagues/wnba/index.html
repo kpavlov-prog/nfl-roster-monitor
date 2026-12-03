@@ -111,7 +111,7 @@ button.secondary{background:#334155}
         Position/status are ignored for basketball matching.
       </div>
       <br>
-      <input type="file" id="csvFile" accept=".csv" />
+      <input type="file" id="csvFile" accept=".csv" aria-label="CSV file" />
       <button onclick="runCsvCheck()">Run CSV Check</button>
       <div id="csvResults" class="meta" style="margin-top:14px;">No CSV checked yet.</div>
     </div>
@@ -307,7 +307,7 @@ function renderTeams(){
     return `
       <div class="team ${selectedCode===r.teamCode?"selected":""} ${hasChange?"has-change":""}" onclick="selectTeam('${r.teamCode}')">
         <div class="team-top">
-          <img src="${LOGOS[r.teamCode]||""}" class="team-logo">
+          <img src="${LOGOS[r.teamCode]||""}" class="team-logo" alt="">
           <div>
             <div class="team-name">${r.teamName}</div>
             <div class="team-code">${r.teamCode}</div>
@@ -337,7 +337,7 @@ function renderSelectedTeam(){
   );
 
   document.getElementById("selectedTitle").innerHTML=`
-    <img src="${LOGOS[selectedCode]||""}" class="team-logo" style="vertical-align:middle;margin-right:10px;">
+    <img src="${LOGOS[selectedCode]||""}" class="team-logo" alt="" style="vertical-align:middle;margin-right:10px;">
     ${roster.team||selectedCode}
   `;
 
