@@ -85,7 +85,14 @@ h1{margin:0;font-size:42px}.subtitle{margin-top:8px;color:#cbd5e1}
 .pg{display:inline-block;padding:1px 5px;border-radius:5px;font-size:10px;font-weight:900;letter-spacing:.04em;white-space:nowrap}
 .pg.ok{background:#dcfce7;color:#166534}.pg.wait{background:#fef3c7;color:#92400e}.pg.none{background:#f1f5f9;color:#64748b}.pg.err{background:#fde8e8;color:#9b1c1c}
 /* Postgame Control Center: compact settlement monitor above the list */
-.pgc{margin-top:14px;background:#fff;color:var(--text);border-radius:14px;box-shadow:0 8px 22px rgba(0,0,0,.14);padding:10px 14px}
+.pgc{margin-top:14px;background:#fff;color:var(--text);border-radius:14px;box-shadow:0 8px 22px rgba(0,0,0,.14);padding:10px 14px;scroll-margin-top:170px}
+.pgc.collapsed{padding:8px 14px}
+.pgc-toggle{margin-left:auto;min-height:32px;padding:3px 12px;border-radius:999px;border:1px solid #cbd5e1;background:#f8fafc;color:#1e293b;font:800 12px Arial,sans-serif;cursor:pointer;white-space:nowrap}
+.pgc-toggle:hover{background:#eef2f7}.pgc-toggle:focus-visible,.pgc-chip:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+/* one quiet chip on the status line (never in the toolbar): opens the reports below the games */
+.pgc-chip{min-height:26px;padding:2px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#dbeafe;font:800 12px Arial,sans-serif;cursor:pointer;white-space:nowrap}
+.pgc-chip:hover{background:rgba(255,255,255,.16)}.pgc-chip.att{border-color:#fcd34d;color:#fde68a}
+.pgc-toggle .sh,.pgc-title .sh{display:none}
 .pgc-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
 .pgc-title{font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#334155}
 .pgc-lg{font-size:13px;font-weight:900;color:#0f172a;white-space:nowrap}.pgc-lg .ok{color:#166534}
@@ -170,6 +177,9 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
   .pgc-item{grid-template-columns:auto auto auto minmax(0,1fr) auto;gap:3px 8px}
   .pgc-item .lnk{grid-column:5;grid-row:1}.pgc-item .m{grid-column:1/-1;grid-row:2}.pgc-item .why{grid-column:1/-1}
   .pgc-filters .sep{display:none}
+  .pgc{scroll-margin-top:12px}
+  .pgc.collapsed .pgc-lg{display:none}   /* phones, closed: one compact row - title, attention, toggle */
+  .pgc.collapsed .pgc-head{gap:6px 8px}.pgc.collapsed .pgc-title .lg-txt{display:none}.pgc.collapsed .pgc-title .sh{display:inline}.pgc-toggle .lg-txt{display:none}.pgc-toggle .sh{display:inline}.pgc.collapsed .pgc-title{white-space:nowrap}
   .qlink .lg-txt,.pg .lg-txt{display:none}.qlink .sh,.pg .sh{display:inline}   /* phones: "📄" and "NBA" (the accessible names keep the full text) */
   .side{gap:6px}.score:empty{min-width:0}
   .side img,.side .noimg{width:20px;height:20px}   /* phones keep the smaller logo so team names keep their width */
@@ -196,7 +206,7 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
 <h1>Games</h1>
 <div class="subtitle">Scheduled, live and recent games for every monitored league. Times in <span class="tz-label">GMT</span>.</div>
 
-<div class="status-row"><div id="status" class="status" aria-live="polite">Loading games...</div></div>
+<div class="status-row"><div id="status" class="status" aria-live="polite">Loading games...</div><button type="button" class="pgc-chip" id="pgcChip" aria-controls="pgc" hidden></button></div>
 
 <div class="toolbar" id="toolbar">
 <div class="filters" role="group" aria-label="Filters">
@@ -217,9 +227,10 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
 </div>
 <div id="toolbarEnd" aria-hidden="true"></div>
 
-<section class="pgc" id="pgc" aria-label="Postgame reports" hidden></section>
-
 <div class="board" id="board" aria-live="off"><div class="board-note">Loading games...</div></div>
+
+<!-- below the games, collapsed unless the user opened it: the selected date's games always come first -->
+<section class="pgc" id="pgc" aria-label="Postgame reports" hidden></section>
 </div>
 
 </div>
@@ -481,30 +492,50 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
   var PGC_CLS = { ready: 'ok', pending: 'wait', not_matched: 'none', error: 'err' }
   var PGC_FILTERS = [['attention', 'Needs attention'], ['all', 'All'], ['ready', 'Ready'], ['pending', 'Pending'], ['not_matched', 'Not matched'], ['error', 'Error']]
   state.pgf = { state: 'attention', league: '', all: false }
+  // open / closed is the user's choice only (fresh browser: closed); report states never open it
+  var PGC_OPEN_KEY = 'roster-monitor-games-reports-open'
+  function pgcOpen() { try { return localStorage.getItem(PGC_OPEN_KEY) === '1' } catch (e) { return false } }
+  function setPgcOpen(v) { try { localStorage.setItem(PGC_OPEN_KEY, v ? '1' : '0') } catch (e) { /* private mode: this visit only */ } state.pgcOpen = v }
+  state.pgcOpen = pgcOpen()
+  function renderChip(c) {
+    var b = document.getElementById('pgcChip')
+    if (!c) { b.hidden = true; return }
+    b.hidden = false; b.classList.toggle('att', c.attention > 0)
+    b.textContent = c.attention ? 'Reports · ' + c.attention + (c.attention === 1 ? ' needs attention' : ' need attention') : 'Reports ' + c.all.ready + '/' + c.all.total + ' ✓'
+    b.setAttribute('aria-label', 'Postgame reports: ' + (c.attention ? c.attention + ' need attention' : 'all ' + c.all.total + ' ready') + '. Show the reports below the games')
+  }
   function renderPgc() {
     var box = document.getElementById('pgc'); box.textContent = ''
     // follows the toolbar's sport / league choice: an NHL view shows no postgame panel, an NBA view only NBA
     var allowed = (state.league !== 'all' ? [state.league] : leaguesOf(state.sport).map(function (l) { return l.key })).filter(function (k) { return k === 'nba' || k === 'nfl' })
     var items = state.reportsOk && allowed.length ? G.reportList(state.reportsDoc, state.events, now()).filter(function (it) { return allowed.indexOf(it.league) >= 0 }) : []
     perf.pgcItems = String(items.length)
-    if (!items.length) { box.hidden = true; return }                       // no NBA / NFL Finals in scope: nothing to show
+    if (!items.length) { box.hidden = true; renderChip(null); perf.pgcExpanded = ''; return }   // no NBA / NFL Finals in scope: nothing to show
     box.hidden = false
     var c = G.reportCounts(items), head = el('div', 'pgc-head')
-    head.appendChild(el('span', 'pgc-title', 'Postgame reports'))
+    var ti = el('span', 'pgc-title'); ti.appendChild(el('span', 'lg-txt', 'Postgame reports')); ti.appendChild(el('span', 'sh', 'Reports')); head.appendChild(ti)   // phones, closed: "Reports"
     ;['nba', 'nfl'].forEach(function (lg) { var x = c.leagues[lg]; if (!x) return
       var t = el('span', 'pgc-lg', lg.toUpperCase() + '  ' + x.ready + ' / ' + x.total + ' ready'); if (x.ready === x.total) t.appendChild(el('span', 'ok', ' ✓')); t.dataset.league = lg; head.appendChild(t) })
     head.appendChild(c.attention ? el('span', 'pgc-att', c.attention + (c.attention === 1 ? ' needs attention' : ' need attention')) : el('span', 'pgc-all', '✓ ALL POSTGAME REPORTS READY'))
-    box.appendChild(head)
+    var open = state.pgcOpen
+    var tg = el('button', 'pgc-toggle'); tg.appendChild(el('span', 'lg-txt', open ? 'Hide reports' : 'Show reports')); tg.appendChild(el('span', 'sh', open ? 'Hide' : 'Show')); tg.appendChild(document.createTextNode(open ? ' ▴' : ' ▾'))
+    tg.setAttribute('aria-label', (open ? 'Hide' : 'Show') + ' postgame reports'); tg.type = 'button'; tg.setAttribute('aria-expanded', String(open)); tg.setAttribute('aria-controls', 'pgcBody')
+    tg.addEventListener('click', function () { setPgcOpen(!open); renderPgc(); var t = document.querySelector('#pgc .pgc-toggle'); if (t) t.focus() })
+    head.appendChild(tg)
+    box.appendChild(head); box.classList.toggle('collapsed', !open)
+    renderChip(c); perf.pgcExpanded = open ? '1' : '0'; perf.pgcAttention = String(c.attention)
+    if (!open) { perf.pgcShown = '0'; return }                              // closed: no metrics, filters or report rows at all
+    var body = el('div', 'pgc-body'); body.id = 'pgcBody'; box.appendChild(body)
     var bits = ['Verified today ' + G.readyToday(items, now(), offset()), 'Missing ' + c.attention]
     var d = G.delayStats(items); if (d) bits.push('Average publication delay ' + G.durationLabel(d.avgMs) + ' (' + d.n + (d.n === 1 ? ' report' : ' reports') + ' with real timing)')
-    box.appendChild(el('div', 'pgc-metrics', bits.join(' · ')))
+    body.appendChild(el('div', 'pgc-metrics', bits.join(' · ')))
     var fl = el('div', 'pgc-filters'); fl.setAttribute('role', 'group'); fl.setAttribute('aria-label', 'Postgame report filters')
     PGC_FILTERS.forEach(function (f) { var b = el('button', null, f[1] + (f[0] === 'all' ? '' : ' (' + (f[0] === 'attention' ? c.attention : c.all[f[0]]) + ')')); b.type = 'button'; b.dataset.pgState = f[0]
       b.setAttribute('aria-pressed', String(state.pgf.state === f[0])); b.addEventListener('click', function () { state.pgf.state = f[0]; state.pgf.all = false; renderPgc() }); fl.appendChild(b) })
     if (Object.keys(c.leagues).length > 1) { fl.appendChild(el('span', 'sep'))
       ;[['', 'NBA + NFL'], ['nba', 'NBA'], ['nfl', 'NFL']].forEach(function (f) { var b = el('button', null, f[1]); b.type = 'button'; b.dataset.pgLeague = f[0] || 'all'
         b.setAttribute('aria-pressed', String(state.pgf.league === f[0])); b.addEventListener('click', function () { state.pgf.league = f[0]; state.pgf.all = false; renderPgc() }); fl.appendChild(b) }) }
-    box.appendChild(fl)
+    body.appendChild(fl)
     var list = G.filterReports(items, state.pgf), wrap = el('div', 'pgc-list'); wrap.setAttribute('role', 'list'); wrap.setAttribute('aria-label', 'Postgame reports')
     if (!list.length) wrap.appendChild(el('div', 'pgc-empty', state.pgf.state === 'attention' ? 'Nothing needs attention: every report in this view is ready.' : 'No reports in this view.'))
     var shown = state.pgf.all ? list : list.slice(0, 12)
@@ -522,9 +553,9 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
       if (note) r.appendChild(el('span', 'why', note))
       wrap.appendChild(r)
     })
-    box.appendChild(wrap)
-    if (list.length > shown.length) { var more = el('button', 'pgc-more', 'Show all ' + list.length); more.type = 'button'; more.addEventListener('click', function () { state.pgf.all = true; renderPgc() }); box.appendChild(more) }
-    perf.pgcAttention = String(c.attention); perf.pgcShown = String(shown.length)
+    body.appendChild(wrap)
+    if (list.length > shown.length) { var more = el('button', 'pgc-more', 'Show all ' + list.length); more.type = 'button'; more.addEventListener('click', function () { state.pgf.all = true; renderPgc() }); body.appendChild(more) }
+    perf.pgcShown = String(shown.length)
   }
 
   // ---------------------------------------------------------------- status line
@@ -578,7 +609,14 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
   state.sport = q.sport; state.league = q.league; state.mode = q.mode; state.day = q.day || G.dayKey(now(), offset())
   // the zone can change before the schedule has arrived (timezone.js applies the saved choice at start-up)
   window.addEventListener('roster-timezone-change', function () { if (!state.doc && !state.loadError) return; var d = days(); if (d.indexOf(state.day) < 0) state.day = G.dayKey(now(), offset()); update(); renderStatus() })
-  window.addEventListener('storage', function (e) { if (e.key === G.PIN_KEY) { state.pins = G.readPins(localStorage); render() } })
+  window.addEventListener('storage', function (e) { if (e.key === G.PIN_KEY) { state.pins = G.readPins(localStorage); render() }
+    if (e.key === PGC_OPEN_KEY) { state.pgcOpen = pgcOpen(); renderPgc() } })
+  // the toolbar chip: open the reports (a user choice, so remembered) and bring them into view
+  document.getElementById('pgcChip').addEventListener('click', function () {
+    if (!state.pgcOpen) { setPgcOpen(true); renderPgc() }
+    var box = document.getElementById('pgc'); box.scrollIntoView({ block: 'start', behavior: 'smooth' })
+    var t = box.querySelector('.pgc-toggle'); if (t) t.focus({ preventScroll: true })
+  })
   var t0 = performance.now()
   var reportsReq = fetchJson('../data/events/postgame_reports.json?v=' + Date.now()).catch(function () { return null })   // verified NBA / NFL Game Books; never fetched from NBA / NFL here
   fetchJson('../data/events/upcoming.json?v=' + Date.now()).then(function (doc) { return reportsReq.then(function (rep) { return [doc, rep] }) }).then(function (both) {
