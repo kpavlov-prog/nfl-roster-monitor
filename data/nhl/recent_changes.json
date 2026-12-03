@@ -1,10 +1,131 @@
 {
  "league": "nhl",
- "generatedAt": "2026-12-02T05:59:59.720023+00:00",
+ "generatedAt": "2026-12-03T10:29:08.013378+00:00",
  "windowDays": 14,
- "inWindow": 108,
+ "inWindow": 118,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-03T10:29:06.873007+00:00",
+   "teamCode": "WSH",
+   "teamName": "Washington Capitals",
+   "type": "removed",
+   "playerName": "Justin Holl",
+   "position": "D",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-03T10:29:06.873001+00:00",
+   "teamCode": "WSH",
+   "teamName": "Washington Capitals",
+   "type": "added",
+   "playerName": "Ryan Chesley",
+   "position": "D",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-03T10:29:03.710071+00:00",
+   "teamCode": "TBL",
+   "teamName": "Tampa Bay Lightning",
+   "type": "added",
+   "playerName": "Nick Abruzzese",
+   "position": "C",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-03T10:29:03.710061+00:00",
+   "teamCode": "TBL",
+   "teamName": "Tampa Bay Lightning",
+   "type": "added",
+   "playerName": "Dominic James",
+   "position": "C",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-03T10:29:03.055411+00:00",
+   "teamCode": "STL",
+   "teamName": "St. Louis Blues",
+   "type": "removed",
+   "playerName": "Calle Rosen",
+   "position": "D",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-03T10:29:01.057741+00:00",
+   "teamCode": "PIT",
+   "teamName": "Pittsburgh Penguins",
+   "type": "removed",
+   "playerName": "Avery Hayes",
+   "position": "R",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-03T10:29:00.369299+00:00",
+   "teamCode": "PHI",
+   "teamName": "Philadelphia Flyers",
+   "type": "removed",
+   "playerName": "Cole Knuble",
+   "position": "R",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-03T10:28:57.771176+00:00",
+   "teamCode": "NJD",
+   "teamName": "New Jersey Devils",
+   "type": "added",
+   "playerName": "Lenni Hameenaho",
+   "position": "R",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-03T10:28:56.488662+00:00",
+   "teamCode": "MTL",
+   "teamName": "Montreal Canadiens",
+   "type": "removed",
+   "playerName": "Brett Berard",
+   "position": "L",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-03T10:28:55.879885+00:00",
+   "teamCode": "MIN",
+   "teamName": "Minnesota Wild",
+   "type": "removed",
+   "playerName": "Calvin Pickard",
+   "position": "G",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-03T10:28:55.323860+00:00",
+   "teamCode": "LAK",
+   "teamName": "Los Angeles Kings",
+   "type": "removed",
+   "playerName": "Kirill Kirsanov",
+   "position": "D",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
   {
    "timestamp": "2026-12-02T05:59:56.423229+00:00",
    "teamCode": "TOR",
@@ -1178,17 +1299,6 @@
    "type": "added",
    "playerName": "Isac Lundeström",
    "position": "C",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-11-18T17:26:20.707900+00:00",
-   "teamCode": "UTA",
-   "teamName": "Utah Mammoth",
-   "type": "added",
-   "playerName": "Gregor Biber",
-   "position": "D",
    "oldValue": "",
    "newValue": "ACTIVE",
    "severity": "low"
