@@ -1,10 +1,131 @@
 {
  "league": "nfl",
- "generatedAt": "2026-12-03T09:39:35.684244+00:00",
+ "generatedAt": "2026-12-04T16:34:10.462654+00:00",
  "windowDays": 14,
- "inWindow": 386,
+ "inWindow": 362,
  "truncated": true,
  "changes": [
+  {
+   "timestamp": "2026-12-04T16:34:03.224294+00:00",
+   "teamCode": "SEA",
+   "teamName": "Seattle Seahawks",
+   "type": "added",
+   "playerName": "Nick Mullens",
+   "position": "QB",
+   "oldValue": "",
+   "newValue": "ACT",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-04T16:34:03.224271+00:00",
+   "teamCode": "SEA",
+   "teamName": "Seattle Seahawks",
+   "type": "status changed",
+   "playerName": "Chris Stoll",
+   "position": "LS",
+   "oldValue": "ACT",
+   "newValue": "RES",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-04T16:33:42.126544+00:00",
+   "teamCode": "MIA",
+   "teamName": "Miami Dolphins",
+   "type": "status changed",
+   "playerName": "Jalen Reagor",
+   "position": "WR",
+   "oldValue": "LISTED",
+   "newValue": "ACT",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-04T16:33:42.126521+00:00",
+   "teamCode": "MIA",
+   "teamName": "Miami Dolphins",
+   "type": "added",
+   "playerName": "BJ Ojulari",
+   "position": "LB",
+   "oldValue": "",
+   "newValue": "LISTED",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-04T16:33:32.711464+00:00",
+   "teamCode": "KC",
+   "teamName": "Kansas City Chiefs",
+   "type": "status changed",
+   "playerName": "Pete Nygra",
+   "position": "C",
+   "oldValue": "LISTED",
+   "newValue": "ACT",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-04T16:33:32.711446+00:00",
+   "teamCode": "KC",
+   "teamName": "Kansas City Chiefs",
+   "type": "status changed",
+   "playerName": "Justin Tucker",
+   "position": "K",
+   "oldValue": "LISTED",
+   "newValue": "ACT",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-04T16:33:30.403646+00:00",
+   "teamCode": "JAX",
+   "teamName": "Jacksonville Jaguars",
+   "type": "added",
+   "playerName": "Carter Bradley",
+   "position": "QB",
+   "oldValue": "",
+   "newValue": "LISTED",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-04T16:33:21.215743+00:00",
+   "teamCode": "DET",
+   "teamName": "Detroit Lions",
+   "type": "removed",
+   "playerName": "Tyquan Lewis",
+   "position": "DE",
+   "oldValue": "LISTED",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-04T16:33:08.201998+00:00",
+   "teamCode": "CIN",
+   "teamName": "Cincinnati Bengals",
+   "type": "status changed",
+   "playerName": "Myles Hinton",
+   "position": "OT",
+   "oldValue": "ACT",
+   "newValue": "LISTED",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-04T16:33:08.201984+00:00",
+   "teamCode": "CIN",
+   "teamName": "Cincinnati Bengals",
+   "type": "status changed",
+   "playerName": "Jalen Davis",
+   "position": "CB",
+   "oldValue": "LISTED",
+   "newValue": "ACT",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-04T16:32:54.205345+00:00",
+   "teamCode": "ARI",
+   "teamName": "Arizona Cardinals",
+   "type": "status changed",
+   "playerName": "Jeremiyah Love",
+   "position": "RB",
+   "oldValue": "RES",
+   "newValue": "LISTED",
+   "severity": "high"
+  },
   {
    "timestamp": "2026-12-03T09:39:34.134550+00:00",
    "teamCode": "WAS",
@@ -2083,127 +2204,6 @@
    "oldValue": "LISTED",
    "newValue": "",
    "severity": "medium"
-  },
-  {
-   "timestamp": "2026-11-26T18:00:08.970580+00:00",
-   "teamCode": "TB",
-   "teamName": "Tampa Bay Buccaneers",
-   "type": "status changed",
-   "playerName": "Jalen McMillan",
-   "position": "WR",
-   "oldValue": "RES",
-   "newValue": "LISTED",
-   "severity": "high"
-  },
-  {
-   "timestamp": "2026-11-26T18:00:08.970565+00:00",
-   "teamCode": "TB",
-   "teamName": "Tampa Bay Buccaneers",
-   "type": "status changed",
-   "playerName": "Christian Rozeboom",
-   "position": "LB",
-   "oldValue": "RES",
-   "newValue": "LISTED",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-11-26T18:00:08.970550+00:00",
-   "teamCode": "TB",
-   "teamName": "Tampa Bay Buccaneers",
-   "type": "added",
-   "playerName": "Brandon Johnson DB DEV",
-   "position": "DB",
-   "oldValue": "",
-   "newValue": "LISTED",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-11-26T18:00:05.617764+00:00",
-   "teamCode": "SF",
-   "teamName": "San Francisco 49ers",
-   "type": "status changed",
-   "playerName": "Nate Hobbs",
-   "position": "CB",
-   "oldValue": "LISTED",
-   "newValue": "ACT",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-11-26T18:00:05.617726+00:00",
-   "teamCode": "SF",
-   "teamName": "San Francisco 49ers",
-   "type": "status changed",
-   "playerName": "Colton McKivitz",
-   "position": "OT",
-   "oldValue": "ACT",
-   "newValue": "RES",
-   "severity": "high"
-  },
-  {
-   "timestamp": "2026-11-26T18:00:03.934236+00:00",
-   "teamCode": "PIT",
-   "teamName": "Pittsburgh Steelers",
-   "type": "status changed",
-   "playerName": "Aaron Rodgers",
-   "position": "QB",
-   "oldValue": "ACT",
-   "newValue": "LISTED",
-   "severity": "high"
-  },
-  {
-   "timestamp": "2026-11-26T18:00:02.271141+00:00",
-   "teamCode": "PHI",
-   "teamName": "Philadelphia Eagles",
-   "type": "status changed",
-   "playerName": "Mason Reiger",
-   "position": "LB",
-   "oldValue": "LISTED",
-   "newValue": "ACT",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-11-26T18:00:02.271101+00:00",
-   "teamCode": "PHI",
-   "teamName": "Philadelphia Eagles",
-   "type": "status changed",
-   "playerName": "Gabe Hall",
-   "position": "DT",
-   "oldValue": "LISTED",
-   "newValue": "ACT",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-11-26T18:00:00.599365+00:00",
-   "teamCode": "NYJ",
-   "teamName": "New York Jets",
-   "type": "status changed",
-   "playerName": "T'Vondre Sweat",
-   "position": "DT",
-   "oldValue": "RES",
-   "newValue": "LISTED",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-11-26T17:59:55.549194+00:00",
-   "teamCode": "NE",
-   "teamName": "New England Patriots",
-   "type": "status changed",
-   "playerName": "Romeo Doubs",
-   "position": "WR",
-   "oldValue": "RES",
-   "newValue": "LISTED",
-   "severity": "high"
-  },
-  {
-   "timestamp": "2026-11-26T17:59:52.224375+00:00",
-   "teamCode": "MIA",
-   "teamName": "Miami Dolphins",
-   "type": "status changed",
-   "playerName": "Jack Browning",
-   "position": "P",
-   "oldValue": "LISTED",
-   "newValue": "ACT",
-   "severity": "low"
   }
  ]
 }
