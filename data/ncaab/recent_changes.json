@@ -1,10 +1,46 @@
 {
  "league": "ncaab",
- "generatedAt": "2026-12-03T11:57:40.060485+00:00",
+ "generatedAt": "2026-12-04T18:17:13.262579+00:00",
  "windowDays": 14,
- "inWindow": 14,
+ "inWindow": 17,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-04T18:17:08.550397+00:00",
+   "teamCode": "WIU",
+   "teamName": "Western Illinois Leathernecks",
+   "type": "added",
+   "playerName": "Pierre Geneste Jr.",
+   "position": "C",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low",
+   "providerPlayerId": "5106879"
+  },
+  {
+   "timestamp": "2026-12-04T18:16:23.505735+00:00",
+   "teamCode": "PRST",
+   "teamName": "Portland State Vikings",
+   "type": "removed",
+   "playerName": "Emil Skytt",
+   "position": "G",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium",
+   "providerPlayerId": "5108046"
+  },
+  {
+   "timestamp": "2026-12-04T18:16:23.505722+00:00",
+   "teamCode": "PRST",
+   "teamName": "Portland State Vikings",
+   "type": "added",
+   "playerName": "Emil Skytta",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low",
+   "providerPlayerId": "5108046"
+  },
   {
    "timestamp": "2026-12-03T11:57:22.578850+00:00",
    "teamCode": "UNCA",
