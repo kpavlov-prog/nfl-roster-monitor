@@ -10,71 +10,71 @@
  "dates": {
   "20261202": {
    "status": "ok",
-   "checkedAt": "2026-12-04T08:07:32Z",
-   "lastSuccessAt": "2026-12-04T08:07:32Z",
+   "checkedAt": "2026-12-04T21:08:59Z",
+   "lastSuccessAt": "2026-12-04T21:08:59Z",
    "events": 71,
    "skipped": 0
   },
   "20261203": {
    "status": "ok",
-   "checkedAt": "2026-12-04T08:07:32Z",
-   "lastSuccessAt": "2026-12-04T08:07:32Z",
+   "checkedAt": "2026-12-04T21:08:59Z",
+   "lastSuccessAt": "2026-12-04T21:08:59Z",
    "events": 29,
    "skipped": 0
   },
   "20261204": {
    "status": "ok",
-   "checkedAt": "2026-12-04T08:07:32Z",
-   "lastSuccessAt": "2026-12-04T08:07:32Z",
+   "checkedAt": "2026-12-04T21:08:59Z",
+   "lastSuccessAt": "2026-12-04T21:08:59Z",
    "events": 21,
    "skipped": 0
   },
   "20261205": {
    "status": "ok",
-   "checkedAt": "2026-12-04T08:07:32Z",
-   "lastSuccessAt": "2026-12-04T08:07:32Z",
+   "checkedAt": "2026-12-04T21:08:59Z",
+   "lastSuccessAt": "2026-12-04T21:08:59Z",
    "events": 121,
    "skipped": 0
   },
   "20261206": {
    "status": "ok",
-   "checkedAt": "2026-12-04T08:07:32Z",
-   "lastSuccessAt": "2026-12-04T08:07:32Z",
+   "checkedAt": "2026-12-04T21:08:59Z",
+   "lastSuccessAt": "2026-12-04T21:08:59Z",
    "events": 41,
    "skipped": 0
   },
   "20261207": {
    "status": "ok",
-   "checkedAt": "2026-12-04T08:07:32Z",
-   "lastSuccessAt": "2026-12-04T08:07:32Z",
+   "checkedAt": "2026-12-04T21:08:59Z",
+   "lastSuccessAt": "2026-12-04T21:08:59Z",
    "events": 20,
    "skipped": 0
   },
   "20261208": {
    "status": "ok",
-   "checkedAt": "2026-12-04T08:07:32Z",
-   "lastSuccessAt": "2026-12-04T08:07:32Z",
+   "checkedAt": "2026-12-04T21:08:59Z",
+   "lastSuccessAt": "2026-12-04T21:08:59Z",
    "events": 56,
    "skipped": 0
   },
   "20261209": {
    "status": "ok",
-   "checkedAt": "2026-12-04T08:07:32Z",
-   "lastSuccessAt": "2026-12-04T08:07:32Z",
+   "checkedAt": "2026-12-04T21:08:59Z",
+   "lastSuccessAt": "2026-12-04T21:08:59Z",
    "events": 54,
    "skipped": 0
   },
   "20261210": {
    "status": "ok",
-   "checkedAt": "2026-12-04T08:07:32Z",
-   "lastSuccessAt": "2026-12-04T08:07:32Z",
+   "checkedAt": "2026-12-04T21:08:59Z",
+   "lastSuccessAt": "2026-12-04T21:08:59Z",
    "events": 19,
    "skipped": 0
   },
   "20261211": {
    "status": "ok",
-   "checkedAt": "2026-12-04T08:07:32Z",
-   "lastSuccessAt": "2026-12-04T08:07:32Z",
+   "checkedAt": "2026-12-04T21:08:59Z",
+   "lastSuccessAt": "2026-12-04T21:08:59Z",
    "events": 17,
    "skipped": 0
   }
@@ -5329,35 +5329,28 @@
    "venue": "William J. Nicks Building",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/4 - 4:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "14:00 - 1st",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 14,
+    "away": 3
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/4 - 4:00 PM EST"
+    "period": 1,
+    "clock": "14:00",
+    "display": "14:00 - 1st"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926079/jarvis-chrstn-prairie-view",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-04T21:08:59Z"
   },
   {
    "eventId": "401911314",
@@ -10932,7 +10925,7 @@
    "league": "NCAAB",
    "leagueKey": "ncaab",
    "sport": "basketball",
-   "startTimeUTC": "2026-12-05T21:30:00Z",
+   "startTimeUTC": "2026-12-05T21:45:00Z",
    "espnDate": "20261205",
    "homeTeam": {
     "id": "219",
@@ -10957,7 +10950,7 @@
    "status": {
     "state": "pre",
     "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 4:30 PM EST",
+    "detail": "12/5 - 4:45 PM EST",
     "completed": false,
     "postponed": false,
     "cancelled": false,
@@ -10970,7 +10963,7 @@
    "gameState": {
     "period": null,
     "clock": null,
-    "display": "12/5 - 4:30 PM EST"
+    "display": "12/5 - 4:45 PM EST"
    },
    "externalLinks": [
     {
@@ -10983,7 +10976,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-03T08:08:24Z"
+   "updatedAt": "2026-12-04T21:08:59Z"
   },
   {
    "eventId": "401911042",
@@ -12498,7 +12491,7 @@
    "league": "NCAAB",
    "leagueKey": "ncaab",
    "sport": "basketball",
-   "startTimeUTC": "2026-12-06T00:00:00Z",
+   "startTimeUTC": "2026-12-06T00:30:00Z",
    "espnDate": "20261205",
    "homeTeam": {
     "id": "222",
@@ -12519,11 +12512,11 @@
     "monitored": true
    },
    "venue": "Xfinity Mobile Arena",
-   "neutralSite": true,
+   "neutralSite": false,
    "status": {
     "state": "pre",
     "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 7:00 PM EST",
+    "detail": "12/5 - 7:30 PM EST",
     "completed": false,
     "postponed": false,
     "cancelled": false,
@@ -12536,7 +12529,7 @@
    "gameState": {
     "period": null,
     "clock": null,
-    "display": "12/5 - 7:00 PM EST"
+    "display": "12/5 - 7:30 PM EST"
    },
    "externalLinks": [
     {
@@ -12549,7 +12542,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-03T08:08:24Z"
+   "updatedAt": "2026-12-04T21:08:59Z"
   },
   {
    "eventId": "401909547",
@@ -25537,5 +25530,5 @@
    "updatedAt": "2026-12-04T08:07:32Z"
   }
  ],
- "generatedAt": "2026-12-04T08:07:32Z"
+ "generatedAt": "2026-12-04T21:08:59Z"
 }
