@@ -3,7 +3,7 @@
   "team": "Colorado Avalanche",
   "source": "NHL Web API",
   "url": "https://api-web.nhle.com/v1/roster/COL/current",
-  "checkedAt": "2026-12-04T17:13:57.459632+00:00",
+  "checkedAt": "2026-12-05T17:22:55.915158+00:00",
   "players": [
     {
       "name": "Adam Beckman",
@@ -65,6 +65,13 @@
       "name": "Gabriel Landeskog",
       "position": "L",
       "number": "92",
+      "status": "ACTIVE",
+      "source": "NHL Web API"
+    },
+    {
+      "name": "Ilya Nabokov",
+      "position": "G",
+      "number": "30",
       "status": "ACTIVE",
       "source": "NHL Web API"
     },
