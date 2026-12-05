@@ -4,82 +4,82 @@
  "sport": "football",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-12-03T00:00:00Z",
-  "toUTC": "2026-12-12T05:00:00Z"
+  "fromUTC": "2026-12-04T00:00:00Z",
+  "toUTC": "2026-12-13T05:00:00Z"
  },
  "dates": {
-  "20261202": {
-   "status": "ok",
-   "checkedAt": "2026-12-04T08:07:32Z",
-   "lastSuccessAt": "2026-12-04T08:07:32Z",
-   "events": 0,
-   "skipped": 0
-  },
   "20261203": {
    "status": "ok",
-   "checkedAt": "2026-12-04T08:07:32Z",
-   "lastSuccessAt": "2026-12-04T08:07:32Z",
+   "checkedAt": "2026-12-05T08:21:03Z",
+   "lastSuccessAt": "2026-12-05T08:21:03Z",
    "events": 0,
    "skipped": 0
   },
   "20261204": {
    "status": "ok",
-   "checkedAt": "2026-12-04T08:07:32Z",
-   "lastSuccessAt": "2026-12-04T08:07:32Z",
+   "checkedAt": "2026-12-05T08:21:03Z",
+   "lastSuccessAt": "2026-12-05T08:21:03Z",
    "events": 5,
    "skipped": 0
   },
   "20261205": {
    "status": "ok",
-   "checkedAt": "2026-12-04T08:07:32Z",
-   "lastSuccessAt": "2026-12-04T08:07:32Z",
+   "checkedAt": "2026-12-05T08:21:03Z",
+   "lastSuccessAt": "2026-12-05T08:21:03Z",
    "events": 5,
    "skipped": 0
   },
   "20261206": {
    "status": "ok",
-   "checkedAt": "2026-12-04T08:07:32Z",
-   "lastSuccessAt": "2026-12-04T08:07:32Z",
+   "checkedAt": "2026-12-05T08:21:03Z",
+   "lastSuccessAt": "2026-12-05T08:21:03Z",
    "events": 0,
    "skipped": 0
   },
   "20261207": {
    "status": "ok",
-   "checkedAt": "2026-12-04T08:07:32Z",
-   "lastSuccessAt": "2026-12-04T08:07:32Z",
+   "checkedAt": "2026-12-05T08:21:03Z",
+   "lastSuccessAt": "2026-12-05T08:21:03Z",
    "events": 0,
    "skipped": 0
   },
   "20261208": {
    "status": "ok",
-   "checkedAt": "2026-12-04T08:07:32Z",
-   "lastSuccessAt": "2026-12-04T08:07:32Z",
+   "checkedAt": "2026-12-05T08:21:03Z",
+   "lastSuccessAt": "2026-12-05T08:21:03Z",
    "events": 0,
    "skipped": 0
   },
   "20261209": {
    "status": "ok",
-   "checkedAt": "2026-12-04T08:07:32Z",
-   "lastSuccessAt": "2026-12-04T08:07:32Z",
+   "checkedAt": "2026-12-05T08:21:03Z",
+   "lastSuccessAt": "2026-12-05T08:21:03Z",
    "events": 0,
    "skipped": 0
   },
   "20261210": {
    "status": "ok",
-   "checkedAt": "2026-12-04T08:07:32Z",
-   "lastSuccessAt": "2026-12-04T08:07:32Z",
+   "checkedAt": "2026-12-05T08:21:03Z",
+   "lastSuccessAt": "2026-12-05T08:21:03Z",
    "events": 0,
    "skipped": 0
   },
   "20261211": {
    "status": "ok",
-   "checkedAt": "2026-12-04T08:07:32Z",
-   "lastSuccessAt": "2026-12-04T08:07:32Z",
+   "checkedAt": "2026-12-05T08:21:03Z",
+   "lastSuccessAt": "2026-12-05T08:21:03Z",
    "events": 0,
+   "skipped": 0
+  },
+  "20261212": {
+   "status": "ok",
+   "checkedAt": "2026-12-05T08:21:03Z",
+   "lastSuccessAt": "2026-12-05T08:21:03Z",
+   "events": 1,
    "skipped": 0
   }
  },
- "eventCount": 10,
+ "eventCount": 11,
  "events": [
   {
    "eventId": "401869535",
@@ -109,22 +109,22 @@
    "venue": "Williams Stadium (VA)",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/4 - 6:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 17,
+    "away": 20
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/4 - 6:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -137,7 +137,7 @@
    "seasonType": 2,
    "week": 14,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-05T08:21:03Z"
   },
   {
    "eventId": "401869546",
@@ -167,22 +167,22 @@
    "venue": "Allen E. Paulson Stadium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/4 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 41,
+    "away": 17
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/4 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -195,7 +195,7 @@
    "seasonType": 2,
    "week": 14,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-05T08:21:03Z"
   },
   {
    "eventId": "401869533",
@@ -225,22 +225,22 @@
    "venue": "AT&T Stadium",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/4 - 8:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 34,
+    "away": 33
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/4 - 8:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -253,7 +253,7 @@
    "seasonType": 2,
    "week": 14,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-05T08:21:03Z"
   },
   {
    "eventId": "401869542",
@@ -283,22 +283,22 @@
    "venue": "Albertsons Stadium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/4 - 8:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 28,
+    "away": 17
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/4 - 8:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -311,7 +311,7 @@
    "seasonType": 2,
    "week": 14,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-05T08:21:03Z"
   },
   {
    "eventId": "401874049",
@@ -341,22 +341,22 @@
    "venue": "University Stadium (NM)",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/4 - 9:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 30,
+    "away": 27
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/4 - 9:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -369,7 +369,7 @@
    "seasonType": 2,
    "week": 14,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-05T08:21:03Z"
   },
   {
    "eventId": "401858318",
@@ -660,7 +660,65 @@
    "week": 14,
    "source": "ESPN",
    "updatedAt": "2026-12-02T03:26:46Z"
+  },
+  {
+   "eventId": "401862844",
+   "league": "NCAAF",
+   "leagueKey": "ncaaf",
+   "sport": "football",
+   "startTimeUTC": "2026-12-12T20:00:00Z",
+   "espnDate": "20261212",
+   "homeTeam": {
+    "id": "349",
+    "code": "ARMY",
+    "name": "Army Black Knights",
+    "shortName": "Army",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
+    "rosterCode": "ARMY",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2426",
+    "code": "NAVY",
+    "name": "Navy Midshipmen",
+    "shortName": "Navy",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png",
+    "rosterCode": "NAVY",
+    "monitored": true
+   },
+   "venue": "MetLife Stadium",
+   "neutralSite": true,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/12 - 3:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/12 - 3:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401862844/navy-army",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": 15,
+   "source": "ESPN",
+   "updatedAt": "2026-12-05T08:21:03Z"
   }
  ],
- "generatedAt": "2026-12-04T08:07:32Z"
+ "generatedAt": "2026-12-05T08:21:03Z"
 }
