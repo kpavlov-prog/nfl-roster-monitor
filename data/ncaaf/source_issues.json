@@ -1,5 +1,27 @@
 [
   {
+    "timestamp": "2026-12-05T18:16:34.190911+00:00",
+    "teamCode": "UAB",
+    "teamName": "UAB Blazers",
+    "kind": "fetch_error",
+    "message": "Both ESPN roster APIs failed. Site API: 503 Server Error: Service Unavailable for url: https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/5/roster?limit=100&page=1 | Core API: 503 Server Error: Backend fetch failed for url: http://sports.core.api.espn.com/v2/sports/football/leagues/college-football/seasons/2026/athletes/5154217?lang=en&region=us",
+    "previousCount": 106,
+    "fetchedCount": null,
+    "lastSuccessfulCheckedAt": "2026-12-04T18:16:27.185948+00:00",
+    "source": "ESPN College Football API"
+  },
+  {
+    "timestamp": "2026-12-05T18:16:30.649457+00:00",
+    "teamCode": "TOL",
+    "teamName": "Toledo Rockets",
+    "kind": "fetch_error",
+    "message": "Both ESPN roster APIs failed. Site API: 503 Server Error: Service Unavailable for url: https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2649/roster?limit=100&page=1 | Core API: 503 Server Error: Backend fetch failed for url: http://sports.core.api.espn.com/v2/sports/football/leagues/college-football/seasons/2026/athletes/5302834?lang=en&region=us",
+    "previousCount": 106,
+    "fetchedCount": null,
+    "lastSuccessfulCheckedAt": "2026-12-04T18:16:18.845831+00:00",
+    "source": "ESPN College Football API"
+  },
+  {
     "timestamp": "2026-12-03T11:56:12.989466+00:00",
     "teamCode": "UTSA",
     "teamName": "UTSA Roadrunners",
