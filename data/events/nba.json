@@ -4,257 +4,83 @@
  "sport": "basketball",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-12-04T00:00:00Z",
-  "toUTC": "2026-12-13T05:00:00Z"
+  "fromUTC": "2026-12-05T00:00:00Z",
+  "toUTC": "2026-12-14T05:00:00Z"
  },
  "dates": {
-  "20261203": {
-   "status": "ok",
-   "checkedAt": "2026-12-05T08:21:03Z",
-   "lastSuccessAt": "2026-12-05T08:21:03Z",
-   "events": 3,
-   "skipped": 0
-  },
   "20261204": {
    "status": "ok",
-   "checkedAt": "2026-12-05T08:21:03Z",
-   "lastSuccessAt": "2026-12-05T08:21:03Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 2,
    "skipped": 0
   },
   "20261205": {
    "status": "ok",
-   "checkedAt": "2026-12-05T08:21:03Z",
-   "lastSuccessAt": "2026-12-05T08:21:03Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 2,
    "skipped": 0
   },
   "20261206": {
    "status": "ok",
-   "checkedAt": "2026-12-05T08:21:03Z",
-   "lastSuccessAt": "2026-12-05T08:21:03Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 7,
    "skipped": 0
   },
   "20261207": {
    "status": "ok",
-   "checkedAt": "2026-12-05T08:21:03Z",
-   "lastSuccessAt": "2026-12-05T08:21:03Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 4,
    "skipped": 0
   },
   "20261208": {
    "status": "ok",
-   "checkedAt": "2026-12-05T08:21:03Z",
-   "lastSuccessAt": "2026-12-05T08:21:03Z",
-   "events": 0,
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
+   "events": 2,
    "skipped": 0
   },
   "20261209": {
    "status": "ok",
-   "checkedAt": "2026-12-05T08:21:03Z",
-   "lastSuccessAt": "2026-12-05T08:21:03Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 0,
    "skipped": 0
   },
   "20261210": {
    "status": "ok",
-   "checkedAt": "2026-12-05T08:21:03Z",
-   "lastSuccessAt": "2026-12-05T08:21:03Z",
-   "events": 11,
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
+   "events": 13,
    "skipped": 0
   },
   "20261211": {
    "status": "ok",
-   "checkedAt": "2026-12-05T08:21:03Z",
-   "lastSuccessAt": "2026-12-05T08:21:03Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 0,
    "skipped": 0
   },
   "20261212": {
    "status": "ok",
-   "checkedAt": "2026-12-05T08:21:03Z",
-   "lastSuccessAt": "2026-12-05T08:21:03Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 8,
+   "skipped": 0
+  },
+  "20261213": {
+   "status": "ok",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
+   "events": 6,
    "skipped": 0
   }
  },
- "eventCount": 37,
+ "eventCount": 44,
  "events": [
-  {
-   "eventId": "401910086",
-   "league": "NBA",
-   "leagueKey": "nba",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T00:30:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "14",
-    "code": "MIA",
-    "name": "Miami Heat",
-    "shortName": "Heat",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-    "rosterCode": "MIA",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "27",
-    "code": "WSH",
-    "name": "Washington Wizards",
-    "shortName": "Wizards",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-    "rosterCode": "WSH",
-    "monitored": true
-   },
-   "venue": "Kaseya Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 125,
-    "away": 121
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910086/wizards-heat",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401910087",
-   "league": "NBA",
-   "leagueKey": "nba",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T01:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "4",
-    "code": "CHI",
-    "name": "Chicago Bulls",
-    "shortName": "Bulls",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-    "rosterCode": "CHI",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "5",
-    "code": "CLE",
-    "name": "Cleveland Cavaliers",
-    "shortName": "Cavaliers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-    "rosterCode": "CLE",
-    "monitored": true
-   },
-   "venue": "United Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 104,
-    "away": 116
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910087/cavaliers-bulls",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401910089",
-   "league": "NBA",
-   "leagueKey": "nba",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T03:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "22",
-    "code": "POR",
-    "name": "Portland Trail Blazers",
-    "shortName": "Trail Blazers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-    "rosterCode": "POR",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "26",
-    "code": "UTAH",
-    "name": "Utah Jazz",
-    "shortName": "Jazz",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-    "rosterCode": "UTAH",
-    "monitored": true
-   },
-   "venue": "Moda Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 118,
-    "away": 109
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910089/jazz-trail-blazers",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
   {
    "eventId": "401909450",
    "league": "NBA",
@@ -399,22 +225,22 @@
    "venue": "Little Caesars Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 7:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 103,
+    "away": 117
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/5 - 7:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -427,7 +253,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401909453",
@@ -457,22 +283,22 @@
    "venue": "Moda Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 10:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 88,
+    "away": 102
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/5 - 10:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -485,7 +311,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401937096",
@@ -1126,6 +952,122 @@
    "updatedAt": "2026-11-30T06:18:26Z"
   },
   {
+   "eventId": "401937079",
+   "league": "NBA",
+   "leagueKey": "nba",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-09T00:00:00Z",
+   "espnDate": "20261208",
+   "homeTeam": {
+    "id": "1",
+    "code": "ATL",
+    "name": "Atlanta Hawks",
+    "shortName": "Hawks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+    "rosterCode": "ATL",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2",
+    "code": "BOS",
+    "name": "Boston Celtics",
+    "shortName": "Celtics",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+    "rosterCode": "BOS",
+    "monitored": true
+   },
+   "venue": "State Farm Arena",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/8 - 7:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/8 - 7:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401937079/celtics-hawks",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401937080",
+   "league": "NBA",
+   "leagueKey": "nba",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-09T02:30:00Z",
+   "espnDate": "20261208",
+   "homeTeam": {
+    "id": "29",
+    "code": "MEM",
+    "name": "Memphis Grizzlies",
+    "shortName": "Grizzlies",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+    "rosterCode": "MEM",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "24",
+    "code": "SA",
+    "name": "San Antonio Spurs",
+    "shortName": "Spurs",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+    "rosterCode": "SA",
+    "monitored": true
+   },
+   "venue": "FedExForum",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/8 - 9:30 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/8 - 9:30 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401937080/spurs-grizzlies",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
    "eventId": "401937107",
    "league": "NBA",
    "leagueKey": "nba",
@@ -1300,6 +1242,64 @@
    "updatedAt": "2026-12-03T08:08:24Z"
   },
   {
+   "eventId": "401938680",
+   "league": "NBA",
+   "leagueKey": "nba",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-11T00:00:00Z",
+   "espnDate": "20261210",
+   "homeTeam": {
+    "id": "20",
+    "code": "PHI",
+    "name": "Philadelphia 76ers",
+    "shortName": "76ers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+    "rosterCode": "PHI",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "8",
+    "code": "DET",
+    "name": "Detroit Pistons",
+    "shortName": "Pistons",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+    "rosterCode": "DET",
+    "monitored": true
+   },
+   "venue": "Xfinity Mobile Arena",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/10 - 7:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/10 - 7:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401938680/pistons-76ers",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
    "eventId": "401937110",
    "league": "NBA",
    "leagueKey": "nba",
@@ -1472,6 +1472,64 @@
    "week": null,
    "source": "ESPN",
    "updatedAt": "2026-12-03T08:08:24Z"
+  },
+  {
+   "eventId": "401938765",
+   "league": "NBA",
+   "leagueKey": "nba",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-11T01:00:00Z",
+   "espnDate": "20261210",
+   "homeTeam": {
+    "id": "6",
+    "code": "DAL",
+    "name": "Dallas Mavericks",
+    "shortName": "Mavericks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+    "rosterCode": "DAL",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "22",
+    "code": "POR",
+    "name": "Portland Trail Blazers",
+    "shortName": "Trail Blazers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+    "rosterCode": "POR",
+    "monitored": true
+   },
+   "venue": "American Airlines Center",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/10 - 8:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/10 - 8:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401938765/trail-blazers-mavericks",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401937113",
@@ -2226,7 +2284,355 @@
    "week": null,
    "source": "ESPN",
    "updatedAt": "2026-12-05T08:21:03Z"
+  },
+  {
+   "eventId": "401910098",
+   "league": "NBA",
+   "leagueKey": "nba",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T20:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "17",
+    "code": "BKN",
+    "name": "Brooklyn Nets",
+    "shortName": "Nets",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+    "rosterCode": "BKN",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2",
+    "code": "BOS",
+    "name": "Boston Celtics",
+    "shortName": "Celtics",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+    "rosterCode": "BOS",
+    "monitored": true
+   },
+   "venue": "Barclays Center",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 3:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 3:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910098/celtics-nets",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401910099",
+   "league": "NBA",
+   "leagueKey": "nba",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T20:30:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "25",
+    "code": "OKC",
+    "name": "Oklahoma City Thunder",
+    "shortName": "Thunder",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+    "rosterCode": "OKC",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "28",
+    "code": "TOR",
+    "name": "Toronto Raptors",
+    "shortName": "Raptors",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+    "rosterCode": "TOR",
+    "monitored": true
+   },
+   "venue": "Paycom Center",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 3:30 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 3:30 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910099/raptors-thunder",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401910100",
+   "league": "NBA",
+   "leagueKey": "nba",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T22:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "11",
+    "code": "IND",
+    "name": "Indiana Pacers",
+    "shortName": "Pacers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+    "rosterCode": "IND",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "8",
+    "code": "DET",
+    "name": "Detroit Pistons",
+    "shortName": "Pistons",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+    "rosterCode": "DET",
+    "monitored": true
+   },
+   "venue": "Gainbridge Fieldhouse",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 5:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 5:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910100/pistons-pacers",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401910101",
+   "league": "NBA",
+   "leagueKey": "nba",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T23:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "4",
+    "code": "CHI",
+    "name": "Chicago Bulls",
+    "shortName": "Bulls",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+    "rosterCode": "CHI",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "10",
+    "code": "HOU",
+    "name": "Houston Rockets",
+    "shortName": "Rockets",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+    "rosterCode": "HOU",
+    "monitored": true
+   },
+   "venue": "United Center",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 6:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 6:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910101/rockets-bulls",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401910102",
+   "league": "NBA",
+   "leagueKey": "nba",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-14T00:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "24",
+    "code": "SA",
+    "name": "San Antonio Spurs",
+    "shortName": "Spurs",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+    "rosterCode": "SA",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "12",
+    "code": "LAC",
+    "name": "LA Clippers",
+    "shortName": "Clippers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+    "rosterCode": "LAC",
+    "monitored": true
+   },
+   "venue": "Frost Bank Center",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 7:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 7:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910102/clippers-spurs",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401910103",
+   "league": "NBA",
+   "leagueKey": "nba",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-14T02:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "23",
+    "code": "SAC",
+    "name": "Sacramento Kings",
+    "shortName": "Kings",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+    "rosterCode": "SAC",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "3",
+    "code": "NO",
+    "name": "New Orleans Pelicans",
+    "shortName": "Pelicans",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+    "rosterCode": "NO",
+    "monitored": true
+   },
+   "venue": "Golden 1 Center",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 9:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 9:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910103/pelicans-kings",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
   }
  ],
- "generatedAt": "2026-12-05T08:21:03Z"
+ "generatedAt": "2026-12-06T08:04:23Z"
 }

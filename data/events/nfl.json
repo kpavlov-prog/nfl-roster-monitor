@@ -4,141 +4,83 @@
  "sport": "football",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-12-04T00:00:00Z",
-  "toUTC": "2026-12-13T05:00:00Z"
+  "fromUTC": "2026-12-05T00:00:00Z",
+  "toUTC": "2026-12-14T05:00:00Z"
  },
  "dates": {
-  "20261203": {
-   "status": "ok",
-   "checkedAt": "2026-12-05T08:21:03Z",
-   "lastSuccessAt": "2026-12-05T08:21:03Z",
-   "events": 1,
-   "skipped": 0
-  },
   "20261204": {
    "status": "ok",
-   "checkedAt": "2026-12-05T08:21:03Z",
-   "lastSuccessAt": "2026-12-05T08:21:03Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 0,
    "skipped": 0
   },
   "20261205": {
    "status": "ok",
-   "checkedAt": "2026-12-05T08:21:03Z",
-   "lastSuccessAt": "2026-12-05T08:21:03Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 0,
    "skipped": 0
   },
   "20261206": {
    "status": "ok",
-   "checkedAt": "2026-12-05T08:21:03Z",
-   "lastSuccessAt": "2026-12-05T08:21:03Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 12,
    "skipped": 0
   },
   "20261207": {
    "status": "ok",
-   "checkedAt": "2026-12-05T08:21:03Z",
-   "lastSuccessAt": "2026-12-05T08:21:03Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 1,
    "skipped": 0
   },
   "20261208": {
    "status": "ok",
-   "checkedAt": "2026-12-05T08:21:03Z",
-   "lastSuccessAt": "2026-12-05T08:21:03Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 0,
    "skipped": 0
   },
   "20261209": {
    "status": "ok",
-   "checkedAt": "2026-12-05T08:21:03Z",
-   "lastSuccessAt": "2026-12-05T08:21:03Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 0,
    "skipped": 0
   },
   "20261210": {
    "status": "ok",
-   "checkedAt": "2026-12-05T08:21:03Z",
-   "lastSuccessAt": "2026-12-05T08:21:03Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 1,
    "skipped": 0
   },
   "20261211": {
    "status": "ok",
-   "checkedAt": "2026-12-05T08:21:03Z",
-   "lastSuccessAt": "2026-12-05T08:21:03Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 0,
    "skipped": 0
   },
   "20261212": {
    "status": "ok",
-   "checkedAt": "2026-12-05T08:21:03Z",
-   "lastSuccessAt": "2026-12-05T08:21:03Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 0,
+   "skipped": 0
+  },
+  "20261213": {
+   "status": "ok",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
+   "events": 13,
    "skipped": 0
   }
  },
- "eventCount": 15,
+ "eventCount": 27,
  "events": [
-  {
-   "eventId": "401873096",
-   "league": "NFL",
-   "leagueKey": "nfl",
-   "sport": "football",
-   "startTimeUTC": "2026-12-04T01:15:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "14",
-    "code": "LAR",
-    "name": "Los Angeles Rams",
-    "shortName": "Rams",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-    "rosterCode": "LAR",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "12",
-    "code": "KC",
-    "name": "Kansas City Chiefs",
-    "shortName": "Chiefs",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
-    "rosterCode": "KC",
-    "monitored": true
-   },
-   "venue": "SoFi Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 10,
-    "away": 17
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nfl/game/_/gameId/401873096/chiefs-rams",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": 13,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
   {
    "eventId": "401873095",
    "league": "NFL",
@@ -950,7 +892,761 @@
    "week": 14,
    "source": "ESPN",
    "updatedAt": "2026-12-03T08:08:24Z"
+  },
+  {
+   "eventId": "401873110",
+   "league": "NFL",
+   "leagueKey": "nfl",
+   "sport": "football",
+   "startTimeUTC": "2026-12-13T18:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "5",
+    "code": "CLE",
+    "name": "Cleveland Browns",
+    "shortName": "Browns",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+    "rosterCode": "CLE",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "1",
+    "code": "ATL",
+    "name": "Atlanta Falcons",
+    "shortName": "Falcons",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
+    "rosterCode": "ATL",
+    "monitored": true
+   },
+   "venue": "Huntington Bank Field",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 1:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 1:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873110/falcons-browns",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": 14,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401873111",
+   "league": "NFL",
+   "leagueKey": "nfl",
+   "sport": "football",
+   "startTimeUTC": "2026-12-13T18:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "15",
+    "code": "MIA",
+    "name": "Miami Dolphins",
+    "shortName": "Dolphins",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+    "rosterCode": "MIA",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "3",
+    "code": "CHI",
+    "name": "Chicago Bears",
+    "shortName": "Bears",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+    "rosterCode": "CHI",
+    "monitored": true
+   },
+   "venue": "Hard Rock Stadium",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 1:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 1:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873111/bears-dolphins",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": 14,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401873112",
+   "league": "NFL",
+   "leagueKey": "nfl",
+   "sport": "football",
+   "startTimeUTC": "2026-12-13T18:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "20",
+    "code": "NYJ",
+    "name": "New York Jets",
+    "shortName": "Jets",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+    "rosterCode": "NYJ",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "7",
+    "code": "DEN",
+    "name": "Denver Broncos",
+    "shortName": "Broncos",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+    "rosterCode": "DEN",
+    "monitored": true
+   },
+   "venue": "MetLife Stadium",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 1:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 1:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873112/broncos-jets",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": 14,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401873113",
+   "league": "NFL",
+   "leagueKey": "nfl",
+   "sport": "football",
+   "startTimeUTC": "2026-12-13T18:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "28",
+    "code": "WSH",
+    "name": "Washington Commanders",
+    "shortName": "Commanders",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+    "rosterCode": "WAS",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "34",
+    "code": "HOU",
+    "name": "Houston Texans",
+    "shortName": "Texans",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+    "rosterCode": "HOU",
+    "monitored": true
+   },
+   "venue": "Northwest Stadium",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 1:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 1:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873113/texans-commanders",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": 14,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401873114",
+   "league": "NFL",
+   "leagueKey": "nfl",
+   "sport": "football",
+   "startTimeUTC": "2026-12-13T18:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "21",
+    "code": "PHI",
+    "name": "Philadelphia Eagles",
+    "shortName": "Eagles",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+    "rosterCode": "PHI",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "11",
+    "code": "IND",
+    "name": "Indianapolis Colts",
+    "shortName": "Colts",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+    "rosterCode": "IND",
+    "monitored": true
+   },
+   "venue": "Lincoln Financial Field",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 1:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 1:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": 14,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401873115",
+   "league": "NFL",
+   "leagueKey": "nfl",
+   "sport": "football",
+   "startTimeUTC": "2026-12-13T18:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "29",
+    "code": "CAR",
+    "name": "Carolina Panthers",
+    "shortName": "Panthers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+    "rosterCode": "CAR",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "18",
+    "code": "NO",
+    "name": "New Orleans Saints",
+    "shortName": "Saints",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
+    "rosterCode": "NO",
+    "monitored": true
+   },
+   "venue": "Bank of America Stadium",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 1:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 1:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873115/saints-panthers",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": 14,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401873116",
+   "league": "NFL",
+   "leagueKey": "nfl",
+   "sport": "football",
+   "startTimeUTC": "2026-12-13T18:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "33",
+    "code": "BAL",
+    "name": "Baltimore Ravens",
+    "shortName": "Ravens",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+    "rosterCode": "BAL",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "27",
+    "code": "TB",
+    "name": "Tampa Bay Buccaneers",
+    "shortName": "Buccaneers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+    "rosterCode": "TB",
+    "monitored": true
+   },
+   "venue": "M&T Bank Stadium",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 1:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 1:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873116/buccaneers-ravens",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": 14,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401873117",
+   "league": "NFL",
+   "leagueKey": "nfl",
+   "sport": "football",
+   "startTimeUTC": "2026-12-13T18:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "8",
+    "code": "DET",
+    "name": "Detroit Lions",
+    "shortName": "Lions",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+    "rosterCode": "DET",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "10",
+    "code": "TEN",
+    "name": "Tennessee Titans",
+    "shortName": "Titans",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+    "rosterCode": "TEN",
+    "monitored": true
+   },
+   "venue": "Ford Field",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 1:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 1:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873117/titans-lions",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": 14,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401873119",
+   "league": "NFL",
+   "leagueKey": "nfl",
+   "sport": "football",
+   "startTimeUTC": "2026-12-13T18:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "4",
+    "code": "CIN",
+    "name": "Cincinnati Bengals",
+    "shortName": "Bengals",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+    "rosterCode": "CIN",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "12",
+    "code": "KC",
+    "name": "Kansas City Chiefs",
+    "shortName": "Chiefs",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+    "rosterCode": "KC",
+    "monitored": true
+   },
+   "venue": "Paycor Stadium",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 1:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 1:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873119/chiefs-bengals",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": 14,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401873118",
+   "league": "NFL",
+   "leagueKey": "nfl",
+   "sport": "football",
+   "startTimeUTC": "2026-12-13T21:05:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "13",
+    "code": "LV",
+    "name": "Las Vegas Raiders",
+    "shortName": "Raiders",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+    "rosterCode": "LV",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "24",
+    "code": "LAC",
+    "name": "Los Angeles Chargers",
+    "shortName": "Chargers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+    "rosterCode": "LAC",
+    "monitored": true
+   },
+   "venue": "Allegiant Stadium",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 4:05 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 4:05 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873118/chargers-raiders",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": 14,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401873120",
+   "league": "NFL",
+   "leagueKey": "nfl",
+   "sport": "football",
+   "startTimeUTC": "2026-12-13T21:25:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "25",
+    "code": "SF",
+    "name": "San Francisco 49ers",
+    "shortName": "49ers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+    "rosterCode": "SF",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "14",
+    "code": "LAR",
+    "name": "Los Angeles Rams",
+    "shortName": "Rams",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+    "rosterCode": "LAR",
+    "monitored": true
+   },
+   "venue": "Levi's Stadium",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 4:25 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 4:25 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873120/rams-49ers",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": 14,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401873121",
+   "league": "NFL",
+   "leagueKey": "nfl",
+   "sport": "football",
+   "startTimeUTC": "2026-12-13T21:25:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "26",
+    "code": "SEA",
+    "name": "Seattle Seahawks",
+    "shortName": "Seahawks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+    "rosterCode": "SEA",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "19",
+    "code": "NYG",
+    "name": "New York Giants",
+    "shortName": "Giants",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+    "rosterCode": "NYG",
+    "monitored": true
+   },
+   "venue": "Lumen Field",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 4:25 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 4:25 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873121/giants-seahawks",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": 14,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401873122",
+   "league": "NFL",
+   "leagueKey": "nfl",
+   "sport": "football",
+   "startTimeUTC": "2026-12-14T01:20:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "9",
+    "code": "GB",
+    "name": "Green Bay Packers",
+    "shortName": "Packers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+    "rosterCode": "GB",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2",
+    "code": "BUF",
+    "name": "Buffalo Bills",
+    "shortName": "Bills",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+    "rosterCode": "BUF",
+    "monitored": true
+   },
+   "venue": "Lambeau Field",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 8:20 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 8:20 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": 14,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
   }
  ],
- "generatedAt": "2026-12-05T08:21:03Z"
+ "generatedAt": "2026-12-06T08:04:23Z"
 }

@@ -4,1939 +4,83 @@
  "sport": "basketball",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-12-04T00:00:00Z",
-  "toUTC": "2026-12-13T05:00:00Z"
+  "fromUTC": "2026-12-05T00:00:00Z",
+  "toUTC": "2026-12-14T05:00:00Z"
  },
  "dates": {
-  "20261203": {
-   "status": "ok",
-   "checkedAt": "2026-12-05T20:51:02Z",
-   "lastSuccessAt": "2026-12-05T20:51:02Z",
-   "events": 29,
-   "skipped": 0
-  },
   "20261204": {
    "status": "ok",
-   "checkedAt": "2026-12-05T20:51:02Z",
-   "lastSuccessAt": "2026-12-05T20:51:02Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 21,
    "skipped": 0
   },
   "20261205": {
    "status": "ok",
-   "checkedAt": "2026-12-05T20:51:02Z",
-   "lastSuccessAt": "2026-12-05T20:51:02Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 121,
    "skipped": 0
   },
   "20261206": {
    "status": "ok",
-   "checkedAt": "2026-12-05T20:51:02Z",
-   "lastSuccessAt": "2026-12-05T20:51:02Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 41,
    "skipped": 0
   },
   "20261207": {
    "status": "ok",
-   "checkedAt": "2026-12-05T20:51:02Z",
-   "lastSuccessAt": "2026-12-05T20:51:02Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 20,
    "skipped": 0
   },
   "20261208": {
    "status": "ok",
-   "checkedAt": "2026-12-05T20:51:02Z",
-   "lastSuccessAt": "2026-12-05T20:51:02Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 56,
    "skipped": 0
   },
   "20261209": {
    "status": "ok",
-   "checkedAt": "2026-12-05T20:51:02Z",
-   "lastSuccessAt": "2026-12-05T20:51:02Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 54,
    "skipped": 0
   },
   "20261210": {
    "status": "ok",
-   "checkedAt": "2026-12-05T20:51:02Z",
-   "lastSuccessAt": "2026-12-05T20:51:02Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 19,
    "skipped": 0
   },
   "20261211": {
    "status": "ok",
-   "checkedAt": "2026-12-05T20:51:02Z",
-   "lastSuccessAt": "2026-12-05T20:51:02Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 17,
    "skipped": 0
   },
   "20261212": {
    "status": "ok",
-   "checkedAt": "2026-12-05T20:51:02Z",
-   "lastSuccessAt": "2026-12-05T20:51:02Z",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
    "events": 102,
+   "skipped": 0
+  },
+  "20261213": {
+   "status": "ok",
+   "checkedAt": "2026-12-06T08:04:23Z",
+   "lastSuccessAt": "2026-12-06T08:04:23Z",
+   "events": 36,
    "skipped": 0
   }
  },
- "eventCount": 478,
+ "eventCount": 482,
  "events": [
-  {
-   "eventId": "401911204",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T00:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "2230",
-    "code": "FOR",
-    "name": "Fordham Rams",
-    "shortName": "Fordham",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2230.png",
-    "rosterCode": "FOR",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2595",
-    "code": "SFIL",
-    "name": "St. Francis (IL) Fighting Saints",
-    "shortName": "St Francis IL",
-    "logo": "",
-    "rosterCode": null,
-    "monitored": false
-   },
-   "venue": "Rose Hill Gym",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 92,
-    "away": 43
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911204/st-francis-il-fordham",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401911281",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T00:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "2330",
-    "code": "LEM",
-    "name": "Le Moyne Dolphins",
-    "shortName": "Le Moyne",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2330.png",
-    "rosterCode": "LEM",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2066",
-    "code": "BING",
-    "name": "Binghamton Bearcats",
-    "shortName": "Binghamton",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2066.png",
-    "rosterCode": "BING",
-    "monitored": true
-   },
-   "venue": "Ted Grant Court",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 59,
-    "away": 60
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911281/binghamton-le-moyne",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401920203",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T00:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "2670",
-    "code": "VCU",
-    "name": "VCU Rams",
-    "shortName": "VCU",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2670.png",
-    "rosterCode": "VCU",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2154",
-    "code": "COPP",
-    "name": "Coppin State Eagles",
-    "shortName": "Coppin St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2154.png",
-    "rosterCode": "COPP",
-    "monitored": true
-   },
-   "venue": "Siegel Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 93,
-    "away": 55
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920203/coppin-st-vcu",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401921143",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T00:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "2210",
-    "code": "ELON",
-    "name": "Elon Phoenix",
-    "shortName": "Elon",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2210.png",
-    "rosterCode": "ELON",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "256",
-    "code": "JMU",
-    "name": "James Madison Dukes",
-    "shortName": "James Madison",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
-    "rosterCode": "JMU",
-    "monitored": true
-   },
-   "venue": "Schar Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final/OT",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 78,
-    "away": 70
-   },
-   "gameState": {
-    "period": 3,
-    "clock": null,
-    "display": "Final/OT"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921143/james-madison-elon",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401922056",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T00:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "2515",
-    "code": "RAD",
-    "name": "Radford Highlanders",
-    "shortName": "Radford",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2515.png",
-    "rosterCode": "RAD",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "3229",
-    "code": "VUL",
-    "name": "Virginia Lynchburg Dragons",
-    "shortName": "VA Lynchburg",
-    "logo": "",
-    "rosterCode": null,
-    "monitored": false
-   },
-   "venue": "The Dedmon Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 147,
-    "away": 59
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922056/va-lynchburg-radford",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401922225",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T00:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "2454",
-    "code": "UNF",
-    "name": "North Florida Ospreys",
-    "shortName": "North Florida",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2454.png",
-    "rosterCode": "UNF",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "233",
-    "code": "SDAK",
-    "name": "South Dakota Coyotes",
-    "shortName": "South Dakota",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/233.png",
-    "rosterCode": "SDAK",
-    "monitored": true
-   },
-   "venue": "UNF Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 67,
-    "away": 78
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922225/south-dakota-north-florida",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401925752",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T00:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "2115",
-    "code": "CCSU",
-    "name": "Central Connecticut Blue Devils",
-    "shortName": "C Connecticut",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2115.png",
-    "rosterCode": "CCSU",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "108838",
-    "code": "MITC",
-    "name": "Mitchell Mariners",
-    "shortName": "Mitchell",
-    "logo": "",
-    "rosterCode": null,
-    "monitored": false
-   },
-   "venue": "Detrick Gymnasium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 91,
-    "away": 47
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925752/mitchell-c-connecticut",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401919206",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T00:30:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "2739",
-    "code": "GB",
-    "name": "Green Bay Phoenix",
-    "shortName": "Green Bay",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2739.png",
-    "rosterCode": "GB",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2459",
-    "code": "NIU",
-    "name": "Northern Illinois Huskies",
-    "shortName": "N Illinois",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2459.png",
-    "rosterCode": "NIU",
-    "monitored": true
-   },
-   "venue": "Kress Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 71,
-    "away": 74
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919206/n-illinois-green-bay",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401926155",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T00:30:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "2546",
-    "code": "SEMO",
-    "name": "Southeast Missouri State Redhawks",
-    "shortName": "SE Missouri",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2546.png",
-    "rosterCode": "SEMO",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "405",
-    "code": "MIS",
-    "name": "Mission Patriots",
-    "shortName": "Mission",
-    "logo": "",
-    "rosterCode": null,
-    "monitored": false
-   },
-   "venue": "Show Me Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 97,
-    "away": 70
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926155/mission-se-missouri",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401911526",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T01:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "2449",
-    "code": "NDSU",
-    "name": "North Dakota State Bison",
-    "shortName": "N Dakota St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
-    "rosterCode": "NDSU",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "302",
-    "code": "UCD",
-    "name": "UC Davis Aggies",
-    "shortName": "UC Davis",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/302.png",
-    "rosterCode": "UCD",
-    "monitored": true
-   },
-   "venue": "Scheels Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 95,
-    "away": 98
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911526/uc-davis-n-dakota-st",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401913417",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T01:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "2458",
-    "code": "UNCO",
-    "name": "Northern Colorado Bears",
-    "shortName": "N Colorado",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2458.png",
-    "rosterCode": "UNCO",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "70",
-    "code": "IDHO",
-    "name": "Idaho Vandals",
-    "shortName": "Idaho",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png",
-    "rosterCode": "IDHO",
-    "monitored": true
-   },
-   "venue": "Bank of Colorado Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 76,
-    "away": 74
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401913417/idaho-n-colorado",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401913419",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T01:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "2464",
-    "code": "NAU",
-    "name": "Northern Arizona Lumberjacks",
-    "shortName": "N Arizona",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2464.png",
-    "rosterCode": "NAU",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "149",
-    "code": "MONT",
-    "name": "Montana Grizzlies",
-    "shortName": "Montana",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/149.png",
-    "rosterCode": "MONT",
-    "monitored": true
-   },
-   "venue": "Rolle Activity Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 62,
-    "away": 80
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401913419/montana-n-arizona",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401919207",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T01:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "270",
-    "code": "MILW",
-    "name": "Milwaukee Panthers",
-    "shortName": "Milwaukee",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/270.png",
-    "rosterCode": "MILW",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2750",
-    "code": "WRST",
-    "name": "Wright State Raiders",
-    "shortName": "Wright St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2750.png",
-    "rosterCode": "WRST",
-    "monitored": true
-   },
-   "venue": "UW-Milwaukee Panther Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 67,
-    "away": 86
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919207/wright-st-milwaukee",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401920850",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T01:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "2900",
-    "code": "STMN",
-    "name": "St. Thomas Tommies",
-    "shortName": "St Thomas",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2900.png",
-    "rosterCode": "STMN",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "121894",
-    "code": "NCU",
-    "name": "North Central (MN) Rams",
-    "shortName": "N Central (MN)",
-    "logo": "",
-    "rosterCode": null,
-    "monitored": false
-   },
-   "venue": "Lee & Penny Anderson Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 106,
-    "away": 44
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920850/n-central-mn-st-thomas",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401920955",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T01:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "79",
-    "code": "SIU",
-    "name": "Southern Illinois Salukis",
-    "shortName": "S Illinois",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/79.png",
-    "rosterCode": "SIU",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "265",
-    "code": "WSU",
-    "name": "Washington State Cougars",
-    "shortName": "Washington St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/265.png",
-    "rosterCode": "WSU",
-    "monitored": true
-   },
-   "venue": "Banterra Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 84,
-    "away": 69
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920955/washington-st-s-illinois",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401925068",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T01:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "2447",
-    "code": "NICH",
-    "name": "Nicholls Colonels",
-    "shortName": "Nicholls",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2447.png",
-    "rosterCode": "NICH",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "292",
-    "code": "RGV",
-    "name": "UT Rio Grande Valley Vaqueros",
-    "shortName": "UT Rio Grande",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/292.png",
-    "rosterCode": "RGV",
-    "monitored": true
-   },
-   "venue": "David R. Stopher Gymnasium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 72,
-    "away": 77
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925068/ut-rio-grande-nicholls",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401928391",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T01:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "47",
-    "code": "HOW",
-    "name": "Howard Bison",
-    "shortName": "Howard",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/47.png",
-    "rosterCode": "HOW",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2755",
-    "code": "GRAM",
-    "name": "Grambling Tigers",
-    "shortName": "Grambling",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
-    "rosterCode": "GRAM",
-    "monitored": true
-   },
-   "venue": "Burr Gymnasium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 81,
-    "away": 71
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401928391/grambling-howard",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401928626",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T01:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "2032",
-    "code": "ARST",
-    "name": "Arkansas State Red Wolves",
-    "shortName": "Arkansas St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2032.png",
-    "rosterCode": "ARST",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2623",
-    "code": "MOST",
-    "name": "Missouri State Bears",
-    "shortName": "Missouri St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2623.png",
-    "rosterCode": "MOST",
-    "monitored": true
-   },
-   "venue": "First National Bank Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 89,
-    "away": 69
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401928626/missouri-st-arkansas-st",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401913418",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T01:30:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "253",
-    "code": "SUU",
-    "name": "Southern Utah Thunderbirds",
-    "shortName": "Southern Utah",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/253.png",
-    "rosterCode": "SUU",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "304",
-    "code": "IDST",
-    "name": "Idaho State Bengals",
-    "shortName": "Idaho St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/304.png",
-    "rosterCode": "IDST",
-    "monitored": true
-   },
-   "venue": "America First Event Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 70,
-    "away": 86
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401913418/idaho-st-southern-utah",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401913420",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T02:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "3101",
-    "code": "UTU",
-    "name": "Utah Tech Trailblazers",
-    "shortName": "Utah Tech",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/3101.png",
-    "rosterCode": "UTU",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2692",
-    "code": "WEB",
-    "name": "Weber State Wildcats",
-    "shortName": "Weber St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2692.png",
-    "rosterCode": "WEB",
-    "monitored": true
-   },
-   "venue": "Burns Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 82,
-    "away": 77
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401913420/weber-st-utah-tech",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401917378",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T02:30:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "2934",
-    "code": "CSUB",
-    "name": "Cal State Bakersfield Roadrunners",
-    "shortName": "Bakersfield",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2934.png",
-    "rosterCode": "CSUB",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2540",
-    "code": "UCSB",
-    "name": "UC Santa Barbara Gauchos",
-    "shortName": "Santa Barbara",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2540.png",
-    "rosterCode": "UCSB",
-    "monitored": true
-   },
-   "venue": "Icardo Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 72,
-    "away": 67
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917378/santa-barbara-bakersfield",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401913416",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T03:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "2502",
-    "code": "PRST",
-    "name": "Portland State Vikings",
-    "shortName": "Portland St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2502.png",
-    "rosterCode": "PRST",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "331",
-    "code": "EWU",
-    "name": "Eastern Washington Eagles",
-    "shortName": "E Washington",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/331.png",
-    "rosterCode": "EWU",
-    "monitored": true
-   },
-   "venue": "Viking Pavilion",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 86,
-    "away": 71
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401913416/e-washington-portland-st",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401917374",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T03:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "2239",
-    "code": "CSUF",
-    "name": "Cal State Fullerton Titans",
-    "shortName": "Fullerton",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2239.png",
-    "rosterCode": "CSUF",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "16",
-    "code": "SAC",
-    "name": "Sacramento State Hornets",
-    "shortName": "Sacramento St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/16.png",
-    "rosterCode": "SAC",
-    "monitored": true
-   },
-   "venue": "Titan Gym",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 94,
-    "away": 84
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917374/sacramento-st-fullerton",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401917375",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T03:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "299",
-    "code": "LBSU",
-    "name": "Long Beach State Beach",
-    "shortName": "Long Beach St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/299.png",
-    "rosterCode": "LBSU",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "3084",
-    "code": "UVU",
-    "name": "Utah Valley Wolverines",
-    "shortName": "Utah Valley",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/3084.png",
-    "rosterCode": "UVU",
-    "monitored": true
-   },
-   "venue": "LBS Financial Credit Union Pyramid",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 80,
-    "away": 68
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917375/utah-valley-long-beach-st",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401917376",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T03:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "300",
-    "code": "UCI",
-    "name": "UC Irvine Anteaters",
-    "shortName": "UC Irvine",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/300.png",
-    "rosterCode": "UCI",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "27",
-    "code": "UCR",
-    "name": "UC Riverside Highlanders",
-    "shortName": "UC Riverside",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/27.png",
-    "rosterCode": "UCR",
-    "monitored": true
-   },
-   "venue": "Bren Events Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 87,
-    "away": 78
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917376/uc-riverside-uc-irvine",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401917379",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T03:00:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "2463",
-    "code": "CSUN",
-    "name": "Cal State Northridge Matadors",
-    "shortName": "CSU Northridge",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2463.png",
-    "rosterCode": "CSUN",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "13",
-    "code": "CP",
-    "name": "Cal Poly Mustangs",
-    "shortName": "Cal Poly",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/13.png",
-    "rosterCode": "CP",
-    "monitored": true
-   },
-   "venue": "Premier America Credit Union Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 96,
-    "away": 92
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917379/cal-poly-csu-northridge",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401917377",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T03:30:00Z",
-   "espnDate": "20261203",
-   "homeTeam": {
-    "id": "28",
-    "code": "UCSD",
-    "name": "UC San Diego Tritons",
-    "shortName": "UC San Diego",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/28.png",
-    "rosterCode": "UCSD",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2856",
-    "code": "CBU",
-    "name": "California Baptist Lancers",
-    "shortName": "CA Baptist",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2856.png",
-    "rosterCode": "CBU",
-    "monitored": true
-   },
-   "venue": "LionTree Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 77,
-    "away": 83
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917377/ca-baptist-uc-san-diego",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-04T08:07:32Z"
-  },
-  {
-   "eventId": "401926079",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T21:00:00Z",
-   "espnDate": "20261204",
-   "homeTeam": {
-    "id": "2504",
-    "code": "PV",
-    "name": "Prairie View A&M Panthers",
-    "shortName": "Prairie View",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2504.png",
-    "rosterCode": "PV",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2299",
-    "code": "JVCU",
-    "name": "Jarvis Christian Bulldogs",
-    "shortName": "Jarvis Chrstn",
-    "logo": "",
-    "rosterCode": null,
-    "monitored": false
-   },
-   "venue": "William J. Nicks Building",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 87,
-    "away": 38
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926079/jarvis-chrstn-prairie-view",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-05T08:21:03Z"
-  },
-  {
-   "eventId": "401911314",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T23:00:00Z",
-   "espnDate": "20261204",
-   "homeTeam": {
-    "id": "2803",
-    "code": "BRY",
-    "name": "Bryant Bulldogs",
-    "shortName": "Bryant",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2803.png",
-    "rosterCode": "BRY",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "225",
-    "code": "BRWN",
-    "name": "Brown Bears",
-    "shortName": "Brown",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/225.png",
-    "rosterCode": "BRWN",
-    "monitored": true
-   },
-   "venue": "Chace Athletic Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 64,
-    "away": 67
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911314/brown-bryant",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-05T08:21:03Z"
-  },
-  {
-   "eventId": "401911708",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T23:00:00Z",
-   "espnDate": "20261204",
-   "homeTeam": {
-    "id": "2634",
-    "code": "TNST",
-    "name": "Tennessee State Tigers",
-    "shortName": "Tennessee St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2634.png",
-    "rosterCode": "TNST",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2755",
-    "code": "GRAM",
-    "name": "Grambling Tigers",
-    "shortName": "Grambling",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
-    "rosterCode": "GRAM",
-    "monitored": true
-   },
-   "venue": "CareFirst Arena",
-   "neutralSite": true,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 64,
-    "away": 56
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911708/grambling-tennessee-st",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-05T08:21:03Z"
-  },
-  {
-   "eventId": "401924706",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T23:00:00Z",
-   "espnDate": "20261204",
-   "homeTeam": {
-    "id": "2441",
-    "code": "NHVN",
-    "name": "New Haven Chargers",
-    "shortName": "New Haven",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2441.png",
-    "rosterCode": "NHVN",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "171",
-    "code": "COLU",
-    "name": "Columbia Lions",
-    "shortName": "Columbia",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/171.png",
-    "rosterCode": "COLU",
-    "monitored": true
-   },
-   "venue": "Jeffery P. Hazell Athletics Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 64,
-    "away": 79
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401924706/columbia-new-haven",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-05T08:21:03Z"
-  },
-  {
-   "eventId": "401920925",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-04T23:30:00Z",
-   "espnDate": "20261204",
-   "homeTeam": {
-    "id": "315",
-    "code": "NIA",
-    "name": "Niagara Purple Eagles",
-    "shortName": "Niagara",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/315.png",
-    "rosterCode": "NIA",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "116",
-    "code": "MSM",
-    "name": "Mount St. Mary's Mountaineers",
-    "shortName": "Mount St Marys",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/116.png",
-    "rosterCode": "MSM",
-    "monitored": true
-   },
-   "venue": "Gallagher Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 71,
-    "away": 64
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920925/mount-st-marys-niagara",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-05T08:21:03Z"
-  },
   {
    "eventId": "401909569",
    "league": "NCAAB",
@@ -3357,28 +1501,35 @@
    "venue": "Worthen Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "0:16 - OT",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final/2OT",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 75,
-    "away": 73
+    "home": 87,
+    "away": 83
    },
    "gameState": {
-    "period": 3,
-    "clock": "0:16",
-    "display": "0:16 - OT"
+    "period": 4,
+    "clock": null,
+    "display": "Final/2OT"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911041/e-michigan-ball-state",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401911397",
@@ -3988,28 +2139,35 @@
    "venue": "Fiserv Forum",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "3:35 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 80,
-    "away": 48
+    "home": 85,
+    "away": 52
    },
    "gameState": {
     "period": 2,
-    "clock": "3:35",
-    "display": "3:35 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909529/wisconsin-marquette",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401911040",
@@ -4039,28 +2197,35 @@
    "venue": "Stroh Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "5:23 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 70,
-    "away": 45
+    "home": 84,
+    "away": 64
    },
    "gameState": {
     "period": 2,
-    "clock": "5:23",
-    "display": "5:23 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911040/w-michigan-bowling-green",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401911244",
@@ -4148,28 +2313,35 @@
    "venue": "Bodford Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "3:47 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 64,
-    "away": 65
+    "home": 73,
+    "away": 78
    },
    "gameState": {
     "period": 2,
-    "clock": "3:47",
-    "display": "3:47 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911822/furman-unc-greensboro",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401911944",
@@ -4199,28 +2371,35 @@
    "venue": "b1Bank Fant Coliseum",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "0:52 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 73,
-    "away": 77
+    "home": 75,
+    "away": 80
    },
    "gameState": {
     "period": 2,
-    "clock": "0:52",
-    "display": "0:52 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911944/georgia-st-ul-monroe",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401917922",
@@ -4308,28 +2487,35 @@
    "venue": "Williams Arena at Minges Coliseum",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "3:25 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final/OT",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 69,
-    "away": 65
+    "home": 85,
+    "away": 79
    },
    "gameState": {
-    "period": 2,
-    "clock": "3:25",
-    "display": "3:25 - 2nd"
+    "period": 3,
+    "clock": null,
+    "display": "Final/OT"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918981/radford-east-carolina",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401919051",
@@ -4359,28 +2545,35 @@
    "venue": "Purcell Pavilion",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "5:30 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 61,
-    "away": 62
+    "home": 73,
+    "away": 76
    },
    "gameState": {
     "period": 2,
-    "clock": "5:30",
-    "display": "5:30 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919051/tcu-notre-dame",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401919209",
@@ -4410,28 +2603,35 @@
    "venue": "Kress Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "2:01 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 73,
-    "away": 69
+    "home": 83,
+    "away": 75
    },
    "gameState": {
     "period": 2,
-    "clock": "2:01",
-    "display": "2:01 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919209/wright-st-green-bay",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401919211",
@@ -4461,28 +2661,35 @@
    "venue": "James T. Morris Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "0:51 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final/OT",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 86,
-    "away": 87
+    "home": 104,
+    "away": 101
    },
    "gameState": {
-    "period": 2,
-    "clock": "0:51",
-    "display": "0:51 - 2nd"
+    "period": 3,
+    "clock": null,
+    "display": "Final/OT"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919211/oakland-iu-indy",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401919212",
@@ -4512,28 +2719,35 @@
    "venue": "Memorial Coliseum (IN)",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "1:49 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 64,
-    "away": 64
+    "home": 67,
+    "away": 68
    },
    "gameState": {
     "period": 2,
-    "clock": "1:49",
-    "display": "1:49 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919212/cleveland-st-purdue-fw",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401919739",
@@ -4563,28 +2777,35 @@
    "venue": "Jones Convocation Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "5:42 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 50,
-    "away": 35
+    "home": 63,
+    "away": 54
    },
    "gameState": {
     "period": 2,
-    "clock": "5:42",
-    "display": "5:42 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919739/illinois-st-chicago-st",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401919811",
@@ -4672,28 +2893,35 @@
    "venue": "Hill Field House",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "1:33 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 60,
-    "away": 66
+    "home": 69,
+    "away": 71
    },
    "gameState": {
     "period": 2,
-    "clock": "1:33",
-    "display": "1:33 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919831/mercyhurst-morgan-st",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401920744",
@@ -4723,28 +2951,35 @@
    "venue": "John W. Pope Jr. Convocation Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "0:59 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
     "home": 84,
-    "away": 70
+    "away": 72
    },
    "gameState": {
     "period": 2,
-    "clock": "0:59",
-    "display": "0:59 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920744/norfolk-st-campbell",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401920777",
@@ -4774,28 +3009,35 @@
    "venue": "Cotterell Court",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "0:12 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 80,
+    "home": 82,
     "away": 74
    },
    "gameState": {
     "period": 2,
-    "clock": "0:12",
-    "display": "0:12 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920777/cornell-colgate",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401920820",
@@ -4825,28 +3067,35 @@
    "venue": "University Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "9:18 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 50,
-    "away": 47
+    "home": 68,
+    "away": 63
    },
    "gameState": {
     "period": 2,
-    "clock": "9:18",
-    "display": "9:18 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920820/incarnate-word-se-louisiana",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401920851",
@@ -4876,28 +3125,35 @@
    "venue": "Sojka Pavilion",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "0:48 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 71,
-    "away": 66
+    "home": 79,
+    "away": 69
    },
    "gameState": {
     "period": 2,
-    "clock": "0:48",
-    "display": "0:48 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920851/st-thomas-bucknell",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401920908",
@@ -4985,28 +3241,35 @@
    "venue": "Ellis T. Johnson Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "0:59 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 65,
-    "away": 56
+    "home": 69,
+    "away": 60
    },
    "gameState": {
     "period": 2,
-    "clock": "0:59",
-    "display": "0:59 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920967/presbyterian-morehead-st",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401920979",
@@ -5036,10 +3299,10 @@
    "venue": "McKenzie Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "0:26 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
@@ -5050,14 +3313,21 @@
    },
    "gameState": {
     "period": 2,
-    "clock": "0:26",
-    "display": "0:26 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920979/brescia-chattanooga",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401921089",
@@ -5145,28 +3415,35 @@
    "venue": "Knights Hall",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "0:52 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 76,
+    "home": 79,
     "away": 71
    },
    "gameState": {
     "period": 2,
-    "clock": "0:52",
-    "display": "0:52 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921109/e-illinois-bellarmine",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401921160",
@@ -5196,28 +3473,35 @@
    "venue": "Hytche Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "3:51 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 38,
-    "away": 64
+    "home": 41,
+    "away": 72
    },
    "gameState": {
     "period": 2,
-    "clock": "3:51",
-    "display": "3:51 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921160/nc-at-md-eastern",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401921812",
@@ -5247,28 +3531,35 @@
    "venue": "Pete Maravich Assembly Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "3:54 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 76,
-    "away": 56
+    "home": 86,
+    "away": 63
    },
    "gameState": {
     "period": 2,
-    "clock": "3:54",
-    "display": "3:54 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921812/hofstra-lsu",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401922226",
@@ -5298,28 +3589,35 @@
    "venue": "UNF Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "6:15 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 74,
-    "away": 57
+    "home": 85,
+    "away": 75
    },
    "gameState": {
     "period": 2,
-    "clock": "6:15",
-    "display": "6:15 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922226/florida-polyte-north-florida",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401922255",
@@ -5349,28 +3647,35 @@
    "venue": "UWF Field House",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "5:13 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 91,
-    "away": 27
+    "home": 109,
+    "away": 33
    },
    "gameState": {
     "period": 2,
-    "clock": "5:13",
-    "display": "5:13 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922255/pensacola-chrs-west-florida",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401922286",
@@ -5458,28 +3763,35 @@
    "venue": "Stabler Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "5:35 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final/OT",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 52,
-    "away": 49
+    "home": 74,
+    "away": 71
    },
    "gameState": {
-    "period": 2,
-    "clock": "5:35",
-    "display": "5:35 - 2nd"
+    "period": 3,
+    "clock": null,
+    "display": "Final/OT"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926759/monmouth-lehigh",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401927370",
@@ -5509,28 +3821,35 @@
    "venue": "Ford Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "3:52 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 69,
-    "away": 53
+    "home": 79,
+    "away": 65
    },
    "gameState": {
     "period": 2,
-    "clock": "3:52",
-    "display": "3:52 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401927370/western-ky-evansville",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401929041",
@@ -5560,28 +3879,35 @@
    "venue": "Hyland Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "5:38 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 57,
-    "away": 70
+    "home": 71,
+    "away": 84
    },
    "gameState": {
     "period": 2,
-    "clock": "5:38",
-    "display": "5:38 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401929041/omaha-lindenwood",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401929278",
@@ -5611,28 +3937,35 @@
    "venue": "Xfinity Mobile Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "6:28 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 50,
-    "away": 59
+    "home": 64,
+    "away": 74
    },
    "gameState": {
     "period": 2,
-    "clock": "6:28",
-    "display": "6:28 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401929278/la-salle-drexel",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401924899",
@@ -5662,28 +3995,35 @@
    "venue": "The Pit",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "11:56 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 44,
-    "away": 32
+    "home": 72,
+    "away": 64
    },
    "gameState": {
     "period": 2,
-    "clock": "11:56",
-    "display": "11:56 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401924899/new-mexico-st-new-mexico",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401925758",
@@ -5713,28 +4053,35 @@
    "venue": "Breslin Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "13:15 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 53,
-    "away": 46
+    "home": 77,
+    "away": 67
    },
    "gameState": {
     "period": 2,
-    "clock": "13:15",
-    "display": "13:15 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925758/drake-michigan-st",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401928362",
@@ -5764,28 +4111,35 @@
    "venue": "Save Mart Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "18:14 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 51,
-    "away": 39
+    "home": 87,
+    "away": 69
    },
    "gameState": {
     "period": 2,
-    "clock": "18:14",
-    "display": "18:14 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401928362/southern-fresno-st",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401909711",
@@ -5815,28 +4169,35 @@
    "venue": "Petersen Events Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_HALFTIME",
-    "detail": "Halftime",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 29,
-    "away": 28
+    "home": 70,
+    "away": 50
    },
    "gameState": {
-    "period": 1,
-    "clock": "0:00",
-    "display": "Halftime"
+    "period": 2,
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909711/tarleton-st-pitt",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401911043",
@@ -5866,28 +4227,35 @@
    "venue": "McGuirk Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_HALFTIME",
-    "detail": "Halftime",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 33,
-    "away": 42
+    "home": 77,
+    "away": 91
    },
    "gameState": {
-    "period": 1,
-    "clock": "0:00",
-    "display": "Halftime"
+    "period": 2,
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911043/ohio-c-michigan",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401919208",
@@ -5917,28 +4285,35 @@
    "venue": "NIU Convocation Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_HALFTIME",
-    "detail": "Halftime",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 37,
-    "away": 31
+    "home": 84,
+    "away": 66
    },
    "gameState": {
-    "period": 1,
-    "clock": "0:00",
-    "display": "Halftime"
+    "period": 2,
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919208/milwaukee-n-illinois",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401920881",
@@ -5968,28 +4343,35 @@
    "venue": "Swisher Gymnasium",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_HALFTIME",
-    "detail": "Halftime",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 39,
-    "away": 34
+    "home": 77,
+    "away": 79
    },
    "gameState": {
-    "period": 1,
-    "clock": "0:00",
-    "display": "Halftime"
+    "period": 2,
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920881/fiu-jacksonville",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401921760",
@@ -6019,28 +4401,35 @@
    "venue": "Jon M. Huntsman Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_HALFTIME",
-    "detail": "Halftime",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 34,
-    "away": 32
+    "home": 76,
+    "away": 67
    },
    "gameState": {
-    "period": 1,
-    "clock": "0:00",
-    "display": "Halftime"
+    "period": 2,
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921760/washington-utah",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401925712",
@@ -6070,28 +4459,35 @@
    "venue": "The HTC Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "0:00 - 1st",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 41,
-    "away": 44
+    "home": 88,
+    "away": 80
    },
    "gameState": {
-    "period": 1,
-    "clock": "0:00",
-    "display": "0:00 - 1st"
+    "period": 2,
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925712/winthrop-coastal",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401929621",
@@ -6121,28 +4517,35 @@
    "venue": "Mitchell Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_HALFTIME",
-    "detail": "Halftime",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 32,
-    "away": 23
+    "home": 75,
+    "away": 65
    },
    "gameState": {
-    "period": 1,
-    "clock": "0:00",
-    "display": "Halftime"
+    "period": 2,
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401929621/utsa-south-alabama",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401917558",
@@ -6172,28 +4575,35 @@
    "venue": "Gallagher-Iba Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "3:57 - 1st",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 29,
-    "away": 21
+    "home": 87,
+    "away": 65
    },
    "gameState": {
-    "period": 1,
-    "clock": "3:57",
-    "display": "3:57 - 1st"
+    "period": 2,
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917558/saint-marys-oklahoma-st",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401911282",
@@ -6223,28 +4633,35 @@
    "venue": "Events Center (Binghamton)",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "13:12 - 1st",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final/OT",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 10,
-    "away": 13
+    "home": 81,
+    "away": 76
    },
    "gameState": {
-    "period": 1,
-    "clock": "13:12",
-    "display": "13:12 - 1st"
+    "period": 3,
+    "clock": null,
+    "display": "Final/OT"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911282/alfred-st-binghamton",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401911536",
@@ -6274,22 +4691,22 @@
    "venue": "Don Haskins Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 4:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 75,
+    "away": 79
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 4:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -6302,7 +4719,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401911823",
@@ -6332,22 +4749,22 @@
    "venue": "Hawkins Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 4:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 74,
+    "away": 70
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 4:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -6360,7 +4777,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401913421",
@@ -6390,22 +4807,22 @@
    "venue": "Bank of Colorado Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 4:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 82,
+    "away": 73
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 4:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -6418,7 +4835,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401917382",
@@ -6448,22 +4865,22 @@
    "venue": "UCCU Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 4:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 86,
+    "away": 59
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 4:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -6476,7 +4893,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401917560",
@@ -6506,22 +4923,22 @@
    "venue": "Arena-Auditorium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 4:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 65,
+    "away": 62
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 4:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -6534,7 +4951,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401920738",
@@ -6564,22 +4981,22 @@
    "venue": "Delta Center",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 4:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 91,
+    "away": 57
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 4:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -6592,7 +5009,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401921880",
@@ -6622,22 +5039,22 @@
    "venue": "Matthew Knight Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 4:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 75,
+    "away": 81
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 4:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -6650,7 +5067,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401925069",
@@ -6680,22 +5097,22 @@
    "venue": "David R. Stopher Gymnasium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 4:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 66,
+    "away": 86
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 4:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -6708,7 +5125,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401926147",
@@ -6738,22 +5155,22 @@
    "venue": "First Community Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 4:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 58,
+    "away": 56
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 4:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -6766,7 +5183,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401929374",
@@ -6796,22 +5213,22 @@
    "venue": "Simmons Bank Arena",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 4:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 80,
+    "away": 69
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 4:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -6824,7 +5241,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401920384",
@@ -6854,22 +5271,22 @@
    "venue": "Hope Coliseum",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 4:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 64,
+    "away": 59
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 4:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -6882,7 +5299,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401923403",
@@ -6912,22 +5329,22 @@
    "venue": "Case Gym",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 4:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 80,
+    "away": 77
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 4:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -6940,7 +5357,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401924914",
@@ -6970,22 +5387,22 @@
    "venue": "Viejas Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 4:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 87,
+    "away": 62
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 4:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -6998,7 +5415,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401929279",
@@ -7028,22 +5445,22 @@
    "venue": "Xfinity Mobile Arena",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 4:45 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 94,
+    "away": 88
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 4:45 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -7056,7 +5473,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-04T21:08:59Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401911042",
@@ -7086,22 +5503,22 @@
    "venue": "Broadview Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 5:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 75,
+    "away": 72
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 5:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -7114,7 +5531,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401911824",
@@ -7144,22 +5561,22 @@
    "venue": "Hooper Eblen Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 5:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final/2OT",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 108,
+    "away": 101
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/5 - 5:00 PM EST"
+    "display": "Final/2OT"
    },
    "externalLinks": [
     {
@@ -7172,7 +5589,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401913422",
@@ -7202,22 +5619,22 @@
    "venue": "Viking Pavilion",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 5:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 78,
+    "away": 71
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 5:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -7230,7 +5647,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401917385",
@@ -7260,22 +5677,22 @@
    "venue": "Icardo Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 5:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 84,
+    "away": 90
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 5:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -7288,7 +5705,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401920711",
@@ -7318,22 +5735,22 @@
    "venue": "Allen Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 5:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 85,
+    "away": 63
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 5:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -7346,7 +5763,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401921724",
@@ -7376,22 +5793,22 @@
    "venue": "Watsco Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 5:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 102,
+    "away": 61
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 5:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -7404,7 +5821,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401924956",
@@ -7434,22 +5851,22 @@
    "venue": "Townsley Law Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 5:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 92,
+    "away": 72
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 5:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -7462,65 +5879,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
-  },
-  {
-   "eventId": "401919023",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-05T22:15:00Z",
-   "espnDate": "20261205",
-   "homeTeam": {
-    "id": "2653",
-    "code": "TROY",
-    "name": "Troy Trojans",
-    "shortName": "Troy",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png",
-    "rosterCode": "TROY",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "5",
-    "code": "UAB",
-    "name": "UAB Blazers",
-    "shortName": "UAB",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
-    "rosterCode": "UAB",
-    "monitored": true
-   },
-   "venue": "Trojan Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 5:15 PM EST",
-    "completed": false,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": null,
-    "away": null
-   },
-   "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/5 - 5:15 PM EST"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919023/uab-troy",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401909508",
@@ -7550,22 +5909,22 @@
    "venue": "Wintrust Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 5:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 57,
+    "away": 61
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 5:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -7578,7 +5937,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401917956",
@@ -7608,22 +5967,22 @@
    "venue": "F&M Bank Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 5:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 66,
+    "away": 84
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 5:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -7636,7 +5995,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401925704",
@@ -7666,22 +6025,22 @@
    "venue": "Fertitta Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 5:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 73,
+    "away": 51
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 5:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -7694,7 +6053,65 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401919023",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-05T22:47:00Z",
+   "espnDate": "20261205",
+   "homeTeam": {
+    "id": "2653",
+    "code": "TROY",
+    "name": "Troy Trojans",
+    "shortName": "Troy",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png",
+    "rosterCode": "TROY",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "5",
+    "code": "UAB",
+    "name": "UAB Blazers",
+    "shortName": "UAB",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
+    "rosterCode": "UAB",
+    "monitored": true
+   },
+   "venue": "Trojan Arena",
+   "neutralSite": false,
+   "status": {
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": 75,
+    "away": 84
+   },
+   "gameState": {
+    "period": 2,
+    "clock": null,
+    "display": "Final"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919023/uab-troy",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401911039",
@@ -7724,22 +6141,22 @@
    "venue": "Savage Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 6:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 56,
+    "away": 72
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 6:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -7752,7 +6169,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401911709",
@@ -7782,22 +6199,22 @@
    "venue": "CareFirst Arena",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 6:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 56,
+    "away": 93
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 6:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -7810,7 +6227,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401925051",
@@ -7840,22 +6257,22 @@
    "venue": "Lakefront Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 6:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 73,
+    "away": 78
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 6:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -7868,7 +6285,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401922033",
@@ -7898,22 +6315,22 @@
    "venue": "Dee Glen Smith Spectrum",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 6:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 97,
+    "away": 47
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 6:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -7926,7 +6343,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401909557",
@@ -7956,22 +6373,22 @@
    "venue": "Conte Forum",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 75,
+    "away": 59
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -7984,7 +6401,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401911383",
@@ -8014,22 +6431,22 @@
    "venue": "Smith-Hammond-Middleton Memorial Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 59,
+    "away": 54
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -8042,7 +6459,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401912234",
@@ -8072,22 +6489,22 @@
    "venue": "Broadview Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final/3OT",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 86,
+    "away": 93
    },
    "gameState": {
-    "period": null,
+    "period": 5,
     "clock": null,
-    "display": "12/5 - 7:00 PM EST"
+    "display": "Final/3OT"
    },
    "externalLinks": [
     {
@@ -8100,7 +6517,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401917381",
@@ -8130,22 +6547,22 @@
    "venue": "Titan Gym",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 84,
+    "away": 91
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -8158,7 +6575,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401917970",
@@ -8188,22 +6605,22 @@
    "venue": "Moody Coliseum (Abilene)",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 58,
+    "away": 75
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -8216,7 +6633,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401919035",
@@ -8246,22 +6663,22 @@
    "venue": "Charles Koch Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 93,
+    "away": 75
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -8274,7 +6691,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401920861",
@@ -8304,22 +6721,22 @@
    "venue": "Cam Henderson Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 86,
+    "away": 74
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -8332,7 +6749,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401921011",
@@ -8362,22 +6779,22 @@
    "venue": "LeBron James Arena",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 71,
+    "away": 76
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -8390,7 +6807,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401921067",
@@ -8420,22 +6837,22 @@
    "venue": "The Sobrato Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 79,
+    "away": 58
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -8448,7 +6865,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401925015",
@@ -8478,22 +6895,22 @@
    "venue": "Montagne Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 69,
+    "away": 70
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -8506,7 +6923,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401926865",
@@ -8536,22 +6953,22 @@
    "venue": "Trask Coliseum",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final/OT",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 87,
+    "away": 77
    },
    "gameState": {
-    "period": null,
+    "period": 3,
     "clock": null,
-    "display": "12/5 - 7:00 PM EST"
+    "display": "Final/OT"
    },
    "externalLinks": [
     {
@@ -8564,7 +6981,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401929280",
@@ -8594,22 +7011,22 @@
    "venue": "Xfinity Mobile Arena",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 7:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 68,
+    "away": 74
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 7:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -8622,7 +7039,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401909547",
@@ -8652,22 +7069,22 @@
    "venue": "Fifth Third Arena (OH)",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 8:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 95,
+    "away": 81
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 8:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -8680,7 +7097,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401909777",
@@ -8710,22 +7127,22 @@
    "venue": "Hilton Coliseum",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 8:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 69,
+    "away": 43
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 8:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -8738,7 +7155,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401911350",
@@ -8768,22 +7185,22 @@
    "venue": "Global Credit Union Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 8:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 83,
+    "away": 78
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 8:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -8796,7 +7213,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401913424",
@@ -8826,22 +7243,22 @@
    "venue": "Rolle Activity Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 8:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 80,
+    "away": 61
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 8:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -8854,7 +7271,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401917559",
@@ -8881,25 +7298,25 @@
     "rosterCode": "FGCU",
     "monitored": true
    },
-   "venue": "Firestone Fieldhouse",
+   "venue": "The Mountain at Mullin Park",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 8:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 75,
+    "away": 67
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 8:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -8912,7 +7329,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401920763",
@@ -8942,22 +7359,22 @@
    "venue": "Curb Event Center Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 8:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 71,
+    "away": 65
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 8:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -8970,7 +7387,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401920985",
@@ -9000,22 +7417,22 @@
    "venue": "William R. Johnson Coliseum",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 8:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 73,
+    "away": 66
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 8:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -9028,7 +7445,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-01T03:04:58Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401913425",
@@ -9058,22 +7475,22 @@
    "venue": "America First Event Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 8:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 77,
+    "away": 78
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 8:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -9086,7 +7503,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401929193",
@@ -9116,22 +7533,22 @@
    "venue": "Gill Coliseum",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 8:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 99,
+    "away": 85
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 8:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -9144,7 +7561,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401929290",
@@ -9174,22 +7591,22 @@
    "venue": "CareFirst Arena",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 8:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 64,
+    "away": 60
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 8:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -9202,7 +7619,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401911474",
@@ -9232,22 +7649,22 @@
    "venue": "Provident Credit Union Event Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 9:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 62,
+    "away": 73
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 9:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -9260,7 +7677,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401913423",
@@ -9290,22 +7707,22 @@
    "venue": "Burns Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 9:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 84,
+    "away": 74
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 9:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -9318,7 +7735,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401917380",
@@ -9348,22 +7765,22 @@
    "venue": "The Thunderdome",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 9:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 72,
+    "away": 56
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 9:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -9376,7 +7793,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401917383",
@@ -9406,22 +7823,22 @@
    "venue": "SRC Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 9:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 62,
+    "away": 73
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 9:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -9434,7 +7851,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401909765",
@@ -9464,22 +7881,22 @@
    "venue": "CU Events Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 10:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 75,
+    "away": 60
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 10:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -9492,7 +7909,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401917384",
@@ -9522,22 +7939,22 @@
    "venue": "Bren Events Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 10:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 77,
+    "away": 57
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/5 - 10:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -9550,7 +7967,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401926138",
@@ -9580,22 +7997,22 @@
    "venue": "Honda Center",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/5 - 11:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final/OT",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 89,
+    "away": 81
    },
    "gameState": {
-    "period": null,
+    "period": 3,
     "clock": null,
-    "display": "12/5 - 11:30 PM EST"
+    "display": "Final/OT"
    },
    "externalLinks": [
     {
@@ -9608,7 +8025,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401906776",
@@ -19205,7 +17622,7 @@
     "rosterCode": "PV",
     "monitored": true
    },
-   "venue": "Firestone Fieldhouse",
+   "venue": "The Mountain at Mullin Park",
    "neutralSite": false,
    "status": {
     "state": "pre",
@@ -19236,7 +17653,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-02T03:26:46Z"
+   "updatedAt": "2026-12-06T08:04:23Z"
   },
   {
    "eventId": "401911461",
@@ -27524,7 +25941,2095 @@
    "week": null,
    "source": "ESPN",
    "updatedAt": "2026-12-05T08:21:03Z"
+  },
+  {
+   "eventId": "401920432",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T17:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "258",
+    "code": "UVA",
+    "name": "Virginia Cavaliers",
+    "shortName": "Virginia",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
+    "rosterCode": "UVA",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2717",
+    "code": "WCU",
+    "name": "Western Carolina Catamounts",
+    "shortName": "W Carolina",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2717.png",
+    "rosterCode": "WCU",
+    "monitored": true
+   },
+   "venue": "John Paul Jones Arena",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 12:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 12:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920432/w-carolina-virginia",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401922214",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T17:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "526",
+    "code": "FGCU",
+    "name": "Florida Gulf Coast Eagles",
+    "shortName": "FGCU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/526.png",
+    "rosterCode": "FGCU",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2016",
+    "code": "ALCN",
+    "name": "Alcorn State Braves",
+    "shortName": "Alcorn St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png",
+    "rosterCode": "ALCN",
+    "monitored": true
+   },
+   "venue": "Alico Arena",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 12:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 12:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401922214/alcorn-st-fgcu",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401909779",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T18:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "66",
+    "code": "ISU",
+    "name": "Iowa State Cyclones",
+    "shortName": "Iowa State",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png",
+    "rosterCode": "ISU",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2428",
+    "code": "NCCU",
+    "name": "North Carolina Central Eagles",
+    "shortName": "NC Central",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2428.png",
+    "rosterCode": "NCCU",
+    "monitored": true
+   },
+   "venue": "Hilton Coliseum",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 1:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 1:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401909779/nc-central-iowa-state",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401918983",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T18:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "2026",
+    "code": "APP",
+    "name": "App State Mountaineers",
+    "shortName": "App State",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
+    "rosterCode": "APP",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "151",
+    "code": "ECU",
+    "name": "East Carolina Pirates",
+    "shortName": "East Carolina",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+    "rosterCode": "ECU",
+    "monitored": true
+   },
+   "venue": "Holmes Convocation Center",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 1:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 1:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401918983/east-carolina-app-state",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401920386",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T18:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "259",
+    "code": "VT",
+    "name": "Virginia Tech Hokies",
+    "shortName": "Virginia Tech",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
+    "rosterCode": "VT",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2515",
+    "code": "RAD",
+    "name": "Radford Highlanders",
+    "shortName": "Radford",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2515.png",
+    "rosterCode": "RAD",
+    "monitored": true
+   },
+   "venue": "Cassell Coliseum",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 1:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 1:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920386/radford-virginia-tech",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401921246",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T18:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "2697",
+    "code": "UWF",
+    "name": "West Florida Argonauts",
+    "shortName": "West Florida",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2697.png",
+    "rosterCode": "UWF",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2426",
+    "code": "NAVY",
+    "name": "Navy Midshipmen",
+    "shortName": "Navy",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png",
+    "rosterCode": "NAVY",
+    "monitored": true
+   },
+   "venue": "UWF Field House",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 1:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 1:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921246/navy-west-florida",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401906787",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T19:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "61",
+    "code": "UGA",
+    "name": "Georgia Bulldogs",
+    "shortName": "Georgia",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+    "rosterCode": "UGA",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2010",
+    "code": "AAMU",
+    "name": "Alabama A&M Bulldogs",
+    "shortName": "Alabama A&M",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2010.png",
+    "rosterCode": "AAMU",
+    "monitored": true
+   },
+   "venue": "Stegeman Coliseum",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 2:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 2:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401906787/alabama-am-georgia",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401912218",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T19:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "2379",
+    "code": "UMES",
+    "name": "Maryland Eastern Shore Hawks",
+    "shortName": "MD Eastern",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2379.png",
+    "rosterCode": "UMES",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "44",
+    "code": "AMER",
+    "name": "American University Eagles",
+    "shortName": "American",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/44.png",
+    "rosterCode": "AMER",
+    "monitored": true
+   },
+   "venue": "Hytche Center",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 2:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 2:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401912218/american-md-eastern",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401921136",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T19:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "2641",
+    "code": "TTU",
+    "name": "Texas Tech Red Raiders",
+    "shortName": "Texas Tech",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
+    "rosterCode": "TTU",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "30",
+    "code": "USC",
+    "name": "USC Trojans",
+    "shortName": "USC",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+    "rosterCode": "USC",
+    "monitored": true
+   },
+   "venue": "Ariat Arena",
+   "neutralSite": true,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 2:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 2:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921136/usc-texas-tech",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401921171",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T19:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "325",
+    "code": "CLE",
+    "name": "Cleveland State Vikings",
+    "shortName": "Cleveland St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/325.png",
+    "rosterCode": "CLE",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "478",
+    "code": "PSAL",
+    "name": "Penn State Altoona Nittany Lions",
+    "shortName": "PSU Altoona",
+    "logo": "",
+    "rosterCode": null,
+    "monitored": false
+   },
+   "venue": "Wolstein Center",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 2:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 2:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921171/psu-altoona-cleveland-st",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401924847",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T19:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "315",
+    "code": "NIA",
+    "name": "Niagara Purple Eagles",
+    "shortName": "Niagara",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/315.png",
+    "rosterCode": "NIA",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2365",
+    "code": "MNFD",
+    "name": "Mansfield Mountaineers",
+    "shortName": "Mansfield",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2365.png",
+    "rosterCode": null,
+    "monitored": false
+   },
+   "venue": "Gallagher Center",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 2:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 2:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401924847/mansfield-niagara",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401926832",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T19:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "2523",
+    "code": "RMU",
+    "name": "Robert Morris Colonials",
+    "shortName": "Robert Morris",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2523.png",
+    "rosterCode": "RMU",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2405",
+    "code": "MONM",
+    "name": "Monmouth Hawks",
+    "shortName": "Monmouth",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2405.png",
+    "rosterCode": "MONM",
+    "monitored": true
+   },
+   "venue": "UPMC Events Center",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 2:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 2:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926832/monmouth-robert-morris",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401928837",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T19:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "2006",
+    "code": "AKR",
+    "name": "Akron Zips",
+    "shortName": "Akron",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2006.png",
+    "rosterCode": "AKR",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "341",
+    "code": "FSTU",
+    "name": "Frostburg State Bobcats",
+    "shortName": "Frostburg St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/341.png",
+    "rosterCode": null,
+    "monitored": false
+   },
+   "venue": "James A. Rhodes Arena",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 2:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 2:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401928837/frostburg-st-akron",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401917972",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T20:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "254",
+    "code": "UTAH",
+    "name": "Utah Utes",
+    "shortName": "Utah",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
+    "rosterCode": "UTAH",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2000",
+    "code": "ACU",
+    "name": "Abilene Christian Wildcats",
+    "shortName": "Abilene Chrstn",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2000.png",
+    "rosterCode": "ACU",
+    "monitored": true
+   },
+   "venue": "Jon M. Huntsman Center",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 3:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 3:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917972/abilene-chrstn-utah",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401921769",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T20:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "277",
+    "code": "WVU",
+    "name": "West Virginia Mountaineers",
+    "shortName": "West Virginia",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
+    "rosterCode": "WVU",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2154",
+    "code": "COPP",
+    "name": "Coppin State Eagles",
+    "shortName": "Coppin St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2154.png",
+    "rosterCode": "COPP",
+    "monitored": true
+   },
+   "venue": "Hope Coliseum",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 3:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 3:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921769/coppin-st-west-virginia",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401925053",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T20:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "2755",
+    "code": "GRAM",
+    "name": "Grambling Tigers",
+    "shortName": "Grambling",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
+    "rosterCode": "GRAM",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2443",
+    "code": "NOLA",
+    "name": "LSU New Orleans Privateers",
+    "shortName": "LSU N Orleans",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2443.png",
+    "rosterCode": "NOLA",
+    "monitored": true
+   },
+   "venue": "Fredrick C. Hobdy Assembly Center",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 3:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 3:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925053/lsu-n-orleans-grambling",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401925824",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T20:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "2429",
+    "code": "CLT",
+    "name": "Charlotte 49ers",
+    "shortName": "Charlotte",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2429.png",
+    "rosterCode": "CLT",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2304",
+    "code": "JCSU",
+    "name": "Johnson C. Smith Golden Bulls",
+    "shortName": "Johnson C Smth",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2304.png",
+    "rosterCode": null,
+    "monitored": false
+   },
+   "venue": "Halton Arena",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 3:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 3:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925824/johnson-c-smth-charlotte",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401929448",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T20:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "324",
+    "code": "CCU",
+    "name": "Coastal Carolina Chanticleers",
+    "shortName": "Coastal",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
+    "rosterCode": "CCU",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "108942",
+    "code": "CU",
+    "name": "Carolina University Bruins",
+    "shortName": "Carolina U",
+    "logo": "",
+    "rosterCode": null,
+    "monitored": false
+   },
+   "venue": "The HTC Center",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 3:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 3:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401929448/carolina-u-coastal",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401921705",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T20:30:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "248",
+    "code": "HOU",
+    "name": "Houston Cougars",
+    "shortName": "Houston",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
+    "rosterCode": "HOU",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "99",
+    "code": "LSU",
+    "name": "LSU Tigers",
+    "shortName": "LSU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/99.png",
+    "rosterCode": "LSU",
+    "monitored": true
+   },
+   "venue": "Toyota Center (Houston)",
+   "neutralSite": true,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 3:30 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 3:30 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921705/lsu-houston",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401917572",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T21:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "2501",
+    "code": "PORT",
+    "name": "Portland Pilots",
+    "shortName": "Portland",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2501.png",
+    "rosterCode": "PORT",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "331",
+    "code": "EWU",
+    "name": "Eastern Washington Eagles",
+    "shortName": "E Washington",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/331.png",
+    "rosterCode": "EWU",
+    "monitored": true
+   },
+   "venue": "Chiles Center",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 4:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 4:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917572/e-washington-portland",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401920698",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T21:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "261",
+    "code": "UVM",
+    "name": "Vermont Catamounts",
+    "shortName": "Vermont",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/261.png",
+    "rosterCode": "UVM",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "111",
+    "code": "NE",
+    "name": "Northeastern Huskies",
+    "shortName": "Northeastern",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/111.png",
+    "rosterCode": "NE",
+    "monitored": true
+   },
+   "venue": "Patrick Gymnasium",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 4:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 4:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920698/northeastern-vermont",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401920712",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T21:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "2198",
+    "code": "EKU",
+    "name": "Eastern Kentucky Colonels",
+    "shortName": "E Kentucky",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2198.png",
+    "rosterCode": "EKU",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "288",
+    "code": "LIP",
+    "name": "Lipscomb Bisons",
+    "shortName": "Lipscomb",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/288.png",
+    "rosterCode": "LIP",
+    "monitored": true
+   },
+   "venue": "Baptist Health Arena",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 4:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 4:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920712/lipscomb-e-kentucky",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401920801",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T21:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "2",
+    "code": "AUB",
+    "name": "Auburn Tigers",
+    "shortName": "Auburn",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
+    "rosterCode": "AUB",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2011",
+    "code": "ALST",
+    "name": "Alabama State Hornets",
+    "shortName": "Alabama St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2011.png",
+    "rosterCode": "ALST",
+    "monitored": true
+   },
+   "venue": "Neville Arena",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 4:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 4:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920801/alabama-st-auburn",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401920873",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T21:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "2885",
+    "code": "NJIT",
+    "name": "NJIT Highlanders",
+    "shortName": "NJIT",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2885.png",
+    "rosterCode": "NJIT",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2182",
+    "code": "DREX",
+    "name": "Drexel Dragons",
+    "shortName": "Drexel",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2182.png",
+    "rosterCode": "DREX",
+    "monitored": true
+   },
+   "venue": "Joel & Diane Bloom Wellness and Events Center",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 4:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 4:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920873/drexel-njit",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401926149",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T21:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "2565",
+    "code": "SIUE",
+    "name": "SIU Edwardsville Cougars",
+    "shortName": "SIUE",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2565.png",
+    "rosterCode": "SIUE",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2880",
+    "code": "MOBU",
+    "name": "Missouri Baptist Spartans",
+    "shortName": "Missouri Bapt",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2880.png",
+    "rosterCode": null,
+    "monitored": false
+   },
+   "venue": "First Community Arena",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 4:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 4:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926149/missouri-bapt-siue",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401928805",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T21:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "2174",
+    "code": "DETM",
+    "name": "Detroit Mercy Titans",
+    "shortName": "Detroit Mercy",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2174.png",
+    "rosterCode": "DETM",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "128438",
+    "code": "CLRY",
+    "name": "Cleary University Cougars",
+    "shortName": "Cleary",
+    "logo": "",
+    "rosterCode": null,
+    "monitored": false
+   },
+   "venue": "Calihan Hall",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 4:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 4:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401928805/cleary-detroit-mercy",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401928846",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T21:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "195",
+    "code": "OHIO",
+    "name": "Ohio Bobcats",
+    "shortName": "Ohio",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/195.png",
+    "rosterCode": "OHIO",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "134939",
+    "code": "KSUT",
+    "name": "Kent State Tuscarawas Golden Eagles",
+    "shortName": "Kent St Tusc",
+    "logo": "",
+    "rosterCode": null,
+    "monitored": false
+   },
+   "venue": "Convocation Center (OH)",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 4:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 4:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401928846/kent-st-tusc-ohio",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401921421",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T21:30:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "249",
+    "code": "UNT",
+    "name": "North Texas Mean Green",
+    "shortName": "North Texas",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
+    "rosterCode": "UNT",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "326",
+    "code": "TXST",
+    "name": "Texas State Bobcats",
+    "shortName": "Texas St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/326.png",
+    "rosterCode": "TXST",
+    "monitored": true
+   },
+   "venue": "Ariat Arena",
+   "neutralSite": true,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 4:30 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 4:30 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921421/texas-st-north-texas",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401919789",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T22:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "2217",
+    "code": "FAIR",
+    "name": "Fairfield Stags",
+    "shortName": "Fairfield",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2217.png",
+    "rosterCode": "FAIR",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2330",
+    "code": "LEM",
+    "name": "Le Moyne Dolphins",
+    "shortName": "Le Moyne",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2330.png",
+    "rosterCode": "LEM",
+    "monitored": true
+   },
+   "venue": "Leo D. Mahoney Arena",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 5:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 5:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919789/le-moyne-fairfield",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401920352",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T22:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "16",
+    "code": "SAC",
+    "name": "Sacramento State Hornets",
+    "shortName": "Sacramento St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/16.png",
+    "rosterCode": "SAC",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2492",
+    "code": "PEPP",
+    "name": "Pepperdine Waves",
+    "shortName": "Pepperdine",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2492.png",
+    "rosterCode": "PEPP",
+    "monitored": true
+   },
+   "venue": "Hornet Pavilion",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 5:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 5:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920352/pepperdine-sacramento-st",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401921270",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T22:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "2352",
+    "code": "L-MD",
+    "name": "Loyola Maryland Greyhounds",
+    "shortName": "Loyola MD",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2352.png",
+    "rosterCode": "L_MD",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2115",
+    "code": "CCSU",
+    "name": "Central Connecticut Blue Devils",
+    "shortName": "C Connecticut",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2115.png",
+    "rosterCode": "CCSU",
+    "monitored": true
+   },
+   "venue": "Reitz Arena",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 5:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 5:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921270/c-connecticut-loyola-md",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401927376",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T22:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "2287",
+    "code": "ILST",
+    "name": "Illinois State Redbirds",
+    "shortName": "Illinois St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2287.png",
+    "rosterCode": "ILST",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2449",
+    "code": "NDSU",
+    "name": "North Dakota State Bison",
+    "shortName": "N Dakota St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
+    "rosterCode": "NDSU",
+    "monitored": true
+   },
+   "venue": "CEFCU Arena",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 5:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 5:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401927376/n-dakota-st-illinois-st",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401929360",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T22:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "8",
+    "code": "ARK",
+    "name": "Arkansas Razorbacks",
+    "shortName": "Arkansas",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png",
+    "rosterCode": "ARK",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "250",
+    "code": "UTA",
+    "name": "UT Arlington Mavericks",
+    "shortName": "UT Arlington",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/250.png",
+    "rosterCode": "UTA",
+    "monitored": true
+   },
+   "venue": "Bud Walton Arena",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 5:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 5:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401929360/ut-arlington-arkansas",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401920729",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-13T23:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "2294",
+    "code": "IOWA",
+    "name": "Iowa Hawkeyes",
+    "shortName": "Iowa",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+    "rosterCode": "IOWA",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2710",
+    "code": "WIU",
+    "name": "Western Illinois Leathernecks",
+    "shortName": "W Illinois",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2710.png",
+    "rosterCode": "WIU",
+    "monitored": true
+   },
+   "venue": "Carver-Hawkeye Arena",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 6:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 6:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920729/w-illinois-iowa",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401917571",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-14T00:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "2377",
+    "code": "MCN",
+    "name": "McNeese Cowboys",
+    "shortName": "McNeese",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2377.png",
+    "rosterCode": "MCN",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2351",
+    "code": "LMU",
+    "name": "Loyola Marymount Lions",
+    "shortName": "LMU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2351.png",
+    "rosterCode": "LMU",
+    "monitored": true
+   },
+   "venue": "Lee's Family Forum",
+   "neutralSite": true,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 7:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 7:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917571/lmu-mcneese",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401921890",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-14T01:00:00Z",
+   "espnDate": "20261213",
+   "homeTeam": {
+    "id": "264",
+    "code": "WASH",
+    "name": "Washington Huskies",
+    "shortName": "Washington",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
+    "rosterCode": "WASH",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "26",
+    "code": "UCLA",
+    "name": "UCLA Bruins",
+    "shortName": "UCLA",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+    "rosterCode": "UCLA",
+    "monitored": true
+   },
+   "venue": "Alaska Airlines Arena",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/13 - 8:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/13 - 8:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921890/ucla-washington",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-06T08:04:23Z"
   }
  ],
- "generatedAt": "2026-12-05T20:51:02Z"
+ "generatedAt": "2026-12-06T08:04:23Z"
 }
