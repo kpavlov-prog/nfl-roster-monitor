@@ -1,10 +1,58 @@
 {
  "league": "ncaab",
- "generatedAt": "2026-12-05T18:21:29.381760+00:00",
+ "generatedAt": "2026-12-06T18:07:53.069096+00:00",
  "windowDays": 14,
- "inWindow": 20,
+ "inWindow": 24,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-06T18:06:08.048490+00:00",
+   "teamCode": "UIW",
+   "teamName": "Incarnate Word Cardinals",
+   "type": "removed",
+   "playerName": "Mekhi Conner",
+   "position": "G",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium",
+   "providerPlayerId": "5243019"
+  },
+  {
+   "timestamp": "2026-12-06T18:06:08.048481+00:00",
+   "teamCode": "UIW",
+   "teamName": "Incarnate Word Cardinals",
+   "type": "added",
+   "playerName": "Mekhi Connor",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low",
+   "providerPlayerId": "5243019"
+  },
+  {
+   "timestamp": "2026-12-06T18:05:38.988320+00:00",
+   "teamCode": "CHST",
+   "teamName": "Chicago State Cougars",
+   "type": "number changed",
+   "playerName": "Will Lovings-Watts",
+   "position": "G",
+   "oldValue": "23",
+   "newValue": "5",
+   "severity": "low",
+   "providerPlayerId": "5176223"
+  },
+  {
+   "timestamp": "2026-12-06T18:05:35.389897+00:00",
+   "teamCode": "CAM",
+   "teamName": "Campbell Fighting Camels",
+   "type": "number changed",
+   "playerName": "Nordin Kapic",
+   "position": "F",
+   "oldValue": "45",
+   "newValue": "24",
+   "severity": "low",
+   "providerPlayerId": "5112189"
+  },
   {
    "timestamp": "2026-12-05T18:20:00.030869+00:00",
    "teamCode": "MAN",
