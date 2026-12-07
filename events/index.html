@@ -193,6 +193,59 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
   .day{flex-basis:66px}
 }
 @media(prefers-contrast:more){.chip,.day{border-color:#fff}}
+/* display mode bar: Schedule | Live Monitor, density (monitor only), live-data freshness */
+.viewbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:12px}
+.vseg{display:inline-flex;padding:3px;gap:2px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}
+.vseg[hidden]{display:none}
+.vseg button{min-height:34px;padding:4px 14px;border:none;border-radius:999px;background:none;color:#e2e8f0;font:800 13px Arial,sans-serif;cursor:pointer;white-space:nowrap}
+.vseg button:hover{background:rgba(255,255,255,.12)}
+.vseg button[aria-pressed="true"]{background:#fff;color:#0f172a}
+.vseg button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.vseg .sh{display:none}
+.fresh{display:inline-flex;align-items:center;gap:6px;min-height:28px;padding:3px 11px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.03em;white-space:nowrap;color:#bbf7d0;background:rgba(22,163,74,.16);border:1px solid rgba(134,239,172,.35)}
+.fresh[hidden]{display:none}
+.fresh b{letter-spacing:.06em}.fresh .sh{display:none}
+.fresh.delayed{color:#fde68a;background:rgba(217,119,6,.18);border-color:rgba(252,211,77,.5)}
+.fresh.pending{color:#cbd5e1;background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.2)}
+.view-monitor .toolbar .modes,.view-monitor .toolbar .days{display:none}
+/* live monitor sections (same rows as the schedule, from the same event objects) */
+.mon-head{display:flex;align-items:center;gap:8px;margin:0;padding:9px 16px;border-top:1px solid var(--line);font-size:13px;font-weight:900;letter-spacing:.06em;text-transform:uppercase}
+.board>.mon-head:first-child{border-top:0}
+.mon-head .n{font-weight:900;opacity:.75}
+.mon-head.mylive{background:#fffbeb;color:#92400e}
+.mon-head.livenow{background:var(--live-bg);color:#be123c}
+.mon-head.soon{background:#eff6ff;color:#1e40af}
+.mon-head.finals{background:#f1f5f9;color:#334155}
+.mon-sub{padding:5px 16px;border-top:1px solid #eef2f7;background:#fafbfc;color:#475569;font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase}
+.mon-note{padding:7px 16px;border-top:1px solid var(--line);background:#f8fafc;color:var(--muted);font-size:12px;font-weight:700}
+.mon-empty{padding:18px 16px;color:var(--muted)}
+.mon-empty button{margin-left:6px;min-height:32px;padding:3px 12px;border-radius:999px;border:1px solid #cbd5e1;background:#fff;color:#1e293b;font:800 12px Arial,sans-serif;cursor:pointer}
+.mon-empty button:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+/* a real change from a scoreboard refresh: one short highlight (none for an unchanged refresh) */
+.game.flash{animation:rowflash 1.6s ease-out 1}
+@keyframes rowflash{0%,25%{background:#fef3c7}100%{background:transparent}}
+.score.bump{border-radius:4px;background:#fde68a;padding:0 3px}
+.chg{display:inline-block;padding:1px 5px;border-radius:5px;background:#fef3c7;color:#92400e;font-size:10px;font-weight:900;letter-spacing:.04em;white-space:nowrap}
+.chg .sh{display:none}
+@media(prefers-reduced-motion:reduce){.game.flash{animation:none;background:#fef3c7}}
+/* compact density (Live Monitor only): league, teams, scores, status, links, pin - secondary text hidden until expanded */
+.board.dense .game{min-height:44px}
+.board.dense .venue,.board.dense .pg-note,.board.dense .when .pg{display:none}
+.board.dense .when{padding:3px 2px;gap:1px}.board.dense .teams{padding:3px 14px 3px 4px}
+.board.dense .side{min-height:20px}.board.dense .side img,.board.dense .side .noimg{width:18px;height:18px}
+.board.dense .score{font-size:16px;line-height:20px}.board.dense .tname{line-height:20px}
+.board.dense .when.live .when-top .ui-badge.live{display:none}   /* compact: the section already says Live - league + clock only */
+.board.dense .when.live{flex-direction:row;flex-wrap:wrap;align-items:center;gap:1px 6px}.board.dense .when.live .st{white-space:nowrap}
+.board.dense .glinks{flex-direction:row;align-items:center;gap:4px;padding:3px 4px}
+@media(min-width:601px){.board.dense .game{grid-template-columns:48px 120px minmax(0,560px) 180px 48px}}   /* two pills side by side fit and never cover the toggle; the toggle column stays aligned */
+.board.dense .more{height:36px}
+@media(max-width:600px){
+  .viewbar{gap:6px 8px}.vseg button{min-height:32px;padding:4px 11px;font-size:12.5px}
+  .vseg .lg-txt{display:none}.vseg .sh{display:inline}.fresh{padding:3px 9px}.fresh .lg-txt{display:none}.fresh .sh{display:inline}
+  .chg .lg-txt{display:none}.chg .sh{display:inline}
+  .board.dense .when.live .st{white-space:normal}   /* phones: a long period ("2nd half · 6:00") wraps inside its column */
+  .board.dense .game>.glinks{flex-direction:row;padding:2px 0 0}.board.dense .game>.more{height:28px;margin-top:0}   /* compact phones: links + toggle within ~60 px */
+}
 </style>
 <link rel="stylesheet" href="../theme.css" />
 </head>
@@ -210,7 +263,22 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
 <h1>Games</h1>
 <div class="subtitle">Scheduled, live and recent games for every monitored league. Times in <span class="tz-label">GMT</span>.</div>
 
-<div class="status-row"><div id="status" class="status" aria-live="polite">Loading games...</div><button type="button" class="pgc-chip" id="pgcChip" aria-controls="pgc" hidden></button></div>
+<div class="status-row"><div id="status" class="status">Loading games...</div><button type="button" class="pgc-chip" id="pgcChip" aria-controls="pgc" hidden></button></div>
+
+<!-- display mode (Schedule | Live Monitor), density (Live Monitor only) and the live-data freshness of the scoreboard polling -->
+<div class="viewbar" id="viewbar">
+  <div class="vseg" id="viewSeg" role="group" aria-label="Display mode">
+    <button type="button" data-view="schedule" aria-pressed="true">Schedule</button>
+    <button type="button" data-view="monitor" aria-pressed="false">Live Monitor</button>
+  </div>
+  <div class="vseg" id="densitySeg" role="group" aria-label="Row density" hidden>
+    <button type="button" data-density="comfortable" aria-pressed="true"><span class="lg-txt">Comfortable</span><span class="sh">Normal</span></button>
+    <button type="button" data-density="compact" aria-pressed="false">Compact</button>
+  </div>
+  <span class="fresh" id="liveFresh" hidden></span>
+</div>
+<!-- screen readers: only meaningful changes of pinned games (score, now live, final) - never every refresh -->
+<div id="announce" class="sr-only" aria-live="polite" aria-atomic="true"></div>
 
 <div class="toolbar" id="toolbar">
 <div class="filters" role="group" aria-label="Filters">
@@ -244,7 +312,9 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
   'use strict'
   var G = window.Games, GROUPS = (window.RosterNav && window.RosterNav.GROUPS) || [], T = window.RosterTime
   var SHORT = { football: 'Football', basketball: 'Basketball', baseball: 'Baseball', hockey: 'Hockey' }
-  var state = { events: [], doc: null, sport: 'all', league: 'all', mode: 'all', day: null, pins: G.readPins(localStorage), loadError: null, lastLive: null, poll: null, open: {} }
+  var state = { events: [], doc: null, sport: 'all', league: 'all', mode: 'all', day: null, pins: G.readPins(localStorage), loadError: null, lastLive: null, poll: null, open: {},
+    view: G.readChoice(localStorage, G.VIEW_KEY, G.VIEWS), density: G.readChoice(localStorage, G.DENSITY_KEY, G.DENSITIES),   // fresh browser: Schedule, Comfortable
+    snaps: {}, flash: {} }   // last live state seen per game (change detection) and recent real changes {id: {at, kinds, sides}}
   var perf = document.documentElement.dataset
   function offset() { return T ? T.offsetMinutes() : 0 }
   // sticky toolbar: shadow once it is stuck; its height lets a focused row scroll into view below it, not under it
@@ -313,7 +383,7 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
     if (sec === 'off') { w.classList.add('off'); st = el('div', 'st ui-badge off', ev.cancelled ? 'Cancelled' : 'Postponed') }
     else if (sec === 'live') {                      // live: [LIVE][league] on one line, the clock below (two lines, as before)
       w.classList.add('live'); var top = el('div', 'when-top'); top.appendChild(el('span', 'ui-badge live', 'Live')); top.appendChild(el('span', 'lg', ev.league)); w.appendChild(top)
-      var clock = el('div', 'st', ev.display || (ev.period ? 'P' + ev.period + (ev.clock ? ' ' + ev.clock : '') : 'Live')); clock.title = clock.textContent; w.appendChild(clock); return w }
+      var clock = el('div', 'st', G.liveStatus(ev) || 'Live'); clock.title = ev.detail || clock.textContent; w.appendChild(clock); changeBadge(ev, w); return w }
     else if (sec === 'finished') {
       st = el('div', 'st ui-badge final', ev.detail || 'Final')
       var pg = G.postgame(ev)       // a separate fact: the game is Final whatever the report state is
@@ -388,6 +458,11 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
     if (ev.neutralSite && ev.venue) teams.appendChild(el('div', 'venue', ev.venue))
     var pg = G.postgame(ev)
     if (pg && pg.state !== 'available') { var note = el('div', 'pg-note', L(pg).row[pg.state]); note.title = L(pg).text[pg.state]; teams.appendChild(note) }
+    var fl = state.flash[ev.eventId]
+    if (fl && now() - fl.at < G.MONITOR.badgeMs) {   // a real change at the last refresh: highlight once, mark the changed score
+      if (!fl.flashed && now() - fl.at < G.MONITOR.flashMs) { r.classList.add('flash'); fl.flashed = true }
+      fl.sides.forEach(function (sd) { var sc = teams.querySelectorAll('.side')[sd === 'away' ? 0 : 1].querySelector('.score'); if (sc) sc.classList.add('bump') })
+    }
     r.appendChild(teams)
     var gl = el('div', 'glinks')
     if (ev.nhl) { gl.appendChild(nhlLink(ev)); gl.classList.add('has-nhl'); r.classList.add('nhl-gc-row') }   // official NHL.com Gamecenter first (verified by the Events workflow)
@@ -480,14 +555,24 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
     var t0 = performance.now(), board = document.getElementById('board')
     board.textContent = ''
     if (state.loadError) { board.appendChild(el('div', 'board-note warn', state.loadError)); return }
+    var dense = state.view === 'monitor' && state.density === 'compact'; board.classList.toggle('dense', dense)
+    state.monSig = monitorSig()
+    if (state.view === 'monitor') { issueNote(board); renderMonitor(board); perf.renderMs = (performance.now() - t0).toFixed(1); return }
     var rows = G.select(state.events, filterArgs())
     issueNote(board)
+    // live area above the selected date (Schedule, all-games view): My live games, Live now, Starting soon - each game once
+    var above = state.mode === 'all' ? appendLiveArea(board, false) : {}, n = Object.keys(above).length
+    var moved = rows.filter(function (ev) { return above[ev.eventId] }).length
+    if (n) { board.appendChild(el('div', 'day-head', dayLabel(state.day))); rows = rows.filter(function (ev) { return !above[ev.eventId] }) }
+    if (moved) board.appendChild(el('div', 'mon-note', moved + (moved === 1 ? ' game of this day is' : ' games of this day are') + ' shown above (live or starting soon).'))
+    perf.liveArea = String(n)
     var ps = state.reportsOk ? G.postgameSummary(rows) : null   // no reports file: say nothing rather than "0 ready"
     var lgs = {}; rows.forEach(function (ev) { if (ev.leagueKey === 'nba' || ev.leagueKey === 'nfl') lgs[ev.leagueKey] = 1 })
     var whose = Object.keys(lgs).length === 1 ? Object.keys(lgs)[0].toUpperCase() + ' ' : ''          // "official NBA game" in an NBA-only view, as before
     if (ps) { var sum = el('div', 'pg-sum' + (ps.ready === ps.total ? ' all' : ''), 'Postgame reports: ' + ps.ready + ' / ' + ps.total + ' ready' + (ps.ready === ps.total ? ' ✓' : '') + (ps.unmatched ? ' · ' + ps.unmatched + ' not matched to an official ' + whose + 'game' : ''))
       sum.title = (whose ? whose + 'Finals' : 'NBA and NFL Finals') + ' in this view with a verified official ' + whose + 'Game Book'; board.appendChild(sum); perf.pgReady = ps.ready + '/' + ps.total }
-    if (!rows.length) {
+    if (!rows.length && moved) { /* every game of this day is in the live area above */ }
+    else if (!rows.length) {
       board.appendChild(el('div', 'board-note', state.mode === 'pinned' ? 'No pinned games in the loaded schedule. Tap ☆ on a game to pin it.' :
         state.mode === 'live' ? 'No live games right now for these filters.' : 'No games for these filters on ' + dayLabel(state.day) + '.'))
     } else if (state.mode === 'all') appendSections(board, rows)
@@ -496,6 +581,101 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
       Object.keys(byDay).sort().forEach(function (k) { board.appendChild(el('div', 'day-head', dayLabel(k))); appendSections(board, byDay[k]) })
     }
     perf.renderMs = (performance.now() - t0).toFixed(1); perf.rows = String(rows.length)
+  }
+  // ---------------------------------------------------------------- live monitor (same event objects and rows as the schedule)
+  function monHead(box, cls, text, count) {
+    var h = el('h2', 'mon-head ' + cls); h.appendChild(document.createTextNode(text + ' ')); h.appendChild(el('span', 'n', '· ' + count)); box.appendChild(h)
+  }
+  function monList(box, evs, label) {
+    var list = el('div'); list.setAttribute('role', 'list'); list.setAttribute('aria-label', label)
+    evs.forEach(function (ev) { list.appendChild(row(ev)) }); box.appendChild(list)
+  }
+  /** My live games / Live now (grouped by league when many) / Starting soon (by bucket) [/ Recent finals]. Each game once.
+   *  Returns {eventId: true} for every game shown here, so the schedule below can leave them out. */
+  function appendLiveArea(box, withFinals) {
+    var m = G.monitor(state.events, { sport: state.sport, league: state.league, groups: GROUPS, pins: state.pins }, now()), shown = {}
+    var add = function (evs) { evs.forEach(function (ev) { shown[ev.eventId] = true }) }
+    if (m.myLive.length) { monHead(box, 'mylive', '★ My live games', m.myLive.length); monList(box, m.myLive, 'My live games'); add(m.myLive) }
+    if (m.live.length) {
+      monHead(box, 'livenow', 'Live now', m.live.length)
+      if (m.liveGroups) m.liveGroups.forEach(function (g) { box.appendChild(el('div', 'mon-sub', g.league + ' · ' + g.events.length)); monList(box, g.events, 'Live ' + g.league + ' games') })
+      else monList(box, m.live, 'Live games')
+      add(m.live)
+    }
+    if (m.soonCount) {
+      monHead(box, 'soon', 'Starting soon', m.soonCount)
+      m.soon.forEach(function (sn) { box.appendChild(el('div', 'mon-sub', 'Starting < ' + sn.bucket + ' min')); monList(box, sn.events, 'Starting within ' + sn.bucket + ' minutes'); add(sn.events) })
+    }
+    if (withFinals && m.finals.length) { monHead(box, 'finals', 'Recent finals', m.finals.length); monList(box, m.finals, 'Recent finals'); add(m.finals) }
+    perf.myLive = String(m.myLive.length); perf.liveNow = String(m.live.length); perf.soon = String(m.soonCount); perf.finals = withFinals ? String(m.finals.length) : ''
+    return shown
+  }
+  /** Which games sit in which live section now (a local computation: no request). */
+  function monitorSig() {
+    var m = G.monitor(state.events, { sport: state.sport, league: state.league, groups: GROUPS, pins: state.pins }, now()), ids = function (l) { return l.map(function (e) { return e.eventId }).join(',') }
+    return [ids(m.myLive), ids(m.live), m.soon.map(function (x) { return x.bucket + ':' + ids(x.events) }).join('|'), state.view === 'monitor' ? ids(m.finals) : ''].join('/')
+  }
+  function renderMonitor(board) {
+    var shown = appendLiveArea(board, true), n = Object.keys(shown).length
+    perf.monitorRows = String(n)
+    if (!n) {
+      var e = el('div', 'mon-empty', 'No live games, none starting within the hour and no recent finals for these filters.')
+      var b = el('button', null, 'Show schedule'); b.type = 'button'; b.addEventListener('click', function () { setView('schedule'); var t = document.querySelector('#viewSeg [data-view="schedule"]'); if (t) t.focus() })
+      e.appendChild(b); board.appendChild(e); return
+    }
+    board.appendChild(el('div', 'mon-note', 'Live games, games starting within 60 minutes and games that finished recently (up to 6). The full schedule is in Schedule view.'))
+  }
+  /** "SCORE UPDATED" next to a live game's status for a few seconds after its score changed between two refreshes. */
+  function changeBadge(ev, w) {
+    var fl = state.flash[ev.eventId]
+    if (!fl || now() - fl.at >= G.MONITOR.badgeMs || fl.kinds.indexOf('score') < 0) return
+    var b = el('span', 'chg'); b.appendChild(el('span', 'lg-txt', 'SCORE UPDATED')); b.appendChild(el('span', 'sh', 'SCORE')); b.title = 'The score changed at the last refresh'; w.appendChild(b)
+  }
+  function setView(v) { state.view = v; G.writeChoice(localStorage, G.VIEW_KEY, v); update() }
+  function syncView() {
+    document.querySelector('.games-main').classList.toggle('view-monitor', state.view === 'monitor')
+    document.querySelectorAll('#viewSeg button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.view === state.view)) })
+    document.querySelectorAll('#densitySeg button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.density === state.density)) })
+    document.getElementById('densitySeg').hidden = state.view !== 'monitor'
+    perf.view = state.view; perf.density = state.density
+  }
+  // real changes since the last refresh (score, now live, period, final). Only compared between two live answers, so
+  // the first answer after loading (vs. the stored schedule) never flashes, and an unchanged refresh changes nothing.
+  function detectChanges() {
+    var t = now(), out = []
+    state.events.forEach(function (ev) {
+      if (!ev.live) return
+      var prev = state.snaps[ev.eventId]
+      if (prev) { var kinds = G.changeKinds(prev, ev); if (kinds.length) { state.flash[ev.eventId] = { at: t, kinds: kinds, sides: G.scoredSides(prev, ev) }; out.push(ev) } }
+      state.snaps[ev.eventId] = G.snapshot(ev)
+    })
+    if (out.length) {
+      setTimeout(function () { out.forEach(function (ev) { var r = document.querySelector('.game[data-id="' + ev.eventId + '"]'); if (r) r.classList.remove('flash') }) }, G.MONITOR.flashMs)
+      setTimeout(function () { out.forEach(function (ev) { var f = state.flash[ev.eventId]; if (f && now() - f.at >= G.MONITOR.badgeMs - 50) delete state.flash[ev.eventId]
+        var r = document.querySelector('.game[data-id="' + ev.eventId + '"]'); if (r) { r.querySelectorAll('.chg').forEach(function (x) { x.remove() }); r.querySelectorAll('.score.bump').forEach(function (x) { x.classList.remove('bump') }) } }) }, G.MONITOR.badgeMs)
+    }
+    perf.changes = String((+perf.changes || 0) + out.length)
+    return out
+  }
+  // screen readers: pinned games only, and only real changes (never "refreshed")
+  function announce(changed) {
+    var msgs = changed.filter(function (ev) { return state.pins[ev.eventId] }).map(function (ev) {
+      var k = state.flash[ev.eventId].kinds, sc = ev.away.name + ' ' + (ev.score.away === null ? '–' : ev.score.away) + ', ' + ev.home.name + ' ' + (ev.score.home === null ? '–' : ev.score.home)
+      return k.indexOf('final') >= 0 ? 'Final: ' + sc : k.indexOf('live') >= 0 ? matchup(ev) + ' is now live' : k.indexOf('score') >= 0 ? 'Score update: ' + sc : null
+    }).filter(Boolean)
+    if (!msgs.length) return
+    var a = document.getElementById('announce'); a.textContent = ''; setTimeout(function () { a.textContent = msgs.join('. ') }, 60); perf.announced = msgs.join('. ')
+  }
+  /** LIVE DATA · Updated 8 sec ago ✓ | Update delayed | Connecting - from the existing polling state only. */
+  function renderFresh() {
+    var pill = document.getElementById('liveFresh'), p = state.poller && G.plan(state.events, now(), state.pins), f = p && G.liveFreshness(state.poller.leagueState, p, now())
+    if (!f) { pill.hidden = true; perf.fresh = ''; return }
+    pill.hidden = false; pill.className = 'fresh' + (f.state === 'ok' ? '' : ' ' + f.state); pill.textContent = ''
+    var txt = f.state === 'delayed' ? 'Update delayed' : f.state === 'pending' ? 'Connecting…' : 'Updated ' + G.agoLabel(f.ageMs) + ' ✓'
+    var lg = el('span', 'lg-txt'); lg.appendChild(el('b', null, 'LIVE DATA')); lg.appendChild(document.createTextNode(' · ' + txt)); pill.appendChild(lg)
+    pill.appendChild(el('span', 'sh', f.state === 'ok' ? 'Live · ' + G.agoLabel(f.ageMs).replace(' sec', 's').replace(' min', 'm') + ' ✓' : f.state === 'delayed' ? 'Live · delayed' : 'Live · …'))   // phones
+    pill.title = f.state === 'delayed' ? 'The latest live scoreboard request failed; the last known scores are shown and it is retried automatically.' : 'Live scores for ' + Object.keys(p.leagues).map(function (k) { return k.toUpperCase() }).join(', ') + ', from the scoreboard refresh'
+    perf.fresh = f.state
   }
   function dayLabel(k) { var p = G.dayParts(k), t = G.dayKey(now(), offset()); return (k === t ? 'Today · ' : '') + p.weekday + ' ' + p.day + ' ' + p.month }
   function issueNote(board) {
@@ -595,7 +775,7 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
     if (state.mode === 'all' && state.day && state.day !== G.dayKey(now(), offset())) q.set('date', state.day)
     var s = q.toString(); history.replaceState(null, '', location.pathname + (s ? '?' + s : ''))
   }
-  function update() { var t0 = performance.now(); syncFilters(); renderDays(); render(); if (state.doc) renderPgc(); syncUrl(); perf.filterMs = (performance.now() - t0).toFixed(1) }
+  function update() { var t0 = performance.now(); syncView(); syncFilters(); renderDays(); render(); if (state.doc) renderPgc(); syncUrl(); perf.filterMs = (performance.now() - t0).toFixed(1) }
 
   // ---------------------------------------------------------------- live polling
   function fetchJson(url) { return fetch(url, { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json() }) }
@@ -610,23 +790,29 @@ a.tname{color:inherit;text-decoration:none}a.tname:hover{text-decoration:underli
           var anyOk = Object.keys(state.poller.leagueState).map(function (k) { return state.poller.leagueState[k].lastOk || 0 })
           state.lastLive = Math.max.apply(null, [0].concat(anyOk)) || state.lastLive
         }
-        if (info.changed) { renderDays(); render(); renderPgc() }
-        renderStatus()
+        var changed = detectChanges(), sig = monitorSig()
+        if (info.changed || sig !== state.monSig) { renderDays(); render(); renderPgc() }   // also when a game moves between sections with the clock (e.g. into Starting soon)
+        announce(changed)
+        renderStatus(); renderFresh()
         perf.mergeMs = (performance.now() - t0).toFixed(1); perf.liveRequests = String(state.poller.requests); perf.pollLeagues = Object.keys(info.plan.leagues).join(',')
       }
     })
     state.poller.start()
+    setInterval(renderFresh, 1000)          // the "sec ago" text only: no request
     document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') state.poller.wake() })
   }
 
   // ---------------------------------------------------------------- start
   var fromReportsLink = location.hash === '#pgc'     // the Hub's "Open" (read now: syncing the URL drops the hash)
   buildFilters()
+  document.querySelectorAll('#viewSeg button').forEach(function (b) { b.addEventListener('click', function () { if (state.view !== b.dataset.view) setView(b.dataset.view) }) })
+  document.querySelectorAll('#densitySeg button').forEach(function (b) { b.addEventListener('click', function () { state.density = b.dataset.density; G.writeChoice(localStorage, G.DENSITY_KEY, state.density); update() }) })
   var q = G.parseQuery(location.search, GROUPS, days())
   state.sport = q.sport; state.league = q.league; state.mode = q.mode; state.day = q.day || G.dayKey(now(), offset())
   // the zone can change before the schedule has arrived (timezone.js applies the saved choice at start-up)
   window.addEventListener('roster-timezone-change', function () { if (!state.doc && !state.loadError) return; var d = days(); if (d.indexOf(state.day) < 0) state.day = G.dayKey(now(), offset()); update(); renderStatus() })
   window.addEventListener('storage', function (e) { if (e.key === G.PIN_KEY) { state.pins = G.readPins(localStorage); render() }
+    if (e.key === G.VIEW_KEY || e.key === G.DENSITY_KEY) { state.view = G.readChoice(localStorage, G.VIEW_KEY, G.VIEWS); state.density = G.readChoice(localStorage, G.DENSITY_KEY, G.DENSITIES); if (state.doc) update() }
     if (e.key === PGC_OPEN_KEY) { state.pgcOpen = pgcOpen(); renderPgc() } })
   // the toolbar chip: open the reports (a user choice, so remembered) and bring them into view
   document.getElementById('pgcChip').addEventListener('click', function () {

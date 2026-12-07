@@ -527,3 +527,160 @@ test('NHL Gamecenter: only NHL events; other leagues and the ESPN link unchanged
   const ev = events([withEspn])[0]
   assert.equal(ev.links.length, 1); assert.equal(ev.links[0].type, 'espn'); assert.equal(G.quickLinks(ev).espn, ev.links[0].url)
 })
+
+// ------------------------------------------------------------- Live Monitor (pure parts; derived from the same event objects)
+const M = 60000
+const lv = (id, league, startMs, extra = {}) => stored(id, league, new Date(startMs).toISOString().replace(/\.\d+Z$/, 'Z'), 'in', extra)
+const pre = (id, league, startMs, extra = {}) => stored(id, league, new Date(startMs).toISOString().replace(/\.\d+Z$/, 'Z'), 'pre', extra)
+const fin = (id, league, startMs, extra = {}) => stored(id, league, new Date(startMs).toISOString().replace(/\.\d+Z$/, 'Z'), 'post', extra)
+const F = (pins = {}) => ({ sport: 'all', league: 'all', groups: GROUPS, pins })
+
+test('live monitor: Live now only with live games; sorted by start time; empty without', () => {
+  const evs = events([pre(1, 'nba', T0 + 3 * 3600e3), lv(2, 'nhl', T0 - 30 * M), lv(3, 'nba', T0 - 90 * M), fin(4, 'nfl', T0 - 20 * 3600e3)])
+  const m = G.monitor(evs, F(), T0)
+  assert.deepEqual(m.live.map(e => e.eventId), ['3', '2'])
+  assert.equal(m.liveGroups, null, 'two live games: no league grouping')
+  assert.deepEqual(G.monitor(events([pre(1, 'nba', T0 + 3 * 3600e3)]), F(), T0).live, [])
+})
+
+test('live monitor: Starting soon - buckets < 15 / < 30 / < 60 min, nothing beyond 60 min, late "pre" up to 15 min', () => {
+  const evs = events([pre(1, 'nba', T0 + 10 * M), pre(2, 'nhl', T0 + 15 * M), pre(3, 'nba', T0 + 29 * M), pre(4, 'nfl', T0 + 60 * M), pre(5, 'nfl', T0 + 61 * M),
+    pre(6, 'mlb', T0 - 10 * M), pre(7, 'mlb', T0 - 20 * M), pre(8, 'nba', T0 + 20 * M, { status: { state: 'pre', postponed: true } })])
+  const m = G.monitor(evs, F(), T0)
+  assert.deepEqual(m.soon.map(s => [s.bucket, s.events.map(e => e.eventId)]), [[15, ['6', '1', '2']], [30, ['3']], [60, ['4']]])
+  assert.equal(m.soonCount, 5)
+  assert.equal(G.soonBucket(evs.find(e => e.eventId === '5'), T0), null, '61 minutes away: not shown')
+  assert.equal(G.soonBucket(evs.find(e => e.eventId === '7'), T0), null, '20 minutes late: not "starting soon"')
+  assert.equal(G.soonBucket(evs.find(e => e.eventId === '8'), T0), null, 'postponed: never')
+  assert.deepEqual(G.monitor(events([pre(1, 'nba', T0 + 2 * 3600e3)]), F(), T0).soon, [], 'nothing within the hour: hidden')
+})
+
+test('live monitor: pinned live games go to My live games and are not repeated in Live now', () => {
+  const evs = events([lv(1, 'nba', T0 - 30 * M), lv(2, 'nhl', T0 - 20 * M), lv(3, 'nba', T0 - 10 * M), pre(4, 'nba', T0 + 10 * M)])
+  const m = G.monitor(evs, F({ 2: 1, 4: 1 }), T0)
+  assert.deepEqual(m.myLive.map(e => e.eventId), ['2'])
+  assert.deepEqual(m.live.map(e => e.eventId), ['1', '3'])
+  assert.deepEqual(m.soon[0].events.map(e => e.eventId), ['4'], 'a pinned game that is not live stays in its own section')
+  const all = [...m.myLive, ...m.live, ...m.soon.flatMap(s => s.events), ...m.finals].map(e => e.eventId)
+  assert.equal(new Set(all).size, all.length, 'every game at most once')
+  assert.deepEqual(Object.keys(m.shown).sort(), ['1', '2', '3', '4'])
+  assert.strictEqual(m.myLive[0], evs[1], 'the same event object as the schedule (one source of truth)')
+})
+
+test('live monitor: Live now grouped by league from 6 live games in 2+ leagues, in league order', () => {
+  const list = [lv(1, 'ncaab', T0 - 60 * M), lv(2, 'nba', T0 - 50 * M), lv(3, 'nhl', T0 - 40 * M), lv(4, 'nba', T0 - 30 * M), lv(5, 'ncaab', T0 - 20 * M)]
+  assert.equal(G.monitor(events(list), F(), T0).liveGroups, null, '5 live games: flat')
+  const m = G.monitor(events([...list, lv(6, 'nhl', T0 - 10 * M)]), F(), T0)
+  assert.deepEqual(m.liveGroups.map(g => [g.league, g.events.map(e => e.eventId)]), [['NBA', ['2', '4']], ['NCAAB', ['1', '5']], ['NHL', ['3', '6']]])
+  const one = G.monitor(events(Array.from({ length: 8 }, (_, i) => lv(10 + i, 'ncaab', T0 - i * M))), F(), T0)
+  assert.equal(one.liveGroups, null, 'one league only: no grouping')
+})
+
+test('live monitor: Recent finals - seen going Final within 2 h, else started within 5 h; newest first; at most 6', () => {
+  const evs = events([fin(1, 'nba', T0 - 3 * 3600e3), fin(2, 'nhl', T0 - 6 * 3600e3), fin(3, 'nfl', T0 - 4.9 * 3600e3), fin(4, 'nba', T0 - 3600e3, { status: { state: 'post', postponed: true } })])
+  const m = G.monitor(evs, F(), T0)
+  assert.deepEqual(m.finals.map(e => e.eventId), ['1', '3'])
+  const seen = events([lv(9, 'nba', T0 - 8 * 3600e3)])[0]
+  G.merge(seen, G.liveFields(espnEvent(9, 'post', 90, 80, { name: 'STATUS_FINAL', detail: 'Final' })), T0 - 30 * M)
+  assert.equal(seen.finalAt, T0 - 30 * M, 'the page records when it saw the game go Final')
+  assert.ok(G.recentFinal(seen, T0), 'seen Final 30 min ago: recent although it started 8 h ago')
+  assert.ok(!G.recentFinal(seen, T0 + 2 * 3600e3), '2.5 h after it went Final: no longer recent')
+  const many = events(Array.from({ length: 9 }, (_, i) => fin(20 + i, 'nba', T0 - (i + 1) * 20 * M)))
+  assert.deepEqual(G.monitor(many, F(), T0).finals.map(e => e.eventId), ['20', '21', '22', '23', '24', '25'])
+})
+
+test('live monitor: sport / league filters apply to every section', () => {
+  const evs = events([lv(1, 'nba', T0 - 30 * M), lv(2, 'nhl', T0 - 20 * M), pre(3, 'nhl', T0 + 5 * M), fin(4, 'nba', T0 - 3600e3)])
+  const m = G.monitor(evs, { ...F(), league: 'nhl' }, T0)
+  assert.deepEqual([m.live.map(e => e.eventId), m.soonCount, m.finals.length], [['2'], 1, 0])
+  const b = G.monitor(evs, { ...F(), sport: 'basketball' }, T0)
+  assert.deepEqual([b.live.map(e => e.eventId), b.soonCount, b.finals.map(e => e.eventId)], [['1'], 0, ['4']])
+})
+
+test('live status: sport-specific period and clock only from the feed; generic LIVE fallback', () => {
+  const at = (league, period, clock, detail = '') => { const e = events([lv(1, league, T0 - 30 * M, { status: { state: 'in', detail }, gameState: { period, clock, display: detail || null } })])[0]; return G.liveStatus(e) }
+  assert.equal(at('nhl', 2, '8:42', '8:42 - 2nd'), '2nd · 8:42')
+  assert.equal(at('nba', 3, '4:18', 'Q3 4:18'), 'Q3 · 4:18')
+  assert.equal(at('wnba', 4, '0:31'), 'Q4 · 0:31')
+  assert.equal(at('ncaab', 2, '11:05'), '2nd half · 11:05')
+  assert.equal(at('nfl', 3, '7:12', '7:12 - 3rd'), '3rd · 7:12')
+  assert.equal(at('ncaaf', 1, '0:00', 'End of 1st'), 'End of 1st')
+  assert.equal(at('nba', 2, '0:00', 'Halftime'), 'Halftime')
+  assert.equal(at('nba', 5, '2:10'), 'OT · 2:10')
+  assert.equal(at('nba', 6, '1:00'), '2OT · 1:00')
+  assert.equal(at('nhl', 5, '0:00', 'Shootout'), 'SO')
+  assert.equal(at('mlb', 6, null, 'Top 6th'), 'Top 6th')
+  assert.equal(at('mlb', 8, null, 'Bot 8th'), 'Bottom 8th')
+  assert.equal(at('mlb', 7, null, ''), '7th', 'no half in the feed: none invented')
+  assert.equal(at('nhl', 2, null), '2nd', 'no clock in the feed: none invented')
+  assert.equal(at('nfl', null, null, 'In Progress'), 'In Progress', 'no period: the feed\'s own text')
+  assert.equal(at('nfl', null, null, ''), 'Live', 'nothing known: LIVE')
+  assert.equal(G.liveStatus(events([pre(1, 'nba', T0)])[0]), null)
+  assert.equal(G.liveStatus(events([fin(1, 'nba', T0)])[0]), null)
+})
+
+test('change detection: unchanged refresh -> nothing; score / live / period / final -> kinds; SCORE UPDATED sides only', () => {
+  const e = events([lv(1, 'nhl', T0 - 30 * M, { gameState: { period: 1, clock: '10:00', display: null }, score: { home: 1, away: 0 } })])[0]
+  let snap = G.snapshot(e)
+  e.clock = '9:12'; assert.deepEqual(G.changeKinds(snap, e), [], 'the running clock alone is not a change')
+  e.score = { home: 1, away: 1 }; assert.deepEqual(G.changeKinds(snap, e), ['score']); assert.deepEqual(G.scoredSides(snap, e), ['away'])
+  snap = G.snapshot(e); e.period = 2; assert.deepEqual(G.changeKinds(snap, e), ['period'])
+  snap = G.snapshot(e); e.state = 'post'; e.score = { home: 2, away: 1 }; assert.deepEqual(G.changeKinds(snap, e), ['final', 'score'])
+  const p = events([pre(2, 'nba', T0 - M)])[0], ps = G.snapshot(p)
+  p.state = 'in'; p.score = { home: 0, away: 0 }; assert.deepEqual(G.changeKinds(ps, p), ['live'], 'scheduled -> live (a first score is not a "score change")')
+  assert.deepEqual(G.scoredSides(ps, p), [])
+  assert.deepEqual(G.changeKinds(null, p), [], 'no earlier answer: nothing to compare')
+})
+
+test('live freshness: ok with age, delayed when the latest attempt failed, pending before the first answer, none when idle', () => {
+  const p = { leagues: { nba: ['20261125'], nhl: ['20261125'] } }
+  assert.equal(G.liveFreshness({}, { leagues: {} }, T0), null)
+  assert.deepEqual(G.liveFreshness({}, p, T0), { state: 'pending' })
+  assert.deepEqual(G.liveFreshness({ nba: { lastOk: T0 - 8000, failures: 0 }, nhl: { lastOk: T0 - 3000, failures: 0 } }, p, T0), { state: 'ok', ageMs: 8000 })
+  assert.deepEqual(G.liveFreshness({ nba: { lastOk: T0 - 2000, failures: 1 }, nhl: { lastOk: T0 - 3000, failures: 0 } }, p, T0), { state: 'delayed' }, 'never claims freshness after a failure')
+  assert.equal(G.agoLabel(8000), '8 sec ago'); assert.equal(G.agoLabel(125000), '2 min ago')
+})
+
+test('live freshness with the poller: a successful refresh updates the time; a failed one shows delayed, then recovers', async () => {
+  let fail = false
+  const h = harness([stored(1, 'nba', '2026-11-25T14:00:00Z', 'in')], () => fail ? new Error('HTTP 503') : board(espnEvent(1, 'in', 50, 40)))
+  h.poller.start(); await h.advance(0)
+  const f1 = G.liveFreshness(h.poller.leagueState, G.plan(h.evs, h.now, {}), h.now)
+  assert.deepEqual(f1, { state: 'ok', ageMs: 0 })
+  await h.advance(10000)
+  assert.equal(G.liveFreshness(h.poller.leagueState, G.plan(h.evs, h.now, {}), h.now).ageMs, 10000)
+  await h.advance(15000)
+  assert.equal(G.liveFreshness(h.poller.leagueState, G.plan(h.evs, h.now, {}), h.now).ageMs, 0, 'the next good refresh resets the age')
+  fail = true; await h.advance(G.POLL.liveMs)
+  assert.deepEqual(G.liveFreshness(h.poller.leagueState, G.plan(h.evs, h.now, {}), h.now), { state: 'delayed' })
+  fail = false; await h.advance(G.POLL.liveMs)
+  assert.equal(G.liveFreshness(h.poller.leagueState, G.plan(h.evs, h.now, {}), h.now).state, 'ok')
+  h.poller.stop()
+})
+
+test('poller: requests never overlap (a slow answer holds the next tick) and the interval is unchanged', async () => {
+  let release, inFlight = 0, maxInFlight = 0
+  const h = harness([stored(1, 'nba', '2026-11-25T14:00:00Z', 'in')], () => null)
+  h.poller.d.fetchJson = url => { h.calls.push(url); inFlight++; maxInFlight = Math.max(maxInFlight, inFlight); return new Promise(r => { release = () => { inFlight--; r(board(espnEvent(1, 'in', 50, 40))) } }) }
+  h.poller.start(); h.timers.sort((a, b) => a.at - b.at); const t = h.timers.shift(); const p = t.fn()
+  assert.equal(h.calls.length, 1)
+  await h.poller.tick(); await h.poller.tick()
+  assert.equal(h.calls.length, 1, 'a tick while a request is in flight sends nothing')
+  release(); await p
+  assert.equal(maxInFlight, 1)
+  assert.deepEqual([G.POLL.liveMs, G.POLL.pinnedLiveMs, G.POLL.hiddenMs], [25000, 15000, 300000])
+  h.poller.stop()
+})
+
+test('display mode and density: dedicated keys, fresh browser = Schedule / Comfortable, foreign values recover', () => {
+  const store = () => { const m = new Map(); return { getItem: k => m.has(k) ? m.get(k) : null, setItem: (k, v) => m.set(k, String(v)) } }
+  const s = store()
+  assert.equal(G.readChoice(s, G.VIEW_KEY, G.VIEWS), 'schedule'); assert.equal(G.readChoice(s, G.DENSITY_KEY, G.DENSITIES), 'comfortable')
+  G.writeChoice(s, G.VIEW_KEY, 'monitor'); G.writeChoice(s, G.DENSITY_KEY, 'compact')
+  assert.equal(G.readChoice(s, G.VIEW_KEY, G.VIEWS), 'monitor'); assert.equal(G.readChoice(s, G.DENSITY_KEY, G.DENSITIES), 'compact')
+  s.setItem(G.VIEW_KEY, '<script>'); assert.equal(G.readChoice(s, G.VIEW_KEY, G.VIEWS), 'schedule')
+  const broken = { getItem: () => { throw new Error('denied') }, setItem: () => { throw new Error('denied') } }
+  assert.equal(G.readChoice(broken, G.VIEW_KEY, G.VIEWS), 'schedule'); assert.equal(G.writeChoice(broken, G.VIEW_KEY, 'monitor'), false)
+  assert.deepEqual([G.VIEW_KEY, G.DENSITY_KEY], ['roster-monitor-games-view', 'roster-monitor-games-density'])
+  assert.notEqual(G.VIEW_KEY, G.PIN_KEY)
+})

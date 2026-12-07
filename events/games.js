@@ -36,7 +36,8 @@
   var EVENT_ID = /^\d{1,15}$/
   var DAY = 86400000
 
-  // polling (one controller for the page)
+  // polling (one controller for the page). A failed league is retried at the normal interval (no backoff yet;
+  // future work: back off after repeated failures of the same league).
   var POLL = {
     pinnedLiveMs: 15000,     // a pinned game is live
     liveMs: 25000,           // some game is live / about to start
@@ -427,6 +428,7 @@
     if (!live || live.id !== ev.eventId) return false
     if ((ev.home.id && live.homeId && ev.home.id !== live.homeId) || (ev.away.id && live.awayId && ev.away.id !== live.awayId)) return false
     var before = JSON.stringify([ev.state, ev.detail, ev.score, ev.period, ev.clock, ev.postponed, ev.cancelled, ev.delayed])
+    if (ev.state === 'in' && live.state === 'post') ev.finalAt = atMs          // seen going Final by this page (Recent finals)
     ev.state = live.state; ev.detail = live.detail || ev.detail; ev.completed = live.completed
     ev.postponed = live.postponed; ev.cancelled = live.cancelled; ev.delayed = live.delayed
     // a missing score in the live answer never blanks a score we already show
@@ -568,6 +570,107 @@
     return rows
   }
 
+  // ---------------------------------------------------------------- live monitor (derived from the same event objects; no new data)
+  var VIEW_KEY = 'roster-monitor-games-view', DENSITY_KEY = 'roster-monitor-games-density'
+  var VIEWS = ['schedule', 'monitor'], DENSITIES = ['comfortable', 'compact']
+  var MONITOR = {
+    soonMs: 60 * 60000,           // Starting soon: within the next hour
+    overdueMs: 15 * 60000,        // a "pre" game up to 15 minutes past its start still counts as starting (< 15 min)
+    recentFinalMs: 2 * 3600000,   // Recent finals: seen going Final by this page within 2 hours, or ...
+    recentStartMs: 5 * 3600000,   // ... (no end time in the feed) Final and started within the last 5 hours
+    maxFinals: 6, groupAt: 6,     // Live now is grouped by league from 6 live games in 2+ leagues
+    flashMs: 1600, badgeMs: 6000  // row highlight / change badge after a real change
+  }
+  var LEAGUE_ORDER = Object.keys(LEAGUE_API)
+  var MLB_HALF = { top: 'Top', bot: 'Bottom', bottom: 'Bottom', mid: 'Middle', middle: 'Middle', end: 'End' }
+  /** Compact live status from fields the feed actually has: "2nd · 8:42", "Q3 · 4:18", "Top 6th", "Halftime";
+   *  ESPN's own status text when there is no period; "Live" when nothing else is known. null for games not live. */
+  function liveStatus(ev) {
+    if (ev.state !== 'in') return null
+    var p = ev.period, k = ev.leagueKey, d = ev.detail || '', clock = ev.clock && /\d/.test(ev.clock) ? ev.clock : null
+    if (/^half/i.test(d)) return 'Halftime'
+    if (k === 'mlb') {
+      var m = /^(Top|Bot|Bottom|Mid|Middle|End)\b/i.exec(d)
+      return p ? (m ? MLB_HALF[m[1].toLowerCase()] + ' ' : '') + ordinal(p) : (ev.display || d || 'Live')
+    }
+    if (/^end\b/i.test(d)) return d                                           // "End of 2nd": ESPN's words
+    if (!p) return ev.display || d || 'Live'
+    var reg = REGULATION[k], name
+    if (p > reg) name = k === 'nhl' && /\bSO\b|shootout/i.test(d) ? 'SO' : (p - reg > 1 ? p - reg : '') + 'OT'
+    else name = k === 'nba' || k === 'wnba' ? 'Q' + p : k === 'ncaab' ? ordinal(p) + ' half' : ordinal(p)
+    return clock && name !== 'SO' ? name + ' · ' + clock : name
+  }
+  /** 15 | 30 | 60 (minutes) for a scheduled game starting within the hour (or up to 15 min late); null otherwise. */
+  function soonBucket(ev, nowMs) {
+    if (section(ev) !== 'upcoming') return null
+    var d = ev.startMs - nowMs
+    if (d < -MONITOR.overdueMs || d > MONITOR.soonMs) return null
+    return d <= 15 * 60000 ? 15 : d <= 30 * 60000 ? 30 : 60
+  }
+  /** The feed has no end time: a Final this page saw happen counts for 2 hours; otherwise a Final that started within 5 hours. */
+  function recentFinal(ev, nowMs) {
+    if (section(ev) !== 'finished') return false
+    if (ev.finalAt) return nowMs - ev.finalAt <= MONITOR.recentFinalMs
+    return ev.startMs <= nowMs && nowMs - ev.startMs <= MONITOR.recentStartMs
+  }
+  /**
+   * The Live Monitor's sections over every loaded day (sport / league filters apply; the date does not).
+   * f = { sport, league, groups, pins }. Each game lands in at most one section:
+   * myLive (pinned + live) | live (live, not pinned) | soon (by bucket) | finals (recent). shown = {eventId: true}.
+   */
+  function monitor(events, f, nowMs) {
+    var myLive = [], live = [], soon = { 15: [], 30: [], 60: [] }, finals = [], pins = f.pins || {}
+    events.forEach(function (ev) {
+      if (f.league !== 'all' && ev.leagueKey !== f.league) return
+      if (f.sport !== 'all' && sportOfLeague(f.groups, ev.leagueKey) !== f.sport) return
+      if (section(ev) === 'live') { (pins[ev.eventId] ? myLive : live).push(ev); return }
+      var b = soonBucket(ev, nowMs)
+      if (b) soon[b].push(ev); else if (recentFinal(ev, nowMs)) finals.push(ev)
+    })
+    myLive.sort(byTime); live.sort(byTime)
+    var endKey = function (e) { return e.finalAt || e.startMs }
+    finals = finals.sort(function (a, b) { return endKey(b) - endKey(a) || byTime(a, b) }).slice(0, MONITOR.maxFinals)
+    var byLeague = {}; live.forEach(function (e) { (byLeague[e.leagueKey] = byLeague[e.leagueKey] || []).push(e) })
+    var groups = live.length >= MONITOR.groupAt && Object.keys(byLeague).length > 1
+      ? LEAGUE_ORDER.filter(function (k) { return byLeague[k] }).map(function (k) { return { leagueKey: k, league: byLeague[k][0].league, events: byLeague[k] } }) : null
+    var soonList = [15, 30, 60].filter(function (b) { return soon[b].length }).map(function (b) { return { bucket: b, events: soon[b].sort(byTime) } })
+    var shown = {}, mark = function (e) { shown[e.eventId] = true }
+    myLive.forEach(mark); live.forEach(mark); finals.forEach(mark); soonList.forEach(function (s) { s.events.forEach(mark) })
+    return { myLive: myLive, live: live, liveGroups: groups, soon: soonList, soonCount: soonList.reduce(function (a, s) { return a + s.events.length }, 0), finals: finals, shown: shown }
+  }
+  /** What a viewer sees change: section, score and period (the running clock alone is not a change worth flagging). */
+  function snapshot(ev) { return { sec: section(ev), home: ev.score.home, away: ev.score.away, period: ev.period } }
+  /** Real changes since a snapshot: 'live' (became live), 'final', 'status' (other section change), 'score', 'period'. */
+  function changeKinds(prev, ev) {
+    if (!prev) return []
+    var cur = snapshot(ev), out = []
+    if (prev.sec !== cur.sec) out.push(cur.sec === 'live' ? 'live' : cur.sec === 'finished' ? 'final' : 'status')
+    if (prev.home !== null && prev.away !== null && (prev.home !== cur.home || prev.away !== cur.away)) out.push('score')
+    if (prev.sec === 'live' && cur.sec === 'live' && prev.period !== null && cur.period !== null && prev.period !== cur.period) out.push('period')
+    return out
+  }
+  /** The sides whose score changed since the snapshot ("SCORE UPDATED" goes next to them - the feed does not say how
+   *  the points were scored, so never GOAL / TD / 3PT from the amount). */
+  function scoredSides(prev, ev) {
+    if (!prev || prev.home === null || prev.away === null) return []
+    return ['away', 'home'].filter(function (s) { return ev.score[s] !== null && ev.score[s] !== prev[s] })
+  }
+  /**
+   * Freshness of the live data for the leagues being polled now: null (nothing polled), { state: 'pending' } (no answer
+   * yet), { state: 'delayed' } (the latest attempt for a polled league failed), { state: 'ok', ageMs } (oldest good answer).
+   */
+  function liveFreshness(leagueState, p, nowMs) {
+    var keys = Object.keys((p && p.leagues) || {}); if (!keys.length) return null
+    var st = keys.map(function (k) { return (leagueState || {})[k] || {} })
+    if (st.some(function (s) { return s.failures > 0 })) return { state: 'delayed' }
+    if (st.some(function (s) { return !s.lastOk })) return { state: 'pending' }
+    return { state: 'ok', ageMs: Math.max(0, nowMs - Math.min.apply(null, st.map(function (s) { return s.lastOk }))) }
+  }
+  function agoLabel(ms) { var s = Math.max(0, Math.round(ms / 1000)); return s < 60 ? s + ' sec ago' : Math.floor(s / 60) + ' min ago' }
+  /** A saved choice from a fixed list (first value when missing, foreign or storage is unavailable). */
+  function readChoice(storage, key, allowed) { try { var v = storage.getItem(key); return allowed.indexOf(v) >= 0 ? v : allowed[0] } catch (e) { return allowed[0] } }
+  function writeChoice(storage, key, v) { try { storage.setItem(key, v); return true } catch (e) { return false } }
+
   // ---------------------------------------------------------------- query parameters
   function parseQuery(search, groups, days) {
     var q = {}; try { new URLSearchParams(search).forEach(function (v, k) { q[k.toLowerCase()] = v }) } catch (e) { /* ignore */ }
@@ -588,6 +691,9 @@
     scoreboardUrl: scoreboardUrl, liveFields: liveFields, merge: merge, relevant: relevant, plan: plan, Poller: Poller, parseQuery: parseQuery,
     periodLabel: periodLabel, stateLabel: stateLabel, details: details, safeLinks: safeLinks, safeSchoolMap: safeSchoolMap, schoolLinks: schoolLinks, quickLinks: quickLinks, safeNhl: safeNhl,
     safeReport: safeReport, safeNflReport: safeNflReport, postgame: postgame, reportList: reportList, orderReports: orderReports, reportCounts: reportCounts,
-    filterReports: filterReports, delayStats: delayStats, readyToday: readyToday, durationLabel: durationLabel, postgameSummary: postgameSummary
+    filterReports: filterReports, delayStats: delayStats, readyToday: readyToday, durationLabel: durationLabel, postgameSummary: postgameSummary,
+    MONITOR: MONITOR, VIEW_KEY: VIEW_KEY, DENSITY_KEY: DENSITY_KEY, VIEWS: VIEWS, DENSITIES: DENSITIES, liveStatus: liveStatus, soonBucket: soonBucket,
+    recentFinal: recentFinal, monitor: monitor, snapshot: snapshot, changeKinds: changeKinds, scoredSides: scoredSides, liveFreshness: liveFreshness,
+    agoLabel: agoLabel, readChoice: readChoice, writeChoice: writeChoice
   }
 })
