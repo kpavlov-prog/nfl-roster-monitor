@@ -37,6 +37,9 @@ jobs:
           pip install requests
 
       - name: Run events checker
+        env:
+          # official NHL.com Gamecenter links (scripts/nhl_gamecenter.py), enabled after the read-only probe review
+          NHL_GAMECENTER: "on"
         run: |
           python scripts/check_upcoming_events.py
 
