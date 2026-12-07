@@ -4,82 +4,82 @@
  "sport": "football",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-12-05T00:00:00Z",
-  "toUTC": "2026-12-14T05:00:00Z"
+  "fromUTC": "2026-12-06T00:00:00Z",
+  "toUTC": "2026-12-15T05:00:00Z"
  },
  "dates": {
-  "20261204": {
-   "status": "ok",
-   "checkedAt": "2026-12-06T20:52:29Z",
-   "lastSuccessAt": "2026-12-06T20:52:29Z",
-   "events": 0,
-   "skipped": 0
-  },
   "20261205": {
    "status": "ok",
-   "checkedAt": "2026-12-06T20:52:29Z",
-   "lastSuccessAt": "2026-12-06T20:52:29Z",
+   "checkedAt": "2026-12-07T08:52:07Z",
+   "lastSuccessAt": "2026-12-07T08:52:07Z",
    "events": 0,
    "skipped": 0
   },
   "20261206": {
    "status": "ok",
-   "checkedAt": "2026-12-06T20:52:29Z",
-   "lastSuccessAt": "2026-12-06T20:52:29Z",
+   "checkedAt": "2026-12-07T08:52:07Z",
+   "lastSuccessAt": "2026-12-07T08:52:07Z",
    "events": 12,
    "skipped": 0
   },
   "20261207": {
    "status": "ok",
-   "checkedAt": "2026-12-06T20:52:29Z",
-   "lastSuccessAt": "2026-12-06T20:52:29Z",
+   "checkedAt": "2026-12-07T08:52:07Z",
+   "lastSuccessAt": "2026-12-07T08:52:07Z",
    "events": 1,
    "skipped": 0
   },
   "20261208": {
    "status": "ok",
-   "checkedAt": "2026-12-06T20:52:29Z",
-   "lastSuccessAt": "2026-12-06T20:52:29Z",
+   "checkedAt": "2026-12-07T08:52:07Z",
+   "lastSuccessAt": "2026-12-07T08:52:07Z",
    "events": 0,
    "skipped": 0
   },
   "20261209": {
    "status": "ok",
-   "checkedAt": "2026-12-06T20:52:29Z",
-   "lastSuccessAt": "2026-12-06T20:52:29Z",
+   "checkedAt": "2026-12-07T08:52:07Z",
+   "lastSuccessAt": "2026-12-07T08:52:07Z",
    "events": 0,
    "skipped": 0
   },
   "20261210": {
    "status": "ok",
-   "checkedAt": "2026-12-06T20:52:29Z",
-   "lastSuccessAt": "2026-12-06T20:52:29Z",
+   "checkedAt": "2026-12-07T08:52:07Z",
+   "lastSuccessAt": "2026-12-07T08:52:07Z",
    "events": 1,
    "skipped": 0
   },
   "20261211": {
    "status": "ok",
-   "checkedAt": "2026-12-06T20:52:29Z",
-   "lastSuccessAt": "2026-12-06T20:52:29Z",
+   "checkedAt": "2026-12-07T08:52:07Z",
+   "lastSuccessAt": "2026-12-07T08:52:07Z",
    "events": 0,
    "skipped": 0
   },
   "20261212": {
    "status": "ok",
-   "checkedAt": "2026-12-06T20:52:29Z",
-   "lastSuccessAt": "2026-12-06T20:52:29Z",
+   "checkedAt": "2026-12-07T08:52:07Z",
+   "lastSuccessAt": "2026-12-07T08:52:07Z",
    "events": 0,
    "skipped": 0
   },
   "20261213": {
    "status": "ok",
-   "checkedAt": "2026-12-06T20:52:29Z",
-   "lastSuccessAt": "2026-12-06T20:52:29Z",
+   "checkedAt": "2026-12-07T08:52:07Z",
+   "lastSuccessAt": "2026-12-07T08:52:07Z",
    "events": 13,
+   "skipped": 0
+  },
+  "20261214": {
+   "status": "ok",
+   "checkedAt": "2026-12-07T08:52:07Z",
+   "lastSuccessAt": "2026-12-07T08:52:07Z",
+   "events": 1,
    "skipped": 0
   }
  },
- "eventCount": 27,
+ "eventCount": 28,
  "events": [
   {
    "eventId": "401873095",
@@ -109,28 +109,35 @@
    "venue": "MetLife Stadium",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "4:29 - 4th",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
     "home": 23,
-    "away": 26
+    "away": 33
    },
    "gameState": {
     "period": 4,
-    "clock": "4:29",
-    "display": "4:29 - 4th"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873095/49ers-giants",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-12-06T20:52:29Z"
+   "updatedAt": "2026-12-07T08:52:07Z"
   },
   {
    "eventId": "401873097",
@@ -160,28 +167,35 @@
    "venue": "Huntington Bank Field",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "10:17 - 4th",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 24,
+    "home": 27,
     "away": 10
    },
    "gameState": {
     "period": 4,
-    "clock": "10:17",
-    "display": "10:17 - 4th"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873097/bengals-browns",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-12-06T20:52:29Z"
+   "updatedAt": "2026-12-07T08:52:07Z"
   },
   {
    "eventId": "401873098",
@@ -211,28 +225,35 @@
    "venue": "Mercedes-Benz Stadium",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "4:09 - 4th",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 9,
-    "away": 17
+    "home": 12,
+    "away": 20
    },
    "gameState": {
     "period": 4,
-    "clock": "4:09",
-    "display": "4:09 - 4th"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873098/lions-falcons",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-12-06T20:52:29Z"
+   "updatedAt": "2026-12-07T08:52:07Z"
   },
   {
    "eventId": "401873099",
@@ -262,28 +283,35 @@
    "venue": "Caesars Superdome",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "6:23 - 4th",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
     "home": 20,
-    "away": 30
+    "away": 33
    },
    "gameState": {
     "period": 4,
-    "clock": "6:23",
-    "display": "6:23 - 4th"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873099/packers-saints",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-12-06T20:52:29Z"
+   "updatedAt": "2026-12-07T08:52:07Z"
   },
   {
    "eventId": "401873100",
@@ -313,28 +341,35 @@
    "venue": "Soldier Field",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "7:20 - 4th",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 20,
+    "home": 27,
     "away": 9
    },
    "gameState": {
     "period": 4,
-    "clock": "7:20",
-    "display": "7:20 - 4th"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873100/jaguars-bears",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-12-06T20:52:29Z"
+   "updatedAt": "2026-12-07T08:52:07Z"
   },
   {
    "eventId": "401873101",
@@ -364,10 +399,10 @@
    "venue": "Raymond James Stadium",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "3:10 - 4th",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
@@ -378,14 +413,21 @@
    },
    "gameState": {
     "period": 4,
-    "clock": "3:10",
-    "display": "3:10 - 4th"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873101/chargers-buccaneers",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-12-06T20:52:29Z"
+   "updatedAt": "2026-12-07T08:52:07Z"
   },
   {
    "eventId": "401873102",
@@ -415,10 +457,10 @@
    "venue": "Nissan Stadium",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "2:00 - 4th",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
@@ -429,14 +471,21 @@
    },
    "gameState": {
     "period": 4,
-    "clock": "2:00",
-    "display": "2:00 - 4th"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873102/commanders-titans",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-12-06T20:52:29Z"
+   "updatedAt": "2026-12-07T08:52:07Z"
   },
   {
    "eventId": "401873103",
@@ -466,22 +515,22 @@
    "venue": "Empower Field at Mile High",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/6 - 4:05 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 41,
+    "away": 10
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/6 - 4:05 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -494,7 +543,7 @@
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-07T08:52:07Z"
   },
   {
    "eventId": "401873104",
@@ -524,22 +573,22 @@
    "venue": "State Farm Stadium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/6 - 4:05 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 39,
+    "away": 38
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/6 - 4:05 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -552,7 +601,7 @@
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-07T08:52:07Z"
   },
   {
    "eventId": "401873105",
@@ -582,22 +631,22 @@
    "venue": "Gillette Stadium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/6 - 4:25 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 26,
+    "away": 24
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/6 - 4:25 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -610,7 +659,7 @@
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-07T08:52:07Z"
   },
   {
    "eventId": "401873106",
@@ -640,22 +689,22 @@
    "venue": "U.S. Bank Stadium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/6 - 4:25 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 30,
+    "away": 17
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/6 - 4:25 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -668,7 +717,7 @@
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-07T08:52:07Z"
   },
   {
    "eventId": "401873107",
@@ -698,22 +747,22 @@
    "venue": "Acrisure Stadium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/6 - 8:20 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 13,
+    "away": 10
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/6 - 8:20 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -726,7 +775,7 @@
    "seasonType": 2,
    "week": 13,
    "source": "ESPN",
-   "updatedAt": "2026-11-30T06:18:26Z"
+   "updatedAt": "2026-12-07T08:52:07Z"
   },
   {
    "eventId": "401873108",
@@ -1597,7 +1646,65 @@
    "week": 14,
    "source": "ESPN",
    "updatedAt": "2026-12-06T08:04:23Z"
+  },
+  {
+   "eventId": "401873123",
+   "league": "NFL",
+   "leagueKey": "nfl",
+   "sport": "football",
+   "startTimeUTC": "2026-12-15T01:15:00Z",
+   "espnDate": "20261214",
+   "homeTeam": {
+    "id": "30",
+    "code": "JAX",
+    "name": "Jacksonville Jaguars",
+    "shortName": "Jaguars",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+    "rosterCode": "JAX",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "23",
+    "code": "PIT",
+    "name": "Pittsburgh Steelers",
+    "shortName": "Steelers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+    "rosterCode": "PIT",
+    "monitored": true
+   },
+   "venue": "EverBank Stadium",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/14 - 8:15 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/14 - 8:15 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873123/steelers-jaguars",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": 14,
+   "source": "ESPN",
+   "updatedAt": "2026-12-07T08:52:07Z"
   }
  ],
- "generatedAt": "2026-12-06T20:52:29Z"
+ "generatedAt": "2026-12-07T08:52:07Z"
 }

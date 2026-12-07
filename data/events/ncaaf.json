@@ -4,489 +4,83 @@
  "sport": "football",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-12-05T00:00:00Z",
-  "toUTC": "2026-12-14T05:00:00Z"
+  "fromUTC": "2026-12-06T00:00:00Z",
+  "toUTC": "2026-12-15T05:00:00Z"
  },
  "dates": {
-  "20261204": {
-   "status": "ok",
-   "checkedAt": "2026-12-06T08:04:23Z",
-   "lastSuccessAt": "2026-12-06T08:04:23Z",
-   "events": 5,
-   "skipped": 0
-  },
   "20261205": {
    "status": "ok",
-   "checkedAt": "2026-12-06T08:04:23Z",
-   "lastSuccessAt": "2026-12-06T08:04:23Z",
+   "checkedAt": "2026-12-07T08:52:07Z",
+   "lastSuccessAt": "2026-12-07T08:52:07Z",
    "events": 5,
    "skipped": 0
   },
   "20261206": {
    "status": "ok",
-   "checkedAt": "2026-12-06T08:04:23Z",
-   "lastSuccessAt": "2026-12-06T08:04:23Z",
+   "checkedAt": "2026-12-07T08:52:07Z",
+   "lastSuccessAt": "2026-12-07T08:52:07Z",
    "events": 0,
    "skipped": 0
   },
   "20261207": {
    "status": "ok",
-   "checkedAt": "2026-12-06T08:04:23Z",
-   "lastSuccessAt": "2026-12-06T08:04:23Z",
+   "checkedAt": "2026-12-07T08:52:07Z",
+   "lastSuccessAt": "2026-12-07T08:52:07Z",
    "events": 0,
    "skipped": 0
   },
   "20261208": {
    "status": "ok",
-   "checkedAt": "2026-12-06T08:04:23Z",
-   "lastSuccessAt": "2026-12-06T08:04:23Z",
+   "checkedAt": "2026-12-07T08:52:07Z",
+   "lastSuccessAt": "2026-12-07T08:52:07Z",
    "events": 0,
    "skipped": 0
   },
   "20261209": {
    "status": "ok",
-   "checkedAt": "2026-12-06T08:04:23Z",
-   "lastSuccessAt": "2026-12-06T08:04:23Z",
+   "checkedAt": "2026-12-07T08:52:07Z",
+   "lastSuccessAt": "2026-12-07T08:52:07Z",
    "events": 0,
    "skipped": 0
   },
   "20261210": {
    "status": "ok",
-   "checkedAt": "2026-12-06T08:04:23Z",
-   "lastSuccessAt": "2026-12-06T08:04:23Z",
+   "checkedAt": "2026-12-07T08:52:07Z",
+   "lastSuccessAt": "2026-12-07T08:52:07Z",
    "events": 0,
    "skipped": 0
   },
   "20261211": {
    "status": "ok",
-   "checkedAt": "2026-12-06T08:04:23Z",
-   "lastSuccessAt": "2026-12-06T08:04:23Z",
+   "checkedAt": "2026-12-07T08:52:07Z",
+   "lastSuccessAt": "2026-12-07T08:52:07Z",
    "events": 0,
    "skipped": 0
   },
   "20261212": {
    "status": "ok",
-   "checkedAt": "2026-12-06T08:04:23Z",
-   "lastSuccessAt": "2026-12-06T08:04:23Z",
+   "checkedAt": "2026-12-07T08:52:07Z",
+   "lastSuccessAt": "2026-12-07T08:52:07Z",
    "events": 1,
    "skipped": 0
   },
   "20261213": {
    "status": "ok",
-   "checkedAt": "2026-12-06T08:04:23Z",
-   "lastSuccessAt": "2026-12-06T08:04:23Z",
+   "checkedAt": "2026-12-07T08:52:07Z",
+   "lastSuccessAt": "2026-12-07T08:52:07Z",
+   "events": 0,
+   "skipped": 0
+  },
+  "20261214": {
+   "status": "ok",
+   "checkedAt": "2026-12-07T08:52:07Z",
+   "lastSuccessAt": "2026-12-07T08:52:07Z",
    "events": 0,
    "skipped": 0
   }
  },
- "eventCount": 10,
+ "eventCount": 3,
  "events": [
-  {
-   "eventId": "401869546",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-05T00:00:00Z",
-   "espnDate": "20261204",
-   "homeTeam": {
-    "id": "290",
-    "code": "GASO",
-    "name": "Georgia Southern Eagles",
-    "shortName": "GA Southern",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
-    "rosterCode": "GASO",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2348",
-    "code": "LT",
-    "name": "Louisiana Tech Bulldogs",
-    "shortName": "Louisiana Tech",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
-    "rosterCode": "LT",
-    "monitored": true
-   },
-   "venue": "Allen E. Paulson Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 41,
-    "away": 17
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401869546/louisiana-tech-ga-southern",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": 14,
-   "source": "ESPN",
-   "updatedAt": "2026-12-05T08:21:03Z"
-  },
-  {
-   "eventId": "401869533",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-05T01:00:00Z",
-   "espnDate": "20261204",
-   "homeTeam": {
-    "id": "254",
-    "code": "UTAH",
-    "name": "Utah Utes",
-    "shortName": "Utah",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
-    "rosterCode": "UTAH",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2641",
-    "code": "TTU",
-    "name": "Texas Tech Red Raiders",
-    "shortName": "Texas Tech",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
-    "rosterCode": "TTU",
-    "monitored": true
-   },
-   "venue": "AT&T Stadium",
-   "neutralSite": true,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 34,
-    "away": 33
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401869533/texas-tech-utah",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": 14,
-   "source": "ESPN",
-   "updatedAt": "2026-12-05T08:21:03Z"
-  },
-  {
-   "eventId": "401869542",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-05T01:00:00Z",
-   "espnDate": "20261204",
-   "homeTeam": {
-    "id": "68",
-    "code": "BOIS",
-    "name": "Boise State Broncos",
-    "shortName": "Boise St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
-    "rosterCode": "BOIS",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "21",
-    "code": "SDSU",
-    "name": "San Diego State Aztecs",
-    "shortName": "San Diego St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
-    "rosterCode": "SDSU",
-    "monitored": true
-   },
-   "venue": "Albertsons Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 28,
-    "away": 17
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401869542/san-diego-st-boise-st",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": 14,
-   "source": "ESPN",
-   "updatedAt": "2026-12-05T08:21:03Z"
-  },
-  {
-   "eventId": "401874049",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-05T02:00:00Z",
-   "espnDate": "20261204",
-   "homeTeam": {
-    "id": "167",
-    "code": "UNM",
-    "name": "New Mexico Lobos",
-    "shortName": "New Mexico",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
-    "rosterCode": "UNM",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2449",
-    "code": "NDSU",
-    "name": "North Dakota State Bison",
-    "shortName": "N Dakota St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
-    "rosterCode": "NDSU",
-    "monitored": true
-   },
-   "venue": "University Stadium (NM)",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 30,
-    "away": 27
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874049/n-dakota-st-new-mexico",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": 14,
-   "source": "ESPN",
-   "updatedAt": "2026-12-05T08:21:03Z"
-  },
-  {
-   "eventId": "401858318",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-05T17:00:00Z",
-   "espnDate": "20261205",
-   "homeTeam": {
-    "id": "2390",
-    "code": "MIA",
-    "name": "Miami Hurricanes",
-    "shortName": "Miami",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-    "rosterCode": "MIA",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "154",
-    "code": "WAKE",
-    "name": "Wake Forest Demon Deacons",
-    "shortName": "Wake Forest",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
-    "rosterCode": "WAKE",
-    "monitored": true
-   },
-   "venue": "Bank of America Stadium",
-   "neutralSite": true,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 31,
-    "away": 34
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": 14,
-   "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
-  },
-  {
-   "eventId": "401869536",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-05T17:00:00Z",
-   "espnDate": "20261205",
-   "homeTeam": {
-    "id": "2084",
-    "code": "BUFF",
-    "name": "Buffalo Bulls",
-    "shortName": "Buffalo",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png",
-    "rosterCode": "BUFF",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2649",
-    "code": "TOL",
-    "name": "Toledo Rockets",
-    "shortName": "Toledo",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
-    "rosterCode": "TOL",
-    "monitored": true
-   },
-   "venue": "Ford Field",
-   "neutralSite": true,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 16,
-    "away": 17
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401869536/toledo-buffalo",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": 14,
-   "source": "ESPN",
-   "updatedAt": "2026-12-05T20:51:02Z"
-  },
-  {
-   "eventId": "401869545",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-05T21:00:00Z",
-   "espnDate": "20261205",
-   "homeTeam": {
-    "id": "61",
-    "code": "UGA",
-    "name": "Georgia Bulldogs",
-    "shortName": "Georgia",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
-    "rosterCode": "UGA",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "251",
-    "code": "TEX",
-    "name": "Texas Longhorns",
-    "shortName": "Texas",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-    "rosterCode": "TEX",
-    "monitored": true
-   },
-   "venue": "Mercedes-Benz Stadium",
-   "neutralSite": true,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 34,
-    "away": 17
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401869545/texas-georgia",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": 14,
-   "source": "ESPN",
-   "updatedAt": "2026-12-06T08:04:23Z"
-  },
   {
    "eventId": "401869532",
    "league": "NCAAF",
@@ -662,5 +256,5 @@
    "updatedAt": "2026-12-05T08:21:03Z"
   }
  ],
- "generatedAt": "2026-12-06T08:04:23Z"
+ "generatedAt": "2026-12-07T08:52:07Z"
 }
