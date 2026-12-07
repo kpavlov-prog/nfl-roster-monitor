@@ -1,10 +1,21 @@
 {
  "league": "nba",
- "generatedAt": "2026-12-06T17:28:55.696098+00:00",
+ "generatedAt": "2026-12-07T22:09:23.071722+00:00",
  "windowDays": 14,
- "inWindow": 9,
+ "inWindow": 10,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-07T22:09:19.963414+00:00",
+   "teamCode": "SAC",
+   "teamName": "Sacramento Kings",
+   "type": "removed",
+   "playerName": "Mason Plumlee",
+   "position": "C",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
   {
    "timestamp": "2026-12-03T10:42:28.818722+00:00",
    "teamCode": "PHX",
