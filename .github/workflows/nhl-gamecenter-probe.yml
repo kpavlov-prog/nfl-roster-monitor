@@ -1,0 +1,39 @@
+name: NHL Gamecenter Probe
+
+# Manual, READ-ONLY: resolves official NHL.com Gamecenter links for the current Events window from the official NHL
+# Web API schedule and prints them (job log + summary). No commit, no push, no data file written.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          pip install requests
+
+      - name: Probe official NHL Gamecenter links (read-only)
+        run: |
+          python scripts/nhl_gamecenter_probe.py
+
+      - name: Confirm nothing changed
+        run: |
+          git status --porcelain
+          test -z "$(git status --porcelain)"

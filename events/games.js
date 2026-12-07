@@ -75,6 +75,20 @@
     return out.sort(function (a, b) { return LINK_ORDER.indexOf(a.type) - LINK_ORDER.indexOf(b.type) })   // ESPN first
   }
   var SB_LEAGUES = ['ncaaf', 'ncaab'], LINK_ORDER = ['espn', 'statbroadcast']
+  // ---------------------------------------------------------------- official NHL.com Gamecenter (stored by the Events workflow)
+  // Re-checked here: NHL events only; a 10-digit NHL game id; the URL is exactly this game's Gamecenter path on
+  // www.nhl.com (teams, date and id agree with the stored identity), and the stored teams are this event's teams.
+  var NHL_GAME_ID = /^20\d{2}0[1-4]\d{4}$/
+  var NHL_URL = /^https:\/\/www\.nhl\.com\/gamecenter\/([a-z]{3})-vs-([a-z]{3})\/(\d{4})\/(\d{2})\/(\d{2})\/(\d{10})$/
+  function safeNhl(raw, e, home, away) {
+    var n = e.leagueKey === 'nhl' && raw && typeof raw === 'object' && raw.nhl && typeof raw.nhl === 'object' ? raw.nhl : null
+    if (!n || typeof n.url !== 'string' || !NHL_GAME_ID.test(str(n.gameId, 12))) return null
+    var m = NHL_URL.exec(n.url), d = str(n.date, 10), a = str(n.away, 3), h = str(n.home, 3)
+    if (!m || !/^[A-Z]{3}$/.test(a) || !/^[A-Z]{3}$/.test(h) || a === h) return null
+    if (m[1] !== a.toLowerCase() || m[2] !== h.toLowerCase() || m[3] + '-' + m[4] + '-' + m[5] !== d || m[6] !== n.gameId) return null
+    if (away.rosterCode !== a || home.rosterCode !== h) return null          // the stored game is this event's matchup
+    return { gameId: n.gameId, url: n.url }
+  }
   // https; statbroadcast.com or one subdomain label (no userinfo, port or look-alike host); a path beyond "/"
   var SB_URL = /^https:\/\/([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\.)?statbroadcast\.com\/[^\s"'<>\\`\x00-\x1f\x7f]+$/
   /** A stored event, checked field by field; null if it cannot be shown safely (one bad event never breaks the page). */
@@ -92,6 +106,7 @@
       score: { home: num(sc.home), away: num(sc.away) },
       period: num(gs.period), clock: gs.clock ? str(gs.clock, 10) : null, display: gs.display ? str(gs.display, 60) : null,
       links: safeLinks(e.externalLinks, e.leagueKey, id),
+      nhl: safeNhl(e.officialLinks, e, home, away),
       live: null     // set by the live overlay: { at: ms }
     }
   }
@@ -571,7 +586,7 @@
     dayParts: dayParts, dayList: dayList, section: section, select: select, sections: sections, countsByDay: countsByDay,
     readPins: readPins, writePins: writePins, togglePin: togglePin, prunePins: prunePins,
     scoreboardUrl: scoreboardUrl, liveFields: liveFields, merge: merge, relevant: relevant, plan: plan, Poller: Poller, parseQuery: parseQuery,
-    periodLabel: periodLabel, stateLabel: stateLabel, details: details, safeLinks: safeLinks, safeSchoolMap: safeSchoolMap, schoolLinks: schoolLinks, quickLinks: quickLinks,
+    periodLabel: periodLabel, stateLabel: stateLabel, details: details, safeLinks: safeLinks, safeSchoolMap: safeSchoolMap, schoolLinks: schoolLinks, quickLinks: quickLinks, safeNhl: safeNhl,
     safeReport: safeReport, safeNflReport: safeNflReport, postgame: postgame, reportList: reportList, orderReports: orderReports, reportCounts: reportCounts,
     filterReports: filterReports, delayStats: delayStats, readyToday: readyToday, durationLabel: durationLabel, postgameSummary: postgameSummary
   }

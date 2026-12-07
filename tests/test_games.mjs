@@ -492,3 +492,38 @@ test('timing: real delay only; unknown stays unknown; audit events validated', (
   assert.equal(G.readyToday(items, NOWPG, 0), 1)
   assert.equal(G.safeReport(timed, '901').timing.finalMs, Date.parse('2026-12-02T02:20:00Z'))
 })
+
+// ---------------------------------------------------------------- official NHL.com Gamecenter (officialLinks.nhl)
+const nhlTeam = (id, code, roster, name) => ({ id: String(id), code, name, shortName: name.split(' ').pop(), logo: '', monitored: true, rosterCode: roster })
+const NHL_URL = 'https://www.nhl.com/gamecenter/tbl-vs-ott/2026/12/05/2026020412'
+function nhlStored(state, link = { gameId: '2026020412', url: NHL_URL, date: '2026-12-05', away: 'TBL', home: 'OTT' }, extra = {}) {
+  return stored(401892864, 'nhl', '2026-12-06T00:00:00Z', state, { espnDate: '20261205', homeTeam: nhlTeam(14, 'OTT', 'OTT', 'Ottawa Senators'),
+    awayTeam: nhlTeam(20, 'TB', 'TBL', 'Tampa Bay Lightning'), ...(link ? { officialLinks: { nhl: link } } : {}), ...extra })
+}
+
+test('NHL Gamecenter: verified link kept for scheduled, live and final games', () => {
+  for (const st of ['pre', 'in', 'post']) assert.deepEqual(events([nhlStored(st)])[0].nhl, { gameId: '2026020412', url: NHL_URL }, st)
+  const pp = nhlStored('pre'); pp.status.postponed = true
+  assert.deepEqual(events([pp])[0].nhl, { gameId: '2026020412', url: NHL_URL })        // postponed: still the official game
+})
+
+test('NHL Gamecenter: missing, malformed or mismatched identity -> no link', () => {
+  const base = { gameId: '2026020412', url: NHL_URL, date: '2026-12-05', away: 'TBL', home: 'OTT' }
+  const bad = [null, { ...base, gameId: '401892864' }, { ...base, url: 'http://www.nhl.com/gamecenter/tbl-vs-ott/2026/12/05/2026020412' },
+    { ...base, url: 'https://nhl.com.evil.example/gamecenter/tbl-vs-ott/2026/12/05/2026020412' }, { ...base, url: NHL_URL + '?x=1' },
+    { ...base, url: 'https://www.nhl.com/gamecenter/ott-vs-tbl/2026/12/05/2026020412' }, { ...base, date: '2026-12-06' },
+    { ...base, gameId: '2026020413' }, { ...base, away: 'OTT', home: 'TBL' }, { ...base, away: 'COL' }, { ...base, url: 42 }]
+  bad.forEach((l, i) => assert.equal(events([nhlStored('post', l)])[0].nhl, null, 'case ' + i))
+  const otherTeams = nhlStored('post'); otherTeams.homeTeam = nhlTeam(13, 'NYR', 'NYR', 'New York Rangers')        // stored game is not this matchup
+  assert.equal(events([otherTeams])[0].nhl, null)
+})
+
+test('NHL Gamecenter: only NHL events; other leagues and the ESPN link unchanged', () => {
+  for (const lg of ['nfl', 'ncaaf', 'nba', 'wnba', 'ncaab', 'mlb']) {
+    const e = stored(1, lg, '2026-12-06T00:00:00Z', 'post', { officialLinks: { nhl: { gameId: '2026020412', url: NHL_URL, date: '2026-12-05', away: 'AWY', home: 'HOM' } } })
+    assert.equal(events([e])[0].nhl, null, lg)
+  }
+  const withEspn = nhlStored('post', undefined, { externalLinks: [{ type: 'espn', label: 'ESPN', url: 'https://www.espn.com/nhl/game/_/gameId/401892864/lightning-senators', verified: true }] })
+  const ev = events([withEspn])[0]
+  assert.equal(ev.links.length, 1); assert.equal(ev.links[0].type, 'espn'); assert.equal(G.quickLinks(ev).espn, ev.links[0].url)
+})

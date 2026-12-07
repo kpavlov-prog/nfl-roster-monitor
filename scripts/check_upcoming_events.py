@@ -38,6 +38,12 @@ External links (externalLinks on each event):
       A missing file, bad JSON or a bad entry only means no StatBroadcast link: never a source issue, never fatal.
       The label in the file is informational; the page always shows "Live stats on StatBroadcast".
 
+Official NHL.com Gamecenter (officialLinks.nhl on NHL events), only when the workflow sets NHL_GAMECENTER=on:
+    resolved by scripts/nhl_gamecenter.py from the official NHL Web API schedule (never from ESPN identity), matched
+    on game date + away + home with exactly one NHL game; verified links are reused while the identity is unchanged,
+    so a normal run reads the NHL schedule only for new games (at most 3 requests). Any NHL failure keeps the
+    previous verified links and never stops the schedule.
+
 StatBroadcast university shortcuts (statbroadcastSchools in upcoming.json, NCAAF / NCAAB games only):
     Taken ONLY from the hand-maintained file data/events/statbroadcast_teams.json: one entry per university, keyed
     by its ESPN team id, which ESPN shares between college football and men's basketball (same id, same name in
@@ -451,7 +457,7 @@ def same_event(a, b):
     return {k: v for k, v in a.items() if k not in STABLE_KEYS} == {k: v for k, v in b.items() if k not in STABLE_KEYS}
 
 
-def run_league(key, today, previous, pending, checked_at, issues, sb_links=None):
+def run_league(key, today, previous, pending, checked_at, issues, sb_links=None, enrich=None):
     """New league document. `previous` = last written document (or None); `pending` = held empty dates."""
     start, end, espn_dates = window(today)
     prev_events = (previous or {}).get("events") or []
@@ -504,12 +510,16 @@ def run_league(key, today, previous, pending, checked_at, issues, sb_links=None)
         for ev in fresh[ds]:
             merged[ev["eventId"]] = ev
     prev_by_id = {ev.get("eventId"): ev for ev in prev_events}
-    out = []
+    current = []
     for ev in merged.values():
         t = parse_time(ev.get("startTimeUTC"))
         if t is None or not (start <= t < end):
             continue                                       # outside the rolling window: expires normally
-        ev = with_statbroadcast(key, ev, sb_links or {})   # kept events too, so a mapping edit applies to every game
+        current.append(with_statbroadcast(key, ev, sb_links or {}))   # kept events too, so a mapping edit applies to every game
+    if enrich:
+        current = enrich(current, prev_by_id)              # NHL: official NHL.com Gamecenter links (scripts/nhl_gamecenter.py)
+    out = []
+    for ev in current:
         old = prev_by_id.get(ev["eventId"])
         if old and same_event(old, ev):
             ev = dict(ev, updatedAt=old.get("updatedAt", ev["updatedAt"]))   # unchanged event keeps its time
@@ -544,9 +554,11 @@ def run(today=None):
     pending = dict(status_prev.get("pendingEmpty") or {})
     issues, docs, changed, requests_total = [], {}, False, 0
     sb_links = load_statbroadcast_links()
+    nhl_report = {}
     for key in LEAGUES:
         previous = load_json(OUT / f"{key}.json")
-        doc, n = run_league(key, today, previous, pending, checked_at, issues, sb_links)
+        enrich = nhl_enricher(nhl_report) if key == "nhl" and nhl_gamecenter_enabled() else None
+        doc, n = run_league(key, today, previous, pending, checked_at, issues, sb_links, enrich)
         requests_total += n
         if previous is None or meaningful(previous) != meaningful(doc):
             doc["generatedAt"] = checked_at
@@ -596,9 +608,47 @@ def run(today=None):
         "window": {"fromUTC": iso_z(start), "toUTC": iso_z(end), "espnDates": [d.strftime("%Y%m%d") for d in espn_dates]},
         "leagues": {k: {"eventCount": d["eventCount"], "dates": {ds: i["status"] for ds, i in d["dates"].items()}} for k, d in docs.items()},
         "issuesThisRun": len(issues), "openIssues": open_issues, "pendingEmpty": pending,
+        **({"nhlGamecenter": {"requests": nhl_report.get("requests", 0), "counts": nhl_report.get("counts", {}),
+                              "errors": len(nhl_report.get("errors", []))}} if nhl_report else {}),
     })
     print(f"Wrote data/events ({len(all_events)} events, {requests_total} requests, {len(issues)} issues)")
     return {"changed": True, "requests": requests_total, "issues": issues, "postgame": postgame, "postgame_nfl": postgame_nfl}
+
+
+NHL_GET = None          # tests replace this with a fake NHL schedule getter (None = get_json)
+
+
+def nhl_gamecenter_enabled():
+    """Official NHL.com Gamecenter links are written only when the workflow sets NHL_GAMECENTER=on (after the
+    read-only probe, scripts/nhl_gamecenter_probe.py, has been reviewed)."""
+    return os.environ.get("NHL_GAMECENTER", "").strip().lower() == "on"
+
+
+def nhl_enricher(report):
+    """run_league hook for NHL: attach verified officialLinks.nhl (scripts/nhl_gamecenter.py). Isolated: any error
+    keeps the previous verified links (never a new one) and never stops the schedule."""
+    def enrich(events, prev_by_id):
+        try:
+            import importlib.util
+            spec = importlib.util.spec_from_file_location("nhl_gamecenter", Path(__file__).resolve().parent / "nhl_gamecenter.py")
+            nhl = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(nhl)
+            out, rep = nhl.resolve(events, prev_by_id, NHL_GET or get_json)
+            report.update(rep)
+            print(f"nhl gamecenter: {rep['requests']} schedule request(s); " + ", ".join(f"{k} {v}" for k, v in sorted(rep["counts"].items()))
+                  + (f"; errors: {' | '.join(rep['errors'])}" if rep["errors"] else ""))
+            return out
+        except Exception as e:              # pragma: no cover - defensive
+            print(f"nhl gamecenter: skipped ({type(e).__name__}: {str(e)[:120]}); previous verified links kept")
+            kept = []
+            for ev in events:
+                old = ((prev_by_id.get(ev.get("eventId")) or {}).get("officialLinks") or {}).get("nhl")
+                ds = str(ev.get("espnDate") or "")
+                same = isinstance(old, dict) and old.get("date") == f"{ds[:4]}-{ds[4:6]}-{ds[6:]}" \
+                    and old.get("away") == (ev.get("awayTeam") or {}).get("rosterCode") and old.get("home") == (ev.get("homeTeam") or {}).get("rosterCode")
+                kept.append(dict(ev, officialLinks={"nhl": old}) if same else ev)
+            return kept
+    return enrich
 
 
 POSTGAME_FETCH = None   # tests replace this with a fake Game Book fetch (None = the real ranged GET)
