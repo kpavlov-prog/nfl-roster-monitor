@@ -1,5 +1,29 @@
 [
   {
+    "timestamp": "2026-12-07T22:01:10.877008+00:00",
+    "teamCode": "DET",
+    "teamName": "Detroit Red Wings",
+    "type": "added",
+    "playerName": "Simon Edvinsson",
+    "position": "D",
+    "oldValue": "",
+    "newValue": "ACTIVE",
+    "source": "NHL Web API",
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-07T22:01:10.877021+00:00",
+    "teamCode": "DET",
+    "teamName": "Detroit Red Wings",
+    "type": "removed",
+    "playerName": "Andreas Englund",
+    "position": "D",
+    "oldValue": "ACTIVE",
+    "newValue": "",
+    "source": "NHL Web API",
+    "severity": "medium"
+  },
+  {
     "timestamp": "2026-12-05T17:22:57.595078+00:00",
     "teamCode": "DET",
     "teamName": "Detroit Red Wings",
