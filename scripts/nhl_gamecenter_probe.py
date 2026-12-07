@@ -39,14 +39,18 @@ def probe(events_path=None, get=None, out=print):
     # previous_by_id = {}: the probe re-resolves every event (it must not lean on stored links)
     result, rep = nhl.resolve(events, {}, get or get_json, persist=False)
     assert json.dumps(result, sort_keys=True) == before, "probe must not change events"
+    matched = [r for r in rep["rows"] if r["status"] == "matched"]
+    same = sum(1 for r in matched if isinstance(r.get("nhlLink"), str) and r["url"] == nhl.SITE + r["nhlLink"])
     lines = [f"NHL Gamecenter probe (read-only): {len(events)} NHL events in the current Events window "
              f"({doc.get('window', {}).get('fromUTC')} .. {doc.get('window', {}).get('toUTC')})",
              f"NHL schedule requests: {rep['requests']}" + (f"; errors: {' | '.join(rep['errors'])}" if rep["errors"] else ""),
-             "counts: " + ", ".join(f"{k} {v}" for k, v in sorted(rep["counts"].items())), "",
-             "| ESPN event | date | away @ home | state | result | NHL game id | proposed NHL.com Gamecenter |",
-             "|---|---|---|---|---|---|---|"]
+             "counts: " + ", ".join(f"{k} {v}" for k, v in sorted(rep["counts"].items())),
+             f"validated URL == {nhl.SITE} + raw gameCenterLink: {same} of {len(matched)} matched", "",
+             "| ESPN event | date | away @ home | state | result | NHL game id | raw gameCenterLink (as returned) | proposed NHL.com Gamecenter |",
+             "|---|---|---|---|---|---|---|---|"]
     for r in sorted(rep["rows"], key=lambda r: (r["date"] or "", r["eventId"] or "")):
-        lines.append(f"| {r['eventId']} | {r['date']} | {r['away']} @ {r['home']} | {r['state']} | {r['status']} | {r['gameId'] or ''} | {r['url'] or ''} |")
+        raw = r.get("nhlLink")   # exactly the official API value, printed as-is (not normalised or rebuilt)
+        lines.append(f"| {r['eventId']} | {r['date']} | {r['away']} @ {r['home']} | {r['state']} | {r['status']} | {r['gameId'] or ''} | {'' if raw is None else raw} | {r['url'] or ''} |")
     text = "\n".join(lines)
     out(text)
     summary = os.environ.get("GITHUB_STEP_SUMMARY")

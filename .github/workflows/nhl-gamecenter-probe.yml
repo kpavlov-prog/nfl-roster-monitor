@@ -15,6 +15,7 @@ jobs:
 
     env:
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+      PYTHONDONTWRITEBYTECODE: "1"   # importing the resolver must not leave scripts/__pycache__ behind
 
     steps:
       - name: Checkout repository

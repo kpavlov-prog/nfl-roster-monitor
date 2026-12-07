@@ -276,7 +276,22 @@ class Probe(unittest.TestCase):
                 rep = P.probe(path, FakeNHL(), out=lines.append)
             self.assertEqual(path.read_bytes(), before)
             self.assertEqual(rep["counts"], {"matched": 7})
-            self.assertIn("| 401 | 2026-12-05 | TBL @ OTT | post | matched | 2026020412 | https://www.nhl.com/gamecenter/tbl-vs-ott/2026/12/05/2026020412 |", lines[0])
+            self.assertIn("| 401 | 2026-12-05 | TBL @ OTT | post | matched | 2026020412 | /gamecenter/tbl-vs-ott/2026/12/05/2026020412 | https://www.nhl.com/gamecenter/tbl-vs-ott/2026/12/05/2026020412 |", lines[0])
+            self.assertIn("validated URL == https://www.nhl.com + raw gameCenterLink: 7 of 7 matched", lines[0])
+
+    def test_probe_prints_raw_link_exactly_as_returned(self):
+        P = load("nhl_gamecenter_probe_raw_under_test", "nhl_gamecenter_probe.py")
+        nhl = FakeNHL()
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "nhl.json"
+            path.write_text(json.dumps({"window": {}, "events": EVENTS}), encoding="utf-8")
+            lines = []
+            with mock.patch.dict(os.environ, {"GITHUB_STEP_SUMMARY": ""}):
+                rep = P.probe(path, nhl, out=lines.append)
+        raw = {r["eventId"]: r["nhlLink"] for r in rep["rows"]}
+        self.assertTrue(all(raw.values()))
+        for eid, link in raw.items():
+            self.assertIn(f" | {link} | https://www.nhl.com{link} |", lines[0])
 
 
 class EventsIntegration(unittest.TestCase):
