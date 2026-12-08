@@ -1,10 +1,70 @@
 {
  "league": "ncaab",
- "generatedAt": "2026-12-07T23:12:05.470098+00:00",
+ "generatedAt": "2026-12-08T21:32:35.781800+00:00",
  "windowDays": 14,
- "inWindow": 24,
+ "inWindow": 29,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-08T21:31:55.874032+00:00",
+   "teamCode": "HALL",
+   "teamName": "Seton Hall Pirates",
+   "type": "removed",
+   "playerName": "Roddie Anderson",
+   "position": "G",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium",
+   "providerPlayerId": "5107148"
+  },
+  {
+   "timestamp": "2026-12-08T21:31:55.874023+00:00",
+   "teamCode": "HALL",
+   "teamName": "Seton Hall Pirates",
+   "type": "added",
+   "playerName": "Roddie Anderson III",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low",
+   "providerPlayerId": "5107148"
+  },
+  {
+   "timestamp": "2026-12-08T21:31:42.121776+00:00",
+   "teamCode": "PRST",
+   "teamName": "Portland State Vikings",
+   "type": "removed",
+   "playerName": "Gantas Krianauskas",
+   "position": "G",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium",
+   "providerPlayerId": "5455858"
+  },
+  {
+   "timestamp": "2026-12-08T21:31:42.121767+00:00",
+   "teamCode": "PRST",
+   "teamName": "Portland State Vikings",
+   "type": "added",
+   "playerName": "Gantas Krizanauskas",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low",
+   "providerPlayerId": "5455858"
+  },
+  {
+   "timestamp": "2026-12-08T21:31:18.696295+00:00",
+   "teamCode": "MINN",
+   "teamName": "Minnesota Golden Gophers",
+   "type": "number changed",
+   "playerName": "Nolan Groves",
+   "position": "G",
+   "oldValue": "10",
+   "newValue": "22",
+   "severity": "low",
+   "providerPlayerId": "5311929"
+  },
   {
    "timestamp": "2026-12-06T18:06:08.048490+00:00",
    "teamCode": "UIW",
