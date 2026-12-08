@@ -10,71 +10,71 @@
  "dates": {
   "20261206": {
    "status": "ok",
-   "checkedAt": "2026-12-08T02:30:59Z",
-   "lastSuccessAt": "2026-12-08T02:30:59Z",
+   "checkedAt": "2026-12-08T18:58:59Z",
+   "lastSuccessAt": "2026-12-08T18:58:59Z",
    "events": 6,
    "skipped": 0
   },
   "20261207": {
    "status": "ok",
-   "checkedAt": "2026-12-08T02:30:59Z",
-   "lastSuccessAt": "2026-12-08T02:30:59Z",
+   "checkedAt": "2026-12-08T18:58:59Z",
+   "lastSuccessAt": "2026-12-08T18:58:59Z",
    "events": 4,
    "skipped": 0
   },
   "20261208": {
    "status": "ok",
-   "checkedAt": "2026-12-08T02:30:59Z",
-   "lastSuccessAt": "2026-12-08T02:30:59Z",
+   "checkedAt": "2026-12-08T18:58:59Z",
+   "lastSuccessAt": "2026-12-08T18:58:59Z",
    "events": 10,
    "skipped": 0
   },
   "20261209": {
    "status": "ok",
-   "checkedAt": "2026-12-08T02:30:59Z",
-   "lastSuccessAt": "2026-12-08T02:30:59Z",
+   "checkedAt": "2026-12-08T18:58:59Z",
+   "lastSuccessAt": "2026-12-08T18:58:59Z",
    "events": 3,
    "skipped": 0
   },
   "20261210": {
    "status": "ok",
-   "checkedAt": "2026-12-08T02:30:59Z",
-   "lastSuccessAt": "2026-12-08T02:30:59Z",
+   "checkedAt": "2026-12-08T18:58:59Z",
+   "lastSuccessAt": "2026-12-08T18:58:59Z",
    "events": 11,
    "skipped": 0
   },
   "20261211": {
    "status": "ok",
-   "checkedAt": "2026-12-08T02:30:59Z",
-   "lastSuccessAt": "2026-12-08T02:30:59Z",
+   "checkedAt": "2026-12-08T18:58:59Z",
+   "lastSuccessAt": "2026-12-08T18:58:59Z",
    "events": 4,
    "skipped": 0
   },
   "20261212": {
    "status": "ok",
-   "checkedAt": "2026-12-08T02:30:59Z",
-   "lastSuccessAt": "2026-12-08T02:30:59Z",
+   "checkedAt": "2026-12-08T18:58:59Z",
+   "lastSuccessAt": "2026-12-08T18:58:59Z",
    "events": 13,
    "skipped": 0
   },
   "20261213": {
    "status": "ok",
-   "checkedAt": "2026-12-08T02:30:59Z",
-   "lastSuccessAt": "2026-12-08T02:30:59Z",
+   "checkedAt": "2026-12-08T18:58:59Z",
+   "lastSuccessAt": "2026-12-08T18:58:59Z",
    "events": 4,
    "skipped": 0
   },
   "20261214": {
    "status": "ok",
-   "checkedAt": "2026-12-08T02:30:59Z",
-   "lastSuccessAt": "2026-12-08T02:30:59Z",
+   "checkedAt": "2026-12-08T18:58:59Z",
+   "lastSuccessAt": "2026-12-08T18:58:59Z",
    "events": 5,
    "skipped": 0
   },
   "20261215": {
    "status": "ok",
-   "checkedAt": "2026-12-08T02:30:59Z",
-   "lastSuccessAt": "2026-12-08T02:30:59Z",
+   "checkedAt": "2026-12-08T18:58:59Z",
+   "lastSuccessAt": "2026-12-08T18:58:59Z",
    "events": 11,
    "skipped": 0
   }
@@ -444,28 +444,35 @@
    "venue": "Benchmark International Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "6:54 - 3rd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final/SO",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 1,
-    "away": 2
+    "home": 2,
+    "away": 3
    },
    "gameState": {
-    "period": 3,
-    "clock": "6:54",
-    "display": "6:54 - 3rd"
+    "period": 5,
+    "clock": null,
+    "display": "Final/SO"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nhl/game/_/gameId/401892878/blue-jackets-lightning",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-08T02:30:59Z",
+   "updatedAt": "2026-12-08T18:58:59Z",
    "officialLinks": {
     "nhl": {
      "gameId": "2026020483",
@@ -504,28 +511,35 @@
    "venue": "Madison Square Garden",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "8:51 - 3rd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
     "home": 2,
-    "away": 8
+    "away": 9
    },
    "gameState": {
     "period": 3,
-    "clock": "8:51",
-    "display": "8:51 - 3rd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nhl/game/_/gameId/401892879/devils-rangers",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-08T02:30:59Z",
+   "updatedAt": "2026-12-08T18:58:59Z",
    "officialLinks": {
     "nhl": {
      "gameId": "2026020484",
@@ -564,28 +578,35 @@
    "venue": "Rogers Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "8:42 - 1st",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 0,
-    "away": 0
+    "home": 2,
+    "away": 4
    },
    "gameState": {
-    "period": 1,
-    "clock": "8:42",
-    "display": "8:42 - 1st"
+    "period": 3,
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nhl/game/_/gameId/401892880/capitals-canucks",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-08T02:30:59Z",
+   "updatedAt": "2026-12-08T18:58:59Z",
    "officialLinks": {
     "nhl": {
      "gameId": "2026020485",
@@ -4684,5 +4705,5 @@
    }
   }
  ],
- "generatedAt": "2026-12-08T02:30:59Z"
+ "generatedAt": "2026-12-08T18:58:59Z"
 }
