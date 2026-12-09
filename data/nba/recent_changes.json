@@ -1,10 +1,32 @@
 {
  "league": "nba",
- "generatedAt": "2026-12-08T20:54:55.366456+00:00",
+ "generatedAt": "2026-12-09T23:43:32.119411+00:00",
  "windowDays": 14,
- "inWindow": 10,
+ "inWindow": 12,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-09T23:43:31.608471+00:00",
+   "teamCode": "WSH",
+   "teamName": "Washington Wizards",
+   "type": "removed",
+   "playerName": "Reece Beekman",
+   "position": "G",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-09T23:43:15.923593+00:00",
+   "teamCode": "CLE",
+   "teamName": "Cleveland Cavaliers",
+   "type": "removed",
+   "playerName": "Riley Minix",
+   "position": "F",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
   {
    "timestamp": "2026-12-08T20:54:54.855206+00:00",
    "teamCode": "WSH",
