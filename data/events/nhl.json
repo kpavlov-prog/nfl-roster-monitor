@@ -10,71 +10,71 @@
  "dates": {
   "20261208": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-10T23:27:15Z",
+   "lastSuccessAt": "2026-12-10T23:27:15Z",
    "events": 10,
    "skipped": 0
   },
   "20261209": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-10T23:27:15Z",
+   "lastSuccessAt": "2026-12-10T23:27:15Z",
    "events": 3,
    "skipped": 0
   },
   "20261210": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-10T23:27:15Z",
+   "lastSuccessAt": "2026-12-10T23:27:15Z",
    "events": 11,
    "skipped": 0
   },
   "20261211": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-10T23:27:15Z",
+   "lastSuccessAt": "2026-12-10T23:27:15Z",
    "events": 4,
    "skipped": 0
   },
   "20261212": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-10T23:27:15Z",
+   "lastSuccessAt": "2026-12-10T23:27:15Z",
    "events": 13,
    "skipped": 0
   },
   "20261213": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-10T23:27:15Z",
+   "lastSuccessAt": "2026-12-10T23:27:15Z",
    "events": 4,
    "skipped": 0
   },
   "20261214": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-10T23:27:15Z",
+   "lastSuccessAt": "2026-12-10T23:27:15Z",
    "events": 5,
    "skipped": 0
   },
   "20261215": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-10T23:27:15Z",
+   "lastSuccessAt": "2026-12-10T23:27:15Z",
    "events": 11,
    "skipped": 0
   },
   "20261216": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-10T23:27:15Z",
+   "lastSuccessAt": "2026-12-10T23:27:15Z",
    "events": 4,
    "skipped": 0
   },
   "20261217": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-10T23:27:15Z",
+   "lastSuccessAt": "2026-12-10T23:27:15Z",
    "events": 8,
    "skipped": 0
   }
@@ -913,28 +913,35 @@
    "venue": "crypto.com Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_END_PERIOD",
-    "detail": "End of 1st",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 3,
-    "away": 1
+    "home": 6,
+    "away": 3
    },
    "gameState": {
-    "period": 1,
-    "clock": "0:00",
-    "display": "End of 1st"
+    "period": 3,
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nhl/game/_/gameId/401892893/sharks-kings",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-10T03:33:11Z",
+   "updatedAt": "2026-12-10T23:27:15Z",
    "officialLinks": {
     "nhl": {
      "gameId": "2026020498",
@@ -4966,5 +4973,5 @@
    }
   }
  ],
- "generatedAt": "2026-12-10T03:33:11Z"
+ "generatedAt": "2026-12-10T23:27:15Z"
 }
