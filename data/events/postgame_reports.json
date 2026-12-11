@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T11:56:12Z",
+ "generatedAt": "2026-12-11T15:42:48Z",
  "leagues": [
   "NBA",
   "NFL"
@@ -758,57 +758,213 @@
     }
    ]
   },
-  "nfl:401873108": {
-   "league": "NFL",
-   "eventId": "401873108",
-   "date": "2026-12-07",
-   "away": "DAL",
-   "home": "SEA",
-   "nflGameId": "ac207eae-4feb-11f1-abca-2c54536568a9",
-   "gameCenterUrl": "https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13",
-   "season": 2026,
-   "stage": "REG",
-   "week": 13,
-   "slug": "cowboys-at-seahawks-2026-reg-13",
-   "identitySource": "schedule",
-   "status": "available",
-   "finalDetectedAt": "2026-12-08T18:59:40Z",
+  "401937107": {
+   "league": "NBA",
+   "eventId": "401937107",
+   "date": "2026-12-10",
+   "away": "NYK",
+   "home": "CHA",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-11T15:42:44Z",
    "history": [
     {
-     "at": "2026-12-08T18:59:40Z",
-     "event": "final_detected"
-    },
-    {
-     "at": "2026-12-08T18:59:40Z",
-     "event": "identity_confirmed"
-    },
-    {
-     "at": "2026-12-08T18:59:40Z",
-     "event": "available"
+     "at": "2026-12-11T15:42:44Z",
+     "event": "not_matched"
     }
-   ],
-   "firstFinalAt": "2026-12-08T18:59:40Z",
-   "attempts": 1,
-   "firstLookupAt": "2026-12-08T18:59:40Z",
-   "lastCheckedAt": "2026-12-08T18:59:40Z",
-   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1796730531/gamecenter/ac207eae-4feb-11f1-abca-2c54536568a9.pdf",
-   "resolvedAt": "2026-12-08T18:59:40Z",
-   "gameBookLastModified": "2026-12-08T11:48:53Z"
+   ]
   },
-  "nfl:401873109": {
-   "league": "NFL",
-   "eventId": "401873109",
+  "401937108": {
+   "league": "NBA",
+   "eventId": "401937108",
+   "date": "2026-12-10",
+   "away": "CHI",
+   "home": "ORL",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-11T15:42:44Z",
+   "history": [
+    {
+     "at": "2026-12-11T15:42:44Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "401937109": {
+   "league": "NBA",
+   "eventId": "401937109",
+   "date": "2026-12-10",
+   "away": "IND",
+   "home": "WAS",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-11T15:42:44Z",
+   "history": [
+    {
+     "at": "2026-12-11T15:42:44Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "401937110": {
+   "league": "NBA",
+   "eventId": "401937110",
+   "date": "2026-12-10",
+   "away": "NOP",
+   "home": "BKN",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-11T15:42:44Z",
+   "history": [
+    {
+     "at": "2026-12-11T15:42:44Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "401937111": {
+   "league": "NBA",
+   "eventId": "401937111",
+   "date": "2026-12-10",
+   "away": "CLE",
+   "home": "MIA",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-11T15:42:44Z",
+   "history": [
+    {
+     "at": "2026-12-11T15:42:44Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "401937112": {
+   "league": "NBA",
+   "eventId": "401937112",
+   "date": "2026-12-10",
+   "away": "TOR",
+   "home": "MIL",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-11T15:42:44Z",
+   "history": [
+    {
+     "at": "2026-12-11T15:42:44Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "401937113": {
+   "league": "NBA",
+   "eventId": "401937113",
+   "date": "2026-12-10",
+   "away": "OKC",
+   "home": "PHX",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-11T15:42:44Z",
+   "history": [
+    {
+     "at": "2026-12-11T15:42:44Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "401937114": {
+   "league": "NBA",
+   "eventId": "401937114",
+   "date": "2026-12-10",
+   "away": "DEN",
+   "home": "GSW",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-11T15:42:44Z",
+   "history": [
+    {
+     "at": "2026-12-11T15:42:44Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "401937115": {
+   "league": "NBA",
+   "eventId": "401937115",
+   "date": "2026-12-10",
+   "away": "UTA",
+   "home": "LAL",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-11T15:42:44Z",
+   "history": [
+    {
+     "at": "2026-12-11T15:42:44Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "401937116": {
+   "league": "NBA",
+   "eventId": "401937116",
    "date": "2026-12-10",
    "away": "MIN",
-   "home": "NE",
-   "nflGameId": "ac208212-4feb-11f1-abca-2c54536568a9",
-   "gameCenterUrl": "https://www.nfl.com/games/vikings-at-patriots-2026-reg-14",
-   "season": 2026,
-   "stage": "REG",
-   "week": 14,
-   "slug": "vikings-at-patriots-2026-reg-14",
-   "identitySource": "schedule",
-   "status": "not_applicable"
+   "home": "SAC",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-11T15:42:44Z",
+   "history": [
+    {
+     "at": "2026-12-11T15:42:44Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "401937117": {
+   "league": "NBA",
+   "eventId": "401937117",
+   "date": "2026-12-10",
+   "away": "HOU",
+   "home": "LAC",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-11T15:42:44Z",
+   "history": [
+    {
+     "at": "2026-12-11T15:42:44Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "401938680": {
+   "league": "NBA",
+   "eventId": "401938680",
+   "date": "2026-12-10",
+   "away": "DET",
+   "home": "PHI",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-11T15:42:44Z",
+   "history": [
+    {
+     "at": "2026-12-11T15:42:44Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "401938765": {
+   "league": "NBA",
+   "eventId": "401938765",
+   "date": "2026-12-10",
+   "away": "POR",
+   "home": "DAL",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-11T15:42:44Z",
+   "history": [
+    {
+     "at": "2026-12-11T15:42:44Z",
+     "event": "not_matched"
+    }
+   ]
   },
   "nfl:401873110": {
    "league": "NFL",
@@ -1019,6 +1175,43 @@
    "slug": "steelers-at-jaguars-2026-reg-14",
    "identitySource": "schedule",
    "status": "not_applicable"
+  },
+  "nfl:401873108": {
+   "league": "NFL",
+   "eventId": "401873108",
+   "date": "2026-12-07",
+   "away": "DAL",
+   "home": "SEA",
+   "nflGameId": "ac207eae-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13",
+   "season": 2026,
+   "stage": "REG",
+   "week": 13,
+   "slug": "cowboys-at-seahawks-2026-reg-13",
+   "identitySource": "schedule",
+   "status": "available",
+   "finalDetectedAt": "2026-12-08T18:59:40Z",
+   "history": [
+    {
+     "at": "2026-12-08T18:59:40Z",
+     "event": "final_detected"
+    },
+    {
+     "at": "2026-12-08T18:59:40Z",
+     "event": "identity_confirmed"
+    },
+    {
+     "at": "2026-12-08T18:59:40Z",
+     "event": "available"
+    }
+   ],
+   "firstFinalAt": "2026-12-08T18:59:40Z",
+   "attempts": 1,
+   "firstLookupAt": "2026-12-08T18:59:40Z",
+   "lastCheckedAt": "2026-12-08T18:59:40Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1796730531/gamecenter/ac207eae-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-08T18:59:40Z",
+   "gameBookLastModified": "2026-12-08T11:48:53Z"
   },
   "nfl:official:abdfe9fb-4feb-11f1-abca-2c54536568a9": {
    "league": "NFL",
@@ -3792,6 +3985,43 @@
    "gameBookUrl": "https://static.www.nfl.com/image/upload/v1796644132/gamecenter/ac207ad3-4feb-11f1-abca-2c54536568a9.pdf",
    "resolvedAt": "2026-12-09T11:56:07Z",
    "gameBookLastModified": "2026-12-07T11:48:54Z"
+  },
+  "nfl:401873109": {
+   "league": "NFL",
+   "eventId": "401873109",
+   "date": "2026-12-10",
+   "away": "MIN",
+   "home": "NE",
+   "nflGameId": "ac208212-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/vikings-at-patriots-2026-reg-14",
+   "season": 2026,
+   "stage": "REG",
+   "week": 14,
+   "slug": "vikings-at-patriots-2026-reg-14",
+   "identitySource": "schedule",
+   "status": "available",
+   "finalDetectedAt": "2026-12-11T15:42:44Z",
+   "history": [
+    {
+     "at": "2026-12-11T15:42:44Z",
+     "event": "final_detected"
+    },
+    {
+     "at": "2026-12-11T15:42:44Z",
+     "event": "identity_confirmed"
+    },
+    {
+     "at": "2026-12-11T15:42:44Z",
+     "event": "available"
+    }
+   ],
+   "firstFinalAt": "2026-12-11T15:42:44Z",
+   "attempts": 1,
+   "firstLookupAt": "2026-12-11T15:42:44Z",
+   "lastCheckedAt": "2026-12-11T15:42:44Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1796988263/gamecenter/ac208212-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-11T15:42:44Z",
+   "gameBookLastModified": "2026-12-11T11:24:25Z"
   }
  }
 }

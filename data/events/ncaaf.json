@@ -4,82 +4,82 @@
  "sport": "football",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-12-09T00:00:00Z",
-  "toUTC": "2026-12-18T05:00:00Z"
+  "fromUTC": "2026-12-10T00:00:00Z",
+  "toUTC": "2026-12-19T05:00:00Z"
  },
  "dates": {
-  "20261208": {
-   "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
-   "events": 0,
-   "skipped": 0
-  },
   "20261209": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-11T15:42:03Z",
+   "lastSuccessAt": "2026-12-11T15:42:03Z",
    "events": 0,
    "skipped": 0
   },
   "20261210": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-11T15:42:03Z",
+   "lastSuccessAt": "2026-12-11T15:42:03Z",
    "events": 0,
    "skipped": 0
   },
   "20261211": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-11T15:42:03Z",
+   "lastSuccessAt": "2026-12-11T15:42:03Z",
    "events": 0,
    "skipped": 0
   },
   "20261212": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-11T15:42:03Z",
+   "lastSuccessAt": "2026-12-11T15:42:03Z",
    "events": 1,
    "skipped": 0
   },
   "20261213": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-11T15:42:03Z",
+   "lastSuccessAt": "2026-12-11T15:42:03Z",
    "events": 0,
    "skipped": 0
   },
   "20261214": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-11T15:42:03Z",
+   "lastSuccessAt": "2026-12-11T15:42:03Z",
    "events": 0,
    "skipped": 0
   },
   "20261215": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-11T15:42:03Z",
+   "lastSuccessAt": "2026-12-11T15:42:03Z",
    "events": 2,
    "skipped": 0
   },
   "20261216": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-11T15:42:03Z",
+   "lastSuccessAt": "2026-12-11T15:42:03Z",
    "events": 1,
    "skipped": 0
   },
   "20261217": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-11T15:42:03Z",
+   "lastSuccessAt": "2026-12-11T15:42:03Z",
    "events": 0,
+   "skipped": 0
+  },
+  "20261218": {
+   "status": "ok",
+   "checkedAt": "2026-12-11T15:42:03Z",
+   "lastSuccessAt": "2026-12-11T15:42:03Z",
+   "events": 3,
    "skipped": 0
   }
  },
- "eventCount": 4,
+ "eventCount": 7,
  "events": [
   {
    "eventId": "401862844",
@@ -312,7 +312,181 @@
    "week": 1,
    "source": "ESPN",
    "updatedAt": "2026-12-09T11:55:23Z"
+  },
+  {
+   "eventId": "401874405",
+   "league": "NCAAF",
+   "leagueKey": "ncaaf",
+   "sport": "football",
+   "startTimeUTC": "2026-12-18T16:00:00Z",
+   "espnDate": "20261218",
+   "homeTeam": {
+    "id": "2226",
+    "code": "FAU",
+    "name": "Florida Atlantic Owls",
+    "shortName": "FAU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
+    "rosterCode": "FAU",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "41",
+    "code": "CONN",
+    "name": "UConn Huskies",
+    "shortName": "UConn",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
+    "rosterCode": "CONN",
+    "monitored": true
+   },
+   "venue": "Flagler Credit Union Stadium",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/18 - 11:00 AM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/18 - 11:00 AM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874405/uconn-fau",
+     "verified": true
+    }
+   ],
+   "seasonType": 3,
+   "week": 1,
+   "source": "ESPN",
+   "updatedAt": "2026-12-11T15:42:03Z"
+  },
+  {
+   "eventId": "401874406",
+   "league": "NCAAF",
+   "leagueKey": "ncaaf",
+   "sport": "football",
+   "startTimeUTC": "2026-12-18T19:30:00Z",
+   "espnDate": "20261218",
+   "homeTeam": {
+    "id": "333",
+    "code": "ALA",
+    "name": "Alabama Crimson Tide",
+    "shortName": "Alabama",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png",
+    "rosterCode": "ALA",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2132",
+    "code": "CIN",
+    "name": "Cincinnati Bearcats",
+    "shortName": "Cincinnati",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
+    "rosterCode": "CIN",
+    "monitored": true
+   },
+   "venue": "Raymond James Stadium",
+   "neutralSite": true,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/18 - 2:30 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/18 - 2:30 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874406/cincinnati-alabama",
+     "verified": true
+    }
+   ],
+   "seasonType": 3,
+   "week": 1,
+   "source": "ESPN",
+   "updatedAt": "2026-12-11T15:42:03Z"
+  },
+  {
+   "eventId": "401874295",
+   "league": "NCAAF",
+   "leagueKey": "ncaaf",
+   "sport": "football",
+   "startTimeUTC": "2026-12-19T01:00:00Z",
+   "espnDate": "20261218",
+   "homeTeam": {
+    "id": "252",
+    "code": "BYU",
+    "name": "BYU Cougars",
+    "shortName": "BYU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+    "rosterCode": "BYU",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "84",
+    "code": "IU",
+    "name": "Indiana Hoosiers",
+    "shortName": "Indiana",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
+    "rosterCode": "IU",
+    "monitored": true
+   },
+   "venue": "LaVell Edwards Stadium",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/18 - 8:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/18 - 8:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874295/indiana-byu",
+     "verified": true
+    }
+   ],
+   "seasonType": 3,
+   "week": 1,
+   "source": "ESPN",
+   "updatedAt": "2026-12-11T15:42:03Z"
   }
  ],
- "generatedAt": "2026-12-10T03:33:11Z"
+ "generatedAt": "2026-12-11T15:42:03Z"
 }

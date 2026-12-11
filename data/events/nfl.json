@@ -4,78 +4,78 @@
  "sport": "football",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-12-09T00:00:00Z",
-  "toUTC": "2026-12-18T05:00:00Z"
+  "fromUTC": "2026-12-10T00:00:00Z",
+  "toUTC": "2026-12-19T05:00:00Z"
  },
  "dates": {
-  "20261208": {
-   "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
-   "events": 0,
-   "skipped": 0
-  },
   "20261209": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-11T15:42:03Z",
+   "lastSuccessAt": "2026-12-11T15:42:03Z",
    "events": 0,
    "skipped": 0
   },
   "20261210": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-11T15:42:03Z",
+   "lastSuccessAt": "2026-12-11T15:42:03Z",
    "events": 1,
    "skipped": 0
   },
   "20261211": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-11T15:42:03Z",
+   "lastSuccessAt": "2026-12-11T15:42:03Z",
    "events": 0,
    "skipped": 0
   },
   "20261212": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-11T15:42:03Z",
+   "lastSuccessAt": "2026-12-11T15:42:03Z",
    "events": 0,
    "skipped": 0
   },
   "20261213": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-11T15:42:03Z",
+   "lastSuccessAt": "2026-12-11T15:42:03Z",
    "events": 13,
    "skipped": 0
   },
   "20261214": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-11T15:42:03Z",
+   "lastSuccessAt": "2026-12-11T15:42:03Z",
    "events": 1,
    "skipped": 0
   },
   "20261215": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-11T15:42:03Z",
+   "lastSuccessAt": "2026-12-11T15:42:03Z",
    "events": 0,
    "skipped": 0
   },
   "20261216": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-11T15:42:03Z",
+   "lastSuccessAt": "2026-12-11T15:42:03Z",
    "events": 0,
    "skipped": 0
   },
   "20261217": {
    "status": "ok",
-   "checkedAt": "2026-12-10T03:33:11Z",
-   "lastSuccessAt": "2026-12-10T03:33:11Z",
+   "checkedAt": "2026-12-11T15:42:03Z",
+   "lastSuccessAt": "2026-12-11T15:42:03Z",
    "events": 1,
+   "skipped": 0
+  },
+  "20261218": {
+   "status": "ok",
+   "checkedAt": "2026-12-11T15:42:03Z",
+   "lastSuccessAt": "2026-12-11T15:42:03Z",
+   "events": 0,
    "skipped": 0
   }
  },
@@ -109,22 +109,22 @@
    "venue": "Gillette Stadium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/10 - 8:15 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 9,
+    "away": 10
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/10 - 8:15 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -137,7 +137,7 @@
    "seasonType": 2,
    "week": 14,
    "source": "ESPN",
-   "updatedAt": "2026-12-03T08:08:24Z"
+   "updatedAt": "2026-12-11T15:42:03Z"
   },
   {
    "eventId": "401873110",
@@ -1010,5 +1010,5 @@
    "updatedAt": "2026-12-10T03:33:11Z"
   }
  ],
- "generatedAt": "2026-12-10T03:33:11Z"
+ "generatedAt": "2026-12-11T15:42:03Z"
 }
