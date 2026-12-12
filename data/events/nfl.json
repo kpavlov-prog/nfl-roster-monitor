@@ -4,82 +4,82 @@
  "sport": "football",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-12-10T00:00:00Z",
-  "toUTC": "2026-12-19T05:00:00Z"
+  "fromUTC": "2026-12-11T00:00:00Z",
+  "toUTC": "2026-12-20T05:00:00Z"
  },
  "dates": {
-  "20261209": {
-   "status": "ok",
-   "checkedAt": "2026-12-11T15:42:03Z",
-   "lastSuccessAt": "2026-12-11T15:42:03Z",
-   "events": 0,
-   "skipped": 0
-  },
   "20261210": {
    "status": "ok",
-   "checkedAt": "2026-12-11T15:42:03Z",
-   "lastSuccessAt": "2026-12-11T15:42:03Z",
+   "checkedAt": "2026-12-12T09:54:29Z",
+   "lastSuccessAt": "2026-12-12T09:54:29Z",
    "events": 1,
    "skipped": 0
   },
   "20261211": {
    "status": "ok",
-   "checkedAt": "2026-12-11T15:42:03Z",
-   "lastSuccessAt": "2026-12-11T15:42:03Z",
+   "checkedAt": "2026-12-12T09:54:29Z",
+   "lastSuccessAt": "2026-12-12T09:54:29Z",
    "events": 0,
    "skipped": 0
   },
   "20261212": {
    "status": "ok",
-   "checkedAt": "2026-12-11T15:42:03Z",
-   "lastSuccessAt": "2026-12-11T15:42:03Z",
+   "checkedAt": "2026-12-12T09:54:29Z",
+   "lastSuccessAt": "2026-12-12T09:54:29Z",
    "events": 0,
    "skipped": 0
   },
   "20261213": {
    "status": "ok",
-   "checkedAt": "2026-12-11T15:42:03Z",
-   "lastSuccessAt": "2026-12-11T15:42:03Z",
+   "checkedAt": "2026-12-12T09:54:29Z",
+   "lastSuccessAt": "2026-12-12T09:54:29Z",
    "events": 13,
    "skipped": 0
   },
   "20261214": {
    "status": "ok",
-   "checkedAt": "2026-12-11T15:42:03Z",
-   "lastSuccessAt": "2026-12-11T15:42:03Z",
+   "checkedAt": "2026-12-12T09:54:29Z",
+   "lastSuccessAt": "2026-12-12T09:54:29Z",
    "events": 1,
    "skipped": 0
   },
   "20261215": {
    "status": "ok",
-   "checkedAt": "2026-12-11T15:42:03Z",
-   "lastSuccessAt": "2026-12-11T15:42:03Z",
+   "checkedAt": "2026-12-12T09:54:29Z",
+   "lastSuccessAt": "2026-12-12T09:54:29Z",
    "events": 0,
    "skipped": 0
   },
   "20261216": {
    "status": "ok",
-   "checkedAt": "2026-12-11T15:42:03Z",
-   "lastSuccessAt": "2026-12-11T15:42:03Z",
+   "checkedAt": "2026-12-12T09:54:29Z",
+   "lastSuccessAt": "2026-12-12T09:54:29Z",
    "events": 0,
    "skipped": 0
   },
   "20261217": {
    "status": "ok",
-   "checkedAt": "2026-12-11T15:42:03Z",
-   "lastSuccessAt": "2026-12-11T15:42:03Z",
+   "checkedAt": "2026-12-12T09:54:29Z",
+   "lastSuccessAt": "2026-12-12T09:54:29Z",
    "events": 1,
    "skipped": 0
   },
   "20261218": {
    "status": "ok",
-   "checkedAt": "2026-12-11T15:42:03Z",
-   "lastSuccessAt": "2026-12-11T15:42:03Z",
+   "checkedAt": "2026-12-12T09:54:29Z",
+   "lastSuccessAt": "2026-12-12T09:54:29Z",
    "events": 0,
+   "skipped": 0
+  },
+  "20261219": {
+   "status": "ok",
+   "checkedAt": "2026-12-12T09:54:29Z",
+   "lastSuccessAt": "2026-12-12T09:54:29Z",
+   "events": 2,
    "skipped": 0
   }
  },
- "eventCount": 16,
+ "eventCount": 18,
  "events": [
   {
    "eventId": "401873109",
@@ -1008,7 +1008,123 @@
    "week": 15,
    "source": "ESPN",
    "updatedAt": "2026-12-10T03:33:11Z"
+  },
+  {
+   "eventId": "401873125",
+   "league": "NFL",
+   "leagueKey": "nfl",
+   "sport": "football",
+   "startTimeUTC": "2026-12-19T22:00:00Z",
+   "espnDate": "20261219",
+   "homeTeam": {
+    "id": "21",
+    "code": "PHI",
+    "name": "Philadelphia Eagles",
+    "shortName": "Eagles",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+    "rosterCode": "PHI",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "26",
+    "code": "SEA",
+    "name": "Seattle Seahawks",
+    "shortName": "Seahawks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+    "rosterCode": "SEA",
+    "monitored": true
+   },
+   "venue": "Lincoln Financial Field",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/19 - 5:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/19 - 5:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873125/seahawks-eagles",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": 15,
+   "source": "ESPN",
+   "updatedAt": "2026-12-12T09:54:29Z"
+  },
+  {
+   "eventId": "401873126",
+   "league": "NFL",
+   "leagueKey": "nfl",
+   "sport": "football",
+   "startTimeUTC": "2026-12-20T01:20:00Z",
+   "espnDate": "20261219",
+   "homeTeam": {
+    "id": "2",
+    "code": "BUF",
+    "name": "Buffalo Bills",
+    "shortName": "Bills",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+    "rosterCode": "BUF",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "3",
+    "code": "CHI",
+    "name": "Chicago Bears",
+    "shortName": "Bears",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+    "rosterCode": "CHI",
+    "monitored": true
+   },
+   "venue": "Highmark Stadium",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/19 - 8:20 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/19 - 8:20 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873126/bears-bills",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": 15,
+   "source": "ESPN",
+   "updatedAt": "2026-12-12T09:54:29Z"
   }
  ],
- "generatedAt": "2026-12-11T15:42:03Z"
+ "generatedAt": "2026-12-12T09:54:29Z"
 }

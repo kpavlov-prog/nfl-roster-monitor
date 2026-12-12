@@ -4,82 +4,82 @@
  "sport": "football",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-12-10T00:00:00Z",
-  "toUTC": "2026-12-19T05:00:00Z"
+  "fromUTC": "2026-12-11T00:00:00Z",
+  "toUTC": "2026-12-20T05:00:00Z"
  },
  "dates": {
-  "20261209": {
-   "status": "ok",
-   "checkedAt": "2026-12-11T15:42:03Z",
-   "lastSuccessAt": "2026-12-11T15:42:03Z",
-   "events": 0,
-   "skipped": 0
-  },
   "20261210": {
    "status": "ok",
-   "checkedAt": "2026-12-11T15:42:03Z",
-   "lastSuccessAt": "2026-12-11T15:42:03Z",
+   "checkedAt": "2026-12-12T09:54:29Z",
+   "lastSuccessAt": "2026-12-12T09:54:29Z",
    "events": 0,
    "skipped": 0
   },
   "20261211": {
    "status": "ok",
-   "checkedAt": "2026-12-11T15:42:03Z",
-   "lastSuccessAt": "2026-12-11T15:42:03Z",
+   "checkedAt": "2026-12-12T09:54:29Z",
+   "lastSuccessAt": "2026-12-12T09:54:29Z",
    "events": 0,
    "skipped": 0
   },
   "20261212": {
    "status": "ok",
-   "checkedAt": "2026-12-11T15:42:03Z",
-   "lastSuccessAt": "2026-12-11T15:42:03Z",
+   "checkedAt": "2026-12-12T09:54:29Z",
+   "lastSuccessAt": "2026-12-12T09:54:29Z",
    "events": 1,
    "skipped": 0
   },
   "20261213": {
    "status": "ok",
-   "checkedAt": "2026-12-11T15:42:03Z",
-   "lastSuccessAt": "2026-12-11T15:42:03Z",
+   "checkedAt": "2026-12-12T09:54:29Z",
+   "lastSuccessAt": "2026-12-12T09:54:29Z",
    "events": 0,
    "skipped": 0
   },
   "20261214": {
    "status": "ok",
-   "checkedAt": "2026-12-11T15:42:03Z",
-   "lastSuccessAt": "2026-12-11T15:42:03Z",
+   "checkedAt": "2026-12-12T09:54:29Z",
+   "lastSuccessAt": "2026-12-12T09:54:29Z",
    "events": 0,
    "skipped": 0
   },
   "20261215": {
    "status": "ok",
-   "checkedAt": "2026-12-11T15:42:03Z",
-   "lastSuccessAt": "2026-12-11T15:42:03Z",
+   "checkedAt": "2026-12-12T09:54:29Z",
+   "lastSuccessAt": "2026-12-12T09:54:29Z",
    "events": 2,
    "skipped": 0
   },
   "20261216": {
    "status": "ok",
-   "checkedAt": "2026-12-11T15:42:03Z",
-   "lastSuccessAt": "2026-12-11T15:42:03Z",
+   "checkedAt": "2026-12-12T09:54:29Z",
+   "lastSuccessAt": "2026-12-12T09:54:29Z",
    "events": 1,
    "skipped": 0
   },
   "20261217": {
    "status": "ok",
-   "checkedAt": "2026-12-11T15:42:03Z",
-   "lastSuccessAt": "2026-12-11T15:42:03Z",
+   "checkedAt": "2026-12-12T09:54:29Z",
+   "lastSuccessAt": "2026-12-12T09:54:29Z",
    "events": 0,
    "skipped": 0
   },
   "20261218": {
    "status": "ok",
-   "checkedAt": "2026-12-11T15:42:03Z",
-   "lastSuccessAt": "2026-12-11T15:42:03Z",
+   "checkedAt": "2026-12-12T09:54:29Z",
+   "lastSuccessAt": "2026-12-12T09:54:29Z",
+   "events": 3,
+   "skipped": 0
+  },
+  "20261219": {
+   "status": "ok",
+   "checkedAt": "2026-12-12T09:54:29Z",
+   "lastSuccessAt": "2026-12-12T09:54:29Z",
    "events": 3,
    "skipped": 0
   }
  },
- "eventCount": 7,
+ "eventCount": 10,
  "events": [
   {
    "eventId": "401862844",
@@ -486,7 +486,181 @@
    "week": 1,
    "source": "ESPN",
    "updatedAt": "2026-12-11T15:42:03Z"
+  },
+  {
+   "eventId": "401874296",
+   "league": "NCAAF",
+   "leagueKey": "ncaaf",
+   "sport": "football",
+   "startTimeUTC": "2026-12-19T17:00:00Z",
+   "espnDate": "20261219",
+   "homeTeam": {
+    "id": "2633",
+    "code": "TENN",
+    "name": "Tennessee Volunteers",
+    "shortName": "Tennessee",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
+    "rosterCode": "TENN",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2294",
+    "code": "IOWA",
+    "name": "Iowa Hawkeyes",
+    "shortName": "Iowa",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+    "rosterCode": "IOWA",
+    "monitored": true
+   },
+   "venue": "Neyland Stadium",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/19 - 12:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/19 - 12:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tennessee",
+     "verified": true
+    }
+   ],
+   "seasonType": 3,
+   "week": 1,
+   "source": "ESPN",
+   "updatedAt": "2026-12-12T09:54:29Z"
+  },
+  {
+   "eventId": "401874297",
+   "league": "NCAAF",
+   "leagueKey": "ncaaf",
+   "sport": "football",
+   "startTimeUTC": "2026-12-19T20:30:00Z",
+   "espnDate": "20261219",
+   "homeTeam": {
+    "id": "251",
+    "code": "TEX",
+    "name": "Texas Longhorns",
+    "shortName": "Texas",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+    "rosterCode": "TEX",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "68",
+    "code": "BOIS",
+    "name": "Boise State Broncos",
+    "shortName": "Boise St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
+    "rosterCode": "BOIS",
+    "monitored": true
+   },
+   "venue": "DKR-Texas Memorial Stadium",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/19 - 3:30 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/19 - 3:30 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-texas",
+     "verified": true
+    }
+   ],
+   "seasonType": 3,
+   "week": 1,
+   "source": "ESPN",
+   "updatedAt": "2026-12-12T09:54:29Z"
+  },
+  {
+   "eventId": "401874298",
+   "league": "NCAAF",
+   "leagueKey": "ncaaf",
+   "sport": "football",
+   "startTimeUTC": "2026-12-20T00:30:00Z",
+   "espnDate": "20261219",
+   "homeTeam": {
+    "id": "2390",
+    "code": "MIA",
+    "name": "Miami Hurricanes",
+    "shortName": "Miami",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+    "rosterCode": "MIA",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2641",
+    "code": "TTU",
+    "name": "Texas Tech Red Raiders",
+    "shortName": "Texas Tech",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
+    "rosterCode": "TTU",
+    "monitored": true
+   },
+   "venue": "Hard Rock Stadium",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/19 - 7:30 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/19 - 7:30 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874298/texas-tech-miami",
+     "verified": true
+    }
+   ],
+   "seasonType": 3,
+   "week": 1,
+   "source": "ESPN",
+   "updatedAt": "2026-12-12T09:54:29Z"
   }
  ],
- "generatedAt": "2026-12-11T15:42:03Z"
+ "generatedAt": "2026-12-12T09:54:29Z"
 }
