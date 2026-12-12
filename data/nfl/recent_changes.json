@@ -1,10 +1,120 @@
 {
  "league": "nfl",
- "generatedAt": "2026-12-12T01:00:26.969444+00:00",
+ "generatedAt": "2026-12-12T23:32:30.705210+00:00",
  "windowDays": 14,
- "inWindow": 419,
+ "inWindow": 407,
  "truncated": true,
  "changes": [
+  {
+   "timestamp": "2026-12-12T23:32:27.540633+00:00",
+   "teamCode": "TEN",
+   "teamName": "Tennessee Titans",
+   "type": "removed",
+   "playerName": "Cam Horsley",
+   "position": "DT",
+   "oldValue": "LISTED",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-12T23:32:27.540598+00:00",
+   "teamCode": "TEN",
+   "teamName": "Tennessee Titans",
+   "type": "added",
+   "playerName": "Chris Smith",
+   "position": "DT",
+   "oldValue": "",
+   "newValue": "LISTED",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-12T23:32:14.501857+00:00",
+   "teamCode": "NO",
+   "teamName": "New Orleans Saints",
+   "type": "added",
+   "playerName": "Tanner Brown",
+   "position": "K",
+   "oldValue": "",
+   "newValue": "LISTED",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-12T23:32:14.501833+00:00",
+   "teamCode": "NO",
+   "teamName": "New Orleans Saints",
+   "type": "status changed",
+   "playerName": "Cedric Tillman",
+   "position": "WR",
+   "oldValue": "LISTED",
+   "newValue": "ACT",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-12T23:32:14.501821+00:00",
+   "teamCode": "NO",
+   "teamName": "New Orleans Saints",
+   "type": "status changed",
+   "playerName": "CJ Donaldson",
+   "position": "RB",
+   "oldValue": "ACT",
+   "newValue": "RES",
+   "severity": "high"
+  },
+  {
+   "timestamp": "2026-12-12T23:32:12.863263+00:00",
+   "teamCode": "NE",
+   "teamName": "New England Patriots",
+   "type": "status changed",
+   "playerName": "Eric Gregory",
+   "position": "DT",
+   "oldValue": "ACT",
+   "newValue": "LISTED",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-12T23:32:11.205263+00:00",
+   "teamCode": "MIN",
+   "teamName": "Minnesota Vikings",
+   "type": "status changed",
+   "playerName": "Jihad Ward",
+   "position": "LB",
+   "oldValue": "ACT",
+   "newValue": "LISTED",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-12T23:31:59.839551+00:00",
+   "teamCode": "IND",
+   "teamName": "Indianapolis Colts",
+   "type": "status changed",
+   "playerName": "Cameron Mitchell",
+   "position": "DB",
+   "oldValue": "RES",
+   "newValue": "LISTED",
+   "severity": "high"
+  },
+  {
+   "timestamp": "2026-12-12T23:31:54.968058+00:00",
+   "teamCode": "DET",
+   "teamName": "Detroit Lions",
+   "type": "status changed",
+   "playerName": "Bobby Wagner",
+   "position": "MLB",
+   "oldValue": "LISTED",
+   "newValue": "ACT",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-12T23:31:46.840571+00:00",
+   "teamCode": "CHI",
+   "teamName": "Chicago Bears",
+   "type": "status changed",
+   "playerName": "Josh Blackwell",
+   "position": "CB",
+   "oldValue": "ACT",
+   "newValue": "RES",
+   "severity": "high"
+  },
   {
    "timestamp": "2026-12-11T00:54:54.492170+00:00",
    "teamCode": "TEN",
@@ -2094,116 +2204,6 @@
    "oldValue": "LISTED",
    "newValue": "ACT",
    "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-06T16:43:51.776602+00:00",
-   "teamCode": "MIA",
-   "teamName": "Miami Dolphins",
-   "type": "status changed",
-   "playerName": "Liam Anderson",
-   "position": "LB",
-   "oldValue": "LISTED",
-   "newValue": "ACT",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-06T16:43:51.776566+00:00",
-   "teamCode": "MIA",
-   "teamName": "Miami Dolphins",
-   "type": "status changed",
-   "playerName": "Daniel Carlson",
-   "position": "K",
-   "oldValue": "LISTED",
-   "newValue": "ACT",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-06T16:43:48.453299+00:00",
-   "teamCode": "LAC",
-   "teamName": "Los Angeles Chargers",
-   "type": "status changed",
-   "playerName": "Theo Wease Jr.",
-   "position": "WR",
-   "oldValue": "LISTED",
-   "newValue": "ACT",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-06T16:43:48.453285+00:00",
-   "teamCode": "LAC",
-   "teamName": "Los Angeles Chargers",
-   "type": "status changed",
-   "playerName": "Kyu Blu Kelly",
-   "position": "CB",
-   "oldValue": "LISTED",
-   "newValue": "ACT",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-06T16:43:48.453262+00:00",
-   "teamCode": "LAC",
-   "teamName": "Los Angeles Chargers",
-   "type": "status changed",
-   "playerName": "Brenen Thompson",
-   "position": "WR",
-   "oldValue": "ACT",
-   "newValue": "RES",
-   "severity": "high"
-  },
-  {
-   "timestamp": "2026-12-06T16:43:48.453251+00:00",
-   "teamCode": "LAC",
-   "teamName": "Los Angeles Chargers",
-   "type": "status changed",
-   "playerName": "Amar Johnson",
-   "position": "RB",
-   "oldValue": "LISTED",
-   "newValue": "ACT",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-06T16:43:43.557971+00:00",
-   "teamCode": "JAX",
-   "teamName": "Jacksonville Jaguars",
-   "type": "status changed",
-   "playerName": "Geron Christian",
-   "position": "OT",
-   "oldValue": "LISTED",
-   "newValue": "ACT",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-06T16:43:43.557947+00:00",
-   "teamCode": "JAX",
-   "teamName": "Jacksonville Jaguars",
-   "type": "status changed",
-   "playerName": "Alijah Huzzie",
-   "position": "CB",
-   "oldValue": "LISTED",
-   "newValue": "ACT",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-06T16:43:40.236307+00:00",
-   "teamCode": "HOU",
-   "teamName": "Houston Texans",
-   "type": "status changed",
-   "playerName": "Josh Kelly",
-   "position": "WR",
-   "oldValue": "LISTED",
-   "newValue": "ACT",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-06T16:43:40.236301+00:00",
-   "teamCode": "HOU",
-   "teamName": "Houston Texans",
-   "type": "status changed",
-   "playerName": "Jacob Hummel",
-   "position": "LB",
-   "oldValue": "ACT",
-   "newValue": "RES",
-   "severity": "medium"
   }
  ]
 }
