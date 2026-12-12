@@ -1,10 +1,109 @@
 {
  "league": "nba",
- "generatedAt": "2026-12-11T02:01:41.440500+00:00",
+ "generatedAt": "2026-12-12T01:56:12.447124+00:00",
  "windowDays": 14,
- "inWindow": 11,
+ "inWindow": 20,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-12T01:56:08.404832+00:00",
+   "teamCode": "PHX",
+   "teamName": "Phoenix Suns",
+   "type": "number changed",
+   "playerName": "Dejounte Murray",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "5",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-12T01:56:05.291710+00:00",
+   "teamCode": "NO",
+   "teamName": "New Orleans Pelicans",
+   "type": "removed",
+   "playerName": "Trey Murphy III",
+   "position": "F",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-12T01:56:05.291704+00:00",
+   "teamCode": "NO",
+   "teamName": "New Orleans Pelicans",
+   "type": "removed",
+   "playerName": "Jordan Poole",
+   "position": "G",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-12T01:56:05.291696+00:00",
+   "teamCode": "NO",
+   "teamName": "New Orleans Pelicans",
+   "type": "added",
+   "playerName": "Terance Mann",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-12T01:56:05.291684+00:00",
+   "teamCode": "NO",
+   "teamName": "New Orleans Pelicans",
+   "type": "added",
+   "playerName": "Michael Porter Jr.",
+   "position": "F",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-12T01:55:55.607525+00:00",
+   "teamCode": "BKN",
+   "teamName": "Brooklyn Nets",
+   "type": "removed",
+   "playerName": "Terance Mann",
+   "position": "G",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-12T01:55:55.607520+00:00",
+   "teamCode": "BKN",
+   "teamName": "Brooklyn Nets",
+   "type": "removed",
+   "playerName": "Michael Porter Jr.",
+   "position": "F",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-12T01:55:55.607513+00:00",
+   "teamCode": "BKN",
+   "teamName": "Brooklyn Nets",
+   "type": "added",
+   "playerName": "Trey Murphy III",
+   "position": "F",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-12T01:55:55.607496+00:00",
+   "teamCode": "BKN",
+   "teamName": "Brooklyn Nets",
+   "type": "added",
+   "playerName": "Jordan Poole",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
   {
    "timestamp": "2026-12-09T23:43:31.608471+00:00",
    "teamCode": "WSH",
