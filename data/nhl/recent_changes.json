@@ -1,10 +1,76 @@
 {
  "league": "nhl",
- "generatedAt": "2026-12-12T01:45:25.428389+00:00",
+ "generatedAt": "2026-12-13T00:23:56.995052+00:00",
  "windowDays": 14,
- "inWindow": 127,
+ "inWindow": 126,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-13T00:23:53.262380+00:00",
+   "teamCode": "TOR",
+   "teamName": "Toronto Maple Leafs",
+   "type": "added",
+   "playerName": "Ben Danford",
+   "position": "D",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-13T00:23:50.655856+00:00",
+   "teamCode": "SEA",
+   "teamName": "Seattle Kraken",
+   "type": "removed",
+   "playerName": "Ville Ottavainen",
+   "position": "D",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-13T00:23:50.655852+00:00",
+   "teamCode": "SEA",
+   "teamName": "Seattle Kraken",
+   "type": "removed",
+   "playerName": "Nikke Kokko",
+   "position": "G",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-13T00:23:44.606143+00:00",
+   "teamCode": "MIN",
+   "teamName": "Minnesota Wild",
+   "type": "added",
+   "playerName": "Tyler Pitlick",
+   "position": "C",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-13T00:23:41.927038+00:00",
+   "teamCode": "DET",
+   "teamName": "Detroit Red Wings",
+   "type": "added",
+   "playerName": "Michal Postava",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-13T00:23:36.783836+00:00",
+   "teamCode": "BOS",
+   "teamName": "Boston Bruins",
+   "type": "added",
+   "playerName": "Jordan Harris",
+   "position": "D",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
   {
    "timestamp": "2026-12-12T01:45:21.530986+00:00",
    "teamCode": "TBL",
@@ -1321,83 +1387,6 @@
    "type": "removed",
    "playerName": "Gavin Brindley",
    "position": "C",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-11-28T17:04:31.976058+00:00",
-   "teamCode": "VAN",
-   "teamName": "Vancouver Canucks",
-   "type": "added",
-   "playerName": "Chase Wouters",
-   "position": "C",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-11-28T17:04:30.179616+00:00",
-   "teamCode": "TBL",
-   "teamName": "Tampa Bay Lightning",
-   "type": "added",
-   "playerName": "Lucas Mercuri",
-   "position": "C",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-11-28T17:04:28.264065+00:00",
-   "teamCode": "SEA",
-   "teamName": "Seattle Kraken",
-   "type": "added",
-   "playerName": "Nikke Kokko",
-   "position": "G",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-11-28T17:04:20.698114+00:00",
-   "teamCode": "DET",
-   "teamName": "Detroit Red Wings",
-   "type": "removed",
-   "playerName": "Jacob Bernard-Docker",
-   "position": "D",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-11-28T17:04:20.698099+00:00",
-   "teamCode": "DET",
-   "teamName": "Detroit Red Wings",
-   "type": "added",
-   "playerName": "Jacob Bryson",
-   "position": "D",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-11-28T17:04:18.983193+00:00",
-   "teamCode": "COL",
-   "teamName": "Colorado Avalanche",
-   "type": "added",
-   "playerName": "Trent Miner",
-   "position": "G",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-11-28T17:04:15.459440+00:00",
-   "teamCode": "ANA",
-   "teamName": "Anaheim Ducks",
-   "type": "removed",
-   "playerName": "Nico Myatovic",
-   "position": "L",
    "oldValue": "ACTIVE",
    "newValue": "",
    "severity": "medium"

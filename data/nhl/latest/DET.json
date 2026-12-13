@@ -3,7 +3,7 @@
   "team": "Detroit Red Wings",
   "source": "NHL Web API",
   "url": "https://api-web.nhle.com/v1/roster/DET/current",
-  "checkedAt": "2026-12-12T01:45:12.148547+00:00",
+  "checkedAt": "2026-12-13T00:23:41.926680+00:00",
   "players": [
     {
       "name": "Albert Johansson",
@@ -128,6 +128,13 @@
       "name": "Michael Rasmussen",
       "position": "C",
       "number": "27",
+      "status": "ACTIVE",
+      "source": "NHL Web API"
+    },
+    {
+      "name": "Michal Postava",
+      "position": "G",
+      "number": "35",
       "status": "ACTIVE",
       "source": "NHL Web API"
     },
