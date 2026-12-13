@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T04:52:13Z",
+ "generatedAt": "2026-12-13T22:11:28Z",
  "leagues": [
   "NBA",
   "NFL"
@@ -1078,140 +1078,37 @@
     }
    ]
   },
-  "nfl:401873110": {
-   "league": "NFL",
-   "eventId": "401873110",
-   "date": "2026-12-13",
-   "away": "ATL",
-   "home": "CLE",
-   "nflGameId": "ac208bad-4feb-11f1-abca-2c54536568a9",
-   "gameCenterUrl": "https://www.nfl.com/games/falcons-at-browns-2026-reg-14",
-   "season": 2026,
-   "stage": "REG",
-   "week": 14,
-   "slug": "falcons-at-browns-2026-reg-14",
-   "identitySource": "schedule",
-   "status": "not_applicable"
-  },
-  "nfl:401873111": {
-   "league": "NFL",
-   "eventId": "401873111",
-   "date": "2026-12-13",
-   "away": "CHI",
-   "home": "MIA",
-   "nflGameId": "ac2091af-4feb-11f1-abca-2c54536568a9",
-   "gameCenterUrl": "https://www.nfl.com/games/bears-at-dolphins-2026-reg-14",
-   "season": 2026,
-   "stage": "REG",
-   "week": 14,
-   "slug": "bears-at-dolphins-2026-reg-14",
-   "identitySource": "schedule",
-   "status": "not_applicable"
-  },
-  "nfl:401873112": {
-   "league": "NFL",
-   "eventId": "401873112",
-   "date": "2026-12-13",
+  "401910096": {
+   "league": "NBA",
+   "eventId": "401910096",
+   "date": "2026-12-12",
    "away": "DEN",
-   "home": "NYJ",
-   "nflGameId": "ac2094c8-4feb-11f1-abca-2c54536568a9",
-   "gameCenterUrl": "https://www.nfl.com/games/broncos-at-jets-2026-reg-14",
-   "season": 2026,
-   "stage": "REG",
-   "week": 14,
-   "slug": "broncos-at-jets-2026-reg-14",
-   "identitySource": "schedule",
-   "status": "not_applicable"
+   "home": "UTA",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-13T22:10:59Z",
+   "history": [
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "not_matched"
+    }
+   ]
   },
-  "nfl:401873113": {
-   "league": "NFL",
-   "eventId": "401873113",
-   "date": "2026-12-13",
-   "away": "HOU",
-   "home": "WSH",
-   "nflGameId": "ac4122e2-4feb-11f1-abca-2c54536568a9",
-   "gameCenterUrl": "https://www.nfl.com/games/texans-at-commanders-2026-reg-14",
-   "season": 2026,
-   "stage": "REG",
-   "week": 14,
-   "slug": "texans-at-commanders-2026-reg-14",
-   "identitySource": "schedule",
-   "status": "not_applicable"
-  },
-  "nfl:401873114": {
-   "league": "NFL",
-   "eventId": "401873114",
-   "date": "2026-12-13",
-   "away": "IND",
-   "home": "PHI",
-   "nflGameId": "ac411814-4feb-11f1-abca-2c54536568a9",
-   "gameCenterUrl": "https://www.nfl.com/games/colts-at-eagles-2026-reg-14",
-   "season": 2026,
-   "stage": "REG",
-   "week": 14,
-   "slug": "colts-at-eagles-2026-reg-14",
-   "identitySource": "schedule",
-   "status": "not_applicable"
-  },
-  "nfl:401873115": {
-   "league": "NFL",
-   "eventId": "401873115",
-   "date": "2026-12-13",
-   "away": "NO",
-   "home": "CAR",
-   "nflGameId": "ac208883-4feb-11f1-abca-2c54536568a9",
-   "gameCenterUrl": "https://www.nfl.com/games/saints-at-panthers-2026-reg-14",
-   "season": 2026,
-   "stage": "REG",
-   "week": 14,
-   "slug": "saints-at-panthers-2026-reg-14",
-   "identitySource": "schedule",
-   "status": "not_applicable"
-  },
-  "nfl:401873116": {
-   "league": "NFL",
-   "eventId": "401873116",
-   "date": "2026-12-13",
-   "away": "TB",
-   "home": "BAL",
-   "nflGameId": "ac208548-4feb-11f1-abca-2c54536568a9",
-   "gameCenterUrl": "https://www.nfl.com/games/buccaneers-at-ravens-2026-reg-14",
-   "season": 2026,
-   "stage": "REG",
-   "week": 14,
-   "slug": "buccaneers-at-ravens-2026-reg-14",
-   "identitySource": "schedule",
-   "status": "not_applicable"
-  },
-  "nfl:401873117": {
-   "league": "NFL",
-   "eventId": "401873117",
-   "date": "2026-12-13",
-   "away": "TEN",
-   "home": "DET",
-   "nflGameId": "ac208ebc-4feb-11f1-abca-2c54536568a9",
-   "gameCenterUrl": "https://www.nfl.com/games/titans-at-lions-2026-reg-14",
-   "season": 2026,
-   "stage": "REG",
-   "week": 14,
-   "slug": "titans-at-lions-2026-reg-14",
-   "identitySource": "schedule",
-   "status": "not_applicable"
-  },
-  "nfl:401873119": {
-   "league": "NFL",
-   "eventId": "401873119",
-   "date": "2026-12-13",
-   "away": "KC",
-   "home": "CIN",
-   "nflGameId": "ac412c64-4feb-11f1-abca-2c54536568a9",
-   "gameCenterUrl": "https://www.nfl.com/games/chiefs-at-bengals-2026-reg-14",
-   "season": 2026,
-   "stage": "REG",
-   "week": 14,
-   "slug": "chiefs-at-bengals-2026-reg-14",
-   "identitySource": "schedule",
-   "status": "not_applicable"
+  "401910097": {
+   "league": "NBA",
+   "eventId": "401910097",
+   "date": "2026-12-12",
+   "away": "ATL",
+   "home": "POR",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-13T22:10:59Z",
+   "history": [
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "not_matched"
+    }
+   ]
   },
   "nfl:401873118": {
    "league": "NFL",
@@ -1287,6 +1184,38 @@
    "slug": "steelers-at-jaguars-2026-reg-14",
    "identitySource": "schedule",
    "status": "not_applicable"
+  },
+  "nfl:official:ac208212-4feb-11f1-abca-2c54536568a9": {
+   "league": "NFL",
+   "eventId": null,
+   "date": "2026-12-10",
+   "away": "MIN",
+   "home": "NE",
+   "nflGameId": "ac208212-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/vikings-at-patriots-2026-reg-14",
+   "season": 2026,
+   "stage": "REG",
+   "week": 14,
+   "slug": "vikings-at-patriots-2026-reg-14",
+   "identitySource": "schedule",
+   "status": "available",
+   "firstFinalAt": "2026-12-13T04:52:10Z",
+   "attempts": 1,
+   "history": [
+    {
+     "at": "2026-12-13T04:52:10Z",
+     "event": "identity_confirmed"
+    },
+    {
+     "at": "2026-12-13T04:52:10Z",
+     "event": "available"
+    }
+   ],
+   "firstLookupAt": "2026-12-13T04:52:10Z",
+   "lastCheckedAt": "2026-12-13T04:52:10Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1796988263/gamecenter/ac208212-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-13T04:52:10Z",
+   "gameBookLastModified": "2026-12-11T11:24:25Z"
   },
   "nfl:401873108": {
    "league": "NFL",
@@ -4135,37 +4064,338 @@
    "resolvedAt": "2026-12-11T15:42:44Z",
    "gameBookLastModified": "2026-12-11T11:24:25Z"
   },
-  "nfl:official:ac208212-4feb-11f1-abca-2c54536568a9": {
+  "nfl:401873110": {
    "league": "NFL",
-   "eventId": null,
-   "date": "2026-12-10",
-   "away": "MIN",
-   "home": "NE",
-   "nflGameId": "ac208212-4feb-11f1-abca-2c54536568a9",
-   "gameCenterUrl": "https://www.nfl.com/games/vikings-at-patriots-2026-reg-14",
+   "eventId": "401873110",
+   "date": "2026-12-13",
+   "away": "ATL",
+   "home": "CLE",
+   "nflGameId": "ac208bad-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/falcons-at-browns-2026-reg-14",
    "season": 2026,
    "stage": "REG",
    "week": 14,
-   "slug": "vikings-at-patriots-2026-reg-14",
+   "slug": "falcons-at-browns-2026-reg-14",
    "identitySource": "schedule",
    "status": "available",
-   "firstFinalAt": "2026-12-13T04:52:10Z",
-   "attempts": 1,
+   "finalDetectedAt": "2026-12-13T22:10:59Z",
    "history": [
     {
-     "at": "2026-12-13T04:52:10Z",
+     "at": "2026-12-13T22:10:59Z",
+     "event": "final_detected"
+    },
+    {
+     "at": "2026-12-13T22:10:59Z",
      "event": "identity_confirmed"
     },
     {
-     "at": "2026-12-13T04:52:10Z",
+     "at": "2026-12-13T22:10:59Z",
      "event": "available"
     }
    ],
-   "firstLookupAt": "2026-12-13T04:52:10Z",
-   "lastCheckedAt": "2026-12-13T04:52:10Z",
-   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1796988263/gamecenter/ac208212-4feb-11f1-abca-2c54536568a9.pdf",
-   "resolvedAt": "2026-12-13T04:52:10Z",
-   "gameBookLastModified": "2026-12-11T11:24:25Z"
+   "firstFinalAt": "2026-12-13T22:10:59Z",
+   "attempts": 1,
+   "firstLookupAt": "2026-12-13T22:10:59Z",
+   "lastCheckedAt": "2026-12-13T22:10:59Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797196125/gamecenter/ac208bad-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-13T22:10:59Z",
+   "gameBookLastModified": "2026-12-13T21:08:46Z"
+  },
+  "nfl:401873111": {
+   "league": "NFL",
+   "eventId": "401873111",
+   "date": "2026-12-13",
+   "away": "CHI",
+   "home": "MIA",
+   "nflGameId": "ac2091af-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/bears-at-dolphins-2026-reg-14",
+   "season": 2026,
+   "stage": "REG",
+   "week": 14,
+   "slug": "bears-at-dolphins-2026-reg-14",
+   "identitySource": "schedule",
+   "status": "available",
+   "finalDetectedAt": "2026-12-13T22:10:59Z",
+   "history": [
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "final_detected"
+    },
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "identity_confirmed"
+    },
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "available"
+    }
+   ],
+   "firstFinalAt": "2026-12-13T22:10:59Z",
+   "attempts": 1,
+   "firstLookupAt": "2026-12-13T22:10:59Z",
+   "lastCheckedAt": "2026-12-13T22:10:59Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797196726/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-13T22:10:59Z",
+   "gameBookLastModified": "2026-12-13T21:18:47Z"
+  },
+  "nfl:401873112": {
+   "league": "NFL",
+   "eventId": "401873112",
+   "date": "2026-12-13",
+   "away": "DEN",
+   "home": "NYJ",
+   "nflGameId": "ac2094c8-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/broncos-at-jets-2026-reg-14",
+   "season": 2026,
+   "stage": "REG",
+   "week": 14,
+   "slug": "broncos-at-jets-2026-reg-14",
+   "identitySource": "schedule",
+   "status": "available",
+   "finalDetectedAt": "2026-12-13T22:10:59Z",
+   "history": [
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "final_detected"
+    },
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "identity_confirmed"
+    },
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "available"
+    }
+   ],
+   "firstFinalAt": "2026-12-13T22:10:59Z",
+   "attempts": 1,
+   "firstLookupAt": "2026-12-13T22:10:59Z",
+   "lastCheckedAt": "2026-12-13T22:10:59Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797197386/gamecenter/ac2094c8-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-13T22:10:59Z",
+   "gameBookLastModified": "2026-12-13T21:29:47Z"
+  },
+  "nfl:401873113": {
+   "league": "NFL",
+   "eventId": "401873113",
+   "date": "2026-12-13",
+   "away": "HOU",
+   "home": "WSH",
+   "nflGameId": "ac4122e2-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/texans-at-commanders-2026-reg-14",
+   "season": 2026,
+   "stage": "REG",
+   "week": 14,
+   "slug": "texans-at-commanders-2026-reg-14",
+   "identitySource": "schedule",
+   "status": "available",
+   "finalDetectedAt": "2026-12-13T22:10:59Z",
+   "history": [
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "final_detected"
+    },
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "identity_confirmed"
+    },
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "available"
+    }
+   ],
+   "firstFinalAt": "2026-12-13T22:10:59Z",
+   "attempts": 1,
+   "firstLookupAt": "2026-12-13T22:10:59Z",
+   "lastCheckedAt": "2026-12-13T22:10:59Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797196485/gamecenter/ac4122e2-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-13T22:10:59Z",
+   "gameBookLastModified": "2026-12-13T21:14:46Z"
+  },
+  "nfl:401873114": {
+   "league": "NFL",
+   "eventId": "401873114",
+   "date": "2026-12-13",
+   "away": "IND",
+   "home": "PHI",
+   "nflGameId": "ac411814-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/colts-at-eagles-2026-reg-14",
+   "season": 2026,
+   "stage": "REG",
+   "week": 14,
+   "slug": "colts-at-eagles-2026-reg-14",
+   "identitySource": "schedule",
+   "status": "available",
+   "finalDetectedAt": "2026-12-13T22:10:59Z",
+   "history": [
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "final_detected"
+    },
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "identity_confirmed"
+    },
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "available"
+    }
+   ],
+   "firstFinalAt": "2026-12-13T22:10:59Z",
+   "attempts": 1,
+   "firstLookupAt": "2026-12-13T22:10:59Z",
+   "lastCheckedAt": "2026-12-13T22:10:59Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797195525/gamecenter/ac411814-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-13T22:10:59Z",
+   "gameBookLastModified": "2026-12-13T20:58:46Z"
+  },
+  "nfl:401873115": {
+   "league": "NFL",
+   "eventId": "401873115",
+   "date": "2026-12-13",
+   "away": "NO",
+   "home": "CAR",
+   "nflGameId": "ac208883-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/saints-at-panthers-2026-reg-14",
+   "season": 2026,
+   "stage": "REG",
+   "week": 14,
+   "slug": "saints-at-panthers-2026-reg-14",
+   "identitySource": "schedule",
+   "status": "available",
+   "finalDetectedAt": "2026-12-13T22:10:59Z",
+   "history": [
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "final_detected"
+    },
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "identity_confirmed"
+    },
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "available"
+    }
+   ],
+   "firstFinalAt": "2026-12-13T22:10:59Z",
+   "attempts": 1,
+   "firstLookupAt": "2026-12-13T22:10:59Z",
+   "lastCheckedAt": "2026-12-13T22:10:59Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797196785/gamecenter/ac208883-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-13T22:10:59Z",
+   "gameBookLastModified": "2026-12-13T21:19:46Z"
+  },
+  "nfl:401873116": {
+   "league": "NFL",
+   "eventId": "401873116",
+   "date": "2026-12-13",
+   "away": "TB",
+   "home": "BAL",
+   "nflGameId": "ac208548-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/buccaneers-at-ravens-2026-reg-14",
+   "season": 2026,
+   "stage": "REG",
+   "week": 14,
+   "slug": "buccaneers-at-ravens-2026-reg-14",
+   "identitySource": "schedule",
+   "status": "available",
+   "finalDetectedAt": "2026-12-13T22:10:59Z",
+   "history": [
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "final_detected"
+    },
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "identity_confirmed"
+    },
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "available"
+    }
+   ],
+   "firstFinalAt": "2026-12-13T22:10:59Z",
+   "attempts": 1,
+   "firstLookupAt": "2026-12-13T22:10:59Z",
+   "lastCheckedAt": "2026-12-13T22:10:59Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797197385/gamecenter/ac208548-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-13T22:10:59Z",
+   "gameBookLastModified": "2026-12-13T21:29:47Z"
+  },
+  "nfl:401873117": {
+   "league": "NFL",
+   "eventId": "401873117",
+   "date": "2026-12-13",
+   "away": "TEN",
+   "home": "DET",
+   "nflGameId": "ac208ebc-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/titans-at-lions-2026-reg-14",
+   "season": 2026,
+   "stage": "REG",
+   "week": 14,
+   "slug": "titans-at-lions-2026-reg-14",
+   "identitySource": "schedule",
+   "status": "available",
+   "finalDetectedAt": "2026-12-13T22:10:59Z",
+   "history": [
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "final_detected"
+    },
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "identity_confirmed"
+    },
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "available"
+    }
+   ],
+   "firstFinalAt": "2026-12-13T22:10:59Z",
+   "attempts": 1,
+   "firstLookupAt": "2026-12-13T22:10:59Z",
+   "lastCheckedAt": "2026-12-13T22:10:59Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797197064/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-13T22:10:59Z",
+   "gameBookLastModified": "2026-12-13T21:24:26Z"
+  },
+  "nfl:401873119": {
+   "league": "NFL",
+   "eventId": "401873119",
+   "date": "2026-12-13",
+   "away": "KC",
+   "home": "CIN",
+   "nflGameId": "ac412c64-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/chiefs-at-bengals-2026-reg-14",
+   "season": 2026,
+   "stage": "REG",
+   "week": 14,
+   "slug": "chiefs-at-bengals-2026-reg-14",
+   "identitySource": "schedule",
+   "status": "available",
+   "finalDetectedAt": "2026-12-13T22:10:59Z",
+   "history": [
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "final_detected"
+    },
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "identity_confirmed"
+    },
+    {
+     "at": "2026-12-13T22:10:59Z",
+     "event": "available"
+    }
+   ],
+   "firstFinalAt": "2026-12-13T22:10:59Z",
+   "attempts": 1,
+   "firstLookupAt": "2026-12-13T22:10:59Z",
+   "lastCheckedAt": "2026-12-13T22:10:59Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797196606/gamecenter/ac412c64-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-13T22:10:59Z",
+   "gameBookLastModified": "2026-12-13T21:16:47Z"
   }
  }
 }

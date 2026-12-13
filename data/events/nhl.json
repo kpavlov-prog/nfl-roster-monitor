@@ -10,71 +10,71 @@
  "dates": {
   "20261211": {
    "status": "ok",
-   "checkedAt": "2026-12-13T04:51:25Z",
-   "lastSuccessAt": "2026-12-13T04:51:25Z",
+   "checkedAt": "2026-12-13T22:10:13Z",
+   "lastSuccessAt": "2026-12-13T22:10:13Z",
    "events": 4,
    "skipped": 0
   },
   "20261212": {
    "status": "ok",
-   "checkedAt": "2026-12-13T04:51:25Z",
-   "lastSuccessAt": "2026-12-13T04:51:25Z",
+   "checkedAt": "2026-12-13T22:10:13Z",
+   "lastSuccessAt": "2026-12-13T22:10:13Z",
    "events": 13,
    "skipped": 0
   },
   "20261213": {
    "status": "ok",
-   "checkedAt": "2026-12-13T04:51:25Z",
-   "lastSuccessAt": "2026-12-13T04:51:25Z",
+   "checkedAt": "2026-12-13T22:10:13Z",
+   "lastSuccessAt": "2026-12-13T22:10:13Z",
    "events": 4,
    "skipped": 0
   },
   "20261214": {
    "status": "ok",
-   "checkedAt": "2026-12-13T04:51:25Z",
-   "lastSuccessAt": "2026-12-13T04:51:25Z",
+   "checkedAt": "2026-12-13T22:10:13Z",
+   "lastSuccessAt": "2026-12-13T22:10:13Z",
    "events": 5,
    "skipped": 0
   },
   "20261215": {
    "status": "ok",
-   "checkedAt": "2026-12-13T04:51:25Z",
-   "lastSuccessAt": "2026-12-13T04:51:25Z",
+   "checkedAt": "2026-12-13T22:10:13Z",
+   "lastSuccessAt": "2026-12-13T22:10:13Z",
    "events": 11,
    "skipped": 0
   },
   "20261216": {
    "status": "ok",
-   "checkedAt": "2026-12-13T04:51:25Z",
-   "lastSuccessAt": "2026-12-13T04:51:25Z",
+   "checkedAt": "2026-12-13T22:10:13Z",
+   "lastSuccessAt": "2026-12-13T22:10:13Z",
    "events": 4,
    "skipped": 0
   },
   "20261217": {
    "status": "ok",
-   "checkedAt": "2026-12-13T04:51:25Z",
-   "lastSuccessAt": "2026-12-13T04:51:25Z",
+   "checkedAt": "2026-12-13T22:10:13Z",
+   "lastSuccessAt": "2026-12-13T22:10:13Z",
    "events": 8,
    "skipped": 0
   },
   "20261218": {
    "status": "ok",
-   "checkedAt": "2026-12-13T04:51:25Z",
-   "lastSuccessAt": "2026-12-13T04:51:25Z",
+   "checkedAt": "2026-12-13T22:10:13Z",
+   "lastSuccessAt": "2026-12-13T22:10:13Z",
    "events": 8,
    "skipped": 0
   },
   "20261219": {
    "status": "ok",
-   "checkedAt": "2026-12-13T04:51:25Z",
-   "lastSuccessAt": "2026-12-13T04:51:25Z",
+   "checkedAt": "2026-12-13T22:10:13Z",
+   "lastSuccessAt": "2026-12-13T22:10:13Z",
    "events": 9,
    "skipped": 0
   },
   "20261220": {
    "status": "ok",
-   "checkedAt": "2026-12-13T04:51:25Z",
-   "lastSuccessAt": "2026-12-13T04:51:25Z",
+   "checkedAt": "2026-12-13T22:10:13Z",
+   "lastSuccessAt": "2026-12-13T22:10:13Z",
    "events": 9,
    "skipped": 0
   }
@@ -1114,28 +1114,35 @@
    "venue": "crypto.com Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_END_PERIOD",
-    "detail": "End of 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
     "home": 2,
-    "away": 2
+    "away": 3
    },
    "gameState": {
-    "period": 2,
-    "clock": "0:00",
-    "display": "End of 2nd"
+    "period": 3,
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nhl/game/_/gameId/401892920/canucks-kings",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-13T04:51:25Z",
+   "updatedAt": "2026-12-13T22:10:13Z",
    "officialLinks": {
     "nhl": {
      "gameId": "2026020525",
@@ -1174,28 +1181,35 @@
    "venue": "Climate Pledge Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_END_PERIOD",
-    "detail": "End of 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final/OT",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
     "home": 2,
-    "away": 1
+    "away": 3
    },
    "gameState": {
-    "period": 2,
-    "clock": "0:00",
-    "display": "End of 2nd"
+    "period": 4,
+    "clock": null,
+    "display": "Final/OT"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nhl/game/_/gameId/401892921/predators-kraken",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-13T04:51:25Z",
+   "updatedAt": "2026-12-13T22:10:13Z",
    "officialLinks": {
     "nhl": {
      "gameId": "2026020526",
@@ -1234,22 +1248,22 @@
    "venue": "Lenovo Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/13 - 1:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 4,
+    "away": 1
    },
    "gameState": {
-    "period": null,
+    "period": 3,
     "clock": null,
-    "display": "12/13 - 1:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -1262,7 +1276,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-07T15:55:17Z",
+   "updatedAt": "2026-12-13T22:10:13Z",
    "officialLinks": {
     "nhl": {
      "gameId": "2026020527",
@@ -5084,5 +5098,5 @@
    }
   }
  ],
- "generatedAt": "2026-12-13T04:51:25Z"
+ "generatedAt": "2026-12-13T22:10:13Z"
 }
