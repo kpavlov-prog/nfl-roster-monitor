@@ -1,5 +1,77 @@
 [
   {
+    "timestamp": "2026-12-16T19:02:55.185618+00:00",
+    "teamCode": "BUF",
+    "teamName": "Buffalo Sabres",
+    "type": "number changed",
+    "playerName": "Braden Schneider",
+    "position": "D",
+    "oldValue": "",
+    "newValue": "4",
+    "source": "NHL Web API",
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-16T19:02:58.059186+00:00",
+    "teamCode": "COL",
+    "teamName": "Colorado Avalanche",
+    "type": "added",
+    "playerName": "Matthew DiMarsico",
+    "position": "C",
+    "oldValue": "",
+    "newValue": "ACTIVE",
+    "source": "NHL Web API",
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-16T19:03:01.177478+00:00",
+    "teamCode": "EDM",
+    "teamName": "Edmonton Oilers",
+    "type": "added",
+    "playerName": "Matt Savoie",
+    "position": "C",
+    "oldValue": "",
+    "newValue": "ACTIVE",
+    "source": "NHL Web API",
+    "severity": "low"
+  },
+  {
+    "timestamp": "2026-12-16T19:03:01.177491+00:00",
+    "teamCode": "EDM",
+    "teamName": "Edmonton Oilers",
+    "type": "removed",
+    "playerName": "Alec Regula",
+    "position": "D",
+    "oldValue": "ACTIVE",
+    "newValue": "",
+    "source": "NHL Web API",
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-16T19:03:12.071257+00:00",
+    "teamCode": "TBL",
+    "teamName": "Tampa Bay Lightning",
+    "type": "removed",
+    "playerName": "Jakob Pelletier",
+    "position": "L",
+    "oldValue": "ACTIVE",
+    "newValue": "",
+    "source": "NHL Web API",
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-16T19:03:12.071264+00:00",
+    "teamCode": "TBL",
+    "teamName": "Tampa Bay Lightning",
+    "type": "removed",
+    "playerName": "Nick Abruzzese",
+    "position": "C",
+    "oldValue": "ACTIVE",
+    "newValue": "",
+    "source": "NHL Web API",
+    "severity": "medium"
+  },
+  {
     "timestamp": "2026-12-16T03:50:55.338510+00:00",
     "teamCode": "CGY",
     "teamName": "Calgary Flames",

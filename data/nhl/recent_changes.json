@@ -1,10 +1,76 @@
 {
  "league": "nhl",
- "generatedAt": "2026-12-16T03:51:15.583449+00:00",
+ "generatedAt": "2026-12-16T19:03:17.082807+00:00",
  "windowDays": 14,
- "inWindow": 138,
+ "inWindow": 139,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-16T19:03:12.071264+00:00",
+   "teamCode": "TBL",
+   "teamName": "Tampa Bay Lightning",
+   "type": "removed",
+   "playerName": "Nick Abruzzese",
+   "position": "C",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-16T19:03:12.071257+00:00",
+   "teamCode": "TBL",
+   "teamName": "Tampa Bay Lightning",
+   "type": "removed",
+   "playerName": "Jakob Pelletier",
+   "position": "L",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-16T19:03:01.177491+00:00",
+   "teamCode": "EDM",
+   "teamName": "Edmonton Oilers",
+   "type": "removed",
+   "playerName": "Alec Regula",
+   "position": "D",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-16T19:03:01.177478+00:00",
+   "teamCode": "EDM",
+   "teamName": "Edmonton Oilers",
+   "type": "added",
+   "playerName": "Matt Savoie",
+   "position": "C",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-16T19:02:58.059186+00:00",
+   "teamCode": "COL",
+   "teamName": "Colorado Avalanche",
+   "type": "added",
+   "playerName": "Matthew DiMarsico",
+   "position": "C",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-16T19:02:55.185618+00:00",
+   "teamCode": "BUF",
+   "teamName": "Buffalo Sabres",
+   "type": "number changed",
+   "playerName": "Braden Schneider",
+   "position": "D",
+   "oldValue": "",
+   "newValue": "4",
+   "severity": "low"
+  },
   {
    "timestamp": "2026-12-16T03:51:13.593846+00:00",
    "teamCode": "VGK",
@@ -1467,61 +1533,6 @@
    "oldValue": "ACTIVE",
    "newValue": "",
    "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-02T05:59:56.423229+00:00",
-   "teamCode": "TOR",
-   "teamName": "Toronto Maple Leafs",
-   "type": "removed",
-   "playerName": "Cole McWard",
-   "position": "D",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-02T05:59:56.423227+00:00",
-   "teamCode": "TOR",
-   "teamName": "Toronto Maple Leafs",
-   "type": "removed",
-   "playerName": "Brendan Brisson",
-   "position": "C",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-02T05:59:56.423218+00:00",
-   "teamCode": "TOR",
-   "teamName": "Toronto Maple Leafs",
-   "type": "removed",
-   "playerName": "Artur Akhtyamov",
-   "position": "G",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-02T05:59:54.233395+00:00",
-   "teamCode": "SEA",
-   "teamName": "Seattle Kraken",
-   "type": "added",
-   "playerName": "Jani Nyman",
-   "position": "R",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-02T05:59:54.233389+00:00",
-   "teamCode": "SEA",
-   "teamName": "Seattle Kraken",
-   "type": "added",
-   "playerName": "Jagger Firkus",
-   "position": "R",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
   }
  ]
 }
