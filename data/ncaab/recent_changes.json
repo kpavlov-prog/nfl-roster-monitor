@@ -1,10 +1,22 @@
 {
  "league": "ncaab",
- "generatedAt": "2026-12-16T19:37:30.058237+00:00",
+ "generatedAt": "2026-12-17T16:00:24.987108+00:00",
  "windowDays": 14,
- "inWindow": 27,
+ "inWindow": 24,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-17T15:58:52.368990+00:00",
+   "teamCode": "MASS",
+   "teamName": "Massachusetts Minutemen",
+   "type": "added",
+   "playerName": "Christian Martin",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low",
+   "providerPlayerId": "5459577"
+  },
   {
    "timestamp": "2026-12-13T01:26:52.093614+00:00",
    "teamCode": "TXSO",
@@ -280,54 +292,6 @@
    "newValue": "ACTIVE",
    "severity": "low",
    "providerPlayerId": "5108046"
-  },
-  {
-   "timestamp": "2026-12-03T11:57:22.578850+00:00",
-   "teamCode": "UNCA",
-   "teamName": "UNC Asheville Bulldogs",
-   "type": "added",
-   "playerName": "Jaylon Johnson",
-   "position": "G",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low",
-   "providerPlayerId": "5242992"
-  },
-  {
-   "timestamp": "2026-12-03T11:57:10.285719+00:00",
-   "teamCode": "TAR",
-   "teamName": "Tarleton State Texans",
-   "type": "removed",
-   "playerName": "Trey Harris",
-   "position": "G",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium",
-   "providerPlayerId": "4896921"
-  },
-  {
-   "timestamp": "2026-12-03T11:57:10.285711+00:00",
-   "teamCode": "TAR",
-   "teamName": "Tarleton State Texans",
-   "type": "added",
-   "playerName": "Trey Harris III",
-   "position": "G",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low",
-   "providerPlayerId": "4896921"
-  },
-  {
-   "timestamp": "2026-12-03T11:56:26.102595+00:00",
-   "teamCode": "MINN",
-   "teamName": "Minnesota Golden Gophers",
-   "type": "added",
-   "playerName": "Cade Tyson",
-   "position": "G",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low",
-   "providerPlayerId": "5107970"
   }
  ]
 }
