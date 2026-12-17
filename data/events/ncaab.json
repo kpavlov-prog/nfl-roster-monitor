@@ -10,71 +10,71 @@
  "dates": {
   "20261215": {
    "status": "ok",
-   "checkedAt": "2026-12-17T13:42:04Z",
-   "lastSuccessAt": "2026-12-17T13:42:04Z",
+   "checkedAt": "2026-12-17T22:26:22Z",
+   "lastSuccessAt": "2026-12-17T22:26:22Z",
    "events": 45,
    "skipped": 0
   },
   "20261216": {
    "status": "ok",
-   "checkedAt": "2026-12-17T13:42:04Z",
-   "lastSuccessAt": "2026-12-17T13:42:04Z",
+   "checkedAt": "2026-12-17T22:26:22Z",
+   "lastSuccessAt": "2026-12-17T22:26:22Z",
    "events": 53,
    "skipped": 0
   },
   "20261217": {
    "status": "ok",
-   "checkedAt": "2026-12-17T13:42:04Z",
-   "lastSuccessAt": "2026-12-17T13:42:04Z",
+   "checkedAt": "2026-12-17T22:26:22Z",
+   "lastSuccessAt": "2026-12-17T22:26:22Z",
    "events": 18,
    "skipped": 0
   },
   "20261218": {
    "status": "ok",
-   "checkedAt": "2026-12-17T13:42:04Z",
-   "lastSuccessAt": "2026-12-17T13:42:04Z",
+   "checkedAt": "2026-12-17T22:26:22Z",
+   "lastSuccessAt": "2026-12-17T22:26:22Z",
    "events": 41,
    "skipped": 0
   },
   "20261219": {
    "status": "ok",
-   "checkedAt": "2026-12-17T13:42:04Z",
-   "lastSuccessAt": "2026-12-17T13:42:04Z",
+   "checkedAt": "2026-12-17T22:26:22Z",
+   "lastSuccessAt": "2026-12-17T22:26:22Z",
    "events": 89,
    "skipped": 0
   },
   "20261220": {
    "status": "ok",
-   "checkedAt": "2026-12-17T13:42:04Z",
-   "lastSuccessAt": "2026-12-17T13:42:04Z",
+   "checkedAt": "2026-12-17T22:26:22Z",
+   "lastSuccessAt": "2026-12-17T22:26:22Z",
    "events": 37,
    "skipped": 0
   },
   "20261221": {
    "status": "ok",
-   "checkedAt": "2026-12-17T13:42:04Z",
-   "lastSuccessAt": "2026-12-17T13:42:04Z",
+   "checkedAt": "2026-12-17T22:26:22Z",
+   "lastSuccessAt": "2026-12-17T22:26:22Z",
    "events": 63,
    "skipped": 0
   },
   "20261222": {
    "status": "ok",
-   "checkedAt": "2026-12-17T13:42:04Z",
-   "lastSuccessAt": "2026-12-17T13:42:04Z",
+   "checkedAt": "2026-12-17T22:26:22Z",
+   "lastSuccessAt": "2026-12-17T22:26:22Z",
    "events": 87,
    "skipped": 0
   },
   "20261223": {
    "status": "ok",
-   "checkedAt": "2026-12-17T13:42:04Z",
-   "lastSuccessAt": "2026-12-17T13:42:04Z",
+   "checkedAt": "2026-12-17T22:26:22Z",
+   "lastSuccessAt": "2026-12-17T22:26:22Z",
    "events": 10,
    "skipped": 0
   },
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-17T13:42:04Z",
-   "lastSuccessAt": "2026-12-17T13:42:04Z",
+   "checkedAt": "2026-12-17T22:26:22Z",
+   "lastSuccessAt": "2026-12-17T22:26:22Z",
    "events": 0,
    "skipped": 0
   }
@@ -5329,22 +5329,22 @@
    "venue": "James T. Morris Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/17 - 2:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 122,
+    "away": 61
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/17 - 2:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -5357,7 +5357,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-16T08:47:55Z"
+   "updatedAt": "2026-12-17T22:26:22Z"
   },
   {
    "eventId": "401922513",
@@ -5902,7 +5902,7 @@
     "code": "CHCC",
     "name": "Champion Christian Tigers",
     "shortName": "Champ Chrstn",
-    "logo": "",
+    "logo": "https://a.espncdn.com/guid/164047c4-a1ee-b5d0-74eb-5df0327cb7d5/logos/default.png",
     "rosterCode": null,
     "monitored": false
    },
@@ -5937,7 +5937,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-12T09:54:29Z"
+   "updatedAt": "2026-12-17T22:26:22Z"
   },
   {
    "eventId": "401924957",
@@ -6482,7 +6482,7 @@
     "code": "CHCC",
     "name": "Champion Christian Tigers",
     "shortName": "Champ Chrstn",
-    "logo": "",
+    "logo": "https://a.espncdn.com/guid/164047c4-a1ee-b5d0-74eb-5df0327cb7d5/logos/default.png",
     "rosterCode": null,
     "monitored": false
    },
@@ -6517,7 +6517,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-15T14:22:26Z"
+   "updatedAt": "2026-12-17T22:26:22Z"
   },
   {
    "eventId": "401911235",
@@ -11006,7 +11006,7 @@
     "code": "CHCC",
     "name": "Champion Christian Tigers",
     "shortName": "Champ Chrstn",
-    "logo": "",
+    "logo": "https://a.espncdn.com/guid/164047c4-a1ee-b5d0-74eb-5df0327cb7d5/logos/default.png",
     "rosterCode": null,
     "monitored": false
    },
@@ -11041,7 +11041,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-12T09:54:29Z"
+   "updatedAt": "2026-12-17T22:26:22Z"
   },
   {
    "eventId": "401909735",
@@ -25312,5 +25312,5 @@
    "updatedAt": "2026-12-16T08:47:55Z"
   }
  ],
- "generatedAt": "2026-12-17T13:42:04Z"
+ "generatedAt": "2026-12-17T22:26:22Z"
 }
