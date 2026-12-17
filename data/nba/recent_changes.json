@@ -1,10 +1,120 @@
 {
  "league": "nba",
- "generatedAt": "2026-12-16T19:09:43.271897+00:00",
+ "generatedAt": "2026-12-17T15:24:51.577414+00:00",
  "windowDays": 14,
- "inWindow": 25,
+ "inWindow": 31,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-17T15:24:40.889944+00:00",
+   "teamCode": "LAC",
+   "teamName": "LA Clippers",
+   "type": "removed",
+   "playerName": "Rui Hachimura",
+   "position": "F",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-17T15:24:40.889942+00:00",
+   "teamCode": "LAC",
+   "teamName": "LA Clippers",
+   "type": "removed",
+   "playerName": "Kris Dunn",
+   "position": "G",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-17T15:24:40.889939+00:00",
+   "teamCode": "LAC",
+   "teamName": "LA Clippers",
+   "type": "removed",
+   "playerName": "Derrick Jones Jr.",
+   "position": "F",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-17T15:24:40.889934+00:00",
+   "teamCode": "LAC",
+   "teamName": "LA Clippers",
+   "type": "added",
+   "playerName": "Zeke Nnaji",
+   "position": "F",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-17T15:24:40.889921+00:00",
+   "teamCode": "LAC",
+   "teamName": "LA Clippers",
+   "type": "added",
+   "playerName": "Aaron Gordon",
+   "position": "F",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-17T15:24:37.946750+00:00",
+   "teamCode": "DEN",
+   "teamName": "Denver Nuggets",
+   "type": "removed",
+   "playerName": "Zeke Nnaji",
+   "position": "F",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-17T15:24:37.946747+00:00",
+   "teamCode": "DEN",
+   "teamName": "Denver Nuggets",
+   "type": "removed",
+   "playerName": "Aaron Gordon",
+   "position": "F",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-17T15:24:37.946743+00:00",
+   "teamCode": "DEN",
+   "teamName": "Denver Nuggets",
+   "type": "added",
+   "playerName": "Rui Hachimura",
+   "position": "F",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-17T15:24:37.946739+00:00",
+   "teamCode": "DEN",
+   "teamName": "Denver Nuggets",
+   "type": "added",
+   "playerName": "Kris Dunn",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-17T15:24:37.946730+00:00",
+   "teamCode": "DEN",
+   "teamName": "Denver Nuggets",
+   "type": "added",
+   "playerName": "Derrick Jones Jr.",
+   "position": "F",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
   {
    "timestamp": "2026-12-16T03:57:52.159914+00:00",
    "teamCode": "PHX",
@@ -235,50 +345,6 @@
    "oldValue": "ACTIVE",
    "newValue": "",
    "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-03T10:42:28.818722+00:00",
-   "teamCode": "PHX",
-   "teamName": "Phoenix Suns",
-   "type": "removed",
-   "playerName": "Jalen Green",
-   "position": "G",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-03T10:42:28.818709+00:00",
-   "teamCode": "PHX",
-   "teamName": "Phoenix Suns",
-   "type": "added",
-   "playerName": "Dejounte Murray",
-   "position": "G",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-03T10:42:25.440162+00:00",
-   "teamCode": "NO",
-   "teamName": "New Orleans Pelicans",
-   "type": "removed",
-   "playerName": "Dejounte Murray",
-   "position": "G",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-03T10:42:25.440153+00:00",
-   "teamCode": "NO",
-   "teamName": "New Orleans Pelicans",
-   "type": "added",
-   "playerName": "Jalen Green",
-   "position": "G",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
   }
  ]
 }
