@@ -4,1301 +4,83 @@
  "sport": "basketball",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-12-15T00:00:00Z",
-  "toUTC": "2026-12-24T05:00:00Z"
+  "fromUTC": "2026-12-16T00:00:00Z",
+  "toUTC": "2026-12-25T05:00:00Z"
  },
  "dates": {
-  "20261214": {
-   "status": "ok",
-   "checkedAt": "2026-12-16T21:21:20Z",
-   "lastSuccessAt": "2026-12-16T21:21:20Z",
-   "events": 16,
-   "skipped": 0
-  },
   "20261215": {
    "status": "ok",
-   "checkedAt": "2026-12-16T21:21:20Z",
-   "lastSuccessAt": "2026-12-16T21:21:20Z",
+   "checkedAt": "2026-12-17T06:30:52Z",
+   "lastSuccessAt": "2026-12-17T06:30:52Z",
    "events": 45,
    "skipped": 0
   },
   "20261216": {
    "status": "ok",
-   "checkedAt": "2026-12-16T21:21:20Z",
-   "lastSuccessAt": "2026-12-16T21:21:20Z",
+   "checkedAt": "2026-12-17T06:30:52Z",
+   "lastSuccessAt": "2026-12-17T06:30:52Z",
    "events": 53,
    "skipped": 0
   },
   "20261217": {
    "status": "ok",
-   "checkedAt": "2026-12-16T21:21:20Z",
-   "lastSuccessAt": "2026-12-16T21:21:20Z",
+   "checkedAt": "2026-12-17T06:30:52Z",
+   "lastSuccessAt": "2026-12-17T06:30:52Z",
    "events": 18,
    "skipped": 0
   },
   "20261218": {
    "status": "ok",
-   "checkedAt": "2026-12-16T21:21:20Z",
-   "lastSuccessAt": "2026-12-16T21:21:20Z",
+   "checkedAt": "2026-12-17T06:30:52Z",
+   "lastSuccessAt": "2026-12-17T06:30:52Z",
    "events": 41,
    "skipped": 0
   },
   "20261219": {
    "status": "ok",
-   "checkedAt": "2026-12-16T21:21:20Z",
-   "lastSuccessAt": "2026-12-16T21:21:20Z",
+   "checkedAt": "2026-12-17T06:30:52Z",
+   "lastSuccessAt": "2026-12-17T06:30:52Z",
    "events": 89,
    "skipped": 0
   },
   "20261220": {
    "status": "ok",
-   "checkedAt": "2026-12-16T21:21:20Z",
-   "lastSuccessAt": "2026-12-16T21:21:20Z",
+   "checkedAt": "2026-12-17T06:30:52Z",
+   "lastSuccessAt": "2026-12-17T06:30:52Z",
    "events": 37,
    "skipped": 0
   },
   "20261221": {
    "status": "ok",
-   "checkedAt": "2026-12-16T21:21:20Z",
-   "lastSuccessAt": "2026-12-16T21:21:20Z",
+   "checkedAt": "2026-12-17T06:30:52Z",
+   "lastSuccessAt": "2026-12-17T06:30:52Z",
    "events": 63,
    "skipped": 0
   },
   "20261222": {
    "status": "ok",
-   "checkedAt": "2026-12-16T21:21:20Z",
-   "lastSuccessAt": "2026-12-16T21:21:20Z",
+   "checkedAt": "2026-12-17T06:30:52Z",
+   "lastSuccessAt": "2026-12-17T06:30:52Z",
    "events": 87,
    "skipped": 0
   },
   "20261223": {
    "status": "ok",
-   "checkedAt": "2026-12-16T21:21:20Z",
-   "lastSuccessAt": "2026-12-16T21:21:20Z",
+   "checkedAt": "2026-12-17T06:30:52Z",
+   "lastSuccessAt": "2026-12-17T06:30:52Z",
    "events": 10,
+   "skipped": 0
+  },
+  "20261224": {
+   "status": "ok",
+   "checkedAt": "2026-12-17T06:30:52Z",
+   "lastSuccessAt": "2026-12-17T06:30:52Z",
+   "events": 0,
    "skipped": 0
   }
  },
- "eventCount": 456,
+ "eventCount": 435,
  "events": [
-  {
-   "eventId": "401921750",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-15T00:00:00Z",
-   "espnDate": "20261214",
-   "homeTeam": {
-    "id": "2132",
-    "code": "CIN",
-    "name": "Cincinnati Bearcats",
-    "shortName": "Cincinnati",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png",
-    "rosterCode": "CIN",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "56",
-    "code": "STET",
-    "name": "Stetson Hatters",
-    "shortName": "Stetson",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/56.png",
-    "rosterCode": "STET",
-    "monitored": true
-   },
-   "venue": "Fifth Third Arena (OH)",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 89,
-    "away": 64
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921750/stetson-cincinnati",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-15T14:22:26Z"
-  },
-  {
-   "eventId": "401926737",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-15T00:00:00Z",
-   "espnDate": "20261214",
-   "homeTeam": {
-    "id": "2630",
-    "code": "UTM",
-    "name": "UT Martin Skyhawks",
-    "shortName": "UT Martin",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2630.png",
-    "rosterCode": "UTM",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2466",
-    "code": "NWST",
-    "name": "Northwestern State Demons",
-    "shortName": "N'Western St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2466.png",
-    "rosterCode": "NWST",
-    "monitored": true
-   },
-   "venue": "Kathleen and Tom Elam Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 65,
-    "away": 72
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926737/nwestern-st-ut-martin",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-15T14:22:26Z"
-  },
-  {
-   "eventId": "401926860",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-15T00:00:00Z",
-   "espnDate": "20261214",
-   "homeTeam": {
-    "id": "47",
-    "code": "HOW",
-    "name": "Howard Bison",
-    "shortName": "Howard",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/47.png",
-    "rosterCode": "HOW",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "119",
-    "code": "TOW",
-    "name": "Towson Tigers",
-    "shortName": "Towson",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/119.png",
-    "rosterCode": "TOW",
-    "monitored": true
-   },
-   "venue": "Burr Gymnasium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 49,
-    "away": 78
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926860/towson-howard",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-15T14:22:26Z"
-  },
-  {
-   "eventId": "401919036",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-15T00:30:00Z",
-   "espnDate": "20261214",
-   "homeTeam": {
-    "id": "2724",
-    "code": "WICH",
-    "name": "Wichita State Shockers",
-    "shortName": "Wichita St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2724.png",
-    "rosterCode": "WICH",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2096",
-    "code": "CAMR",
-    "name": "Cameron Aggies",
-    "shortName": "Cameron",
-    "logo": "https://a.espncdn.com/guid/82202073-0002-a3ba-570a-f0e2b941a1bc/logos/default.png",
-    "rosterCode": null,
-    "monitored": false
-   },
-   "venue": "Charles Koch Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 102,
-    "away": 65
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919036/cameron-wichita-st",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-15T14:22:26Z"
-  },
-  {
-   "eventId": "401920764",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-15T00:30:00Z",
-   "espnDate": "20261214",
-   "homeTeam": {
-    "id": "2057",
-    "code": "BEL",
-    "name": "Belmont Bruins",
-    "shortName": "Belmont",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2057.png",
-    "rosterCode": "BEL",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "232",
-    "code": "COFC",
-    "name": "Charleston Cougars",
-    "shortName": "Charleston",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/232.png",
-    "rosterCode": "COFC",
-    "monitored": true
-   },
-   "venue": "Curb Event Center Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 81,
-    "away": 74
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920764/charleston-belmont",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-15T14:22:26Z"
-  },
-  {
-   "eventId": "401929435",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-15T01:00:00Z",
-   "espnDate": "20261214",
-   "homeTeam": {
-    "id": "2571",
-    "code": "SDST",
-    "name": "South Dakota State Jackrabbits",
-    "shortName": "S Dakota St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2571.png",
-    "rosterCode": "SDST",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "63",
-    "code": "BVU",
-    "name": "Buena Vista Beavers",
-    "shortName": "Buena Vista",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/63.png",
-    "rosterCode": null,
-    "monitored": false
-   },
-   "venue": "First Bank & Trust Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 93,
-    "away": 39
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401929435/buena-vista-s-dakota-st",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-15T14:22:26Z"
-  },
-  {
-   "eventId": "401929443",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-15T01:00:00Z",
-   "espnDate": "20261214",
-   "homeTeam": {
-    "id": "2572",
-    "code": "USM",
-    "name": "Southern Miss Golden Eagles",
-    "shortName": "Southern Miss",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2572.png",
-    "rosterCode": "USM",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2657",
-    "code": "TUSK",
-    "name": "Tuskegee Golden Tigers",
-    "shortName": "Tuskegee",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2657.png",
-    "rosterCode": null,
-    "monitored": false
-   },
-   "venue": "Reed Green Coliseum",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 70,
-    "away": 43
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401929443/tuskegee-southern-miss",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-15T14:22:26Z"
-  },
-  {
-   "eventId": "401924924",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-15T01:30:00Z",
-   "espnDate": "20261214",
-   "homeTeam": {
-    "id": "2751",
-    "code": "WYO",
-    "name": "Wyoming Cowboys",
-    "shortName": "Wyoming",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png",
-    "rosterCode": "WYO",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2737",
-    "code": "WIN",
-    "name": "Winthrop Eagles",
-    "shortName": "Winthrop",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2737.png",
-    "rosterCode": "WIN",
-    "monitored": true
-   },
-   "venue": "Arena-Auditorium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 88,
-    "away": 79
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401924924/winthrop-wyoming",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-15T14:22:26Z"
-  },
-  {
-   "eventId": "401911527",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-15T02:00:00Z",
-   "espnDate": "20261214",
-   "homeTeam": {
-    "id": "302",
-    "code": "UCD",
-    "name": "UC Davis Aggies",
-    "shortName": "UC Davis",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/302.png",
-    "rosterCode": "UCD",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2856",
-    "code": "CBU",
-    "name": "California Baptist Lancers",
-    "shortName": "CA Baptist",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2856.png",
-    "rosterCode": "CBU",
-    "monitored": true
-   },
-   "venue": "University Credit Union Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 71,
-    "away": 53
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911527/ca-baptist-uc-davis",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-15T14:22:26Z"
-  },
-  {
-   "eventId": "401917573",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-15T02:00:00Z",
-   "espnDate": "20261214",
-   "homeTeam": {
-    "id": "2377",
-    "code": "MCN",
-    "name": "McNeese Cowboys",
-    "shortName": "McNeese",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2377.png",
-    "rosterCode": "MCN",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2541",
-    "code": "SCU",
-    "name": "Santa Clara Broncos",
-    "shortName": "Santa Clara",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2541.png",
-    "rosterCode": "SCU",
-    "monitored": true
-   },
-   "venue": "Lee's Family Forum",
-   "neutralSite": true,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 86,
-    "away": 84
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917573/santa-clara-mcneese",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-15T14:22:26Z"
-  },
-  {
-   "eventId": "401925945",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-15T02:00:00Z",
-   "espnDate": "20261214",
-   "homeTeam": {
-    "id": "3101",
-    "code": "UTU",
-    "name": "Utah Tech Trailblazers",
-    "shortName": "Utah Tech",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/3101.png",
-    "rosterCode": "UTU",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2172",
-    "code": "DEN",
-    "name": "Denver Pioneers",
-    "shortName": "Denver",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2172.png",
-    "rosterCode": "DEN",
-    "monitored": true
-   },
-   "venue": "Burns Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 89,
-    "away": 78
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925945/denver-utah-tech",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-15T14:22:26Z"
-  },
-  {
-   "eventId": "401921730",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-15T03:00:00Z",
-   "espnDate": "20261214",
-   "homeTeam": {
-    "id": "24",
-    "code": "STAN",
-    "name": "Stanford Cardinal",
-    "shortName": "Stanford",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
-    "rosterCode": "STAN",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2458",
-    "code": "UNCO",
-    "name": "Northern Colorado Bears",
-    "shortName": "N Colorado",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2458.png",
-    "rosterCode": "UNCO",
-    "monitored": true
-   },
-   "venue": "Maples Pavilion",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 92,
-    "away": 80
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921730/n-colorado-stanford",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-15T14:22:26Z"
-  },
-  {
-   "eventId": "401921737",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-15T03:00:00Z",
-   "espnDate": "20261214",
-   "homeTeam": {
-    "id": "204",
-    "code": "ORST",
-    "name": "Oregon State Beavers",
-    "shortName": "Oregon St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
-    "rosterCode": "ORST",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "9",
-    "code": "ASU",
-    "name": "Arizona State Sun Devils",
-    "shortName": "Arizona St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
-    "rosterCode": "ASU",
-    "monitored": true
-   },
-   "venue": "Gill Coliseum",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 83,
-    "away": 81
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401921737/arizona-st-oregon-st",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-15T14:22:26Z"
-  },
-  {
-   "eventId": "401919854",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-15T16:00:00Z",
-   "espnDate": "20261215",
-   "homeTeam": {
-    "id": "284",
-    "code": "STO",
-    "name": "Stonehill Skyhawks",
-    "shortName": "Stonehill",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/284.png",
-    "rosterCode": "STO",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2517",
-    "code": "RGIS",
-    "name": "Regis College Pride",
-    "shortName": "Regis College",
-    "logo": "",
-    "rosterCode": null,
-    "monitored": false
-   },
-   "venue": "Merkert Gymnasium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 100,
-    "away": 46
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401919854/regis-college-stonehill",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-16T08:47:55Z"
-  },
-  {
-   "eventId": "401926119",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-15T17:00:00Z",
-   "espnDate": "20261215",
-   "homeTeam": {
-    "id": "2535",
-    "code": "SAM",
-    "name": "Samford Bulldogs",
-    "shortName": "Samford",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2535.png",
-    "rosterCode": "SAM",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2081",
-    "code": "BRYN",
-    "name": "Bryan Lions",
-    "shortName": "Bryan",
-    "logo": "",
-    "rosterCode": null,
-    "monitored": false
-   },
-   "venue": "Pete Hanna Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 86,
-    "away": 51
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926119/bryan-samford",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-16T08:47:55Z"
-  },
-  {
-   "eventId": "401928349",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-15T17:00:00Z",
-   "espnDate": "20261215",
-   "homeTeam": {
-    "id": "2506",
-    "code": "PRES",
-    "name": "Presbyterian Blue Hose",
-    "shortName": "Presbyterian",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2506.png",
-    "rosterCode": "PRES",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2019",
-    "code": "ALNU",
-    "name": "Allen Yellow Jackets",
-    "shortName": "Allen",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2019.png",
-    "rosterCode": null,
-    "monitored": false
-   },
-   "venue": "Templeton Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 107,
-    "away": 65
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401928349/allen-presbyterian",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-16T08:47:55Z"
-  },
-  {
-   "eventId": "401929361",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-15T17:00:00Z",
-   "espnDate": "20261215",
-   "homeTeam": {
-    "id": "250",
-    "code": "UTA",
-    "name": "UT Arlington Mavericks",
-    "shortName": "UT Arlington",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/250.png",
-    "rosterCode": "UTA",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2326",
-    "code": "LETU",
-    "name": "LeTourneau Yellow Jackets",
-    "shortName": "LeTourneau",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2326.png",
-    "rosterCode": null,
-    "monitored": false
-   },
-   "venue": "College Park Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 102,
-    "away": 60
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401929361/letourneau-ut-arlington",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-16T08:47:55Z"
-  },
-  {
-   "eventId": "401920968",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-15T22:00:00Z",
-   "espnDate": "20261215",
-   "homeTeam": {
-    "id": "2413",
-    "code": "MORE",
-    "name": "Morehead State Eagles",
-    "shortName": "Morehead St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2413.png",
-    "rosterCode": "MORE",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2453",
-    "code": "UNA",
-    "name": "North Alabama Lions",
-    "shortName": "North Alabama",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2453.png",
-    "rosterCode": "UNA",
-    "monitored": true
-   },
-   "venue": "Ellis T. Johnson Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 80,
-    "away": 69
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920968/north-alabama-morehead-st",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-16T08:47:55Z"
-  },
-  {
-   "eventId": "401924885",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-15T22:00:00Z",
-   "espnDate": "20261215",
-   "homeTeam": {
-    "id": "2405",
-    "code": "MONM",
-    "name": "Monmouth Hawks",
-    "shortName": "Monmouth",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2405.png",
-    "rosterCode": "MONM",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2561",
-    "code": "SIE",
-    "name": "Siena Saints",
-    "shortName": "Siena",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2561.png",
-    "rosterCode": "SIE",
-    "monitored": true
-   },
-   "venue": "Hackensack Meridian Athletic Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 77,
-    "away": 78
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401924885/siena-monmouth",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-16T08:47:55Z"
-  },
-  {
-   "eventId": "401926121",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-15T22:00:00Z",
-   "espnDate": "20261215",
-   "homeTeam": {
-    "id": "2504",
-    "code": "PV",
-    "name": "Prairie View A&M Panthers",
-    "shortName": "Prairie View",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2504.png",
-    "rosterCode": "PV",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2637",
-    "code": "TXCL",
-    "name": "Texas College Steers",
-    "shortName": "Texas College",
-    "logo": "",
-    "rosterCode": null,
-    "monitored": false
-   },
-   "venue": "William J. Nicks Building",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 103,
-    "away": 51
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926121/texas-college-prairie-view",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-16T08:47:55Z"
-  },
-  {
-   "eventId": "401916322",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-15T23:00:00Z",
-   "espnDate": "20261215",
-   "homeTeam": {
-    "id": "194",
-    "code": "OSU",
-    "name": "Ohio State Buckeyes",
-    "shortName": "Ohio State",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
-    "rosterCode": "OSU",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2619",
-    "code": "STBK",
-    "name": "Stony Brook Seawolves",
-    "shortName": "Stony Brook",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2619.png",
-    "rosterCode": "STBK",
-    "monitored": true
-   },
-   "venue": "Schottenstein Center",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 99,
-    "away": 76
-   },
-   "gameState": {
-    "period": 2,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401916322/stony-brook-ohio-state",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-16T08:47:55Z"
-  },
   {
    "eventId": "401909570",
    "league": "NCAAB",
@@ -3647,22 +2429,22 @@
    "venue": "Stegeman Coliseum",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 6:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 90,
+    "away": 71
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 6:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -3675,7 +2457,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401923450",
@@ -3705,22 +2487,22 @@
    "venue": "Kennedy Family Athletic Complex",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 6:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 133,
+    "away": 56
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 6:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -3733,7 +2515,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401924708",
@@ -3763,22 +2545,22 @@
    "venue": "Levien Gymnasium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 6:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 89,
+    "away": 77
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 6:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -3791,7 +2573,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401909521",
@@ -3821,22 +2603,22 @@
    "venue": "Capital One Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 6:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 97,
+    "away": 79
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 6:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -3849,7 +2631,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401911053",
@@ -3879,22 +2661,22 @@
    "venue": "Broadview Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 6:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 73,
+    "away": 85
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 6:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -3907,7 +2689,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401917180",
@@ -3937,22 +2719,22 @@
    "venue": "Bryce Jordan Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 6:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 85,
+    "away": 67
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 6:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -3965,7 +2747,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401920242",
@@ -3995,22 +2777,22 @@
    "venue": "Liacouras Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 6:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 81,
+    "away": 66
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 6:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -4023,7 +2805,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401926115",
@@ -4053,22 +2835,22 @@
    "venue": "Timmons Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 6:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 106,
+    "away": 67
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 6:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -4081,7 +2863,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401926136",
@@ -4111,22 +2893,22 @@
    "venue": "Jersey Mike’s Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 6:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 85,
+    "away": 67
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 6:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -4139,7 +2921,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401902285",
@@ -4169,22 +2951,22 @@
    "venue": "Hinkle Fieldhouse",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 88,
+    "away": 48
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -4197,7 +2979,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401906766",
@@ -4227,22 +3009,22 @@
    "venue": "Yuengling Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 91,
+    "away": 102
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -4255,7 +3037,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401909702",
@@ -4285,22 +3067,22 @@
    "venue": "Donald L. Tucker Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 84,
+    "away": 71
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -4313,7 +3095,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401909723",
@@ -4343,22 +3125,22 @@
    "venue": "JMA Wireless Dome",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 104,
+    "away": 47
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -4371,7 +3153,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401911054",
@@ -4401,22 +3183,22 @@
    "venue": "Worthen Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 78,
+    "away": 83
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -4429,7 +3211,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401911055",
@@ -4459,22 +3241,22 @@
    "venue": "Stroh Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 83,
+    "away": 86
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -4487,7 +3269,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401911267",
@@ -4517,22 +3299,22 @@
    "venue": "Reilly Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 77,
+    "away": 60
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -4545,7 +3327,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401911385",
@@ -4575,22 +3357,22 @@
    "venue": "UNF Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 91,
+    "away": 86
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -4603,7 +3385,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401911945",
@@ -4633,22 +3415,22 @@
    "venue": "Jack and Ruth Ann Hill Convocation Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 77,
+    "away": 90
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -4661,7 +3443,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401911946",
@@ -4691,22 +3473,22 @@
    "venue": "Atlantic Union Bank Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 71,
+    "away": 66
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -4719,7 +3501,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401911947",
@@ -4749,22 +3531,22 @@
    "venue": "Cam Henderson Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 88,
+    "away": 75
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -4777,7 +3559,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401920199",
@@ -4807,22 +3589,22 @@
    "venue": "Michael J. Hagan '85 Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 77,
+    "away": 41
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -4835,7 +3617,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401921145",
@@ -4865,22 +3647,22 @@
    "venue": "Schar Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 90,
+    "away": 85
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -4893,7 +3675,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401921725",
@@ -4923,22 +3705,22 @@
    "venue": "Watsco Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 119,
+    "away": 56
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -4951,7 +3733,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401921758",
@@ -4981,22 +3763,22 @@
    "venue": "Addition Financial Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 76,
+    "away": 85
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -5009,7 +3791,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401921770",
@@ -5039,22 +3821,22 @@
    "venue": "Hope Coliseum",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 82,
+    "away": 65
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -5067,7 +3849,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401922236",
@@ -5097,22 +3879,22 @@
    "venue": "Curry Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 76,
+    "away": 58
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -5125,7 +3907,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401922243",
@@ -5155,22 +3937,22 @@
    "venue": "Nutter Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 94,
+    "away": 79
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -5183,7 +3965,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401922256",
@@ -5213,22 +3995,22 @@
    "venue": "UWF Field House",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 57,
+    "away": 58
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -5241,7 +4023,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-16T21:21:20Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401926163",
@@ -5271,22 +4053,22 @@
    "venue": "McAlister Field House",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 96,
+    "away": 57
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -5299,7 +4081,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401926828",
@@ -5329,22 +4111,22 @@
    "venue": "Convocation Center (VA)",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 122,
+    "away": 59
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -5357,7 +4139,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401928816",
@@ -5387,22 +4169,22 @@
    "venue": "Savage Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 84,
+    "away": 83
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -5415,7 +4197,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401920713",
@@ -5445,22 +4227,22 @@
    "venue": "E.A. Diddle Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 97,
+    "away": 81
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -5473,7 +4255,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401920981",
@@ -5503,22 +4285,22 @@
    "venue": "McKenzie Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 7:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 74,
+    "away": 63
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 7:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -5531,7 +4313,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401906857",
@@ -5561,22 +4343,22 @@
    "venue": "Food City Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 8:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 82,
+    "away": 41
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 8:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -5589,7 +4371,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401911948",
@@ -5619,22 +4401,22 @@
    "venue": "First National Bank Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 8:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 83,
+    "away": 53
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 8:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -5647,7 +4429,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401911949",
@@ -5677,22 +4459,22 @@
    "venue": "Cajundome",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 8:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final/OT",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 56,
+    "away": 58
    },
    "gameState": {
-    "period": null,
+    "period": 3,
     "clock": null,
-    "display": "12/16 - 8:00 PM EST"
+    "display": "Final/OT"
    },
    "externalLinks": [
     {
@@ -5705,7 +4487,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401919044",
@@ -5735,22 +4517,22 @@
    "venue": "Gallagher-Iba Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 8:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 79,
+    "away": 64
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 8:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -5763,7 +4545,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401919834",
@@ -5793,22 +4575,22 @@
    "venue": "Welsh-Ryan Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 8:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final/OT",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 75,
+    "away": 67
    },
    "gameState": {
-    "period": null,
+    "period": 3,
     "clock": null,
-    "display": "12/16 - 8:00 PM EST"
+    "display": "Final/OT"
    },
    "externalLinks": [
     {
@@ -5821,7 +4603,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401921111",
@@ -5851,22 +4633,22 @@
    "venue": "Liberty Arena (IN)",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 8:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 74,
+    "away": 67
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 8:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -5879,7 +4661,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401925834",
@@ -5909,22 +4691,22 @@
    "venue": "The Super Pit",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 8:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 74,
+    "away": 67
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 8:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -5937,65 +4719,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
-  },
-  {
-   "eventId": "401911950",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-17T01:30:00Z",
-   "espnDate": "20261216",
-   "homeTeam": {
-    "id": "2653",
-    "code": "TROY",
-    "name": "Troy Trojans",
-    "shortName": "Troy",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png",
-    "rosterCode": "TROY",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2348",
-    "code": "LT",
-    "name": "Louisiana Tech Bulldogs",
-    "shortName": "Louisiana Tech",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
-    "rosterCode": "LT",
-    "monitored": true
-   },
-   "venue": "Trojan Arena",
-   "neutralSite": false,
-   "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 8:30 PM EST",
-    "completed": false,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": null,
-    "away": null
-   },
-   "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/16 - 8:30 PM EST"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911950/louisiana-tech-troy",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401916310",
@@ -6025,22 +4749,22 @@
    "venue": "The Barn by Blue Cross and Blue Shield of Minnesota",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 8:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 72,
+    "away": 55
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 8:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -6053,7 +4777,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401921069",
@@ -6083,22 +4807,22 @@
    "venue": "Strahan Arena at the University Events Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 8:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 52,
+    "away": 64
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 8:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -6111,65 +4835,65 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
-   "eventId": "401906873",
+   "eventId": "401911950",
    "league": "NCAAB",
    "leagueKey": "ncaab",
    "sport": "basketball",
    "startTimeUTC": "2026-12-17T02:00:00Z",
    "espnDate": "20261216",
    "homeTeam": {
-    "id": "251",
-    "code": "TEX",
-    "name": "Texas Longhorns",
-    "shortName": "Texas",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-    "rosterCode": "TEX",
+    "id": "2653",
+    "code": "TROY",
+    "name": "Troy Trojans",
+    "shortName": "Troy",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png",
+    "rosterCode": "TROY",
     "monitored": true
    },
    "awayTeam": {
-    "id": "235",
-    "code": "MEM",
-    "name": "Memphis Tigers",
-    "shortName": "Memphis",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
-    "rosterCode": "MEM",
+    "id": "2348",
+    "code": "LT",
+    "name": "Louisiana Tech Bulldogs",
+    "shortName": "Louisiana Tech",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
+    "rosterCode": "LT",
     "monitored": true
    },
-   "venue": "Moody Center",
+   "venue": "Trojan Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 9:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final/2OT",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 70,
+    "away": 73
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/16 - 9:00 PM EST"
+    "display": "Final/2OT"
    },
    "externalLinks": [
     {
      "type": "espn",
      "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401906873/memphis-texas",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911950/louisiana-tech-troy",
      "verified": true
     }
    ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401917576",
@@ -6199,22 +4923,22 @@
    "venue": "Jon M. Huntsman Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 9:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 75,
+    "away": 68
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 9:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -6227,7 +4951,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401918953",
@@ -6257,22 +4981,22 @@
    "venue": "KFC Yum! Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 9:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 73,
+    "away": 57
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 9:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -6285,7 +5009,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401920437",
@@ -6315,22 +5039,22 @@
    "venue": "ExtraMile Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 9:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 87,
+    "away": 53
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 9:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -6343,7 +5067,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401926232",
@@ -6373,22 +5097,22 @@
    "venue": "Hamilton Gymnasium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 9:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 71,
+    "away": 40
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 9:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -6401,7 +5125,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401930159",
@@ -6431,22 +5155,22 @@
    "venue": "Don Haskins Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 9:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 87,
+    "away": 63
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 9:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -6459,7 +5183,65 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
+  },
+  {
+   "eventId": "401906873",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-17T02:10:00Z",
+   "espnDate": "20261216",
+   "homeTeam": {
+    "id": "251",
+    "code": "TEX",
+    "name": "Texas Longhorns",
+    "shortName": "Texas",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+    "rosterCode": "TEX",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "235",
+    "code": "MEM",
+    "name": "Memphis Tigers",
+    "shortName": "Memphis",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
+    "rosterCode": "MEM",
+    "monitored": true
+   },
+   "venue": "Moody Center",
+   "neutralSite": false,
+   "status": {
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": 88,
+    "away": 76
+   },
+   "gameState": {
+    "period": 2,
+    "clock": null,
+    "display": "Final"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401906873/memphis-texas",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401926075",
@@ -6489,22 +5271,22 @@
    "venue": "Matthew Knight Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/16 - 10:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 100,
+    "away": 85
    },
    "gameState": {
-    "period": null,
+    "period": 2,
     "clock": null,
-    "display": "12/16 - 10:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -6517,7 +5299,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-09T11:55:23Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401921179",
@@ -11470,7 +10252,7 @@
     "code": "KUY",
     "name": "Kuyper Cougars",
     "shortName": "Kuyper",
-    "logo": "",
+    "logo": "https://a.espncdn.com/guid/3a83b415-66c5-3e4c-8924-4355a19c22a7/logos/default.png",
     "rosterCode": null,
     "monitored": false
    },
@@ -11505,7 +10287,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-12T09:54:29Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401912714",
@@ -12920,7 +11702,7 @@
     "code": "SJBK",
     "name": "St. Joseph's Brooklyn Bears",
     "shortName": "St Joseph BKN",
-    "logo": "",
+    "logo": "https://a.espncdn.com/guid/551b5ad3-f40b-3861-8449-5ab70abbe563/logos/default.png",
     "rosterCode": null,
     "monitored": false
    },
@@ -12955,7 +11737,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-12T09:54:29Z"
+   "updatedAt": "2026-12-17T06:30:52Z"
   },
   {
    "eventId": "401911952",
@@ -26530,5 +25312,5 @@
    "updatedAt": "2026-12-16T08:47:55Z"
   }
  ],
- "generatedAt": "2026-12-16T21:21:20Z"
+ "generatedAt": "2026-12-17T06:30:52Z"
 }
