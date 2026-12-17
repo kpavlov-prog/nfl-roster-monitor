@@ -1,10 +1,43 @@
 {
  "league": "nhl",
- "generatedAt": "2026-12-16T19:03:17.082807+00:00",
+ "generatedAt": "2026-12-17T15:16:40.542296+00:00",
  "windowDays": 14,
- "inWindow": 139,
+ "inWindow": 131,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-17T15:16:35.212101+00:00",
+   "teamCode": "STL",
+   "teamName": "St. Louis Blues",
+   "type": "removed",
+   "playerName": "Calle Rosen",
+   "position": "D",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-17T15:16:29.037829+00:00",
+   "teamCode": "NJD",
+   "teamName": "New Jersey Devils",
+   "type": "removed",
+   "playerName": "Ethan Edwards",
+   "position": "D",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-17T15:16:29.037822+00:00",
+   "teamCode": "NJD",
+   "teamName": "New Jersey Devils",
+   "type": "removed",
+   "playerName": "Ben Steeves",
+   "position": "L",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
   {
    "timestamp": "2026-12-16T19:03:12.071264+00:00",
    "teamCode": "TBL",
@@ -1412,127 +1445,6 @@
    "oldValue": "",
    "newValue": "ACTIVE",
    "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-03T10:29:06.873007+00:00",
-   "teamCode": "WSH",
-   "teamName": "Washington Capitals",
-   "type": "removed",
-   "playerName": "Justin Holl",
-   "position": "D",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-03T10:29:06.873001+00:00",
-   "teamCode": "WSH",
-   "teamName": "Washington Capitals",
-   "type": "added",
-   "playerName": "Ryan Chesley",
-   "position": "D",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-03T10:29:03.710071+00:00",
-   "teamCode": "TBL",
-   "teamName": "Tampa Bay Lightning",
-   "type": "added",
-   "playerName": "Nick Abruzzese",
-   "position": "C",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-03T10:29:03.710061+00:00",
-   "teamCode": "TBL",
-   "teamName": "Tampa Bay Lightning",
-   "type": "added",
-   "playerName": "Dominic James",
-   "position": "C",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-03T10:29:03.055411+00:00",
-   "teamCode": "STL",
-   "teamName": "St. Louis Blues",
-   "type": "removed",
-   "playerName": "Calle Rosen",
-   "position": "D",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-03T10:29:01.057741+00:00",
-   "teamCode": "PIT",
-   "teamName": "Pittsburgh Penguins",
-   "type": "removed",
-   "playerName": "Avery Hayes",
-   "position": "R",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-03T10:29:00.369299+00:00",
-   "teamCode": "PHI",
-   "teamName": "Philadelphia Flyers",
-   "type": "removed",
-   "playerName": "Cole Knuble",
-   "position": "R",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-03T10:28:57.771176+00:00",
-   "teamCode": "NJD",
-   "teamName": "New Jersey Devils",
-   "type": "added",
-   "playerName": "Lenni Hameenaho",
-   "position": "R",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-03T10:28:56.488662+00:00",
-   "teamCode": "MTL",
-   "teamName": "Montreal Canadiens",
-   "type": "removed",
-   "playerName": "Brett Berard",
-   "position": "L",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-03T10:28:55.879885+00:00",
-   "teamCode": "MIN",
-   "teamName": "Minnesota Wild",
-   "type": "removed",
-   "playerName": "Calvin Pickard",
-   "position": "G",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-03T10:28:55.323860+00:00",
-   "teamCode": "LAK",
-   "teamName": "Los Angeles Kings",
-   "type": "removed",
-   "playerName": "Kirill Kirsanov",
-   "position": "D",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
   }
  ]
 }
