@@ -1,10 +1,87 @@
 {
  "league": "nhl",
- "generatedAt": "2026-12-17T15:16:40.542296+00:00",
+ "generatedAt": "2026-12-18T15:12:05.233706+00:00",
  "windowDays": 14,
- "inWindow": 131,
+ "inWindow": 138,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-18T15:12:01.190105+00:00",
+   "teamCode": "TBL",
+   "teamName": "Tampa Bay Lightning",
+   "type": "added",
+   "playerName": "Mads Sogaard",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-18T15:12:00.599879+00:00",
+   "teamCode": "STL",
+   "teamName": "St. Louis Blues",
+   "type": "added",
+   "playerName": "Calle Rosen",
+   "position": "D",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-18T15:11:58.755363+00:00",
+   "teamCode": "PIT",
+   "teamName": "Pittsburgh Penguins",
+   "type": "removed",
+   "playerName": "Justin Brazeau",
+   "position": "R",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-18T15:11:54.189780+00:00",
+   "teamCode": "MIN",
+   "teamName": "Minnesota Wild",
+   "type": "removed",
+   "playerName": "Arthur Kaliyev",
+   "position": "R",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-18T15:11:52.414594+00:00",
+   "teamCode": "EDM",
+   "teamName": "Edmonton Oilers",
+   "type": "added",
+   "playerName": "Justin Brazeau",
+   "position": "R",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-18T15:11:50.049681+00:00",
+   "teamCode": "COL",
+   "teamName": "Colorado Avalanche",
+   "type": "removed",
+   "playerName": "Matthew DiMarsico",
+   "position": "C",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-18T15:11:46.376136+00:00",
+   "teamCode": "ANA",
+   "teamName": "Anaheim Ducks",
+   "type": "added",
+   "playerName": "Nico Myatovic",
+   "position": "L",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
   {
    "timestamp": "2026-12-17T15:16:35.212101+00:00",
    "teamCode": "STL",

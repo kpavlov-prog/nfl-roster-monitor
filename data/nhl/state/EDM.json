@@ -3,7 +3,7 @@
   "team": "Edmonton Oilers",
   "source": "NHL Web API",
   "url": "https://api-web.nhle.com/v1/roster/EDM/current",
-  "checkedAt": "2026-12-17T15:16:24.919627+00:00",
+  "checkedAt": "2026-12-18T15:11:52.414246+00:00",
   "players": [
     {
       "name": "Alex Formenton",
@@ -72,6 +72,13 @@
       "name": "Jason Dickinson",
       "position": "C",
       "number": "16",
+      "status": "ACTIVE",
+      "source": "NHL Web API"
+    },
+    {
+      "name": "Justin Brazeau",
+      "position": "R",
+      "number": "15",
       "status": "ACTIVE",
       "source": "NHL Web API"
     },
