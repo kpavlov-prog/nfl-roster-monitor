@@ -10,71 +10,71 @@
  "dates": {
   "20261216": {
    "status": "ok",
-   "checkedAt": "2026-12-18T05:51:26Z",
-   "lastSuccessAt": "2026-12-18T05:51:26Z",
+   "checkedAt": "2026-12-18T22:23:55Z",
+   "lastSuccessAt": "2026-12-18T22:23:55Z",
    "events": 1,
    "skipped": 0
   },
   "20261217": {
    "status": "ok",
-   "checkedAt": "2026-12-18T05:51:26Z",
-   "lastSuccessAt": "2026-12-18T05:51:26Z",
+   "checkedAt": "2026-12-18T22:23:55Z",
+   "lastSuccessAt": "2026-12-18T22:23:55Z",
    "events": 0,
    "skipped": 0
   },
   "20261218": {
    "status": "ok",
-   "checkedAt": "2026-12-18T05:51:26Z",
-   "lastSuccessAt": "2026-12-18T05:51:26Z",
+   "checkedAt": "2026-12-18T22:23:55Z",
+   "lastSuccessAt": "2026-12-18T22:23:55Z",
    "events": 3,
    "skipped": 0
   },
   "20261219": {
    "status": "ok",
-   "checkedAt": "2026-12-18T05:51:26Z",
-   "lastSuccessAt": "2026-12-18T05:51:26Z",
+   "checkedAt": "2026-12-18T22:23:55Z",
+   "lastSuccessAt": "2026-12-18T22:23:55Z",
    "events": 3,
    "skipped": 0
   },
   "20261220": {
    "status": "ok",
-   "checkedAt": "2026-12-18T05:51:26Z",
-   "lastSuccessAt": "2026-12-18T05:51:26Z",
+   "checkedAt": "2026-12-18T22:23:55Z",
+   "lastSuccessAt": "2026-12-18T22:23:55Z",
    "events": 0,
    "skipped": 0
   },
   "20261221": {
    "status": "ok",
-   "checkedAt": "2026-12-18T05:51:26Z",
-   "lastSuccessAt": "2026-12-18T05:51:26Z",
+   "checkedAt": "2026-12-18T22:23:55Z",
+   "lastSuccessAt": "2026-12-18T22:23:55Z",
    "events": 2,
    "skipped": 0
   },
   "20261222": {
    "status": "ok",
-   "checkedAt": "2026-12-18T05:51:26Z",
-   "lastSuccessAt": "2026-12-18T05:51:26Z",
+   "checkedAt": "2026-12-18T22:23:55Z",
+   "lastSuccessAt": "2026-12-18T22:23:55Z",
    "events": 3,
    "skipped": 0
   },
   "20261223": {
    "status": "ok",
-   "checkedAt": "2026-12-18T05:51:26Z",
-   "lastSuccessAt": "2026-12-18T05:51:26Z",
+   "checkedAt": "2026-12-18T22:23:55Z",
+   "lastSuccessAt": "2026-12-18T22:23:55Z",
    "events": 4,
    "skipped": 0
   },
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-18T05:51:26Z",
-   "lastSuccessAt": "2026-12-18T05:51:26Z",
+   "checkedAt": "2026-12-18T22:23:55Z",
+   "lastSuccessAt": "2026-12-18T22:23:55Z",
    "events": 2,
    "skipped": 0
   },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-18T05:51:26Z",
-   "lastSuccessAt": "2026-12-18T05:51:26Z",
+   "checkedAt": "2026-12-18T22:23:55Z",
+   "lastSuccessAt": "2026-12-18T22:23:55Z",
    "events": 0,
    "skipped": 0
   }
@@ -167,22 +167,22 @@
    "venue": "Flagler Credit Union Stadium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/18 - 11:00 AM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 17,
+    "away": 42
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/18 - 11:00 AM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -195,7 +195,7 @@
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-15T14:22:26Z"
+   "updatedAt": "2026-12-18T22:23:55Z"
   },
   {
    "eventId": "401874406",
@@ -225,35 +225,28 @@
    "venue": "Raymond James Stadium",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/18 - 2:30 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "12:32 - 4th",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 34,
+    "away": 17
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/18 - 2:30 PM EST"
+    "period": 4,
+    "clock": "12:32",
+    "display": "12:32 - 4th"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874406/cincinnati-alabama",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-15T14:22:26Z"
+   "updatedAt": "2026-12-18T22:23:55Z"
   },
   {
    "eventId": "401874295",
@@ -1126,5 +1119,5 @@
    "updatedAt": "2026-12-17T06:30:52Z"
   }
  ],
- "generatedAt": "2026-12-18T05:51:26Z"
+ "generatedAt": "2026-12-18T22:23:55Z"
 }
