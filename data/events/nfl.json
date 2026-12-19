@@ -4,82 +4,82 @@
  "sport": "football",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-12-17T00:00:00Z",
-  "toUTC": "2026-12-26T05:00:00Z"
+  "fromUTC": "2026-12-18T00:00:00Z",
+  "toUTC": "2026-12-27T05:00:00Z"
  },
  "dates": {
-  "20261216": {
-   "status": "ok",
-   "checkedAt": "2026-12-18T05:51:26Z",
-   "lastSuccessAt": "2026-12-18T05:51:26Z",
-   "events": 0,
-   "skipped": 0
-  },
   "20261217": {
    "status": "ok",
-   "checkedAt": "2026-12-18T05:51:26Z",
-   "lastSuccessAt": "2026-12-18T05:51:26Z",
+   "checkedAt": "2026-12-19T05:40:33Z",
+   "lastSuccessAt": "2026-12-19T05:40:33Z",
    "events": 1,
    "skipped": 0
   },
   "20261218": {
    "status": "ok",
-   "checkedAt": "2026-12-18T05:51:26Z",
-   "lastSuccessAt": "2026-12-18T05:51:26Z",
+   "checkedAt": "2026-12-19T05:40:33Z",
+   "lastSuccessAt": "2026-12-19T05:40:33Z",
    "events": 0,
    "skipped": 0
   },
   "20261219": {
    "status": "ok",
-   "checkedAt": "2026-12-18T05:51:26Z",
-   "lastSuccessAt": "2026-12-18T05:51:26Z",
+   "checkedAt": "2026-12-19T05:40:33Z",
+   "lastSuccessAt": "2026-12-19T05:40:33Z",
    "events": 2,
    "skipped": 0
   },
   "20261220": {
    "status": "ok",
-   "checkedAt": "2026-12-18T05:51:26Z",
-   "lastSuccessAt": "2026-12-18T05:51:26Z",
+   "checkedAt": "2026-12-19T05:40:33Z",
+   "lastSuccessAt": "2026-12-19T05:40:33Z",
    "events": 12,
    "skipped": 0
   },
   "20261221": {
    "status": "ok",
-   "checkedAt": "2026-12-18T05:51:26Z",
-   "lastSuccessAt": "2026-12-18T05:51:26Z",
+   "checkedAt": "2026-12-19T05:40:33Z",
+   "lastSuccessAt": "2026-12-19T05:40:33Z",
    "events": 1,
    "skipped": 0
   },
   "20261222": {
    "status": "ok",
-   "checkedAt": "2026-12-18T05:51:26Z",
-   "lastSuccessAt": "2026-12-18T05:51:26Z",
+   "checkedAt": "2026-12-19T05:40:33Z",
+   "lastSuccessAt": "2026-12-19T05:40:33Z",
    "events": 0,
    "skipped": 0
   },
   "20261223": {
    "status": "ok",
-   "checkedAt": "2026-12-18T05:51:26Z",
-   "lastSuccessAt": "2026-12-18T05:51:26Z",
+   "checkedAt": "2026-12-19T05:40:33Z",
+   "lastSuccessAt": "2026-12-19T05:40:33Z",
    "events": 0,
    "skipped": 0
   },
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-18T05:51:26Z",
-   "lastSuccessAt": "2026-12-18T05:51:26Z",
+   "checkedAt": "2026-12-19T05:40:33Z",
+   "lastSuccessAt": "2026-12-19T05:40:33Z",
    "events": 1,
    "skipped": 0
   },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-18T05:51:26Z",
-   "lastSuccessAt": "2026-12-18T05:51:26Z",
+   "checkedAt": "2026-12-19T05:40:33Z",
+   "lastSuccessAt": "2026-12-19T05:40:33Z",
    "events": 3,
+   "skipped": 0
+  },
+  "20261226": {
+   "status": "ok",
+   "checkedAt": "2026-12-19T05:40:33Z",
+   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "events": 2,
    "skipped": 0
   }
  },
- "eventCount": 20,
+ "eventCount": 22,
  "events": [
   {
    "eventId": "401873124",
@@ -1240,7 +1240,123 @@
    "week": 16,
    "source": "ESPN",
    "updatedAt": "2026-12-18T05:51:26Z"
+  },
+  {
+   "eventId": "401873145",
+   "league": "NFL",
+   "leagueKey": "nfl",
+   "sport": "football",
+   "startTimeUTC": "2026-12-26T21:30:00Z",
+   "espnDate": "20261226",
+   "homeTeam": {
+    "id": "11",
+    "code": "IND",
+    "name": "Indianapolis Colts",
+    "shortName": "Colts",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+    "rosterCode": "IND",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "4",
+    "code": "CIN",
+    "name": "Cincinnati Bengals",
+    "shortName": "Bengals",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+    "rosterCode": "CIN",
+    "monitored": true
+   },
+   "venue": "Lucas Oil Stadium",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/26 - 4:30 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/26 - 4:30 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": 16,
+   "source": "ESPN",
+   "updatedAt": "2026-12-19T05:40:33Z"
+  },
+  {
+   "eventId": "401873147",
+   "league": "NFL",
+   "leagueKey": "nfl",
+   "sport": "football",
+   "startTimeUTC": "2026-12-27T01:00:00Z",
+   "espnDate": "20261226",
+   "homeTeam": {
+    "id": "16",
+    "code": "MIN",
+    "name": "Minnesota Vikings",
+    "shortName": "Vikings",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+    "rosterCode": "MIN",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "28",
+    "code": "WSH",
+    "name": "Washington Commanders",
+    "shortName": "Commanders",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+    "rosterCode": "WAS",
+    "monitored": true
+   },
+   "venue": "U.S. Bank Stadium",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/26 - 8:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/26 - 8:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": 16,
+   "source": "ESPN",
+   "updatedAt": "2026-12-19T05:40:33Z"
   }
  ],
- "generatedAt": "2026-12-18T05:51:26Z"
+ "generatedAt": "2026-12-19T05:40:33Z"
 }
