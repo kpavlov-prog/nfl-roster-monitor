@@ -10,71 +10,71 @@
  "dates": {
   "20261217": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T21:38:25Z",
+   "lastSuccessAt": "2026-12-19T21:38:25Z",
    "events": 0,
    "skipped": 0
   },
   "20261218": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T21:38:25Z",
+   "lastSuccessAt": "2026-12-19T21:38:25Z",
    "events": 3,
    "skipped": 0
   },
   "20261219": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T21:38:25Z",
+   "lastSuccessAt": "2026-12-19T21:38:25Z",
    "events": 3,
    "skipped": 0
   },
   "20261220": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T21:38:25Z",
+   "lastSuccessAt": "2026-12-19T21:38:25Z",
    "events": 0,
    "skipped": 0
   },
   "20261221": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T21:38:25Z",
+   "lastSuccessAt": "2026-12-19T21:38:25Z",
    "events": 2,
    "skipped": 0
   },
   "20261222": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T21:38:25Z",
+   "lastSuccessAt": "2026-12-19T21:38:25Z",
    "events": 3,
    "skipped": 0
   },
   "20261223": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T21:38:25Z",
+   "lastSuccessAt": "2026-12-19T21:38:25Z",
    "events": 4,
    "skipped": 0
   },
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T21:38:25Z",
+   "lastSuccessAt": "2026-12-19T21:38:25Z",
    "events": 2,
    "skipped": 0
   },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T21:38:25Z",
+   "lastSuccessAt": "2026-12-19T21:38:25Z",
    "events": 0,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T21:38:25Z",
+   "lastSuccessAt": "2026-12-19T21:38:25Z",
    "events": 5,
    "skipped": 0
   }
@@ -283,22 +283,22 @@
    "venue": "Neyland Stadium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/19 - 12:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 24,
+    "away": 25
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/19 - 12:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -311,7 +311,7 @@
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-15T14:22:26Z"
+   "updatedAt": "2026-12-19T21:38:25Z"
   },
   {
    "eventId": "401874297",
@@ -341,35 +341,28 @@
    "venue": "DKR-Texas Memorial Stadium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/19 - 3:30 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "10:06 - 2nd",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 14,
+    "away": 0
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/19 - 3:30 PM EST"
+    "period": 2,
+    "clock": "10:06",
+    "display": "10:06 - 2nd"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-texas",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-15T14:22:26Z"
+   "updatedAt": "2026-12-19T21:38:25Z"
   },
   {
    "eventId": "401874298",
@@ -1358,5 +1351,5 @@
    "updatedAt": "2026-12-19T05:40:33Z"
   }
  ],
- "generatedAt": "2026-12-19T05:40:33Z"
+ "generatedAt": "2026-12-19T21:38:25Z"
 }
