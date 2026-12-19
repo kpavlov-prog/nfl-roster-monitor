@@ -1,10 +1,142 @@
 {
  "league": "nfl",
- "generatedAt": "2026-12-18T14:32:34.613927+00:00",
+ "generatedAt": "2026-12-19T13:45:03.788089+00:00",
  "windowDays": 14,
- "inWindow": 430,
+ "inWindow": 431,
  "truncated": true,
  "changes": [
+  {
+   "timestamp": "2026-12-19T13:44:57.316239+00:00",
+   "teamCode": "SEA",
+   "teamName": "Seattle Seahawks",
+   "type": "status changed",
+   "playerName": "Michael Dansby",
+   "position": "CB",
+   "oldValue": "LISTED",
+   "newValue": "ACT",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-19T13:44:54.014763+00:00",
+   "teamCode": "PIT",
+   "teamName": "Pittsburgh Steelers",
+   "type": "added",
+   "playerName": "Mike Badgley",
+   "position": "K",
+   "oldValue": "",
+   "newValue": "LISTED",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-19T13:44:52.392320+00:00",
+   "teamCode": "PHI",
+   "teamName": "Philadelphia Eagles",
+   "type": "status changed",
+   "playerName": "Keyshawn James-Newby",
+   "position": "LB",
+   "oldValue": "LISTED",
+   "newValue": "ACT",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-19T13:44:52.392306+00:00",
+   "teamCode": "PHI",
+   "teamName": "Philadelphia Eagles",
+   "type": "status changed",
+   "playerName": "Gabe Hall",
+   "position": "DT",
+   "oldValue": "LISTED",
+   "newValue": "ACT",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-19T13:44:52.392294+00:00",
+   "teamCode": "PHI",
+   "teamName": "Philadelphia Eagles",
+   "type": "status changed",
+   "playerName": "Erik Ezukanma",
+   "position": "WR",
+   "oldValue": "LISTED",
+   "newValue": "ACT",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-19T13:44:39.263307+00:00",
+   "teamCode": "LAC",
+   "teamName": "Los Angeles Chargers",
+   "type": "status changed",
+   "playerName": "Luke Grimm",
+   "position": "WR",
+   "oldValue": "ACT",
+   "newValue": "LISTED",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-19T13:44:39.263302+00:00",
+   "teamCode": "LAC",
+   "teamName": "Los Angeles Chargers",
+   "type": "status changed",
+   "playerName": "Lander Barton",
+   "position": "LB",
+   "oldValue": "ACT",
+   "newValue": "LISTED",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-19T13:44:39.263281+00:00",
+   "teamCode": "LAC",
+   "teamName": "Los Angeles Chargers",
+   "type": "number changed",
+   "playerName": "Gregory Desrosiers",
+   "position": "RB",
+   "oldValue": "31",
+   "newValue": "39",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-19T13:44:31.060169+00:00",
+   "teamCode": "HOU",
+   "teamName": "Houston Texans",
+   "type": "number changed",
+   "playerName": "Austin Deculus",
+   "position": "OT",
+   "oldValue": "77",
+   "newValue": "73",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-19T13:44:14.651131+00:00",
+   "teamCode": "BAL",
+   "teamName": "Baltimore Ravens",
+   "type": "status changed",
+   "playerName": "Trey Hendrickson",
+   "position": "LB",
+   "oldValue": "ACT",
+   "newValue": "RES",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-19T13:44:12.996385+00:00",
+   "teamCode": "ATL",
+   "teamName": "Atlanta Falcons",
+   "type": "added",
+   "playerName": "Matthew Hayball",
+   "position": "P",
+   "oldValue": "",
+   "newValue": "LISTED",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-19T13:44:12.996283+00:00",
+   "teamCode": "ATL",
+   "teamName": "Atlanta Falcons",
+   "type": "status changed",
+   "playerName": "Beaux Collins",
+   "position": "WR",
+   "oldValue": "ACT",
+   "newValue": "LISTED",
+   "severity": "medium"
+  },
   {
    "timestamp": "2026-12-18T14:32:29.280670+00:00",
    "teamCode": "TB",
@@ -2072,138 +2204,6 @@
    "oldValue": "LISTED",
    "newValue": "ACT",
    "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-12T23:32:14.501821+00:00",
-   "teamCode": "NO",
-   "teamName": "New Orleans Saints",
-   "type": "status changed",
-   "playerName": "CJ Donaldson",
-   "position": "RB",
-   "oldValue": "ACT",
-   "newValue": "RES",
-   "severity": "high"
-  },
-  {
-   "timestamp": "2026-12-12T23:32:12.863263+00:00",
-   "teamCode": "NE",
-   "teamName": "New England Patriots",
-   "type": "status changed",
-   "playerName": "Eric Gregory",
-   "position": "DT",
-   "oldValue": "ACT",
-   "newValue": "LISTED",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-12T23:32:11.205263+00:00",
-   "teamCode": "MIN",
-   "teamName": "Minnesota Vikings",
-   "type": "status changed",
-   "playerName": "Jihad Ward",
-   "position": "LB",
-   "oldValue": "ACT",
-   "newValue": "LISTED",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-12T23:31:59.839551+00:00",
-   "teamCode": "IND",
-   "teamName": "Indianapolis Colts",
-   "type": "status changed",
-   "playerName": "Cameron Mitchell",
-   "position": "DB",
-   "oldValue": "RES",
-   "newValue": "LISTED",
-   "severity": "high"
-  },
-  {
-   "timestamp": "2026-12-12T23:31:54.968058+00:00",
-   "teamCode": "DET",
-   "teamName": "Detroit Lions",
-   "type": "status changed",
-   "playerName": "Bobby Wagner",
-   "position": "MLB",
-   "oldValue": "LISTED",
-   "newValue": "ACT",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-12T23:31:46.840571+00:00",
-   "teamCode": "CHI",
-   "teamName": "Chicago Bears",
-   "type": "status changed",
-   "playerName": "Josh Blackwell",
-   "position": "CB",
-   "oldValue": "ACT",
-   "newValue": "RES",
-   "severity": "high"
-  },
-  {
-   "timestamp": "2026-12-11T00:54:54.492170+00:00",
-   "teamCode": "TEN",
-   "teamName": "Tennessee Titans",
-   "type": "added",
-   "playerName": "Cam Horsley",
-   "position": "DT",
-   "oldValue": "",
-   "newValue": "LISTED",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-11T00:54:52.894779+00:00",
-   "teamCode": "TB",
-   "teamName": "Tampa Bay Buccaneers",
-   "type": "removed",
-   "playerName": "Brandon Johnson DB DEV",
-   "position": "DB",
-   "oldValue": "LISTED",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-11T00:54:52.894763+00:00",
-   "teamCode": "TB",
-   "teamName": "Tampa Bay Buccaneers",
-   "type": "status changed",
-   "playerName": "Josh Williams",
-   "position": "RB",
-   "oldValue": "LISTED",
-   "newValue": "ACT",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-11T00:54:52.894738+00:00",
-   "teamCode": "TB",
-   "teamName": "Tampa Bay Buccaneers",
-   "type": "added",
-   "playerName": "Brandon Johnson DB CUT",
-   "position": "DB",
-   "oldValue": "",
-   "newValue": "LISTED",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-11T00:54:51.256938+00:00",
-   "teamCode": "SEA",
-   "teamName": "Seattle Seahawks",
-   "type": "added",
-   "playerName": "Tyrone Broden",
-   "position": "WR",
-   "oldValue": "",
-   "newValue": "LISTED",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-11T00:54:51.256922+00:00",
-   "teamCode": "SEA",
-   "teamName": "Seattle Seahawks",
-   "type": "added",
-   "playerName": "Matt Haack",
-   "position": "P",
-   "oldValue": "",
-   "newValue": "LISTED",
-   "severity": "low"
   }
  ]
 }
