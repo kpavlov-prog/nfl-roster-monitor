@@ -1,10 +1,76 @@
 {
  "league": "nhl",
- "generatedAt": "2026-12-18T15:12:05.233706+00:00",
+ "generatedAt": "2026-12-19T14:27:11.765330+00:00",
  "windowDays": 14,
- "inWindow": 138,
+ "inWindow": 136,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-19T14:27:07.456052+00:00",
+   "teamCode": "STL",
+   "teamName": "St. Louis Blues",
+   "type": "added",
+   "playerName": "Nathan Walker",
+   "position": "L",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-19T14:27:06.379799+00:00",
+   "teamCode": "SEA",
+   "teamName": "Seattle Kraken",
+   "type": "removed",
+   "playerName": "Oscar Fisker Molgaard",
+   "position": "C",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-19T14:27:00.875794+00:00",
+   "teamCode": "LAK",
+   "teamName": "Los Angeles Kings",
+   "type": "added",
+   "playerName": "Carter George",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-19T14:26:57.380843+00:00",
+   "teamCode": "COL",
+   "teamName": "Colorado Avalanche",
+   "type": "added",
+   "playerName": "Fabian Lysell",
+   "position": "R",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-19T14:26:54.606116+00:00",
+   "teamCode": "BOS",
+   "teamName": "Boston Bruins",
+   "type": "removed",
+   "playerName": "Alex Steeves",
+   "position": "C",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-19T14:26:54.606105+00:00",
+   "teamCode": "BOS",
+   "teamName": "Boston Bruins",
+   "type": "added",
+   "playerName": "Henri Jokiharju",
+   "position": "D",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
   {
    "timestamp": "2026-12-18T15:12:01.190105+00:00",
    "teamCode": "TBL",
@@ -1431,94 +1497,6 @@
    "type": "added",
    "playerName": "Ilya Nabokov",
    "position": "G",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-04T17:14:14.452716+00:00",
-   "teamCode": "VGK",
-   "teamName": "Vegas Golden Knights",
-   "type": "added",
-   "playerName": "Alexander Holtz",
-   "position": "R",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-04T17:14:12.982395+00:00",
-   "teamCode": "UTA",
-   "teamName": "Utah Mammoth",
-   "type": "removed",
-   "playerName": "Gregor Biber",
-   "position": "D",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-04T17:14:11.672318+00:00",
-   "teamCode": "TBL",
-   "teamName": "Tampa Bay Lightning",
-   "type": "removed",
-   "playerName": "Nick Abruzzese",
-   "position": "C",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-04T17:14:08.757358+00:00",
-   "teamCode": "PIT",
-   "teamName": "Pittsburgh Penguins",
-   "type": "added",
-   "playerName": "Avery Hayes",
-   "position": "R",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-04T17:14:08.031552+00:00",
-   "teamCode": "PHI",
-   "teamName": "Philadelphia Flyers",
-   "type": "added",
-   "playerName": "Cole Knuble",
-   "position": "R",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-04T17:14:06.571243+00:00",
-   "teamCode": "NYR",
-   "teamName": "New York Rangers",
-   "type": "added",
-   "playerName": "Anton Blidh",
-   "position": "L",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-04T17:14:00.463080+00:00",
-   "teamCode": "EDM",
-   "teamName": "Edmonton Oilers",
-   "type": "removed",
-   "playerName": "Matt Savoie",
-   "position": "C",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-04T17:13:55.214981+00:00",
-   "teamCode": "CGY",
-   "teamName": "Calgary Flames",
-   "type": "added",
-   "playerName": "Alex Nylander",
-   "position": "L",
    "oldValue": "",
    "newValue": "ACTIVE",
    "severity": "low"
