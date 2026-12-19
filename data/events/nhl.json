@@ -10,71 +10,71 @@
  "dates": {
   "20261217": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T12:42:34Z",
+   "lastSuccessAt": "2026-12-19T12:42:34Z",
    "events": 8,
    "skipped": 0
   },
   "20261218": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T12:42:34Z",
+   "lastSuccessAt": "2026-12-19T12:42:34Z",
    "events": 8,
    "skipped": 0
   },
   "20261219": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T12:42:34Z",
+   "lastSuccessAt": "2026-12-19T12:42:34Z",
    "events": 9,
    "skipped": 0
   },
   "20261220": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T12:42:34Z",
+   "lastSuccessAt": "2026-12-19T12:42:34Z",
    "events": 9,
    "skipped": 0
   },
   "20261221": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T12:42:34Z",
+   "lastSuccessAt": "2026-12-19T12:42:34Z",
    "events": 5,
    "skipped": 0
   },
   "20261222": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T12:42:34Z",
+   "lastSuccessAt": "2026-12-19T12:42:34Z",
    "events": 11,
    "skipped": 0
   },
   "20261223": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T12:42:34Z",
+   "lastSuccessAt": "2026-12-19T12:42:34Z",
    "events": 0,
    "skipped": 0
   },
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T12:42:34Z",
+   "lastSuccessAt": "2026-12-19T12:42:34Z",
    "events": 0,
    "skipped": 0
   },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T12:42:34Z",
+   "lastSuccessAt": "2026-12-19T12:42:34Z",
    "events": 0,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T12:42:34Z",
+   "lastSuccessAt": "2026-12-19T12:42:34Z",
    "events": 11,
    "skipped": 0
   }
@@ -1114,28 +1114,35 @@
    "venue": "T-Mobile Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "End of 3rd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final/OT",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
     "home": 2,
-    "away": 2
+    "away": 3
    },
    "gameState": {
-    "period": 3,
-    "clock": "0:00",
-    "display": "End of 3rd"
+    "period": 4,
+    "clock": null,
+    "display": "Final/OT"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nhl/game/_/gameId/401892960/islanders-golden-knights",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-19T05:40:33Z",
+   "updatedAt": "2026-12-19T12:42:34Z",
    "officialLinks": {
     "nhl": {
      "gameId": "2026020566",
@@ -4153,5 +4160,5 @@
    }
   }
  ],
- "generatedAt": "2026-12-19T05:40:33Z"
+ "generatedAt": "2026-12-19T12:42:34Z"
 }

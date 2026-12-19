@@ -10,71 +10,71 @@
  "dates": {
   "20261217": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T12:42:34Z",
+   "lastSuccessAt": "2026-12-19T12:42:34Z",
    "events": 18,
    "skipped": 0
   },
   "20261218": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T12:42:34Z",
+   "lastSuccessAt": "2026-12-19T12:42:34Z",
    "events": 41,
    "skipped": 0
   },
   "20261219": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T12:42:34Z",
+   "lastSuccessAt": "2026-12-19T12:42:34Z",
    "events": 89,
    "skipped": 0
   },
   "20261220": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T12:42:34Z",
+   "lastSuccessAt": "2026-12-19T12:42:34Z",
    "events": 37,
    "skipped": 0
   },
   "20261221": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T12:42:34Z",
+   "lastSuccessAt": "2026-12-19T12:42:34Z",
    "events": 63,
    "skipped": 0
   },
   "20261222": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T12:42:34Z",
+   "lastSuccessAt": "2026-12-19T12:42:34Z",
    "events": 87,
    "skipped": 0
   },
   "20261223": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T12:42:34Z",
+   "lastSuccessAt": "2026-12-19T12:42:34Z",
    "events": 10,
    "skipped": 0
   },
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T12:42:34Z",
+   "lastSuccessAt": "2026-12-19T12:42:34Z",
    "events": 0,
    "skipped": 0
   },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T12:42:34Z",
+   "lastSuccessAt": "2026-12-19T12:42:34Z",
    "events": 0,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-19T05:40:33Z",
-   "lastSuccessAt": "2026-12-19T05:40:33Z",
+   "checkedAt": "2026-12-19T12:42:34Z",
+   "lastSuccessAt": "2026-12-19T12:42:34Z",
    "events": 0,
    "skipped": 0
   }
@@ -3357,28 +3357,35 @@
    "venue": "Alex G. Spanos Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "3:50 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 77,
-    "away": 71
+    "home": 88,
+    "away": 83
    },
    "gameState": {
     "period": 2,
-    "clock": "3:50",
-    "display": "3:50 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401917578/southern-pacific",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-19T05:40:33Z"
+   "updatedAt": "2026-12-19T12:42:34Z"
   },
   {
    "eventId": "401909540",
@@ -19969,5 +19976,5 @@
    "updatedAt": "2026-12-16T08:47:55Z"
   }
  ],
- "generatedAt": "2026-12-19T05:40:33Z"
+ "generatedAt": "2026-12-19T12:42:34Z"
 }
