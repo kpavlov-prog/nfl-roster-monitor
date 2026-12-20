@@ -1,10 +1,130 @@
 {
  "league": "ncaab",
- "generatedAt": "2026-12-19T15:09:05.560724+00:00",
+ "generatedAt": "2026-12-20T15:26:36.670974+00:00",
  "windowDays": 14,
- "inWindow": 24,
+ "inWindow": 31,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-20T15:25:58.965912+00:00",
+   "teamCode": "TXSO",
+   "teamName": "Texas Southern Tigers",
+   "type": "number changed",
+   "playerName": "Ahmed Nedal",
+   "position": "G",
+   "oldValue": "9",
+   "newValue": "7",
+   "severity": "low",
+   "providerPlayerId": "5323990"
+  },
+  {
+   "timestamp": "2026-12-20T15:25:37.145238+00:00",
+   "teamCode": "SELA",
+   "teamName": "SE Louisiana Lions",
+   "type": "added",
+   "playerName": "George Marshall",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low",
+   "providerPlayerId": "5177360"
+  },
+  {
+   "timestamp": "2026-12-20T15:25:32.095685+00:00",
+   "teamCode": "PROV",
+   "teamName": "Providence Friars",
+   "type": "added",
+   "playerName": "Joe Pinion",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low",
+   "providerPlayerId": "4699760"
+  },
+  {
+   "timestamp": "2026-12-20T15:25:07.699434+00:00",
+   "teamCode": "MORG",
+   "teamName": "Morgan State Bears",
+   "type": "added",
+   "playerName": "Toby Nnadozie",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low",
+   "providerPlayerId": "5108777"
+  },
+  {
+   "timestamp": "2026-12-20T15:25:07.699427+00:00",
+   "teamCode": "MORG",
+   "teamName": "Morgan State Bears",
+   "type": "added",
+   "playerName": "Dionte Johnson",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low",
+   "providerPlayerId": "5108775"
+  },
+  {
+   "timestamp": "2026-12-20T15:24:23.598578+00:00",
+   "teamCode": "FRES",
+   "teamName": "Fresno State Bulldogs",
+   "type": "added",
+   "playerName": "Prophet Johnson",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low",
+   "providerPlayerId": "5177722"
+  },
+  {
+   "timestamp": "2026-12-20T15:24:12.732732+00:00",
+   "teamCode": "DSU",
+   "teamName": "Delaware State Hornets",
+   "type": "number changed",
+   "playerName": "Perry Smith Jr.",
+   "position": "F",
+   "oldValue": "",
+   "newValue": "12",
+   "severity": "low",
+   "providerPlayerId": "5107296"
+  },
+  {
+   "timestamp": "2026-12-20T15:23:58.567364+00:00",
+   "teamCode": "CSUB",
+   "teamName": "Cal State Bakersfield Roadrunners",
+   "type": "added",
+   "playerName": "Seraphin Kadjividi",
+   "position": "F",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low",
+   "providerPlayerId": "5484738"
+  },
+  {
+   "timestamp": "2026-12-20T15:23:58.567358+00:00",
+   "teamCode": "CSUB",
+   "teamName": "Cal State Bakersfield Roadrunners",
+   "type": "added",
+   "playerName": "Jojo Murphy",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low",
+   "providerPlayerId": "5313139"
+  },
+  {
+   "timestamp": "2026-12-20T15:23:50.171905+00:00",
+   "teamCode": "APSU",
+   "teamName": "Austin Peay Governors",
+   "type": "added",
+   "playerName": "Greedy Williams",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low",
+   "providerPlayerId": "5108909"
+  },
   {
    "timestamp": "2026-12-19T15:09:03.005732+00:00",
    "teamCode": "WIS",
@@ -256,42 +376,6 @@
    "newValue": "24",
    "severity": "low",
    "providerPlayerId": "5112189"
-  },
-  {
-   "timestamp": "2026-12-05T18:20:00.030869+00:00",
-   "teamCode": "MAN",
-   "teamName": "Manhattan Jaspers",
-   "type": "number changed",
-   "playerName": "Ben Pearce",
-   "position": "G",
-   "oldValue": "4",
-   "newValue": "5",
-   "severity": "low",
-   "providerPlayerId": "5465511"
-  },
-  {
-   "timestamp": "2026-12-05T18:19:46.419503+00:00",
-   "teamCode": "KU",
-   "teamName": "Kansas Jayhawks",
-   "type": "number changed",
-   "playerName": "Luke Barnett",
-   "position": "G",
-   "oldValue": "14",
-   "newValue": "1",
-   "severity": "low",
-   "providerPlayerId": "5210809"
-  },
-  {
-   "timestamp": "2026-12-05T18:19:46.419493+00:00",
-   "teamCode": "KU",
-   "teamName": "Kansas Jayhawks",
-   "type": "number changed",
-   "playerName": "Atticus Richmond",
-   "position": "F",
-   "oldValue": "3",
-   "newValue": "6",
-   "severity": "low",
-   "providerPlayerId": "5351295"
   }
  ]
 }
