@@ -10,71 +10,71 @@
  "dates": {
   "20261218": {
    "status": "ok",
-   "checkedAt": "2026-12-20T05:34:25Z",
-   "lastSuccessAt": "2026-12-20T05:34:25Z",
+   "checkedAt": "2026-12-20T12:47:59Z",
+   "lastSuccessAt": "2026-12-20T12:47:59Z",
    "events": 8,
    "skipped": 0
   },
   "20261219": {
    "status": "ok",
-   "checkedAt": "2026-12-20T05:34:25Z",
-   "lastSuccessAt": "2026-12-20T05:34:25Z",
+   "checkedAt": "2026-12-20T12:47:59Z",
+   "lastSuccessAt": "2026-12-20T12:47:59Z",
    "events": 9,
    "skipped": 0
   },
   "20261220": {
    "status": "ok",
-   "checkedAt": "2026-12-20T05:34:25Z",
-   "lastSuccessAt": "2026-12-20T05:34:25Z",
+   "checkedAt": "2026-12-20T12:47:59Z",
+   "lastSuccessAt": "2026-12-20T12:47:59Z",
    "events": 9,
    "skipped": 0
   },
   "20261221": {
    "status": "ok",
-   "checkedAt": "2026-12-20T05:34:25Z",
-   "lastSuccessAt": "2026-12-20T05:34:25Z",
+   "checkedAt": "2026-12-20T12:47:59Z",
+   "lastSuccessAt": "2026-12-20T12:47:59Z",
    "events": 5,
    "skipped": 0
   },
   "20261222": {
    "status": "ok",
-   "checkedAt": "2026-12-20T05:34:25Z",
-   "lastSuccessAt": "2026-12-20T05:34:25Z",
+   "checkedAt": "2026-12-20T12:47:59Z",
+   "lastSuccessAt": "2026-12-20T12:47:59Z",
    "events": 11,
    "skipped": 0
   },
   "20261223": {
    "status": "ok",
-   "checkedAt": "2026-12-20T05:34:25Z",
-   "lastSuccessAt": "2026-12-20T05:34:25Z",
+   "checkedAt": "2026-12-20T12:47:59Z",
+   "lastSuccessAt": "2026-12-20T12:47:59Z",
    "events": 0,
    "skipped": 0
   },
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-20T05:34:25Z",
-   "lastSuccessAt": "2026-12-20T05:34:25Z",
+   "checkedAt": "2026-12-20T12:47:59Z",
+   "lastSuccessAt": "2026-12-20T12:47:59Z",
    "events": 0,
    "skipped": 0
   },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-20T05:34:25Z",
-   "lastSuccessAt": "2026-12-20T05:34:25Z",
+   "checkedAt": "2026-12-20T12:47:59Z",
+   "lastSuccessAt": "2026-12-20T12:47:59Z",
    "events": 0,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-20T05:34:25Z",
-   "lastSuccessAt": "2026-12-20T05:34:25Z",
+   "checkedAt": "2026-12-20T12:47:59Z",
+   "lastSuccessAt": "2026-12-20T12:47:59Z",
    "events": 11,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-20T05:34:25Z",
-   "lastSuccessAt": "2026-12-20T05:34:25Z",
+   "checkedAt": "2026-12-20T12:47:59Z",
+   "lastSuccessAt": "2026-12-20T12:47:59Z",
    "events": 7,
    "skipped": 0
   }
@@ -1114,10 +1114,10 @@
    "venue": "Rogers Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "7:38 - 3rd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
@@ -1128,14 +1128,21 @@
    },
    "gameState": {
     "period": 3,
-    "clock": "7:38",
-    "display": "7:38 - 3rd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nhl/game/_/gameId/401892969/sharks-canucks",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-20T05:34:25Z",
+   "updatedAt": "2026-12-20T12:47:59Z",
    "officialLinks": {
     "nhl": {
      "gameId": "2026020575",
@@ -4019,5 +4026,5 @@
    }
   }
  ],
- "generatedAt": "2026-12-20T05:34:25Z"
+ "generatedAt": "2026-12-20T12:47:59Z"
 }
