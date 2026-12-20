@@ -1,10 +1,76 @@
 {
  "league": "nba",
- "generatedAt": "2026-12-19T14:43:03.480116+00:00",
+ "generatedAt": "2026-12-20T14:53:10.849160+00:00",
  "windowDays": 14,
- "inWindow": 34,
+ "inWindow": 40,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-20T14:53:00.076077+00:00",
+   "teamCode": "LAL",
+   "teamName": "Los Angeles Lakers",
+   "type": "number changed",
+   "playerName": "Carson Cooper",
+   "position": "C",
+   "oldValue": "",
+   "newValue": "20",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-20T14:52:56.343960+00:00",
+   "teamCode": "DEN",
+   "teamName": "Denver Nuggets",
+   "type": "number changed",
+   "playerName": "Rui Hachimura",
+   "position": "F",
+   "oldValue": "",
+   "newValue": "8",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-20T14:52:56.343956+00:00",
+   "teamCode": "DEN",
+   "teamName": "Denver Nuggets",
+   "type": "number changed",
+   "playerName": "Kris Dunn",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "22",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-20T14:52:56.343951+00:00",
+   "teamCode": "DEN",
+   "teamName": "Denver Nuggets",
+   "type": "number changed",
+   "playerName": "Derrick Jones Jr.",
+   "position": "F",
+   "oldValue": "",
+   "newValue": "24",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-20T14:52:54.396778+00:00",
+   "teamCode": "CHI",
+   "teamName": "Chicago Bulls",
+   "type": "removed",
+   "playerName": "Orlando Robinson",
+   "position": "C",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-20T14:52:51.713869+00:00",
+   "teamCode": "ATL",
+   "teamName": "Atlanta Hawks",
+   "type": "number changed",
+   "playerName": "Rafael Castro",
+   "position": "F",
+   "oldValue": "",
+   "newValue": "30",
+   "severity": "low"
+  },
   {
    "timestamp": "2026-12-19T14:42:59.543766+00:00",
    "teamCode": "PHX",
