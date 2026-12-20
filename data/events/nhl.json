@@ -10,71 +10,71 @@
  "dates": {
   "20261218": {
    "status": "ok",
-   "checkedAt": "2026-12-20T12:47:59Z",
-   "lastSuccessAt": "2026-12-20T12:47:59Z",
+   "checkedAt": "2026-12-20T21:53:35Z",
+   "lastSuccessAt": "2026-12-20T21:53:35Z",
    "events": 8,
    "skipped": 0
   },
   "20261219": {
    "status": "ok",
-   "checkedAt": "2026-12-20T12:47:59Z",
-   "lastSuccessAt": "2026-12-20T12:47:59Z",
+   "checkedAt": "2026-12-20T21:53:35Z",
+   "lastSuccessAt": "2026-12-20T21:53:35Z",
    "events": 9,
    "skipped": 0
   },
   "20261220": {
    "status": "ok",
-   "checkedAt": "2026-12-20T12:47:59Z",
-   "lastSuccessAt": "2026-12-20T12:47:59Z",
+   "checkedAt": "2026-12-20T21:53:35Z",
+   "lastSuccessAt": "2026-12-20T21:53:35Z",
    "events": 9,
    "skipped": 0
   },
   "20261221": {
    "status": "ok",
-   "checkedAt": "2026-12-20T12:47:59Z",
-   "lastSuccessAt": "2026-12-20T12:47:59Z",
+   "checkedAt": "2026-12-20T21:53:35Z",
+   "lastSuccessAt": "2026-12-20T21:53:35Z",
    "events": 5,
    "skipped": 0
   },
   "20261222": {
    "status": "ok",
-   "checkedAt": "2026-12-20T12:47:59Z",
-   "lastSuccessAt": "2026-12-20T12:47:59Z",
+   "checkedAt": "2026-12-20T21:53:35Z",
+   "lastSuccessAt": "2026-12-20T21:53:35Z",
    "events": 11,
    "skipped": 0
   },
   "20261223": {
    "status": "ok",
-   "checkedAt": "2026-12-20T12:47:59Z",
-   "lastSuccessAt": "2026-12-20T12:47:59Z",
+   "checkedAt": "2026-12-20T21:53:35Z",
+   "lastSuccessAt": "2026-12-20T21:53:35Z",
    "events": 0,
    "skipped": 0
   },
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-20T12:47:59Z",
-   "lastSuccessAt": "2026-12-20T12:47:59Z",
+   "checkedAt": "2026-12-20T21:53:35Z",
+   "lastSuccessAt": "2026-12-20T21:53:35Z",
    "events": 0,
    "skipped": 0
   },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-20T12:47:59Z",
-   "lastSuccessAt": "2026-12-20T12:47:59Z",
+   "checkedAt": "2026-12-20T21:53:35Z",
+   "lastSuccessAt": "2026-12-20T21:53:35Z",
    "events": 0,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-20T12:47:59Z",
-   "lastSuccessAt": "2026-12-20T12:47:59Z",
+   "checkedAt": "2026-12-20T21:53:35Z",
+   "lastSuccessAt": "2026-12-20T21:53:35Z",
    "events": 11,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-20T12:47:59Z",
-   "lastSuccessAt": "2026-12-20T12:47:59Z",
+   "checkedAt": "2026-12-20T21:53:35Z",
+   "lastSuccessAt": "2026-12-20T21:53:35Z",
    "events": 7,
    "skipped": 0
   }
@@ -1161,15 +1161,6 @@
    "startTimeUTC": "2026-12-20T13:00:00Z",
    "espnDate": "20261220",
    "homeTeam": {
-    "id": "14",
-    "code": "OTT",
-    "name": "Ottawa Senators",
-    "shortName": "Senators",
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
-    "rosterCode": "OTT",
-    "monitored": true
-   },
-   "awayTeam": {
     "id": "4",
     "code": "CHI",
     "name": "Chicago Blackhawks",
@@ -1178,38 +1169,56 @@
     "rosterCode": "CHI",
     "monitored": true
    },
+   "awayTeam": {
+    "id": "14",
+    "code": "OTT",
+    "name": "Ottawa Senators",
+    "shortName": "Senators",
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
+    "rosterCode": "OTT",
+    "monitored": true
+   },
    "venue": "PSD Bank Dome",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/20 - 8:00 AM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 5
    },
    "gameState": {
-    "period": null,
+    "period": 3,
     "clock": null,
-    "display": "12/20 - 8:00 AM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
      "type": "espn",
      "label": "ESPN",
-     "url": "https://www.espn.com/nhl/game/_/gameId/401891811/blackhawks-senators",
+     "url": "https://www.espn.com/nhl/game/_/gameId/401891811/senators-blackhawks",
      "verified": true
     }
    ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-13T04:51:25Z"
+   "updatedAt": "2026-12-20T21:53:35Z",
+   "officialLinks": {
+    "nhl": {
+     "gameId": "2026020577",
+     "url": "https://www.nhl.com/gamecenter/ott-vs-chi/2026/12/20/2026020577",
+     "date": "2026-12-20",
+     "away": "OTT",
+     "home": "CHI"
+    }
+   }
   },
   {
    "eventId": "401892970",
@@ -1239,22 +1248,22 @@
    "venue": "TD Garden",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/20 - 1:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 4
    },
    "gameState": {
-    "period": null,
+    "period": 3,
     "clock": null,
-    "display": "12/20 - 1:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -1267,7 +1276,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-13T04:51:25Z",
+   "updatedAt": "2026-12-20T21:53:35Z",
    "officialLinks": {
     "nhl": {
      "gameId": "2026020576",
@@ -4026,5 +4035,5 @@
    }
   }
  ],
- "generatedAt": "2026-12-20T12:47:59Z"
+ "generatedAt": "2026-12-20T21:53:35Z"
 }

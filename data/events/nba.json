@@ -10,71 +10,71 @@
  "dates": {
   "20261218": {
    "status": "ok",
-   "checkedAt": "2026-12-20T05:34:25Z",
-   "lastSuccessAt": "2026-12-20T05:34:25Z",
+   "checkedAt": "2026-12-20T21:53:35Z",
+   "lastSuccessAt": "2026-12-20T21:53:35Z",
    "events": 12,
    "skipped": 0
   },
   "20261219": {
    "status": "ok",
-   "checkedAt": "2026-12-20T05:34:25Z",
-   "lastSuccessAt": "2026-12-20T05:34:25Z",
+   "checkedAt": "2026-12-20T21:53:35Z",
+   "lastSuccessAt": "2026-12-20T21:53:35Z",
    "events": 4,
    "skipped": 0
   },
   "20261220": {
    "status": "ok",
-   "checkedAt": "2026-12-20T05:34:25Z",
-   "lastSuccessAt": "2026-12-20T05:34:25Z",
+   "checkedAt": "2026-12-20T21:53:35Z",
+   "lastSuccessAt": "2026-12-20T21:53:35Z",
    "events": 10,
    "skipped": 0
   },
   "20261221": {
    "status": "ok",
-   "checkedAt": "2026-12-20T05:34:25Z",
-   "lastSuccessAt": "2026-12-20T05:34:25Z",
+   "checkedAt": "2026-12-20T21:53:35Z",
+   "lastSuccessAt": "2026-12-20T21:53:35Z",
    "events": 10,
    "skipped": 0
   },
   "20261222": {
    "status": "ok",
-   "checkedAt": "2026-12-20T05:34:25Z",
-   "lastSuccessAt": "2026-12-20T05:34:25Z",
+   "checkedAt": "2026-12-20T21:53:35Z",
+   "lastSuccessAt": "2026-12-20T21:53:35Z",
    "events": 3,
    "skipped": 0
   },
   "20261223": {
    "status": "ok",
-   "checkedAt": "2026-12-20T05:34:25Z",
-   "lastSuccessAt": "2026-12-20T05:34:25Z",
+   "checkedAt": "2026-12-20T21:53:35Z",
+   "lastSuccessAt": "2026-12-20T21:53:35Z",
    "events": 15,
    "skipped": 0
   },
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-20T05:34:25Z",
-   "lastSuccessAt": "2026-12-20T05:34:25Z",
+   "checkedAt": "2026-12-20T21:53:35Z",
+   "lastSuccessAt": "2026-12-20T21:53:35Z",
    "events": 0,
    "skipped": 0
   },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-20T05:34:25Z",
-   "lastSuccessAt": "2026-12-20T05:34:25Z",
+   "checkedAt": "2026-12-20T21:53:35Z",
+   "lastSuccessAt": "2026-12-20T21:53:35Z",
    "events": 5,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-20T05:34:25Z",
-   "lastSuccessAt": "2026-12-20T05:34:25Z",
+   "checkedAt": "2026-12-20T21:53:35Z",
+   "lastSuccessAt": "2026-12-20T21:53:35Z",
    "events": 8,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-20T05:34:25Z",
-   "lastSuccessAt": "2026-12-20T05:34:25Z",
+   "checkedAt": "2026-12-20T21:53:35Z",
+   "lastSuccessAt": "2026-12-20T21:53:35Z",
    "events": 12,
    "skipped": 0
   }
@@ -1037,35 +1037,28 @@
    "venue": "Barclays Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/20 - 3:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "15.5 - 3rd",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 76,
+    "away": 74
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/20 - 3:00 PM EST"
+    "period": 3,
+    "clock": "15.5",
+    "display": "15.5 - 3rd"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910149/wizards-nets",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-13T04:51:25Z"
+   "updatedAt": "2026-12-20T21:53:35Z"
   },
   {
    "eventId": "401910150",
@@ -1095,35 +1088,28 @@
    "venue": "Scotiabank Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/20 - 3:30 PM EST",
+    "state": "in",
+    "name": "STATUS_HALFTIME",
+    "detail": "Halftime",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 51,
+    "away": 59
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/20 - 3:30 PM EST"
+    "period": 2,
+    "clock": "0.0",
+    "display": "Halftime"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910150/rockets-raptors",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-13T04:51:25Z"
+   "updatedAt": "2026-12-20T21:53:35Z"
   },
   {
    "eventId": "401910151",
@@ -1153,35 +1139,28 @@
    "venue": "FedExForum",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/20 - 4:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "6:22 - 2nd",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 38,
+    "away": 30
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/20 - 4:00 PM EST"
+    "period": 2,
+    "clock": "6:22",
+    "display": "6:22 - 2nd"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910151/suns-grizzlies",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-13T04:51:25Z"
+   "updatedAt": "2026-12-20T21:53:35Z"
   },
   {
    "eventId": "401910152",
@@ -4664,5 +4643,5 @@
    "updatedAt": "2026-12-20T05:34:25Z"
   }
  ],
- "generatedAt": "2026-12-20T05:34:25Z"
+ "generatedAt": "2026-12-20T21:53:35Z"
 }
