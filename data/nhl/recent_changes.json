@@ -1,10 +1,197 @@
 {
  "league": "nhl",
- "generatedAt": "2026-12-19T14:27:11.765330+00:00",
+ "generatedAt": "2026-12-20T14:43:42.009428+00:00",
  "windowDays": 14,
- "inWindow": 136,
+ "inWindow": 141,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-20T14:43:41.489509+00:00",
+   "teamCode": "WPG",
+   "teamName": "Winnipeg Jets",
+   "type": "removed",
+   "playerName": "Brayden Yager",
+   "position": "C",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-20T14:43:41.489499+00:00",
+   "teamCode": "WPG",
+   "teamName": "Winnipeg Jets",
+   "type": "added",
+   "playerName": "Isaac Poulter",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-20T14:43:40.785508+00:00",
+   "teamCode": "WSH",
+   "teamName": "Washington Capitals",
+   "type": "removed",
+   "playerName": "Clay Stevenson",
+   "position": "G",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-20T14:43:37.899653+00:00",
+   "teamCode": "TOR",
+   "teamName": "Toronto Maple Leafs",
+   "type": "removed",
+   "playerName": "Nick Blankenburg",
+   "position": "D",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-20T14:43:37.200272+00:00",
+   "teamCode": "TBL",
+   "teamName": "Tampa Bay Lightning",
+   "type": "added",
+   "playerName": "Jakob Pelletier",
+   "position": "L",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-20T14:43:34.375219+00:00",
+   "teamCode": "PIT",
+   "teamName": "Pittsburgh Penguins",
+   "type": "added",
+   "playerName": "Nick Blankenburg",
+   "position": "D",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-20T14:43:34.375208+00:00",
+   "teamCode": "PIT",
+   "teamName": "Pittsburgh Penguins",
+   "type": "added",
+   "playerName": "Bill Zonnon",
+   "position": "R",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-20T14:43:32.244676+00:00",
+   "teamCode": "NYR",
+   "teamName": "New York Rangers",
+   "type": "removed",
+   "playerName": "Glenn Gawdin",
+   "position": "C",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-20T14:43:32.244671+00:00",
+   "teamCode": "NYR",
+   "teamName": "New York Rangers",
+   "type": "removed",
+   "playerName": "Anton Blidh",
+   "position": "L",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-20T14:43:31.532703+00:00",
+   "teamCode": "NYI",
+   "teamName": "New York Islanders",
+   "type": "added",
+   "playerName": "Kyle MacLean",
+   "position": "C",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-20T14:43:30.835781+00:00",
+   "teamCode": "NJD",
+   "teamName": "New Jersey Devils",
+   "type": "removed",
+   "playerName": "Lenni Hameenaho",
+   "position": "R",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-20T14:43:29.329377+00:00",
+   "teamCode": "MTL",
+   "teamName": "Montreal Canadiens",
+   "type": "removed",
+   "playerName": "Florian Xhekaj",
+   "position": "L",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-20T14:43:29.329369+00:00",
+   "teamCode": "MTL",
+   "teamName": "Montreal Canadiens",
+   "type": "removed",
+   "playerName": "Adam Engstrom",
+   "position": "D",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-20T14:43:23.588022+00:00",
+   "teamCode": "COL",
+   "teamName": "Colorado Avalanche",
+   "type": "removed",
+   "playerName": "Fabian Lysell",
+   "position": "R",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-20T14:43:22.896878+00:00",
+   "teamCode": "CHI",
+   "teamName": "Chicago Blackhawks",
+   "type": "removed",
+   "playerName": "Landon Slaggert",
+   "position": "L",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-20T14:43:22.896869+00:00",
+   "teamCode": "CHI",
+   "teamName": "Chicago Blackhawks",
+   "type": "added",
+   "playerName": "Spencer Martin",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-20T14:43:19.985574+00:00",
+   "teamCode": "BOS",
+   "teamName": "Boston Bruins",
+   "type": "removed",
+   "playerName": "Jordan Harris",
+   "position": "D",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
   {
    "timestamp": "2026-12-19T14:27:07.456052+00:00",
    "teamCode": "STL",
@@ -1368,138 +1555,6 @@
    "oldValue": "ACTIVE",
    "newValue": "",
    "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-05T17:23:10.663766+00:00",
-   "teamCode": "WPG",
-   "teamName": "Winnipeg Jets",
-   "type": "removed",
-   "playerName": "Nino Niederreiter",
-   "position": "R",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-05T17:23:10.663759+00:00",
-   "teamCode": "WPG",
-   "teamName": "Winnipeg Jets",
-   "type": "added",
-   "playerName": "Ilya Lyubushkin",
-   "position": "D",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-05T17:23:07.322141+00:00",
-   "teamCode": "TBL",
-   "teamName": "Tampa Bay Lightning",
-   "type": "added",
-   "playerName": "Jakob Pelletier",
-   "position": "L",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-05T17:23:07.322135+00:00",
-   "teamCode": "TBL",
-   "teamName": "Tampa Bay Lightning",
-   "type": "added",
-   "playerName": "Dylan Duke",
-   "position": "L",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-05T17:23:06.204834+00:00",
-   "teamCode": "SJS",
-   "teamName": "San Jose Sharks",
-   "type": "removed",
-   "playerName": "Eric Pohlkamp",
-   "position": "D",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-05T17:23:05.632869+00:00",
-   "teamCode": "SEA",
-   "teamName": "Seattle Kraken",
-   "type": "removed",
-   "playerName": "Jake O'Brien",
-   "position": "C",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-05T17:23:01.239202+00:00",
-   "teamCode": "NSH",
-   "teamName": "Nashville Predators",
-   "type": "removed",
-   "playerName": "Ilya Lyubushkin",
-   "position": "D",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-05T17:23:01.239196+00:00",
-   "teamCode": "NSH",
-   "teamName": "Nashville Predators",
-   "type": "added",
-   "playerName": "Nino Niederreiter",
-   "position": "R",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-05T17:22:58.155739+00:00",
-   "teamCode": "EDM",
-   "teamName": "Edmonton Oilers",
-   "type": "added",
-   "playerName": "Viljami Marjala",
-   "position": "L",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-05T17:22:57.595084+00:00",
-   "teamCode": "DET",
-   "teamName": "Detroit Red Wings",
-   "type": "removed",
-   "playerName": "Jacob Bryson",
-   "position": "D",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-05T17:22:57.595078+00:00",
-   "teamCode": "DET",
-   "teamName": "Detroit Red Wings",
-   "type": "added",
-   "playerName": "Nate Danielson",
-   "position": "C",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-05T17:22:55.915667+00:00",
-   "teamCode": "COL",
-   "teamName": "Colorado Avalanche",
-   "type": "added",
-   "playerName": "Ilya Nabokov",
-   "position": "G",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
   }
  ]
 }
