@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T21:54:18Z",
+ "generatedAt": "2026-12-21T06:13:23Z",
  "leagues": [
   "NBA",
   "NFL"
@@ -1926,42 +1926,165 @@
     }
    ]
   },
-  "nfl:401873125": {
-   "league": "NFL",
-   "eventId": "401873125",
-   "date": "2026-12-19",
-   "away": "SEA",
-   "home": "PHI",
-   "nflGameId": "ac414151-4feb-11f1-abca-2c54536568a9",
-   "gameCenterUrl": "https://www.nfl.com/games/seahawks-at-eagles-2026-reg-15",
-   "season": 2026,
-   "stage": "REG",
-   "week": 15,
-   "slug": "seahawks-at-eagles-2026-reg-15",
-   "identitySource": "schedule",
-   "status": "available",
-   "finalDetectedAt": "2026-12-20T05:35:06Z",
+  "401910149": {
+   "league": "NBA",
+   "eventId": "401910149",
+   "date": "2026-12-20",
+   "away": "WAS",
+   "home": "BKN",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-21T06:12:42Z",
    "history": [
     {
-     "at": "2026-12-20T05:35:06Z",
-     "event": "final_detected"
-    },
-    {
-     "at": "2026-12-20T05:35:06Z",
-     "event": "identity_confirmed"
-    },
-    {
-     "at": "2026-12-20T05:35:06Z",
-     "event": "available"
+     "at": "2026-12-21T06:12:42Z",
+     "event": "not_matched"
     }
-   ],
-   "firstFinalAt": "2026-12-20T05:35:06Z",
-   "attempts": 1,
-   "firstLookupAt": "2026-12-20T05:35:06Z",
-   "lastCheckedAt": "2026-12-20T05:35:06Z",
-   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797728427/gamecenter/ac414151-4feb-11f1-abca-2c54536568a9.pdf",
-   "resolvedAt": "2026-12-20T05:35:06Z",
-   "gameBookLastModified": "2026-12-20T01:00:28Z"
+   ]
+  },
+  "401910150": {
+   "league": "NBA",
+   "eventId": "401910150",
+   "date": "2026-12-20",
+   "away": "HOU",
+   "home": "TOR",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-21T06:12:42Z",
+   "history": [
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "401910151": {
+   "league": "NBA",
+   "eventId": "401910151",
+   "date": "2026-12-20",
+   "away": "PHX",
+   "home": "MEM",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-21T06:12:42Z",
+   "history": [
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "401910152": {
+   "league": "NBA",
+   "eventId": "401910152",
+   "date": "2026-12-20",
+   "away": "UTA",
+   "home": "CLE",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-21T06:12:42Z",
+   "history": [
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "401910153": {
+   "league": "NBA",
+   "eventId": "401910153",
+   "date": "2026-12-20",
+   "away": "SAC",
+   "home": "MIA",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-21T06:12:42Z",
+   "history": [
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "401910154": {
+   "league": "NBA",
+   "eventId": "401910154",
+   "date": "2026-12-20",
+   "away": "OKC",
+   "home": "ATL",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-21T06:12:42Z",
+   "history": [
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "401910155": {
+   "league": "NBA",
+   "eventId": "401910155",
+   "date": "2026-12-20",
+   "away": "SAS",
+   "home": "NOP",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-21T06:12:42Z",
+   "history": [
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "401910156": {
+   "league": "NBA",
+   "eventId": "401910156",
+   "date": "2026-12-20",
+   "away": "DET",
+   "home": "BOS",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-21T06:12:42Z",
+   "history": [
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "401910157": {
+   "league": "NBA",
+   "eventId": "401910157",
+   "date": "2026-12-20",
+   "away": "GSW",
+   "home": "MIL",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-21T06:12:42Z",
+   "history": [
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "401910158": {
+   "league": "NBA",
+   "eventId": "401910158",
+   "date": "2026-12-20",
+   "away": "IND",
+   "home": "LAC",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-21T06:12:42Z",
+   "history": [
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "not_matched"
+    }
+   ]
   },
   "nfl:401873126": {
    "league": "NFL",
@@ -1999,66 +2122,6 @@
    "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797741751/gamecenter/ac603d57-4feb-11f1-abca-2c54536568a9.pdf",
    "resolvedAt": "2026-12-20T05:35:06Z",
    "gameBookLastModified": "2026-12-20T04:42:32Z"
-  },
-  "nfl:401873135": {
-   "league": "NFL",
-   "eventId": "401873135",
-   "date": "2026-12-20",
-   "away": "NYJ",
-   "home": "ARI",
-   "nflGameId": "ac60617b-4feb-11f1-abca-2c54536568a9",
-   "gameCenterUrl": "https://www.nfl.com/games/jets-at-cardinals-2026-reg-15",
-   "season": 2026,
-   "stage": "REG",
-   "week": 15,
-   "slug": "jets-at-cardinals-2026-reg-15",
-   "identitySource": "schedule",
-   "status": "not_applicable"
-  },
-  "nfl:401873136": {
-   "league": "NFL",
-   "eventId": "401873136",
-   "date": "2026-12-20",
-   "away": "DAL",
-   "home": "LAR",
-   "nflGameId": "ac7f5336-4feb-11f1-abca-2c54536568a9",
-   "gameCenterUrl": "https://www.nfl.com/games/cowboys-at-rams-2026-reg-15",
-   "season": 2026,
-   "stage": "REG",
-   "week": 15,
-   "slug": "cowboys-at-rams-2026-reg-15",
-   "identitySource": "schedule",
-   "status": "not_applicable"
-  },
-  "nfl:401873137": {
-   "league": "NFL",
-   "eventId": "401873137",
-   "date": "2026-12-20",
-   "away": "DEN",
-   "home": "LV",
-   "nflGameId": "ac7f60fe-4feb-11f1-abca-2c54536568a9",
-   "gameCenterUrl": "https://www.nfl.com/games/broncos-at-raiders-2026-reg-15",
-   "season": 2026,
-   "stage": "REG",
-   "week": 15,
-   "slug": "broncos-at-raiders-2026-reg-15",
-   "identitySource": "schedule",
-   "status": "not_applicable"
-  },
-  "nfl:401873138": {
-   "league": "NFL",
-   "eventId": "401873138",
-   "date": "2026-12-20",
-   "away": "DET",
-   "home": "MIN",
-   "nflGameId": "ac7f6703-4feb-11f1-abca-2c54536568a9",
-   "gameCenterUrl": "https://www.nfl.com/games/lions-at-vikings-2026-reg-15",
-   "season": 2026,
-   "stage": "REG",
-   "week": 15,
-   "slug": "lions-at-vikings-2026-reg-15",
-   "identitySource": "schedule",
-   "status": "not_applicable"
   },
   "nfl:401873139": {
    "league": "NFL",
@@ -2106,6 +2169,43 @@
    "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797593119/gamecenter/ac413e34-4feb-11f1-abca-2c54536568a9.pdf",
    "resolvedAt": "2026-12-20T05:35:06Z",
    "gameBookLastModified": "2026-12-18T11:25:21Z"
+  },
+  "nfl:401873125": {
+   "league": "NFL",
+   "eventId": "401873125",
+   "date": "2026-12-19",
+   "away": "SEA",
+   "home": "PHI",
+   "nflGameId": "ac414151-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/seahawks-at-eagles-2026-reg-15",
+   "season": 2026,
+   "stage": "REG",
+   "week": 15,
+   "slug": "seahawks-at-eagles-2026-reg-15",
+   "identitySource": "schedule",
+   "status": "available",
+   "finalDetectedAt": "2026-12-20T05:35:06Z",
+   "history": [
+    {
+     "at": "2026-12-20T05:35:06Z",
+     "event": "final_detected"
+    },
+    {
+     "at": "2026-12-20T05:35:06Z",
+     "event": "identity_confirmed"
+    },
+    {
+     "at": "2026-12-20T05:35:06Z",
+     "event": "available"
+    }
+   ],
+   "firstFinalAt": "2026-12-20T05:35:06Z",
+   "attempts": 1,
+   "firstLookupAt": "2026-12-20T05:35:06Z",
+   "lastCheckedAt": "2026-12-20T05:35:06Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797728427/gamecenter/ac414151-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-20T05:35:06Z",
+   "gameBookLastModified": "2026-12-20T01:00:28Z"
   },
   "nfl:401873123": {
    "league": "NFL",
@@ -5957,6 +6057,38 @@
    "resolvedAt": "2026-12-18T05:52:13Z",
    "gameBookLastModified": "2026-12-18T04:30:35Z"
   },
+  "nfl:official:ac414151-4feb-11f1-abca-2c54536568a9": {
+   "league": "NFL",
+   "eventId": null,
+   "date": "2026-12-19",
+   "away": "SEA",
+   "home": "PHI",
+   "nflGameId": "ac414151-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/seahawks-at-eagles-2026-reg-15",
+   "season": 2026,
+   "stage": "REG",
+   "week": 15,
+   "slug": "seahawks-at-eagles-2026-reg-15",
+   "identitySource": "schedule",
+   "status": "available",
+   "firstFinalAt": "2026-12-21T06:12:42Z",
+   "attempts": 1,
+   "history": [
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "identity_confirmed"
+    },
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "available"
+    }
+   ],
+   "firstLookupAt": "2026-12-21T06:12:42Z",
+   "lastCheckedAt": "2026-12-21T06:12:42Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797765920/gamecenter/ac414151-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-21T06:12:42Z",
+   "gameBookLastModified": "2026-12-20T11:25:22Z"
+  },
   "nfl:401873127": {
    "league": "NFL",
    "eventId": "401873127",
@@ -5970,8 +6102,10 @@
    "week": 15,
    "slug": "falcons-at-commanders-2026-reg-15",
    "identitySource": "schedule",
-   "status": "waiting",
+   "status": "available",
+   "firstFinalAt": "2026-12-20T21:54:18Z",
    "finalDetectedAt": "2026-12-20T21:54:18Z",
+   "attempts": 1,
    "history": [
     {
      "at": "2026-12-20T21:54:18Z",
@@ -5984,10 +6118,17 @@
     {
      "at": "2026-12-20T21:54:18Z",
      "event": "waiting"
+    },
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "available"
     }
    ],
-   "firstFinalAt": "2026-12-20T21:54:18Z",
-   "attempts": 0
+   "firstLookupAt": "2026-12-21T06:12:42Z",
+   "lastCheckedAt": "2026-12-21T06:12:42Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797800811/gamecenter/ac605e66-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-21T06:12:42Z",
+   "gameBookLastModified": "2026-12-20T21:06:52Z"
   },
   "nfl:401873128": {
    "league": "NFL",
@@ -6002,8 +6143,10 @@
    "week": 15,
    "slug": "ravens-at-steelers-2026-reg-15",
    "identitySource": "schedule",
-   "status": "waiting",
+   "status": "available",
+   "firstFinalAt": "2026-12-20T21:54:18Z",
    "finalDetectedAt": "2026-12-20T21:54:18Z",
+   "attempts": 1,
    "history": [
     {
      "at": "2026-12-20T21:54:18Z",
@@ -6016,10 +6159,17 @@
     {
      "at": "2026-12-20T21:54:18Z",
      "event": "waiting"
+    },
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "available"
     }
    ],
-   "firstFinalAt": "2026-12-20T21:54:18Z",
-   "attempts": 0
+   "firstLookupAt": "2026-12-21T06:12:42Z",
+   "lastCheckedAt": "2026-12-21T06:12:42Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797803031/gamecenter/ac60550d-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-21T06:12:42Z",
+   "gameBookLastModified": "2026-12-20T21:43:52Z"
   },
   "nfl:401873129": {
    "league": "NFL",
@@ -6034,8 +6184,10 @@
    "week": 15,
    "slug": "bengals-at-panthers-2026-reg-15",
    "identitySource": "schedule",
-   "status": "waiting",
+   "status": "available",
+   "firstFinalAt": "2026-12-20T21:54:18Z",
    "finalDetectedAt": "2026-12-20T21:54:18Z",
+   "attempts": 1,
    "history": [
     {
      "at": "2026-12-20T21:54:18Z",
@@ -6048,10 +6200,17 @@
     {
      "at": "2026-12-20T21:54:18Z",
      "event": "waiting"
+    },
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "available"
     }
    ],
-   "firstFinalAt": "2026-12-20T21:54:18Z",
-   "attempts": 0
+   "firstLookupAt": "2026-12-21T06:12:42Z",
+   "lastCheckedAt": "2026-12-21T06:12:42Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797801411/gamecenter/ac6046a8-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-21T06:12:42Z",
+   "gameBookLastModified": "2026-12-20T21:16:52Z"
   },
   "nfl:401873130": {
    "league": "NFL",
@@ -6066,8 +6225,10 @@
    "week": 15,
    "slug": "browns-at-giants-2026-reg-15",
    "identitySource": "schedule",
-   "status": "waiting",
+   "status": "available",
+   "firstFinalAt": "2026-12-20T21:54:18Z",
    "finalDetectedAt": "2026-12-20T21:54:18Z",
+   "attempts": 1,
    "history": [
     {
      "at": "2026-12-20T21:54:18Z",
@@ -6080,10 +6241,17 @@
     {
      "at": "2026-12-20T21:54:18Z",
      "event": "waiting"
+    },
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "available"
     }
    ],
-   "firstFinalAt": "2026-12-20T21:54:18Z",
-   "attempts": 0
+   "firstLookupAt": "2026-12-21T06:12:42Z",
+   "lastCheckedAt": "2026-12-21T06:12:42Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797800871/gamecenter/ac6051b9-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-21T06:12:42Z",
+   "gameBookLastModified": "2026-12-20T21:07:52Z"
   },
   "nfl:401873131": {
    "league": "NFL",
@@ -6098,8 +6266,10 @@
    "week": 15,
    "slug": "colts-at-titans-2026-reg-15",
    "identitySource": "schedule",
-   "status": "waiting",
+   "status": "available",
+   "firstFinalAt": "2026-12-20T21:54:18Z",
    "finalDetectedAt": "2026-12-20T21:54:18Z",
+   "attempts": 1,
    "history": [
     {
      "at": "2026-12-20T21:54:18Z",
@@ -6112,10 +6282,17 @@
     {
      "at": "2026-12-20T21:54:18Z",
      "event": "waiting"
+    },
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "available"
     }
    ],
-   "firstFinalAt": "2026-12-20T21:54:18Z",
-   "attempts": 0
+   "firstLookupAt": "2026-12-21T06:12:42Z",
+   "lastCheckedAt": "2026-12-21T06:12:42Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797801471/gamecenter/ac605b63-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-21T06:12:42Z",
+   "gameBookLastModified": "2026-12-20T21:17:52Z"
   },
   "nfl:401873132": {
    "league": "NFL",
@@ -6130,8 +6307,10 @@
    "week": 15,
    "slug": "jaguars-at-texans-2026-reg-15",
    "identitySource": "schedule",
-   "status": "waiting",
+   "status": "available",
+   "firstFinalAt": "2026-12-20T21:54:18Z",
    "finalDetectedAt": "2026-12-20T21:54:18Z",
+   "attempts": 1,
    "history": [
     {
      "at": "2026-12-20T21:54:18Z",
@@ -6144,10 +6323,17 @@
     {
      "at": "2026-12-20T21:54:18Z",
      "event": "waiting"
+    },
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "available"
     }
    ],
-   "firstFinalAt": "2026-12-20T21:54:18Z",
-   "attempts": 0
+   "firstLookupAt": "2026-12-21T06:12:42Z",
+   "lastCheckedAt": "2026-12-21T06:12:42Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797801771/gamecenter/ac604e37-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-21T06:12:42Z",
+   "gameBookLastModified": "2026-12-20T21:22:52Z"
   },
   "nfl:401873133": {
    "league": "NFL",
@@ -6162,8 +6348,10 @@
    "week": 15,
    "slug": "dolphins-at-packers-2026-reg-15",
    "identitySource": "schedule",
-   "status": "waiting",
+   "status": "available",
+   "firstFinalAt": "2026-12-20T21:54:18Z",
    "finalDetectedAt": "2026-12-20T21:54:18Z",
+   "attempts": 1,
    "history": [
     {
      "at": "2026-12-20T21:54:18Z",
@@ -6176,10 +6364,17 @@
     {
      "at": "2026-12-20T21:54:18Z",
      "event": "waiting"
+    },
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "available"
     }
    ],
-   "firstFinalAt": "2026-12-20T21:54:18Z",
-   "attempts": 0
+   "firstLookupAt": "2026-12-21T06:12:42Z",
+   "lastCheckedAt": "2026-12-21T06:12:42Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797800031/gamecenter/ac604a6e-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-21T06:12:42Z",
+   "gameBookLastModified": "2026-12-20T20:53:52Z"
   },
   "nfl:401873134": {
    "league": "NFL",
@@ -6194,8 +6389,10 @@
    "week": 15,
    "slug": "saints-at-buccaneers-2026-reg-15",
    "identitySource": "schedule",
-   "status": "waiting",
+   "status": "available",
+   "firstFinalAt": "2026-12-20T21:54:18Z",
    "finalDetectedAt": "2026-12-20T21:54:18Z",
+   "attempts": 1,
    "history": [
     {
      "at": "2026-12-20T21:54:18Z",
@@ -6208,10 +6405,165 @@
     {
      "at": "2026-12-20T21:54:18Z",
      "event": "waiting"
+    },
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "available"
     }
    ],
-   "firstFinalAt": "2026-12-20T21:54:18Z",
-   "attempts": 0
+   "firstLookupAt": "2026-12-21T06:12:42Z",
+   "lastCheckedAt": "2026-12-21T06:12:42Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797802011/gamecenter/ac60584b-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-21T06:12:42Z",
+   "gameBookLastModified": "2026-12-20T21:26:52Z"
+  },
+  "nfl:401873135": {
+   "league": "NFL",
+   "eventId": "401873135",
+   "date": "2026-12-20",
+   "away": "NYJ",
+   "home": "ARI",
+   "nflGameId": "ac60617b-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/jets-at-cardinals-2026-reg-15",
+   "season": 2026,
+   "stage": "REG",
+   "week": 15,
+   "slug": "jets-at-cardinals-2026-reg-15",
+   "identitySource": "schedule",
+   "status": "available",
+   "finalDetectedAt": "2026-12-21T06:12:42Z",
+   "history": [
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "final_detected"
+    },
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "identity_confirmed"
+    },
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "available"
+    }
+   ],
+   "firstFinalAt": "2026-12-21T06:12:42Z",
+   "attempts": 1,
+   "firstLookupAt": "2026-12-21T06:12:42Z",
+   "lastCheckedAt": "2026-12-21T06:12:42Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797812274/gamecenter/ac60617b-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-21T06:12:42Z",
+   "gameBookLastModified": "2026-12-21T00:17:55Z"
+  },
+  "nfl:401873136": {
+   "league": "NFL",
+   "eventId": "401873136",
+   "date": "2026-12-20",
+   "away": "DAL",
+   "home": "LAR",
+   "nflGameId": "ac7f5336-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/cowboys-at-rams-2026-reg-15",
+   "season": 2026,
+   "stage": "REG",
+   "week": 15,
+   "slug": "cowboys-at-rams-2026-reg-15",
+   "identitySource": "schedule",
+   "status": "available",
+   "finalDetectedAt": "2026-12-21T06:12:42Z",
+   "history": [
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "final_detected"
+    },
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "identity_confirmed"
+    },
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "available"
+    }
+   ],
+   "firstFinalAt": "2026-12-21T06:12:42Z",
+   "attempts": 1,
+   "firstLookupAt": "2026-12-21T06:12:42Z",
+   "lastCheckedAt": "2026-12-21T06:12:42Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797812814/gamecenter/ac7f5336-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-21T06:12:42Z",
+   "gameBookLastModified": "2026-12-21T00:26:55Z"
+  },
+  "nfl:401873137": {
+   "league": "NFL",
+   "eventId": "401873137",
+   "date": "2026-12-20",
+   "away": "DEN",
+   "home": "LV",
+   "nflGameId": "ac7f60fe-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/broncos-at-raiders-2026-reg-15",
+   "season": 2026,
+   "stage": "REG",
+   "week": 15,
+   "slug": "broncos-at-raiders-2026-reg-15",
+   "identitySource": "schedule",
+   "status": "available",
+   "finalDetectedAt": "2026-12-21T06:12:42Z",
+   "history": [
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "final_detected"
+    },
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "identity_confirmed"
+    },
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "available"
+    }
+   ],
+   "firstFinalAt": "2026-12-21T06:12:42Z",
+   "attempts": 1,
+   "firstLookupAt": "2026-12-21T06:12:42Z",
+   "lastCheckedAt": "2026-12-21T06:12:42Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797813235/gamecenter/ac7f60fe-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-21T06:12:42Z",
+   "gameBookLastModified": "2026-12-21T00:33:56Z"
+  },
+  "nfl:401873138": {
+   "league": "NFL",
+   "eventId": "401873138",
+   "date": "2026-12-20",
+   "away": "DET",
+   "home": "MIN",
+   "nflGameId": "ac7f6703-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/lions-at-vikings-2026-reg-15",
+   "season": 2026,
+   "stage": "REG",
+   "week": 15,
+   "slug": "lions-at-vikings-2026-reg-15",
+   "identitySource": "schedule",
+   "status": "available",
+   "finalDetectedAt": "2026-12-21T06:12:42Z",
+   "history": [
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "final_detected"
+    },
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "identity_confirmed"
+    },
+    {
+     "at": "2026-12-21T06:12:42Z",
+     "event": "available"
+    }
+   ],
+   "firstFinalAt": "2026-12-21T06:12:42Z",
+   "attempts": 1,
+   "firstLookupAt": "2026-12-21T06:12:42Z",
+   "lastCheckedAt": "2026-12-21T06:12:42Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1797826919/gamecenter/ac7f6703-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-21T06:12:42Z",
+   "gameBookLastModified": "2026-12-21T04:22:00Z"
   }
  }
 }
