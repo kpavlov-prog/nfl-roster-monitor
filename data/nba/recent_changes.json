@@ -1,10 +1,76 @@
 {
  "league": "nba",
- "generatedAt": "2026-12-20T14:53:10.849160+00:00",
+ "generatedAt": "2026-12-21T18:14:39.448672+00:00",
  "windowDays": 14,
- "inWindow": 40,
+ "inWindow": 46,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-21T18:14:37.770839+00:00",
+   "teamCode": "TOR",
+   "teamName": "Toronto Raptors",
+   "type": "added",
+   "playerName": "Tyreke Key",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-21T18:14:35.437439+00:00",
+   "teamCode": "PHX",
+   "teamName": "Phoenix Suns",
+   "type": "number changed",
+   "playerName": "Dejounte Murray",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "5",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-21T18:14:28.638826+00:00",
+   "teamCode": "LAC",
+   "teamName": "LA Clippers",
+   "type": "removed",
+   "playerName": "Blake Wesley",
+   "position": "G",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-21T18:14:28.638821+00:00",
+   "teamCode": "LAC",
+   "teamName": "LA Clippers",
+   "type": "number changed",
+   "playerName": "Zeke Nnaji",
+   "position": "F",
+   "oldValue": "",
+   "newValue": "22",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-21T18:14:28.638807+00:00",
+   "teamCode": "LAC",
+   "teamName": "LA Clippers",
+   "type": "number changed",
+   "playerName": "Aaron Gordon",
+   "position": "F",
+   "oldValue": "",
+   "newValue": "32",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-21T18:14:27.947854+00:00",
+   "teamCode": "IND",
+   "teamName": "Indiana Pacers",
+   "type": "added",
+   "playerName": "Blake Wesley",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
   {
    "timestamp": "2026-12-20T14:53:00.076077+00:00",
    "teamCode": "LAL",
