@@ -10,71 +10,71 @@
  "dates": {
   "20261219": {
    "status": "ok",
-   "checkedAt": "2026-12-21T06:11:58Z",
-   "lastSuccessAt": "2026-12-21T06:11:58Z",
+   "checkedAt": "2026-12-21T16:04:58Z",
+   "lastSuccessAt": "2026-12-21T16:04:58Z",
    "events": 3,
    "skipped": 0
   },
   "20261220": {
    "status": "ok",
-   "checkedAt": "2026-12-21T06:11:58Z",
-   "lastSuccessAt": "2026-12-21T06:11:58Z",
+   "checkedAt": "2026-12-21T16:04:58Z",
+   "lastSuccessAt": "2026-12-21T16:04:58Z",
    "events": 0,
    "skipped": 0
   },
   "20261221": {
    "status": "ok",
-   "checkedAt": "2026-12-21T06:11:58Z",
-   "lastSuccessAt": "2026-12-21T06:11:58Z",
+   "checkedAt": "2026-12-21T16:04:58Z",
+   "lastSuccessAt": "2026-12-21T16:04:58Z",
    "events": 2,
    "skipped": 0
   },
   "20261222": {
    "status": "ok",
-   "checkedAt": "2026-12-21T06:11:58Z",
-   "lastSuccessAt": "2026-12-21T06:11:58Z",
+   "checkedAt": "2026-12-21T16:04:58Z",
+   "lastSuccessAt": "2026-12-21T16:04:58Z",
    "events": 3,
    "skipped": 0
   },
   "20261223": {
    "status": "ok",
-   "checkedAt": "2026-12-21T06:11:58Z",
-   "lastSuccessAt": "2026-12-21T06:11:58Z",
+   "checkedAt": "2026-12-21T16:04:58Z",
+   "lastSuccessAt": "2026-12-21T16:04:58Z",
    "events": 4,
    "skipped": 0
   },
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-21T06:11:58Z",
-   "lastSuccessAt": "2026-12-21T06:11:58Z",
+   "checkedAt": "2026-12-21T16:04:58Z",
+   "lastSuccessAt": "2026-12-21T16:04:58Z",
    "events": 2,
    "skipped": 0
   },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-21T06:11:58Z",
-   "lastSuccessAt": "2026-12-21T06:11:58Z",
+   "checkedAt": "2026-12-21T16:04:58Z",
+   "lastSuccessAt": "2026-12-21T16:04:58Z",
    "events": 0,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-21T06:11:58Z",
-   "lastSuccessAt": "2026-12-21T06:11:58Z",
+   "checkedAt": "2026-12-21T16:04:58Z",
+   "lastSuccessAt": "2026-12-21T16:04:58Z",
    "events": 5,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-21T06:11:58Z",
-   "lastSuccessAt": "2026-12-21T06:11:58Z",
+   "checkedAt": "2026-12-21T16:04:58Z",
+   "lastSuccessAt": "2026-12-21T16:04:58Z",
    "events": 0,
    "skipped": 0
   },
   "20261228": {
    "status": "ok",
-   "checkedAt": "2026-12-21T06:11:58Z",
-   "lastSuccessAt": "2026-12-21T06:11:58Z",
+   "checkedAt": "2026-12-21T16:04:58Z",
+   "lastSuccessAt": "2026-12-21T16:04:58Z",
    "events": 2,
    "skipped": 0
   }
@@ -167,35 +167,28 @@
    "venue": "Brooks Stadium (SC)",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/21 - 11:00 AM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "14:15 - 1st",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/21 - 11:00 AM EST"
+    "period": 1,
+    "clock": "14:15",
+    "display": "14:15 - 1st"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874407/app-state-mtsu",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-14T14:50:13Z"
+   "updatedAt": "2026-12-21T16:04:58Z"
   },
   {
    "eventId": "401874408",
@@ -1184,5 +1177,5 @@
    "updatedAt": "2026-12-21T06:11:58Z"
   }
  ],
- "generatedAt": "2026-12-21T06:11:58Z"
+ "generatedAt": "2026-12-21T16:04:58Z"
 }
