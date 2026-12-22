@@ -4,141 +4,83 @@
  "sport": "football",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-12-20T00:00:00Z",
-  "toUTC": "2026-12-29T05:00:00Z"
+  "fromUTC": "2026-12-21T00:00:00Z",
+  "toUTC": "2026-12-30T05:00:00Z"
  },
  "dates": {
-  "20261219": {
-   "status": "ok",
-   "checkedAt": "2026-12-21T16:04:58Z",
-   "lastSuccessAt": "2026-12-21T16:04:58Z",
-   "events": 3,
-   "skipped": 0
-  },
   "20261220": {
    "status": "ok",
-   "checkedAt": "2026-12-21T16:04:58Z",
-   "lastSuccessAt": "2026-12-21T16:04:58Z",
+   "checkedAt": "2026-12-22T00:58:22Z",
+   "lastSuccessAt": "2026-12-22T00:58:22Z",
    "events": 0,
    "skipped": 0
   },
   "20261221": {
    "status": "ok",
-   "checkedAt": "2026-12-21T16:04:58Z",
-   "lastSuccessAt": "2026-12-21T16:04:58Z",
+   "checkedAt": "2026-12-22T00:58:22Z",
+   "lastSuccessAt": "2026-12-22T00:58:22Z",
    "events": 2,
    "skipped": 0
   },
   "20261222": {
    "status": "ok",
-   "checkedAt": "2026-12-21T16:04:58Z",
-   "lastSuccessAt": "2026-12-21T16:04:58Z",
+   "checkedAt": "2026-12-22T00:58:22Z",
+   "lastSuccessAt": "2026-12-22T00:58:22Z",
    "events": 3,
    "skipped": 0
   },
   "20261223": {
    "status": "ok",
-   "checkedAt": "2026-12-21T16:04:58Z",
-   "lastSuccessAt": "2026-12-21T16:04:58Z",
+   "checkedAt": "2026-12-22T00:58:22Z",
+   "lastSuccessAt": "2026-12-22T00:58:22Z",
    "events": 4,
    "skipped": 0
   },
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-21T16:04:58Z",
-   "lastSuccessAt": "2026-12-21T16:04:58Z",
+   "checkedAt": "2026-12-22T00:58:22Z",
+   "lastSuccessAt": "2026-12-22T00:58:22Z",
    "events": 2,
    "skipped": 0
   },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-21T16:04:58Z",
-   "lastSuccessAt": "2026-12-21T16:04:58Z",
+   "checkedAt": "2026-12-22T00:58:22Z",
+   "lastSuccessAt": "2026-12-22T00:58:22Z",
    "events": 0,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-21T16:04:58Z",
-   "lastSuccessAt": "2026-12-21T16:04:58Z",
+   "checkedAt": "2026-12-22T00:58:22Z",
+   "lastSuccessAt": "2026-12-22T00:58:22Z",
    "events": 5,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-21T16:04:58Z",
-   "lastSuccessAt": "2026-12-21T16:04:58Z",
+   "checkedAt": "2026-12-22T00:58:22Z",
+   "lastSuccessAt": "2026-12-22T00:58:22Z",
    "events": 0,
    "skipped": 0
   },
   "20261228": {
    "status": "ok",
-   "checkedAt": "2026-12-21T16:04:58Z",
-   "lastSuccessAt": "2026-12-21T16:04:58Z",
+   "checkedAt": "2026-12-22T00:58:22Z",
+   "lastSuccessAt": "2026-12-22T00:58:22Z",
    "events": 2,
+   "skipped": 0
+  },
+  "20261229": {
+   "status": "ok",
+   "checkedAt": "2026-12-22T00:58:22Z",
+   "lastSuccessAt": "2026-12-22T00:58:22Z",
+   "events": 3,
    "skipped": 0
   }
  },
- "eventCount": 19,
+ "eventCount": 21,
  "events": [
-  {
-   "eventId": "401874298",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-20T00:30:00Z",
-   "espnDate": "20261219",
-   "homeTeam": {
-    "id": "2390",
-    "code": "MIA",
-    "name": "Miami Hurricanes",
-    "shortName": "Miami",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-    "rosterCode": "MIA",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2641",
-    "code": "TTU",
-    "name": "Texas Tech Red Raiders",
-    "shortName": "Texas Tech",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
-    "rosterCode": "TTU",
-    "monitored": true
-   },
-   "venue": "Hard Rock Stadium",
-   "neutralSite": false,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final/2OT",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 35,
-    "away": 33
-   },
-   "gameState": {
-    "period": 6,
-    "clock": null,
-    "display": "Final/2OT"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874298/texas-tech-miami",
-     "verified": true
-    }
-   ],
-   "seasonType": 3,
-   "week": 1,
-   "source": "ESPN",
-   "updatedAt": "2026-12-20T05:34:25Z"
-  },
   {
    "eventId": "401874407",
    "league": "NCAAF",
@@ -167,28 +109,35 @@
    "venue": "Brooks Stadium (SC)",
    "neutralSite": true,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "14:15 - 1st",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 0,
-    "away": 0
+    "home": 10,
+    "away": 45
    },
    "gameState": {
-    "period": 1,
-    "clock": "14:15",
-    "display": "14:15 - 1st"
+    "period": 4,
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874407/app-state-mtsu",
+     "verified": true
+    }
+   ],
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-21T16:04:58Z"
+   "updatedAt": "2026-12-22T00:58:22Z"
   },
   {
    "eventId": "401874408",
@@ -218,22 +167,22 @@
    "venue": "Albertsons Stadium",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/21 - 2:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 65,
+    "away": 17
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/21 - 2:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -246,7 +195,7 @@
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-14T14:50:13Z"
+   "updatedAt": "2026-12-22T00:58:22Z"
   },
   {
    "eventId": "401874409",
@@ -1175,7 +1124,181 @@
    "week": 1,
    "source": "ESPN",
    "updatedAt": "2026-12-21T06:11:58Z"
+  },
+  {
+   "eventId": "401874424",
+   "league": "NCAAF",
+   "leagueKey": "ncaaf",
+   "sport": "football",
+   "startTimeUTC": "2026-12-29T19:00:00Z",
+   "espnDate": "20261229",
+   "homeTeam": {
+    "id": "2579",
+    "code": "SC",
+    "name": "South Carolina Gamecocks",
+    "shortName": "South Carolina",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
+    "rosterCode": "SC",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "151",
+    "code": "ECU",
+    "name": "East Carolina Pirates",
+    "shortName": "East Carolina",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+    "rosterCode": "ECU",
+    "monitored": true
+   },
+   "venue": "Protective Stadium",
+   "neutralSite": true,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/29 - 2:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/29 - 2:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874424/east-carolina-south-carolina",
+     "verified": true
+    }
+   ],
+   "seasonType": 3,
+   "week": 1,
+   "source": "ESPN",
+   "updatedAt": "2026-12-22T00:58:22Z"
+  },
+  {
+   "eventId": "401874425",
+   "league": "NCAAF",
+   "leagueKey": "ncaaf",
+   "sport": "football",
+   "startTimeUTC": "2026-12-29T22:30:00Z",
+   "espnDate": "20261229",
+   "homeTeam": {
+    "id": "228",
+    "code": "CLEM",
+    "name": "Clemson Tigers",
+    "shortName": "Clemson",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
+    "rosterCode": "CLEM",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "197",
+    "code": "OKST",
+    "name": "Oklahoma State Cowboys",
+    "shortName": "Oklahoma St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
+    "rosterCode": "OKST",
+    "monitored": true
+   },
+   "venue": "Camping World Stadium",
+   "neutralSite": true,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/29 - 5:30 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/29 - 5:30 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874425/oklahoma-st-clemson",
+     "verified": true
+    }
+   ],
+   "seasonType": 3,
+   "week": 1,
+   "source": "ESPN",
+   "updatedAt": "2026-12-22T00:58:22Z"
+  },
+  {
+   "eventId": "401874426",
+   "league": "NCAAF",
+   "leagueKey": "ncaaf",
+   "sport": "football",
+   "startTimeUTC": "2026-12-30T02:00:00Z",
+   "espnDate": "20261229",
+   "homeTeam": {
+    "id": "2483",
+    "code": "ORE",
+    "name": "Oregon Ducks",
+    "shortName": "Oregon",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
+    "rosterCode": "ORE",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "248",
+    "code": "HOU",
+    "name": "Houston Cougars",
+    "shortName": "Houston",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
+    "rosterCode": "HOU",
+    "monitored": true
+   },
+   "venue": "Alamodome",
+   "neutralSite": true,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/29 - 9:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/29 - 9:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874426/houston-oregon",
+     "verified": true
+    }
+   ],
+   "seasonType": 3,
+   "week": 1,
+   "source": "ESPN",
+   "updatedAt": "2026-12-22T00:58:22Z"
   }
  ],
- "generatedAt": "2026-12-21T16:04:58Z"
+ "generatedAt": "2026-12-22T00:58:22Z"
 }
