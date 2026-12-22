@@ -10,71 +10,71 @@
  "dates": {
   "20261220": {
    "status": "ok",
-   "checkedAt": "2026-12-22T00:58:22Z",
-   "lastSuccessAt": "2026-12-22T00:58:22Z",
+   "checkedAt": "2026-12-22T23:29:54Z",
+   "lastSuccessAt": "2026-12-22T23:29:54Z",
    "events": 0,
    "skipped": 0
   },
   "20261221": {
    "status": "ok",
-   "checkedAt": "2026-12-22T00:58:22Z",
-   "lastSuccessAt": "2026-12-22T00:58:22Z",
+   "checkedAt": "2026-12-22T23:29:54Z",
+   "lastSuccessAt": "2026-12-22T23:29:54Z",
    "events": 2,
    "skipped": 0
   },
   "20261222": {
    "status": "ok",
-   "checkedAt": "2026-12-22T00:58:22Z",
-   "lastSuccessAt": "2026-12-22T00:58:22Z",
+   "checkedAt": "2026-12-22T23:29:54Z",
+   "lastSuccessAt": "2026-12-22T23:29:54Z",
    "events": 3,
    "skipped": 0
   },
   "20261223": {
    "status": "ok",
-   "checkedAt": "2026-12-22T00:58:22Z",
-   "lastSuccessAt": "2026-12-22T00:58:22Z",
+   "checkedAt": "2026-12-22T23:29:54Z",
+   "lastSuccessAt": "2026-12-22T23:29:54Z",
    "events": 4,
    "skipped": 0
   },
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-22T00:58:22Z",
-   "lastSuccessAt": "2026-12-22T00:58:22Z",
+   "checkedAt": "2026-12-22T23:29:54Z",
+   "lastSuccessAt": "2026-12-22T23:29:54Z",
    "events": 2,
    "skipped": 0
   },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-22T00:58:22Z",
-   "lastSuccessAt": "2026-12-22T00:58:22Z",
+   "checkedAt": "2026-12-22T23:29:54Z",
+   "lastSuccessAt": "2026-12-22T23:29:54Z",
    "events": 0,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-22T00:58:22Z",
-   "lastSuccessAt": "2026-12-22T00:58:22Z",
+   "checkedAt": "2026-12-22T23:29:54Z",
+   "lastSuccessAt": "2026-12-22T23:29:54Z",
    "events": 5,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-22T00:58:22Z",
-   "lastSuccessAt": "2026-12-22T00:58:22Z",
+   "checkedAt": "2026-12-22T23:29:54Z",
+   "lastSuccessAt": "2026-12-22T23:29:54Z",
    "events": 0,
    "skipped": 0
   },
   "20261228": {
    "status": "ok",
-   "checkedAt": "2026-12-22T00:58:22Z",
-   "lastSuccessAt": "2026-12-22T00:58:22Z",
+   "checkedAt": "2026-12-22T23:29:54Z",
+   "lastSuccessAt": "2026-12-22T23:29:54Z",
    "events": 2,
    "skipped": 0
   },
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-22T00:58:22Z",
-   "lastSuccessAt": "2026-12-22T00:58:22Z",
+   "checkedAt": "2026-12-22T23:29:54Z",
+   "lastSuccessAt": "2026-12-22T23:29:54Z",
    "events": 3,
    "skipped": 0
   }
@@ -225,22 +225,22 @@
    "venue": "Juan Ramón Loubriel Stadium",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/22 - 1:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 28,
+    "away": 9
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/22 - 1:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -253,7 +253,7 @@
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-15T14:22:26Z"
+   "updatedAt": "2026-12-22T23:29:54Z"
   },
   {
    "eventId": "401874410",
@@ -283,35 +283,28 @@
    "venue": "Acrisure Bounce House",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/22 - 5:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "2:00 - 2nd",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 14,
+    "away": 3
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/22 - 5:00 PM EST"
+    "period": 2,
+    "clock": "2:00",
+    "display": "2:00 - 2nd"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874410/toledo-ga-southern",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-15T14:22:26Z"
+   "updatedAt": "2026-12-22T23:29:54Z"
   },
   {
    "eventId": "401874411",
@@ -1300,5 +1293,5 @@
    "updatedAt": "2026-12-22T00:58:22Z"
   }
  ],
- "generatedAt": "2026-12-22T00:58:22Z"
+ "generatedAt": "2026-12-22T23:29:54Z"
 }
