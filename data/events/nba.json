@@ -10,71 +10,71 @@
  "dates": {
   "20261220": {
    "status": "ok",
-   "checkedAt": "2026-12-22T00:58:22Z",
-   "lastSuccessAt": "2026-12-22T00:58:22Z",
+   "checkedAt": "2026-12-22T14:32:00Z",
+   "lastSuccessAt": "2026-12-22T14:32:00Z",
    "events": 10,
    "skipped": 0
   },
   "20261221": {
    "status": "ok",
-   "checkedAt": "2026-12-22T00:58:22Z",
-   "lastSuccessAt": "2026-12-22T00:58:22Z",
+   "checkedAt": "2026-12-22T14:32:00Z",
+   "lastSuccessAt": "2026-12-22T14:32:00Z",
    "events": 10,
    "skipped": 0
   },
   "20261222": {
    "status": "ok",
-   "checkedAt": "2026-12-22T00:58:22Z",
-   "lastSuccessAt": "2026-12-22T00:58:22Z",
+   "checkedAt": "2026-12-22T14:32:00Z",
+   "lastSuccessAt": "2026-12-22T14:32:00Z",
    "events": 3,
    "skipped": 0
   },
   "20261223": {
    "status": "ok",
-   "checkedAt": "2026-12-22T00:58:22Z",
-   "lastSuccessAt": "2026-12-22T00:58:22Z",
+   "checkedAt": "2026-12-22T14:32:00Z",
+   "lastSuccessAt": "2026-12-22T14:32:00Z",
    "events": 15,
    "skipped": 0
   },
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-22T00:58:22Z",
-   "lastSuccessAt": "2026-12-22T00:58:22Z",
+   "checkedAt": "2026-12-22T14:32:00Z",
+   "lastSuccessAt": "2026-12-22T14:32:00Z",
    "events": 0,
    "skipped": 0
   },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-22T00:58:22Z",
-   "lastSuccessAt": "2026-12-22T00:58:22Z",
+   "checkedAt": "2026-12-22T14:32:00Z",
+   "lastSuccessAt": "2026-12-22T14:32:00Z",
    "events": 5,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-22T00:58:22Z",
-   "lastSuccessAt": "2026-12-22T00:58:22Z",
+   "checkedAt": "2026-12-22T14:32:00Z",
+   "lastSuccessAt": "2026-12-22T14:32:00Z",
    "events": 8,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-22T00:58:22Z",
-   "lastSuccessAt": "2026-12-22T00:58:22Z",
+   "checkedAt": "2026-12-22T14:32:00Z",
+   "lastSuccessAt": "2026-12-22T14:32:00Z",
    "events": 12,
    "skipped": 0
   },
   "20261228": {
    "status": "ok",
-   "checkedAt": "2026-12-22T00:58:22Z",
-   "lastSuccessAt": "2026-12-22T00:58:22Z",
+   "checkedAt": "2026-12-22T14:32:00Z",
+   "lastSuccessAt": "2026-12-22T14:32:00Z",
    "events": 4,
    "skipped": 0
   },
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-22T00:58:22Z",
-   "lastSuccessAt": "2026-12-22T00:58:22Z",
+   "checkedAt": "2026-12-22T14:32:00Z",
+   "lastSuccessAt": "2026-12-22T14:32:00Z",
    "events": 9,
    "skipped": 0
   }
@@ -399,28 +399,35 @@
    "venue": "Spectrum Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "4:33 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 47,
-    "away": 44
+    "home": 107,
+    "away": 96
    },
    "gameState": {
-    "period": 2,
-    "clock": "4:33",
-    "display": "4:33 - 2nd"
+    "period": 4,
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910159/76ers-hornets",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-22T00:58:22Z"
+   "updatedAt": "2026-12-22T14:32:00Z"
   },
   {
    "eventId": "401910160",
@@ -450,28 +457,35 @@
    "venue": "Rocket Arena",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "5:06 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 42,
-    "away": 35
+    "home": 107,
+    "away": 100
    },
    "gameState": {
-    "period": 2,
-    "clock": "5:06",
-    "display": "5:06 - 2nd"
+    "period": 4,
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910160/knicks-cavaliers",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-22T00:58:22Z"
+   "updatedAt": "2026-12-22T14:32:00Z"
   },
   {
    "eventId": "401910161",
@@ -501,28 +515,35 @@
    "venue": "Kia Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "5:04 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 57,
-    "away": 33
+    "home": 136,
+    "away": 103
    },
    "gameState": {
-    "period": 2,
-    "clock": "5:04",
-    "display": "5:04 - 2nd"
+    "period": 4,
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910161/kings-magic",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-22T00:58:22Z"
+   "updatedAt": "2026-12-22T14:32:00Z"
   },
   {
    "eventId": "401910162",
@@ -552,28 +573,35 @@
    "venue": "Barclays Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "3:04 - 1st",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 22,
-    "away": 19
+    "home": 112,
+    "away": 95
    },
    "gameState": {
-    "period": 1,
-    "clock": "3:04",
-    "display": "3:04 - 1st"
+    "period": 4,
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910162/trail-blazers-nets",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-22T00:58:22Z"
+   "updatedAt": "2026-12-22T14:32:00Z"
   },
   {
    "eventId": "401910163",
@@ -603,28 +631,35 @@
    "venue": "Kaseya Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "2:56 - 1st",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 31,
-    "away": 26
+    "home": 128,
+    "away": 122
    },
    "gameState": {
-    "period": 1,
-    "clock": "2:56",
-    "display": "2:56 - 1st"
+    "period": 4,
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/game/_/gameId/401910163/bulls-heat",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-22T00:58:22Z"
+   "updatedAt": "2026-12-22T14:32:00Z"
   },
   {
    "eventId": "401910164",
@@ -654,22 +689,22 @@
    "venue": "Target Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/21 - 8:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 113,
+    "away": 119
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/21 - 8:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -682,7 +717,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-14T14:50:13Z"
+   "updatedAt": "2026-12-22T14:32:00Z"
   },
   {
    "eventId": "401910165",
@@ -712,22 +747,22 @@
    "venue": "Smoothie King Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/21 - 8:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 90,
+    "away": 102
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/21 - 8:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -740,7 +775,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-14T14:50:13Z"
+   "updatedAt": "2026-12-22T14:32:00Z"
   },
   {
    "eventId": "401910166",
@@ -770,22 +805,22 @@
    "venue": "Frost Bank Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/21 - 8:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 118,
+    "away": 103
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/21 - 8:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -798,7 +833,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-14T14:50:13Z"
+   "updatedAt": "2026-12-22T14:32:00Z"
   },
   {
    "eventId": "401910167",
@@ -828,22 +863,22 @@
    "venue": "crypto.com Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/21 - 10:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 109,
+    "away": 108
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/21 - 10:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -856,7 +891,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-14T14:50:13Z"
+   "updatedAt": "2026-12-22T14:32:00Z"
   },
   {
    "eventId": "401910168",
@@ -886,22 +921,22 @@
    "venue": "Intuit Dome",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/21 - 10:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 88,
+    "away": 126
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/21 - 10:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -914,7 +949,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-14T14:50:13Z"
+   "updatedAt": "2026-12-22T14:32:00Z"
   },
   {
    "eventId": "401910169",
@@ -4165,5 +4200,5 @@
    "updatedAt": "2026-12-22T00:58:22Z"
   }
  ],
- "generatedAt": "2026-12-22T00:58:22Z"
+ "generatedAt": "2026-12-22T14:32:00Z"
 }
