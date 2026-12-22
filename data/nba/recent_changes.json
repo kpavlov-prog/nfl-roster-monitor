@@ -1,10 +1,43 @@
 {
  "league": "nba",
- "generatedAt": "2026-12-21T18:14:39.448672+00:00",
+ "generatedAt": "2026-12-22T16:13:45.340010+00:00",
  "windowDays": 14,
- "inWindow": 46,
+ "inWindow": 48,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-22T16:13:42.401551+00:00",
+   "teamCode": "SAC",
+   "teamName": "Sacramento Kings",
+   "type": "number changed",
+   "playerName": "Gabe Vincent",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "10",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-22T16:13:41.282216+00:00",
+   "teamCode": "PHX",
+   "teamName": "Phoenix Suns",
+   "type": "number changed",
+   "playerName": "Dejounte Murray",
+   "position": "G",
+   "oldValue": "5",
+   "newValue": "",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-22T16:13:35.079232+00:00",
+   "teamCode": "LAC",
+   "teamName": "LA Clippers",
+   "type": "number changed",
+   "playerName": "Aaron Gordon",
+   "position": "F",
+   "oldValue": "32",
+   "newValue": "",
+   "severity": "low"
+  },
   {
    "timestamp": "2026-12-21T18:14:37.770839+00:00",
    "teamCode": "TOR",
@@ -499,17 +532,6 @@
    "oldValue": "",
    "newValue": "ACTIVE",
    "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-07T22:09:19.963414+00:00",
-   "teamCode": "SAC",
-   "teamName": "Sacramento Kings",
-   "type": "removed",
-   "playerName": "Mason Plumlee",
-   "position": "C",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
   }
  ]
 }
