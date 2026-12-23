@@ -10,71 +10,71 @@
  "dates": {
   "20261221": {
    "status": "ok",
-   "checkedAt": "2026-12-23T06:28:28Z",
-   "lastSuccessAt": "2026-12-23T06:28:28Z",
+   "checkedAt": "2026-12-23T14:15:21Z",
+   "lastSuccessAt": "2026-12-23T14:15:21Z",
    "events": 65,
    "skipped": 0
   },
   "20261222": {
    "status": "ok",
-   "checkedAt": "2026-12-23T06:28:28Z",
-   "lastSuccessAt": "2026-12-23T06:28:28Z",
+   "checkedAt": "2026-12-23T14:15:21Z",
+   "lastSuccessAt": "2026-12-23T14:15:21Z",
    "events": 87,
    "skipped": 0
   },
   "20261223": {
    "status": "ok",
-   "checkedAt": "2026-12-23T06:28:28Z",
-   "lastSuccessAt": "2026-12-23T06:28:28Z",
+   "checkedAt": "2026-12-23T14:15:21Z",
+   "lastSuccessAt": "2026-12-23T14:15:21Z",
    "events": 10,
    "skipped": 0
   },
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-23T06:28:28Z",
-   "lastSuccessAt": "2026-12-23T06:28:28Z",
+   "checkedAt": "2026-12-23T14:15:21Z",
+   "lastSuccessAt": "2026-12-23T14:15:21Z",
    "events": 0,
    "skipped": 0
   },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-23T06:28:28Z",
-   "lastSuccessAt": "2026-12-23T06:28:28Z",
+   "checkedAt": "2026-12-23T14:15:21Z",
+   "lastSuccessAt": "2026-12-23T14:15:21Z",
    "events": 0,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-23T06:28:28Z",
-   "lastSuccessAt": "2026-12-23T06:28:28Z",
+   "checkedAt": "2026-12-23T14:15:21Z",
+   "lastSuccessAt": "2026-12-23T14:15:21Z",
    "events": 0,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-23T06:28:28Z",
-   "lastSuccessAt": "2026-12-23T06:28:28Z",
+   "checkedAt": "2026-12-23T14:15:21Z",
+   "lastSuccessAt": "2026-12-23T14:15:21Z",
    "events": 4,
    "skipped": 0
   },
   "20261228": {
    "status": "ok",
-   "checkedAt": "2026-12-23T06:28:28Z",
-   "lastSuccessAt": "2026-12-23T06:28:28Z",
+   "checkedAt": "2026-12-23T14:15:21Z",
+   "lastSuccessAt": "2026-12-23T14:15:21Z",
    "events": 36,
    "skipped": 0
   },
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-23T06:28:28Z",
-   "lastSuccessAt": "2026-12-23T06:28:28Z",
+   "checkedAt": "2026-12-23T14:15:21Z",
+   "lastSuccessAt": "2026-12-23T14:15:21Z",
    "events": 78,
    "skipped": 0
   },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-23T06:28:28Z",
-   "lastSuccessAt": "2026-12-23T06:28:28Z",
+   "checkedAt": "2026-12-23T14:15:21Z",
+   "lastSuccessAt": "2026-12-23T14:15:21Z",
    "events": 50,
    "skipped": 0
   }
@@ -7127,28 +7127,35 @@
    "venue": "Stan Sheriff Center",
    "neutralSite": false,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "11:11 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 56,
-    "away": 40
+    "home": 79,
+    "away": 67
    },
    "gameState": {
     "period": 2,
-    "clock": "11:11",
-    "display": "11:11 - 2nd"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401925666/alabama-st-hawaii",
+     "verified": true
+    }
+   ],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-23T06:28:28Z"
+   "updatedAt": "2026-12-23T14:15:21Z"
   },
   {
    "eventId": "401920874",
@@ -17475,5 +17482,5 @@
    "updatedAt": "2026-12-23T06:28:28Z"
   }
  ],
- "generatedAt": "2026-12-23T06:28:28Z"
+ "generatedAt": "2026-12-23T14:15:21Z"
 }
