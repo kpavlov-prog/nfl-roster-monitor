@@ -4,199 +4,83 @@
  "sport": "football",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-12-22T00:00:00Z",
-  "toUTC": "2026-12-31T05:00:00Z"
+  "fromUTC": "2026-12-23T00:00:00Z",
+  "toUTC": "2027-01-01T05:00:00Z"
  },
  "dates": {
-  "20261221": {
-   "status": "ok",
-   "checkedAt": "2026-12-23T23:27:43Z",
-   "lastSuccessAt": "2026-12-23T23:27:43Z",
-   "events": 2,
-   "skipped": 0
-  },
   "20261222": {
    "status": "ok",
-   "checkedAt": "2026-12-23T23:27:43Z",
-   "lastSuccessAt": "2026-12-23T23:27:43Z",
+   "checkedAt": "2026-12-24T06:38:54Z",
+   "lastSuccessAt": "2026-12-24T06:38:54Z",
    "events": 3,
    "skipped": 0
   },
   "20261223": {
    "status": "ok",
-   "checkedAt": "2026-12-23T23:27:43Z",
-   "lastSuccessAt": "2026-12-23T23:27:43Z",
+   "checkedAt": "2026-12-24T06:38:54Z",
+   "lastSuccessAt": "2026-12-24T06:38:54Z",
    "events": 4,
    "skipped": 0
   },
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-23T23:27:43Z",
-   "lastSuccessAt": "2026-12-23T23:27:43Z",
+   "checkedAt": "2026-12-24T06:38:54Z",
+   "lastSuccessAt": "2026-12-24T06:38:54Z",
    "events": 2,
    "skipped": 0
   },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-23T23:27:43Z",
-   "lastSuccessAt": "2026-12-23T23:27:43Z",
+   "checkedAt": "2026-12-24T06:38:54Z",
+   "lastSuccessAt": "2026-12-24T06:38:54Z",
    "events": 0,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-23T23:27:43Z",
-   "lastSuccessAt": "2026-12-23T23:27:43Z",
+   "checkedAt": "2026-12-24T06:38:54Z",
+   "lastSuccessAt": "2026-12-24T06:38:54Z",
    "events": 5,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-23T23:27:43Z",
-   "lastSuccessAt": "2026-12-23T23:27:43Z",
+   "checkedAt": "2026-12-24T06:38:54Z",
+   "lastSuccessAt": "2026-12-24T06:38:54Z",
    "events": 0,
    "skipped": 0
   },
   "20261228": {
    "status": "ok",
-   "checkedAt": "2026-12-23T23:27:43Z",
-   "lastSuccessAt": "2026-12-23T23:27:43Z",
+   "checkedAt": "2026-12-24T06:38:54Z",
+   "lastSuccessAt": "2026-12-24T06:38:54Z",
    "events": 2,
    "skipped": 0
   },
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-23T23:27:43Z",
-   "lastSuccessAt": "2026-12-23T23:27:43Z",
+   "checkedAt": "2026-12-24T06:38:54Z",
+   "lastSuccessAt": "2026-12-24T06:38:54Z",
    "events": 3,
    "skipped": 0
   },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-23T23:27:43Z",
-   "lastSuccessAt": "2026-12-23T23:27:43Z",
+   "checkedAt": "2026-12-24T06:38:54Z",
+   "lastSuccessAt": "2026-12-24T06:38:54Z",
    "events": 3,
+   "skipped": 0
+  },
+  "20261231": {
+   "status": "ok",
+   "checkedAt": "2026-12-24T06:38:54Z",
+   "lastSuccessAt": "2026-12-24T06:38:54Z",
+   "events": 4,
    "skipped": 0
   }
  },
- "eventCount": 22,
+ "eventCount": 24,
  "events": [
-  {
-   "eventId": "401874409",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-22T18:30:00Z",
-   "espnDate": "20261222",
-   "homeTeam": {
-    "id": "193",
-    "code": "M-OH",
-    "name": "Miami (OH) RedHawks",
-    "shortName": "Miami OH",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png",
-    "rosterCode": "M_OH",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "48",
-    "code": "DEL",
-    "name": "Delaware Blue Hens",
-    "shortName": "Delaware",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/48.png",
-    "rosterCode": "DEL",
-    "monitored": true
-   },
-   "venue": "Juan Ramón Loubriel Stadium",
-   "neutralSite": true,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 28,
-    "away": 9
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874409/delaware-miami-oh",
-     "verified": true
-    }
-   ],
-   "seasonType": 3,
-   "week": 1,
-   "source": "ESPN",
-   "updatedAt": "2026-12-22T23:29:54Z"
-  },
-  {
-   "eventId": "401874410",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-22T22:00:00Z",
-   "espnDate": "20261222",
-   "homeTeam": {
-    "id": "290",
-    "code": "GASO",
-    "name": "Georgia Southern Eagles",
-    "shortName": "GA Southern",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
-    "rosterCode": "GASO",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2649",
-    "code": "TOL",
-    "name": "Toledo Rockets",
-    "shortName": "Toledo",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
-    "rosterCode": "TOL",
-    "monitored": true
-   },
-   "venue": "Acrisure Bounce House",
-   "neutralSite": true,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 21,
-    "away": 13
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874410/toledo-ga-southern",
-     "verified": true
-    }
-   ],
-   "seasonType": 3,
-   "week": 1,
-   "source": "ESPN",
-   "updatedAt": "2026-12-23T06:28:28Z"
-  },
   {
    "eventId": "401874411",
    "league": "NCAAF",
@@ -341,28 +225,35 @@
    "venue": "Amon G. Carter Stadium",
    "neutralSite": true,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "11:21 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 17,
-    "away": 0
+    "home": 31,
+    "away": 7
    },
    "gameState": {
-    "period": 2,
-    "clock": "11:21",
-    "display": "11:21 - 2nd"
+    "period": 4,
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874413/utsa-air-force",
+     "verified": true
+    }
+   ],
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-23T23:27:43Z"
+   "updatedAt": "2026-12-24T06:38:54Z"
   },
   {
    "eventId": "401915245",
@@ -392,22 +283,22 @@
    "venue": "Snapdragon Stadium",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/23 - 7:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 35,
+    "away": 50
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/23 - 7:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -420,7 +311,7 @@
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-16T08:47:55Z"
+   "updatedAt": "2026-12-24T06:38:54Z"
   },
   {
    "eventId": "401874414",
@@ -450,22 +341,22 @@
    "venue": "Ford Center At The Star",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/23 - 9:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 34,
+    "away": 20
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/23 - 9:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -478,7 +369,7 @@
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-16T08:47:55Z"
+   "updatedAt": "2026-12-24T06:38:54Z"
   },
   {
    "eventId": "401874415",
@@ -1349,7 +1240,239 @@
    "week": 1,
    "source": "ESPN",
    "updatedAt": "2026-12-23T06:28:28Z"
+  },
+  {
+   "eventId": "401874429",
+   "league": "NCAAF",
+   "leagueKey": "ncaaf",
+   "sport": "football",
+   "startTimeUTC": "2026-12-31T17:00:00Z",
+   "espnDate": "20261231",
+   "homeTeam": {
+    "id": "158",
+    "code": "NEB",
+    "name": "Nebraska Cornhuskers",
+    "shortName": "Nebraska",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+    "rosterCode": "NEB",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "57",
+    "code": "FLA",
+    "name": "Florida Gators",
+    "shortName": "Florida",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
+    "rosterCode": "FLA",
+    "monitored": true
+   },
+   "venue": "Raymond James Stadium",
+   "neutralSite": true,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/31 - 12:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/31 - 12:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874429/florida-nebraska",
+     "verified": true
+    }
+   ],
+   "seasonType": 3,
+   "week": 1,
+   "source": "ESPN",
+   "updatedAt": "2026-12-24T06:38:54Z"
+  },
+  {
+   "eventId": "401874396",
+   "league": "NCAAF",
+   "leagueKey": "ncaaf",
+   "sport": "football",
+   "startTimeUTC": "2026-12-31T19:00:00Z",
+   "espnDate": "20261231",
+   "homeTeam": {
+    "id": "26",
+    "code": "UCLA",
+    "name": "UCLA Bruins",
+    "shortName": "UCLA",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+    "rosterCode": "UCLA",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2567",
+    "code": "SMU",
+    "name": "SMU Mustangs",
+    "shortName": "SMU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
+    "rosterCode": "SMU",
+    "monitored": true
+   },
+   "venue": "Sun Bowl",
+   "neutralSite": true,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/31 - 2:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/31 - 2:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874396/smu-ucla",
+     "verified": true
+    }
+   ],
+   "seasonType": 3,
+   "week": 1,
+   "source": "ESPN",
+   "updatedAt": "2026-12-24T06:38:54Z"
+  },
+  {
+   "eventId": "401874430",
+   "league": "NCAAF",
+   "leagueKey": "ncaaf",
+   "sport": "football",
+   "startTimeUTC": "2026-12-31T20:45:00Z",
+   "espnDate": "20261231",
+   "homeTeam": {
+    "id": "145",
+    "code": "MISS",
+    "name": "Ole Miss Rebels",
+    "shortName": "Ole Miss",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
+    "rosterCode": "MISS",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "30",
+    "code": "USC",
+    "name": "USC Trojans",
+    "shortName": "USC",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+    "rosterCode": "USC",
+    "monitored": true
+   },
+   "venue": "Allegiant Stadium",
+   "neutralSite": true,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/31 - 3:45 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/31 - 3:45 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874430/usc-ole-miss",
+     "verified": true
+    }
+   ],
+   "seasonType": 3,
+   "week": 1,
+   "source": "ESPN",
+   "updatedAt": "2026-12-24T06:38:54Z"
+  },
+  {
+   "eventId": "401874431",
+   "league": "NCAAF",
+   "leagueKey": "ncaaf",
+   "sport": "football",
+   "startTimeUTC": "2027-01-01T00:30:00Z",
+   "espnDate": "20261231",
+   "homeTeam": {
+    "id": "142",
+    "code": "MIZ",
+    "name": "Missouri Tigers",
+    "shortName": "Missouri",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
+    "rosterCode": "MIZ",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "239",
+    "code": "BAY",
+    "name": "Baylor Bears",
+    "shortName": "Baylor",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
+    "rosterCode": "BAY",
+    "monitored": true
+   },
+   "venue": "Reliant Stadium",
+   "neutralSite": true,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/31 - 7:30 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/31 - 7:30 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874431/baylor-missouri",
+     "verified": true
+    }
+   ],
+   "seasonType": 3,
+   "week": 1,
+   "source": "ESPN",
+   "updatedAt": "2026-12-24T06:38:54Z"
   }
  ],
- "generatedAt": "2026-12-23T23:27:43Z"
+ "generatedAt": "2026-12-24T06:38:54Z"
 }
