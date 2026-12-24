@@ -10,71 +10,71 @@
  "dates": {
   "20261222": {
    "status": "ok",
-   "checkedAt": "2026-12-24T06:38:54Z",
-   "lastSuccessAt": "2026-12-24T06:38:54Z",
+   "checkedAt": "2026-12-24T23:12:47Z",
+   "lastSuccessAt": "2026-12-24T23:12:47Z",
    "events": 87,
    "skipped": 0
   },
   "20261223": {
    "status": "ok",
-   "checkedAt": "2026-12-24T06:38:54Z",
-   "lastSuccessAt": "2026-12-24T06:38:54Z",
+   "checkedAt": "2026-12-24T23:12:47Z",
+   "lastSuccessAt": "2026-12-24T23:12:47Z",
    "events": 10,
    "skipped": 0
   },
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-24T06:38:54Z",
-   "lastSuccessAt": "2026-12-24T06:38:54Z",
+   "checkedAt": "2026-12-24T23:12:47Z",
+   "lastSuccessAt": "2026-12-24T23:12:47Z",
    "events": 0,
    "skipped": 0
   },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-24T06:38:54Z",
-   "lastSuccessAt": "2026-12-24T06:38:54Z",
+   "checkedAt": "2026-12-24T23:12:47Z",
+   "lastSuccessAt": "2026-12-24T23:12:47Z",
    "events": 0,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-24T06:38:54Z",
-   "lastSuccessAt": "2026-12-24T06:38:54Z",
+   "checkedAt": "2026-12-24T23:12:47Z",
+   "lastSuccessAt": "2026-12-24T23:12:47Z",
    "events": 0,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-24T06:38:54Z",
-   "lastSuccessAt": "2026-12-24T06:38:54Z",
+   "checkedAt": "2026-12-24T23:12:47Z",
+   "lastSuccessAt": "2026-12-24T23:12:47Z",
    "events": 4,
    "skipped": 0
   },
   "20261228": {
    "status": "ok",
-   "checkedAt": "2026-12-24T06:38:54Z",
-   "lastSuccessAt": "2026-12-24T06:38:54Z",
+   "checkedAt": "2026-12-24T23:12:47Z",
+   "lastSuccessAt": "2026-12-24T23:12:47Z",
    "events": 36,
    "skipped": 0
   },
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-24T06:38:54Z",
-   "lastSuccessAt": "2026-12-24T06:38:54Z",
+   "checkedAt": "2026-12-24T23:12:47Z",
+   "lastSuccessAt": "2026-12-24T23:12:47Z",
    "events": 78,
    "skipped": 0
   },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-24T06:38:54Z",
-   "lastSuccessAt": "2026-12-24T06:38:54Z",
+   "checkedAt": "2026-12-24T23:12:47Z",
+   "lastSuccessAt": "2026-12-24T23:12:47Z",
    "events": 50,
    "skipped": 0
   },
   "20261231": {
    "status": "ok",
-   "checkedAt": "2026-12-24T06:38:54Z",
-   "lastSuccessAt": "2026-12-24T06:38:54Z",
+   "checkedAt": "2026-12-24T23:12:47Z",
+   "lastSuccessAt": "2026-12-24T23:12:47Z",
    "events": 47,
    "skipped": 0
   }
@@ -6230,6 +6230,64 @@
    "updatedAt": "2026-12-22T00:58:22Z"
   },
   {
+   "eventId": "401911285",
+   "league": "NCAAB",
+   "leagueKey": "ncaab",
+   "sport": "basketball",
+   "startTimeUTC": "2026-12-29T23:00:00Z",
+   "espnDate": "20261229",
+   "homeTeam": {
+    "id": "2066",
+    "code": "BING",
+    "name": "Binghamton Bearcats",
+    "shortName": "Binghamton",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2066.png",
+    "rosterCode": "BING",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2374",
+    "code": "MWD",
+    "name": "Marywood Pacers",
+    "shortName": "Marywood",
+    "logo": "",
+    "rosterCode": null,
+    "monitored": false
+   },
+   "venue": "Events Center (Binghamton)",
+   "neutralSite": false,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "12/29 - 6:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "12/29 - 6:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911285/marywood-binghamton",
+     "verified": true
+    }
+   ],
+   "seasonType": 2,
+   "week": null,
+   "source": "ESPN",
+   "updatedAt": "2026-12-24T23:12:47Z"
+  },
+  {
    "eventId": "401911318",
    "league": "NCAAB",
    "leagueKey": "ncaab",
@@ -6518,64 +6576,6 @@
    "week": null,
    "source": "ESPN",
    "updatedAt": "2026-12-22T00:58:22Z"
-  },
-  {
-   "eventId": "401911285",
-   "league": "NCAAB",
-   "leagueKey": "ncaab",
-   "sport": "basketball",
-   "startTimeUTC": "2026-12-29T23:07:00Z",
-   "espnDate": "20261229",
-   "homeTeam": {
-    "id": "2066",
-    "code": "BING",
-    "name": "Binghamton Bearcats",
-    "shortName": "Binghamton",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2066.png",
-    "rosterCode": "BING",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2374",
-    "code": "MWD",
-    "name": "Marywood Pacers",
-    "shortName": "Marywood",
-    "logo": "",
-    "rosterCode": null,
-    "monitored": false
-   },
-   "venue": "Events Center (Binghamton)",
-   "neutralSite": false,
-   "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/29 - 6:07 PM EST",
-    "completed": false,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": null,
-    "away": null
-   },
-   "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/29 - 6:07 PM EST"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911285/marywood-binghamton",
-     "verified": true
-    }
-   ],
-   "seasonType": 2,
-   "week": null,
-   "source": "ESPN",
-   "updatedAt": "2026-12-23T23:27:43Z"
   },
   {
    "eventId": "401916302",
@@ -15510,5 +15510,5 @@
    "updatedAt": "2026-12-24T06:38:54Z"
   }
  ],
- "generatedAt": "2026-12-24T06:38:54Z"
+ "generatedAt": "2026-12-24T23:12:47Z"
 }

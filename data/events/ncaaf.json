@@ -10,71 +10,71 @@
  "dates": {
   "20261222": {
    "status": "ok",
-   "checkedAt": "2026-12-24T06:38:54Z",
-   "lastSuccessAt": "2026-12-24T06:38:54Z",
+   "checkedAt": "2026-12-24T23:12:47Z",
+   "lastSuccessAt": "2026-12-24T23:12:47Z",
    "events": 3,
    "skipped": 0
   },
   "20261223": {
    "status": "ok",
-   "checkedAt": "2026-12-24T06:38:54Z",
-   "lastSuccessAt": "2026-12-24T06:38:54Z",
+   "checkedAt": "2026-12-24T23:12:47Z",
+   "lastSuccessAt": "2026-12-24T23:12:47Z",
    "events": 4,
    "skipped": 0
   },
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-24T06:38:54Z",
-   "lastSuccessAt": "2026-12-24T06:38:54Z",
+   "checkedAt": "2026-12-24T23:12:47Z",
+   "lastSuccessAt": "2026-12-24T23:12:47Z",
    "events": 2,
    "skipped": 0
   },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-24T06:38:54Z",
-   "lastSuccessAt": "2026-12-24T06:38:54Z",
+   "checkedAt": "2026-12-24T23:12:47Z",
+   "lastSuccessAt": "2026-12-24T23:12:47Z",
    "events": 0,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-24T06:38:54Z",
-   "lastSuccessAt": "2026-12-24T06:38:54Z",
+   "checkedAt": "2026-12-24T23:12:47Z",
+   "lastSuccessAt": "2026-12-24T23:12:47Z",
    "events": 5,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-24T06:38:54Z",
-   "lastSuccessAt": "2026-12-24T06:38:54Z",
+   "checkedAt": "2026-12-24T23:12:47Z",
+   "lastSuccessAt": "2026-12-24T23:12:47Z",
    "events": 0,
    "skipped": 0
   },
   "20261228": {
    "status": "ok",
-   "checkedAt": "2026-12-24T06:38:54Z",
-   "lastSuccessAt": "2026-12-24T06:38:54Z",
+   "checkedAt": "2026-12-24T23:12:47Z",
+   "lastSuccessAt": "2026-12-24T23:12:47Z",
    "events": 2,
    "skipped": 0
   },
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-24T06:38:54Z",
-   "lastSuccessAt": "2026-12-24T06:38:54Z",
+   "checkedAt": "2026-12-24T23:12:47Z",
+   "lastSuccessAt": "2026-12-24T23:12:47Z",
    "events": 3,
    "skipped": 0
   },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-24T06:38:54Z",
-   "lastSuccessAt": "2026-12-24T06:38:54Z",
+   "checkedAt": "2026-12-24T23:12:47Z",
+   "lastSuccessAt": "2026-12-24T23:12:47Z",
    "events": 3,
    "skipped": 0
   },
   "20261231": {
    "status": "ok",
-   "checkedAt": "2026-12-24T06:38:54Z",
-   "lastSuccessAt": "2026-12-24T06:38:54Z",
+   "checkedAt": "2026-12-24T23:12:47Z",
+   "lastSuccessAt": "2026-12-24T23:12:47Z",
    "events": 4,
    "skipped": 0
   }
@@ -399,22 +399,22 @@
    "venue": "University Stadium (NM)",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/24 - 2:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 26,
+    "away": 34
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/24 - 2:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -427,7 +427,7 @@
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-17T06:30:52Z"
+   "updatedAt": "2026-12-24T23:12:47Z"
   },
   {
    "eventId": "401874416",
@@ -1474,5 +1474,5 @@
    "updatedAt": "2026-12-24T06:38:54Z"
   }
  ],
- "generatedAt": "2026-12-24T06:38:54Z"
+ "generatedAt": "2026-12-24T23:12:47Z"
 }
