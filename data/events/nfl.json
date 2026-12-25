@@ -10,71 +10,71 @@
  "dates": {
   "20261223": {
    "status": "ok",
-   "checkedAt": "2026-12-25T06:53:30Z",
-   "lastSuccessAt": "2026-12-25T06:53:30Z",
+   "checkedAt": "2026-12-25T18:57:15Z",
+   "lastSuccessAt": "2026-12-25T18:57:15Z",
    "events": 0,
    "skipped": 0
   },
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-25T06:53:30Z",
-   "lastSuccessAt": "2026-12-25T06:53:30Z",
+   "checkedAt": "2026-12-25T18:57:15Z",
+   "lastSuccessAt": "2026-12-25T18:57:15Z",
    "events": 1,
    "skipped": 0
   },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-25T06:53:30Z",
-   "lastSuccessAt": "2026-12-25T06:53:30Z",
+   "checkedAt": "2026-12-25T18:57:15Z",
+   "lastSuccessAt": "2026-12-25T18:57:15Z",
    "events": 3,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-25T06:53:30Z",
-   "lastSuccessAt": "2026-12-25T06:53:30Z",
+   "checkedAt": "2026-12-25T18:57:15Z",
+   "lastSuccessAt": "2026-12-25T18:57:15Z",
    "events": 2,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-25T06:53:30Z",
-   "lastSuccessAt": "2026-12-25T06:53:30Z",
+   "checkedAt": "2026-12-25T18:57:15Z",
+   "lastSuccessAt": "2026-12-25T18:57:15Z",
    "events": 9,
    "skipped": 0
   },
   "20261228": {
    "status": "ok",
-   "checkedAt": "2026-12-25T06:53:30Z",
-   "lastSuccessAt": "2026-12-25T06:53:30Z",
+   "checkedAt": "2026-12-25T18:57:15Z",
+   "lastSuccessAt": "2026-12-25T18:57:15Z",
    "events": 1,
    "skipped": 0
   },
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-25T06:53:30Z",
-   "lastSuccessAt": "2026-12-25T06:53:30Z",
+   "checkedAt": "2026-12-25T18:57:15Z",
+   "lastSuccessAt": "2026-12-25T18:57:15Z",
    "events": 0,
    "skipped": 0
   },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-25T06:53:30Z",
-   "lastSuccessAt": "2026-12-25T06:53:30Z",
+   "checkedAt": "2026-12-25T18:57:15Z",
+   "lastSuccessAt": "2026-12-25T18:57:15Z",
    "events": 0,
    "skipped": 0
   },
   "20261231": {
    "status": "ok",
-   "checkedAt": "2026-12-25T06:53:30Z",
-   "lastSuccessAt": "2026-12-25T06:53:30Z",
+   "checkedAt": "2026-12-25T18:57:15Z",
+   "lastSuccessAt": "2026-12-25T18:57:15Z",
    "events": 1,
    "skipped": 0
   },
   "20270101": {
    "status": "ok",
-   "checkedAt": "2026-12-25T06:53:30Z",
-   "lastSuccessAt": "2026-12-25T06:53:30Z",
+   "checkedAt": "2026-12-25T18:57:15Z",
+   "lastSuccessAt": "2026-12-25T18:57:15Z",
    "events": 0,
    "skipped": 0
   }
@@ -167,35 +167,28 @@
    "venue": "Soldier Field",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/25 - 1:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "9:24 - 2nd",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 7,
+    "away": 0
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/25 - 1:00 PM EST"
+    "period": 2,
+    "clock": "9:24",
+    "display": "9:24 - 2nd"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nfl/game/_/gameId/401873141/packers-bears",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 2,
    "week": 16,
    "source": "ESPN",
-   "updatedAt": "2026-12-18T05:51:26Z"
+   "updatedAt": "2026-12-25T18:57:15Z"
   },
   {
    "eventId": "401873142",
@@ -1068,5 +1061,5 @@
    "updatedAt": "2026-12-24T06:38:54Z"
   }
  ],
- "generatedAt": "2026-12-25T06:53:30Z"
+ "generatedAt": "2026-12-25T18:57:15Z"
 }

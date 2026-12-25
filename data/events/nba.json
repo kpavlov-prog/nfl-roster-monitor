@@ -10,71 +10,71 @@
  "dates": {
   "20261223": {
    "status": "ok",
-   "checkedAt": "2026-12-25T06:53:30Z",
-   "lastSuccessAt": "2026-12-25T06:53:30Z",
+   "checkedAt": "2026-12-25T18:57:15Z",
+   "lastSuccessAt": "2026-12-25T18:57:15Z",
    "events": 15,
    "skipped": 0
   },
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-25T06:53:30Z",
-   "lastSuccessAt": "2026-12-25T06:53:30Z",
+   "checkedAt": "2026-12-25T18:57:15Z",
+   "lastSuccessAt": "2026-12-25T18:57:15Z",
    "events": 0,
    "skipped": 0
   },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-25T06:53:30Z",
-   "lastSuccessAt": "2026-12-25T06:53:30Z",
+   "checkedAt": "2026-12-25T18:57:15Z",
+   "lastSuccessAt": "2026-12-25T18:57:15Z",
    "events": 5,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-25T06:53:30Z",
-   "lastSuccessAt": "2026-12-25T06:53:30Z",
+   "checkedAt": "2026-12-25T18:57:15Z",
+   "lastSuccessAt": "2026-12-25T18:57:15Z",
    "events": 8,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-25T06:53:30Z",
-   "lastSuccessAt": "2026-12-25T06:53:30Z",
+   "checkedAt": "2026-12-25T18:57:15Z",
+   "lastSuccessAt": "2026-12-25T18:57:15Z",
    "events": 12,
    "skipped": 0
   },
   "20261228": {
    "status": "ok",
-   "checkedAt": "2026-12-25T06:53:30Z",
-   "lastSuccessAt": "2026-12-25T06:53:30Z",
+   "checkedAt": "2026-12-25T18:57:15Z",
+   "lastSuccessAt": "2026-12-25T18:57:15Z",
    "events": 4,
    "skipped": 0
   },
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-25T06:53:30Z",
-   "lastSuccessAt": "2026-12-25T06:53:30Z",
+   "checkedAt": "2026-12-25T18:57:15Z",
+   "lastSuccessAt": "2026-12-25T18:57:15Z",
    "events": 9,
    "skipped": 0
   },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-25T06:53:30Z",
-   "lastSuccessAt": "2026-12-25T06:53:30Z",
+   "checkedAt": "2026-12-25T18:57:15Z",
+   "lastSuccessAt": "2026-12-25T18:57:15Z",
    "events": 6,
    "skipped": 0
   },
   "20261231": {
    "status": "ok",
-   "checkedAt": "2026-12-25T06:53:30Z",
-   "lastSuccessAt": "2026-12-25T06:53:30Z",
+   "checkedAt": "2026-12-25T18:57:15Z",
+   "lastSuccessAt": "2026-12-25T18:57:15Z",
    "events": 9,
    "skipped": 0
   },
   "20270101": {
    "status": "ok",
-   "checkedAt": "2026-12-25T06:53:30Z",
-   "lastSuccessAt": "2026-12-25T06:53:30Z",
+   "checkedAt": "2026-12-25T18:57:15Z",
+   "lastSuccessAt": "2026-12-25T18:57:15Z",
    "events": 6,
    "skipped": 0
   }
@@ -979,35 +979,28 @@
    "venue": "Madison Square Garden",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/25 - 12:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "1:03 - 3rd",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 61,
+    "away": 67
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/25 - 12:00 PM EST"
+    "period": 3,
+    "clock": "1:03",
+    "display": "1:03 - 3rd"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401909097/spurs-knicks",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-18T05:51:26Z"
+   "updatedAt": "2026-12-25T18:57:15Z"
   },
   {
    "eventId": "401909098",
@@ -4374,5 +4367,5 @@
    "updatedAt": "2026-12-25T06:53:30Z"
   }
  ],
- "generatedAt": "2026-12-25T06:53:30Z"
+ "generatedAt": "2026-12-25T18:57:15Z"
 }
