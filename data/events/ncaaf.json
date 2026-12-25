@@ -4,257 +4,83 @@
  "sport": "football",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-12-23T00:00:00Z",
-  "toUTC": "2027-01-01T05:00:00Z"
+  "fromUTC": "2026-12-24T00:00:00Z",
+  "toUTC": "2027-01-02T05:00:00Z"
  },
  "dates": {
-  "20261222": {
-   "status": "ok",
-   "checkedAt": "2026-12-24T23:12:47Z",
-   "lastSuccessAt": "2026-12-24T23:12:47Z",
-   "events": 3,
-   "skipped": 0
-  },
   "20261223": {
    "status": "ok",
-   "checkedAt": "2026-12-24T23:12:47Z",
-   "lastSuccessAt": "2026-12-24T23:12:47Z",
+   "checkedAt": "2026-12-25T06:53:30Z",
+   "lastSuccessAt": "2026-12-25T06:53:30Z",
    "events": 4,
    "skipped": 0
   },
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-24T23:12:47Z",
-   "lastSuccessAt": "2026-12-24T23:12:47Z",
+   "checkedAt": "2026-12-25T06:53:30Z",
+   "lastSuccessAt": "2026-12-25T06:53:30Z",
    "events": 2,
    "skipped": 0
   },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-24T23:12:47Z",
-   "lastSuccessAt": "2026-12-24T23:12:47Z",
+   "checkedAt": "2026-12-25T06:53:30Z",
+   "lastSuccessAt": "2026-12-25T06:53:30Z",
    "events": 0,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-24T23:12:47Z",
-   "lastSuccessAt": "2026-12-24T23:12:47Z",
+   "checkedAt": "2026-12-25T06:53:30Z",
+   "lastSuccessAt": "2026-12-25T06:53:30Z",
    "events": 5,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-24T23:12:47Z",
-   "lastSuccessAt": "2026-12-24T23:12:47Z",
+   "checkedAt": "2026-12-25T06:53:30Z",
+   "lastSuccessAt": "2026-12-25T06:53:30Z",
    "events": 0,
    "skipped": 0
   },
   "20261228": {
    "status": "ok",
-   "checkedAt": "2026-12-24T23:12:47Z",
-   "lastSuccessAt": "2026-12-24T23:12:47Z",
+   "checkedAt": "2026-12-25T06:53:30Z",
+   "lastSuccessAt": "2026-12-25T06:53:30Z",
    "events": 2,
    "skipped": 0
   },
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-24T23:12:47Z",
-   "lastSuccessAt": "2026-12-24T23:12:47Z",
+   "checkedAt": "2026-12-25T06:53:30Z",
+   "lastSuccessAt": "2026-12-25T06:53:30Z",
    "events": 3,
    "skipped": 0
   },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-24T23:12:47Z",
-   "lastSuccessAt": "2026-12-24T23:12:47Z",
+   "checkedAt": "2026-12-25T06:53:30Z",
+   "lastSuccessAt": "2026-12-25T06:53:30Z",
    "events": 3,
    "skipped": 0
   },
   "20261231": {
    "status": "ok",
-   "checkedAt": "2026-12-24T23:12:47Z",
-   "lastSuccessAt": "2026-12-24T23:12:47Z",
+   "checkedAt": "2026-12-25T06:53:30Z",
+   "lastSuccessAt": "2026-12-25T06:53:30Z",
    "events": 4,
+   "skipped": 0
+  },
+  "20270101": {
+   "status": "ok",
+   "checkedAt": "2026-12-25T06:53:30Z",
+   "lastSuccessAt": "2026-12-25T06:53:30Z",
+   "events": 3,
    "skipped": 0
   }
  },
  "eventCount": 24,
  "events": [
-  {
-   "eventId": "401874411",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-23T01:40:00Z",
-   "espnDate": "20261222",
-   "homeTeam": {
-    "id": "264",
-    "code": "WASH",
-    "name": "Washington Huskies",
-    "shortName": "Washington",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png",
-    "rosterCode": "WASH",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "9",
-    "code": "ASU",
-    "name": "Arizona State Sun Devils",
-    "shortName": "Arizona St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
-    "rosterCode": "ASU",
-    "monitored": true
-   },
-   "venue": "Independence Stadium",
-   "neutralSite": true,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 41,
-    "away": 23
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874411/arizona-st-washington",
-     "verified": true
-    }
-   ],
-   "seasonType": 3,
-   "week": 1,
-   "source": "ESPN",
-   "updatedAt": "2026-12-23T06:28:28Z"
-  },
-  {
-   "eventId": "401874412",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-23T19:00:00Z",
-   "espnDate": "20261223",
-   "homeTeam": {
-    "id": "55",
-    "code": "JXST",
-    "name": "Jacksonville State Gamecocks",
-    "shortName": "Jax State",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
-    "rosterCode": "JAXST",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "309",
-    "code": "UL",
-    "name": "Louisiana Ragin' Cajuns",
-    "shortName": "Louisiana",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
-    "rosterCode": "ULL",
-    "monitored": true
-   },
-   "venue": "Caesars Superdome",
-   "neutralSite": true,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 25,
-    "away": 31
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874412/louisiana-jax-state",
-     "verified": true
-    }
-   ],
-   "seasonType": 3,
-   "week": 1,
-   "source": "ESPN",
-   "updatedAt": "2026-12-23T23:27:43Z"
-  },
-  {
-   "eventId": "401874413",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-23T22:30:00Z",
-   "espnDate": "20261223",
-   "homeTeam": {
-    "id": "2005",
-    "code": "AFA",
-    "name": "Air Force Falcons",
-    "shortName": "Air Force",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
-    "rosterCode": "AF",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "2636",
-    "code": "UTSA",
-    "name": "UTSA Roadrunners",
-    "shortName": "UTSA",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
-    "rosterCode": "UTSA",
-    "monitored": true
-   },
-   "venue": "Amon G. Carter Stadium",
-   "neutralSite": true,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 31,
-    "away": 7
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874413/utsa-air-force",
-     "verified": true
-    }
-   ],
-   "seasonType": 3,
-   "week": 1,
-   "source": "ESPN",
-   "updatedAt": "2026-12-24T06:38:54Z"
-  },
   {
    "eventId": "401915245",
    "league": "NCAAF",
@@ -457,22 +283,22 @@
    "venue": "Clarence T.C. Ching Athletics Complex",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/24 - 7:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 47,
+    "away": 25
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/24 - 7:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -485,7 +311,7 @@
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-17T06:30:52Z"
+   "updatedAt": "2026-12-25T06:53:30Z"
   },
   {
    "eventId": "401874417",
@@ -1472,7 +1298,181 @@
    "week": 1,
    "source": "ESPN",
    "updatedAt": "2026-12-24T06:38:54Z"
+  },
+  {
+   "eventId": "401874320",
+   "league": "NCAAF",
+   "leagueKey": "ncaaf",
+   "sport": "football",
+   "startTimeUTC": "2027-01-01T17:00:00Z",
+   "espnDate": "20270101",
+   "homeTeam": {
+    "id": "87",
+    "code": "ND",
+    "name": "Notre Dame Fighting Irish",
+    "shortName": "Notre Dame",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
+    "rosterCode": "ND",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "2294",
+    "code": "IOWA",
+    "name": "Iowa Hawkeyes",
+    "shortName": "Iowa",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
+    "rosterCode": "IOWA",
+    "monitored": true
+   },
+   "venue": "AT&T Stadium",
+   "neutralSite": true,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "1/1 - 12:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "1/1 - 12:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874320/iowa-notre-dame",
+     "verified": true
+    }
+   ],
+   "seasonType": 3,
+   "week": 1,
+   "source": "ESPN",
+   "updatedAt": "2026-12-25T06:53:30Z"
+  },
+  {
+   "eventId": "401874342",
+   "league": "NCAAF",
+   "leagueKey": "ncaaf",
+   "sport": "football",
+   "startTimeUTC": "2027-01-01T21:00:00Z",
+   "espnDate": "20270101",
+   "homeTeam": {
+    "id": "61",
+    "code": "UGA",
+    "name": "Georgia Bulldogs",
+    "shortName": "Georgia",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
+    "rosterCode": "UGA",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "252",
+    "code": "BYU",
+    "name": "BYU Cougars",
+    "shortName": "BYU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+    "rosterCode": "BYU",
+    "monitored": true
+   },
+   "venue": "Mercedes-Benz Stadium",
+   "neutralSite": true,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "1/1 - 4:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "1/1 - 4:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874342/byu-georgia",
+     "verified": true
+    }
+   ],
+   "seasonType": 3,
+   "week": 1,
+   "source": "ESPN",
+   "updatedAt": "2026-12-25T06:53:30Z"
+  },
+  {
+   "eventId": "401874321",
+   "league": "NCAAF",
+   "leagueKey": "ncaaf",
+   "sport": "football",
+   "startTimeUTC": "2027-01-02T01:00:00Z",
+   "espnDate": "20270101",
+   "homeTeam": {
+    "id": "154",
+    "code": "WAKE",
+    "name": "Wake Forest Demon Deacons",
+    "shortName": "Wake Forest",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
+    "rosterCode": "WAKE",
+    "monitored": true
+   },
+   "awayTeam": {
+    "id": "251",
+    "code": "TEX",
+    "name": "Texas Longhorns",
+    "shortName": "Texas",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+    "rosterCode": "TEX",
+    "monitored": true
+   },
+   "venue": "Rose Bowl",
+   "neutralSite": true,
+   "status": {
+    "state": "pre",
+    "name": "STATUS_SCHEDULED",
+    "detail": "1/1 - 8:00 PM EST",
+    "completed": false,
+    "postponed": false,
+    "cancelled": false,
+    "delayed": false
+   },
+   "score": {
+    "home": null,
+    "away": null
+   },
+   "gameState": {
+    "period": null,
+    "clock": null,
+    "display": "1/1 - 8:00 PM EST"
+   },
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874321/texas-wake-forest",
+     "verified": true
+    }
+   ],
+   "seasonType": 3,
+   "week": 1,
+   "source": "ESPN",
+   "updatedAt": "2026-12-25T06:53:30Z"
   }
  ],
- "generatedAt": "2026-12-24T23:12:47Z"
+ "generatedAt": "2026-12-25T06:53:30Z"
 }
