@@ -1,10 +1,46 @@
 {
  "league": "ncaab",
- "generatedAt": "2026-12-24T16:46:07.742995+00:00",
+ "generatedAt": "2026-12-25T16:47:31.517289+00:00",
  "windowDays": 14,
- "inWindow": 26,
+ "inWindow": 27,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-25T16:46:53.642050+00:00",
+   "teamCode": "SJSU",
+   "teamName": "San José State Spartans",
+   "type": "removed",
+   "playerName": "Moses Dau Nyangol",
+   "position": "C",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium",
+   "providerPlayerId": "5461290"
+  },
+  {
+   "timestamp": "2026-12-25T16:46:53.642042+00:00",
+   "teamCode": "SJSU",
+   "teamName": "San José State Spartans",
+   "type": "added",
+   "playerName": "Moses Dau",
+   "position": "C",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low",
+   "providerPlayerId": "5461290"
+  },
+  {
+   "timestamp": "2026-12-25T16:46:34.025587+00:00",
+   "teamCode": "UNCO",
+   "teamName": "Northern Colorado Bears",
+   "type": "removed",
+   "playerName": "William Gordon",
+   "position": "F",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium",
+   "providerPlayerId": "5484939"
+  },
   {
    "timestamp": "2026-12-23T16:49:18.085428+00:00",
    "teamCode": "GCU",
@@ -292,30 +328,6 @@
    "newValue": "ACTIVE",
    "severity": "low",
    "providerPlayerId": "4897365"
-  },
-  {
-   "timestamp": "2026-12-11T02:49:09.307256+00:00",
-   "teamCode": "UAPB",
-   "teamName": "Arkansas-Pine Bluff Golden Lions",
-   "type": "number changed",
-   "playerName": "CJ Smith",
-   "position": "F",
-   "oldValue": "5",
-   "newValue": "55",
-   "severity": "low",
-   "providerPlayerId": "5240267"
-  },
-  {
-   "timestamp": "2026-12-11T02:49:09.307248+00:00",
-   "teamCode": "UAPB",
-   "teamName": "Arkansas-Pine Bluff Golden Lions",
-   "type": "number changed",
-   "playerName": "Braylon Johnson",
-   "position": "G",
-   "oldValue": "0",
-   "newValue": "20",
-   "severity": "low",
-   "providerPlayerId": "5241337"
   }
  ]
 }
