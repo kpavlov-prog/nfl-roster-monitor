@@ -1,10 +1,54 @@
 {
  "league": "nfl",
- "generatedAt": "2026-12-25T15:22:56.637320+00:00",
+ "generatedAt": "2026-12-26T14:36:20.390799+00:00",
  "windowDays": 14,
- "inWindow": 402,
+ "inWindow": 406,
  "truncated": true,
  "changes": [
+  {
+   "timestamp": "2026-12-26T14:36:12.551520+00:00",
+   "teamCode": "SEA",
+   "teamName": "Seattle Seahawks",
+   "type": "added",
+   "playerName": "Sincere McCormick",
+   "position": "RB",
+   "oldValue": "",
+   "newValue": "LISTED",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-26T14:36:12.551508+00:00",
+   "teamCode": "SEA",
+   "teamName": "Seattle Seahawks",
+   "type": "status changed",
+   "playerName": "Michael Dansby",
+   "position": "CB",
+   "oldValue": "LISTED",
+   "newValue": "ACT",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-26T14:36:12.551494+00:00",
+   "teamCode": "SEA",
+   "teamName": "Seattle Seahawks",
+   "type": "status changed",
+   "playerName": "Joe Mixon",
+   "position": "RB",
+   "oldValue": "LISTED",
+   "newValue": "ACT",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-26T14:35:50.738420+00:00",
+   "teamCode": "LAR",
+   "teamName": "Los Angeles Rams",
+   "type": "status changed",
+   "playerName": "Jon Rhattigan",
+   "position": "LB",
+   "oldValue": "LISTED",
+   "newValue": "ACT",
+   "severity": "low"
+  },
   {
    "timestamp": "2026-12-25T15:22:45.166456+00:00",
    "teamCode": "PHI",
@@ -2160,50 +2204,6 @@
    "oldValue": "LISTED",
    "newValue": "ACT",
    "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-19T13:44:57.316239+00:00",
-   "teamCode": "SEA",
-   "teamName": "Seattle Seahawks",
-   "type": "status changed",
-   "playerName": "Michael Dansby",
-   "position": "CB",
-   "oldValue": "LISTED",
-   "newValue": "ACT",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-19T13:44:54.014763+00:00",
-   "teamCode": "PIT",
-   "teamName": "Pittsburgh Steelers",
-   "type": "added",
-   "playerName": "Mike Badgley",
-   "position": "K",
-   "oldValue": "",
-   "newValue": "LISTED",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-19T13:44:52.392320+00:00",
-   "teamCode": "PHI",
-   "teamName": "Philadelphia Eagles",
-   "type": "status changed",
-   "playerName": "Keyshawn James-Newby",
-   "position": "LB",
-   "oldValue": "LISTED",
-   "newValue": "ACT",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-19T13:44:52.392306+00:00",
-   "teamCode": "PHI",
-   "teamName": "Philadelphia Eagles",
-   "type": "status changed",
-   "playerName": "Gabe Hall",
-   "position": "DT",
-   "oldValue": "LISTED",
-   "newValue": "ACT",
-   "severity": "low"
   }
  ]
 }
