@@ -10,71 +10,71 @@
  "dates": {
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-26T22:21:35Z",
+   "lastSuccessAt": "2026-12-26T22:21:35Z",
    "events": 2,
    "skipped": 0
   },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-26T22:21:35Z",
+   "lastSuccessAt": "2026-12-26T22:21:35Z",
    "events": 0,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-26T22:21:35Z",
+   "lastSuccessAt": "2026-12-26T22:21:35Z",
    "events": 5,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-26T22:21:35Z",
+   "lastSuccessAt": "2026-12-26T22:21:35Z",
    "events": 0,
    "skipped": 0
   },
   "20261228": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-26T22:21:35Z",
+   "lastSuccessAt": "2026-12-26T22:21:35Z",
    "events": 2,
    "skipped": 0
   },
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-26T22:21:35Z",
+   "lastSuccessAt": "2026-12-26T22:21:35Z",
    "events": 3,
    "skipped": 0
   },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-26T22:21:35Z",
+   "lastSuccessAt": "2026-12-26T22:21:35Z",
    "events": 3,
    "skipped": 0
   },
   "20261231": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-26T22:21:35Z",
+   "lastSuccessAt": "2026-12-26T22:21:35Z",
    "events": 4,
    "skipped": 0
   },
   "20270101": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-26T22:21:35Z",
+   "lastSuccessAt": "2026-12-26T22:21:35Z",
    "events": 3,
    "skipped": 0
   },
   "20270102": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-26T22:21:35Z",
+   "lastSuccessAt": "2026-12-26T22:21:35Z",
    "events": 4,
    "skipped": 0
   }
@@ -167,22 +167,22 @@
    "venue": "Yankee Stadium",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/26 - 12:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 20,
+    "away": 14
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/26 - 12:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -195,7 +195,7 @@
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-19T05:40:33Z"
+   "updatedAt": "2026-12-26T22:21:35Z"
   },
   {
    "eventId": "401874418",
@@ -225,35 +225,28 @@
    "venue": "Fenway Park",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/26 - 2:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "4:09 - 4th",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 17,
+    "away": 31
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/26 - 2:00 PM EST"
+    "period": 4,
+    "clock": "4:09",
+    "display": "4:09 - 4th"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874418/james-madison-pitt",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-19T05:40:33Z"
+   "updatedAt": "2026-12-26T22:21:35Z"
   },
   {
    "eventId": "401874419",
@@ -283,35 +276,28 @@
    "venue": "Bank of America Stadium",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/26 - 3:30 PM EST",
+    "state": "in",
+    "name": "STATUS_HALFTIME",
+    "detail": "Halftime",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 7,
+    "away": 14
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/26 - 3:30 PM EST"
+    "period": 2,
+    "clock": "0:00",
+    "display": "Halftime"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874419/illinois-north-carolina",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-19T05:40:33Z"
+   "updatedAt": "2026-12-26T22:21:35Z"
   },
   {
    "eventId": "401874420",
@@ -1532,5 +1518,5 @@
    "updatedAt": "2026-12-26T06:33:14Z"
   }
  ],
- "generatedAt": "2026-12-26T06:33:14Z"
+ "generatedAt": "2026-12-26T22:21:35Z"
 }

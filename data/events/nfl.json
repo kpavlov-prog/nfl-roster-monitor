@@ -10,71 +10,71 @@
  "dates": {
   "20261224": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-26T22:21:35Z",
+   "lastSuccessAt": "2026-12-26T22:21:35Z",
    "events": 1,
    "skipped": 0
   },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-26T22:21:35Z",
+   "lastSuccessAt": "2026-12-26T22:21:35Z",
    "events": 3,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-26T22:21:35Z",
+   "lastSuccessAt": "2026-12-26T22:21:35Z",
    "events": 2,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-26T22:21:35Z",
+   "lastSuccessAt": "2026-12-26T22:21:35Z",
    "events": 9,
    "skipped": 0
   },
   "20261228": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-26T22:21:35Z",
+   "lastSuccessAt": "2026-12-26T22:21:35Z",
    "events": 1,
    "skipped": 0
   },
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-26T22:21:35Z",
+   "lastSuccessAt": "2026-12-26T22:21:35Z",
    "events": 0,
    "skipped": 0
   },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-26T22:21:35Z",
+   "lastSuccessAt": "2026-12-26T22:21:35Z",
    "events": 0,
    "skipped": 0
   },
   "20261231": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-26T22:21:35Z",
+   "lastSuccessAt": "2026-12-26T22:21:35Z",
    "events": 1,
    "skipped": 0
   },
   "20270101": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-26T22:21:35Z",
+   "lastSuccessAt": "2026-12-26T22:21:35Z",
    "events": 0,
    "skipped": 0
   },
   "20270102": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-26T22:21:35Z",
+   "lastSuccessAt": "2026-12-26T22:21:35Z",
    "events": 2,
    "skipped": 0
   }
@@ -341,35 +341,28 @@
    "venue": "Lucas Oil Stadium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/26 - 4:30 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "7:08 - 2nd",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 6,
+    "away": 10
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/26 - 4:30 PM EST"
+    "period": 2,
+    "clock": "7:08",
+    "display": "7:08 - 2nd"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 2,
    "week": 16,
    "source": "ESPN",
-   "updatedAt": "2026-12-19T05:40:33Z"
+   "updatedAt": "2026-12-26T22:21:35Z"
   },
   {
    "eventId": "401873147",
@@ -1184,5 +1177,5 @@
    "updatedAt": "2026-12-26T06:33:14Z"
   }
  ],
- "generatedAt": "2026-12-26T06:33:14Z"
+ "generatedAt": "2026-12-26T22:21:35Z"
 }
