@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T06:54:12Z",
+ "generatedAt": "2026-12-26T06:34:05Z",
  "leagues": [
   "NBA",
   "NFL"
@@ -2534,50 +2534,122 @@
     }
    ]
   },
-  "nfl:401873141": {
-   "league": "NFL",
-   "eventId": "401873141",
+  "401909097": {
+   "league": "NBA",
+   "eventId": "401909097",
    "date": "2026-12-25",
-   "away": "GB",
-   "home": "CHI",
-   "nflGameId": "ac7f71a4-4feb-11f1-abca-2c54536568a9",
-   "gameCenterUrl": "https://www.nfl.com/games/packers-at-bears-2026-reg-16",
-   "season": 2026,
-   "stage": "REG",
-   "week": 16,
-   "slug": "packers-at-bears-2026-reg-16",
-   "identitySource": "schedule",
-   "status": "not_applicable"
+   "away": "SAS",
+   "home": "NYK",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-26T06:33:55Z",
+   "history": [
+    {
+     "at": "2026-12-26T06:33:55Z",
+     "event": "not_matched"
+    }
+   ]
   },
-  "nfl:401873142": {
-   "league": "NFL",
-   "eventId": "401873142",
+  "401909098": {
+   "league": "NBA",
+   "eventId": "401909098",
    "date": "2026-12-25",
-   "away": "BUF",
-   "home": "DEN",
-   "nflGameId": "ac7f74ca-4feb-11f1-abca-2c54536568a9",
-   "gameCenterUrl": "https://www.nfl.com/games/bills-at-broncos-2026-reg-16",
-   "season": 2026,
-   "stage": "REG",
-   "week": 16,
-   "slug": "bills-at-broncos-2026-reg-16",
-   "identitySource": "schedule",
-   "status": "not_applicable"
+   "away": "MIA",
+   "home": "BOS",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-26T06:33:55Z",
+   "history": [
+    {
+     "at": "2026-12-26T06:33:55Z",
+     "event": "not_matched"
+    }
+   ]
   },
-  "nfl:401873143": {
-   "league": "NFL",
-   "eventId": "401873143",
+  "401909099": {
+   "league": "NBA",
+   "eventId": "401909099",
    "date": "2026-12-25",
-   "away": "LAR",
-   "home": "SEA",
-   "nflGameId": "ac7f77ed-4feb-11f1-abca-2c54536568a9",
-   "gameCenterUrl": "https://www.nfl.com/games/rams-at-seahawks-2026-reg-16",
+   "away": "PHI",
+   "home": "LAL",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-26T06:33:55Z",
+   "history": [
+    {
+     "at": "2026-12-26T06:33:55Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "401909100": {
+   "league": "NBA",
+   "eventId": "401909100",
+   "date": "2026-12-25",
+   "away": "OKC",
+   "home": "MIN",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-26T06:33:55Z",
+   "history": [
+    {
+     "at": "2026-12-26T06:33:55Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "401909101": {
+   "league": "NBA",
+   "eventId": "401909101",
+   "date": "2026-12-25",
+   "away": "DEN",
+   "home": "GSW",
+   "status": "unmatched",
+   "reason": "no official record",
+   "firstSeenAt": "2026-12-26T06:33:55Z",
+   "history": [
+    {
+     "at": "2026-12-26T06:33:55Z",
+     "event": "not_matched"
+    }
+   ]
+  },
+  "nfl:401873140": {
+   "league": "NFL",
+   "eventId": "401873140",
+   "date": "2026-12-24",
+   "away": "HOU",
+   "home": "PHI",
+   "nflGameId": "ac7f6e6e-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/texans-at-eagles-2026-reg-16",
    "season": 2026,
    "stage": "REG",
    "week": 16,
-   "slug": "rams-at-seahawks-2026-reg-16",
+   "slug": "texans-at-eagles-2026-reg-16",
    "identitySource": "schedule",
-   "status": "not_applicable"
+   "status": "available",
+   "finalDetectedAt": "2026-12-25T06:54:09Z",
+   "history": [
+    {
+     "at": "2026-12-25T06:54:09Z",
+     "event": "final_detected"
+    },
+    {
+     "at": "2026-12-25T06:54:09Z",
+     "event": "identity_confirmed"
+    },
+    {
+     "at": "2026-12-25T06:54:09Z",
+     "event": "available"
+    }
+   ],
+   "firstFinalAt": "2026-12-25T06:54:09Z",
+   "attempts": 1,
+   "firstLookupAt": "2026-12-25T06:54:09Z",
+   "lastCheckedAt": "2026-12-25T06:54:09Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1798172634/gamecenter/ac7f6e6e-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-25T06:54:09Z",
+   "gameBookLastModified": "2026-12-25T04:23:55Z"
   },
   "nfl:401873145": {
    "league": "NFL",
@@ -7676,42 +7748,116 @@
    "resolvedAt": "2026-12-23T06:29:07Z",
    "gameBookLastModified": "2026-12-21T11:25:28Z"
   },
-  "nfl:401873140": {
+  "nfl:401873141": {
    "league": "NFL",
-   "eventId": "401873140",
-   "date": "2026-12-24",
-   "away": "HOU",
-   "home": "PHI",
-   "nflGameId": "ac7f6e6e-4feb-11f1-abca-2c54536568a9",
-   "gameCenterUrl": "https://www.nfl.com/games/texans-at-eagles-2026-reg-16",
+   "eventId": "401873141",
+   "date": "2026-12-25",
+   "away": "GB",
+   "home": "CHI",
+   "nflGameId": "ac7f71a4-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/packers-at-bears-2026-reg-16",
    "season": 2026,
    "stage": "REG",
    "week": 16,
-   "slug": "texans-at-eagles-2026-reg-16",
+   "slug": "packers-at-bears-2026-reg-16",
    "identitySource": "schedule",
    "status": "available",
-   "finalDetectedAt": "2026-12-25T06:54:09Z",
+   "finalDetectedAt": "2026-12-26T06:33:55Z",
    "history": [
     {
-     "at": "2026-12-25T06:54:09Z",
+     "at": "2026-12-26T06:33:55Z",
      "event": "final_detected"
     },
     {
-     "at": "2026-12-25T06:54:09Z",
+     "at": "2026-12-26T06:33:55Z",
      "event": "identity_confirmed"
     },
     {
-     "at": "2026-12-25T06:54:09Z",
+     "at": "2026-12-26T06:33:55Z",
      "event": "available"
     }
    ],
-   "firstFinalAt": "2026-12-25T06:54:09Z",
+   "firstFinalAt": "2026-12-26T06:33:55Z",
    "attempts": 1,
-   "firstLookupAt": "2026-12-25T06:54:09Z",
-   "lastCheckedAt": "2026-12-25T06:54:09Z",
-   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1798172634/gamecenter/ac7f6e6e-4feb-11f1-abca-2c54536568a9.pdf",
-   "resolvedAt": "2026-12-25T06:54:09Z",
-   "gameBookLastModified": "2026-12-25T04:23:55Z"
+   "firstLookupAt": "2026-12-26T06:33:55Z",
+   "lastCheckedAt": "2026-12-26T06:33:55Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1798233432/gamecenter/ac7f71a4-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-26T06:33:55Z",
+   "gameBookLastModified": "2026-12-25T21:17:13Z"
+  },
+  "nfl:401873142": {
+   "league": "NFL",
+   "eventId": "401873142",
+   "date": "2026-12-25",
+   "away": "BUF",
+   "home": "DEN",
+   "nflGameId": "ac7f74ca-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/bills-at-broncos-2026-reg-16",
+   "season": 2026,
+   "stage": "REG",
+   "week": 16,
+   "slug": "bills-at-broncos-2026-reg-16",
+   "identitySource": "schedule",
+   "status": "available",
+   "finalDetectedAt": "2026-12-26T06:33:55Z",
+   "history": [
+    {
+     "at": "2026-12-26T06:33:55Z",
+     "event": "final_detected"
+    },
+    {
+     "at": "2026-12-26T06:33:55Z",
+     "event": "identity_confirmed"
+    },
+    {
+     "at": "2026-12-26T06:33:55Z",
+     "event": "available"
+    }
+   ],
+   "firstFinalAt": "2026-12-26T06:33:55Z",
+   "attempts": 1,
+   "firstLookupAt": "2026-12-26T06:33:55Z",
+   "lastCheckedAt": "2026-12-26T06:33:55Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1798246518/gamecenter/ac7f74ca-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-26T06:33:55Z",
+   "gameBookLastModified": "2026-12-26T00:55:19Z"
+  },
+  "nfl:401873143": {
+   "league": "NFL",
+   "eventId": "401873143",
+   "date": "2026-12-25",
+   "away": "LAR",
+   "home": "SEA",
+   "nflGameId": "ac7f77ed-4feb-11f1-abca-2c54536568a9",
+   "gameCenterUrl": "https://www.nfl.com/games/rams-at-seahawks-2026-reg-16",
+   "season": 2026,
+   "stage": "REG",
+   "week": 16,
+   "slug": "rams-at-seahawks-2026-reg-16",
+   "identitySource": "schedule",
+   "status": "available",
+   "finalDetectedAt": "2026-12-26T06:33:55Z",
+   "history": [
+    {
+     "at": "2026-12-26T06:33:55Z",
+     "event": "final_detected"
+    },
+    {
+     "at": "2026-12-26T06:33:55Z",
+     "event": "identity_confirmed"
+    },
+    {
+     "at": "2026-12-26T06:33:55Z",
+     "event": "available"
+    }
+   ],
+   "firstFinalAt": "2026-12-26T06:33:55Z",
+   "attempts": 1,
+   "firstLookupAt": "2026-12-26T06:33:55Z",
+   "lastCheckedAt": "2026-12-26T06:33:55Z",
+   "gameBookUrl": "https://static.www.nfl.com/image/upload/v1798258942/gamecenter/ac7f77ed-4feb-11f1-abca-2c54536568a9.pdf",
+   "resolvedAt": "2026-12-26T06:33:55Z",
+   "gameBookLastModified": "2026-12-26T04:22:23Z"
   }
  }
 }
