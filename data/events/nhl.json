@@ -10,71 +10,71 @@
  "dates": {
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-27T22:37:14Z",
+   "lastSuccessAt": "2026-12-27T22:37:14Z",
    "events": 0,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-27T22:37:14Z",
+   "lastSuccessAt": "2026-12-27T22:37:14Z",
    "events": 11,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-27T22:37:14Z",
+   "lastSuccessAt": "2026-12-27T22:37:14Z",
    "events": 7,
    "skipped": 0
   },
   "20261228": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-27T22:37:14Z",
+   "lastSuccessAt": "2026-12-27T22:37:14Z",
    "events": 7,
    "skipped": 0
   },
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-27T22:37:14Z",
+   "lastSuccessAt": "2026-12-27T22:37:14Z",
    "events": 11,
    "skipped": 0
   },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-27T22:37:14Z",
+   "lastSuccessAt": "2026-12-27T22:37:14Z",
    "events": 5,
    "skipped": 0
   },
   "20261231": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-27T22:37:14Z",
+   "lastSuccessAt": "2026-12-27T22:37:14Z",
    "events": 8,
    "skipped": 0
   },
   "20270101": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-27T22:37:14Z",
+   "lastSuccessAt": "2026-12-27T22:37:14Z",
    "events": 5,
    "skipped": 0
   },
   "20270102": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-27T22:37:14Z",
+   "lastSuccessAt": "2026-12-27T22:37:14Z",
    "events": 14,
    "skipped": 0
   },
   "20270103": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-27T22:37:14Z",
+   "lastSuccessAt": "2026-12-27T22:37:14Z",
    "events": 5,
    "skipped": 0
   }
@@ -846,35 +846,28 @@
    "venue": "United Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/27 - 3:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "0:25 - 3rd",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 3,
+    "away": 1
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/27 - 3:00 PM EST"
+    "period": 3,
+    "clock": "0:25",
+    "display": "0:25 - 3rd"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nhl/game/_/gameId/401893005/flyers-blackhawks",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-20T05:34:25Z",
+   "updatedAt": "2026-12-27T22:37:14Z",
    "officialLinks": {
     "nhl": {
      "gameId": "2026020612",
@@ -913,35 +906,28 @@
    "venue": "Enterprise Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/27 - 5:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "3:46 - 1st",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 2
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/27 - 5:00 PM EST"
+    "period": 1,
+    "clock": "3:46",
+    "display": "3:46 - 1st"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nhl/game/_/gameId/401893007/rangers-blues",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-20T05:34:25Z",
+   "updatedAt": "2026-12-27T22:37:14Z",
    "officialLinks": {
     "nhl": {
      "gameId": "2026020614",
@@ -4973,5 +4959,5 @@
    }
   }
  ],
- "generatedAt": "2026-12-27T06:26:02Z"
+ "generatedAt": "2026-12-27T22:37:14Z"
 }

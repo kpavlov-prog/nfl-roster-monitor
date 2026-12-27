@@ -10,71 +10,71 @@
  "dates": {
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-27T22:37:14Z",
+   "lastSuccessAt": "2026-12-27T22:37:14Z",
    "events": 5,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-27T22:37:14Z",
+   "lastSuccessAt": "2026-12-27T22:37:14Z",
    "events": 8,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-27T22:37:14Z",
+   "lastSuccessAt": "2026-12-27T22:37:14Z",
    "events": 12,
    "skipped": 0
   },
   "20261228": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-27T22:37:14Z",
+   "lastSuccessAt": "2026-12-27T22:37:14Z",
    "events": 4,
    "skipped": 0
   },
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-27T22:37:14Z",
+   "lastSuccessAt": "2026-12-27T22:37:14Z",
    "events": 9,
    "skipped": 0
   },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-27T22:37:14Z",
+   "lastSuccessAt": "2026-12-27T22:37:14Z",
    "events": 6,
    "skipped": 0
   },
   "20261231": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-27T22:37:14Z",
+   "lastSuccessAt": "2026-12-27T22:37:14Z",
    "events": 9,
    "skipped": 0
   },
   "20270101": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-27T22:37:14Z",
+   "lastSuccessAt": "2026-12-27T22:37:14Z",
    "events": 6,
    "skipped": 0
   },
   "20270102": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-27T22:37:14Z",
+   "lastSuccessAt": "2026-12-27T22:37:14Z",
    "events": 10,
    "skipped": 0
   },
   "20270103": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-27T22:37:14Z",
+   "lastSuccessAt": "2026-12-27T22:37:14Z",
    "events": 8,
    "skipped": 0
   }
@@ -689,35 +689,28 @@
    "venue": "Toyota Center (Houston)",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/27 - 3:30 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "8:44 - 4th",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 84,
+    "away": 91
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/27 - 3:30 PM EST"
+    "period": 4,
+    "clock": "8:44",
+    "display": "8:44 - 4th"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910195/thunder-rockets",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-20T05:34:25Z"
+   "updatedAt": "2026-12-27T22:37:14Z"
   },
   {
    "eventId": "401910196",
@@ -4374,5 +4367,5 @@
    "updatedAt": "2026-12-27T06:26:02Z"
   }
  ],
- "generatedAt": "2026-12-27T06:26:02Z"
+ "generatedAt": "2026-12-27T22:37:14Z"
 }
