@@ -1,6 +1,6 @@
 {
- "lastRunFinished": "2026-12-27T06:27:03Z",
- "runSeconds": 61.7,
+ "lastRunFinished": "2026-12-27T13:54:19Z",
+ "runSeconds": 40.7,
  "requests": 70,
  "window": {
   "fromUTC": "2026-12-26T00:00:00Z",
@@ -73,7 +73,7 @@
     "20261228": "ok",
     "20261229": "ok",
     "20261230": "ok",
-    "20261231": "preserved",
+    "20261231": "ok",
     "20270101": "ok",
     "20270102": "ok",
     "20270103": "ok"
@@ -125,16 +125,13 @@
    }
   }
  },
- "issuesThisRun": 1,
- "openIssues": [
-  "wnba|20261231|fetch_error"
- ],
+ "issuesThisRun": 0,
+ "openIssues": [],
  "pendingEmpty": {},
  "nhlGamecenter": {
-  "requests": 1,
+  "requests": 0,
   "counts": {
-   "reused": 68,
-   "matched": 5
+   "reused": 73
   },
   "errors": 0
  }
