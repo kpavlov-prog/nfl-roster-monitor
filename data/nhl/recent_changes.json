@@ -1,10 +1,65 @@
 {
  "league": "nhl",
- "generatedAt": "2026-12-26T15:03:23.923181+00:00",
+ "generatedAt": "2026-12-27T15:31:09.472900+00:00",
  "windowDays": 14,
- "inWindow": 97,
+ "inWindow": 96,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-27T15:31:07.821409+00:00",
+   "teamCode": "VGK",
+   "teamName": "Vegas Golden Knights",
+   "type": "added",
+   "playerName": "Viliam Kmec",
+   "position": "D",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-27T15:31:02.377783+00:00",
+   "teamCode": "PIT",
+   "teamName": "Pittsburgh Penguins",
+   "type": "added",
+   "playerName": "David Gustafsson",
+   "position": "C",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-27T15:31:01.662639+00:00",
+   "teamCode": "PHI",
+   "teamName": "Philadelphia Flyers",
+   "type": "added",
+   "playerName": "Alex Bump",
+   "position": "L",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-27T15:30:58.641856+00:00",
+   "teamCode": "NJD",
+   "teamName": "New Jersey Devils",
+   "type": "added",
+   "playerName": "Ben Steeves",
+   "position": "L",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-27T15:30:48.072525+00:00",
+   "teamCode": "BOS",
+   "teamName": "Boston Bruins",
+   "type": "added",
+   "playerName": "Simon Zajicek",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
   {
    "timestamp": "2026-12-26T15:03:23.398289+00:00",
    "teamCode": "WPG",
@@ -1005,72 +1060,6 @@
    "oldValue": "ACTIVE",
    "newValue": "",
    "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-13T00:23:53.262380+00:00",
-   "teamCode": "TOR",
-   "teamName": "Toronto Maple Leafs",
-   "type": "added",
-   "playerName": "Ben Danford",
-   "position": "D",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-13T00:23:50.655856+00:00",
-   "teamCode": "SEA",
-   "teamName": "Seattle Kraken",
-   "type": "removed",
-   "playerName": "Ville Ottavainen",
-   "position": "D",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-13T00:23:50.655852+00:00",
-   "teamCode": "SEA",
-   "teamName": "Seattle Kraken",
-   "type": "removed",
-   "playerName": "Nikke Kokko",
-   "position": "G",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-13T00:23:44.606143+00:00",
-   "teamCode": "MIN",
-   "teamName": "Minnesota Wild",
-   "type": "added",
-   "playerName": "Tyler Pitlick",
-   "position": "C",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-13T00:23:41.927038+00:00",
-   "teamCode": "DET",
-   "teamName": "Detroit Red Wings",
-   "type": "added",
-   "playerName": "Michal Postava",
-   "position": "G",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-13T00:23:36.783836+00:00",
-   "teamCode": "BOS",
-   "teamName": "Boston Bruins",
-   "type": "added",
-   "playerName": "Jordan Harris",
-   "position": "D",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
   }
  ]
 }

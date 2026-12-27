@@ -3,7 +3,7 @@
   "team": "Pittsburgh Penguins",
   "source": "NHL Web API",
   "url": "https://api-web.nhle.com/v1/roster/PIT/current",
-  "checkedAt": "2026-12-26T15:03:17.105877+00:00",
+  "checkedAt": "2026-12-27T15:31:02.376942+00:00",
   "players": [
     {
       "name": "Arturs Silovs",
@@ -58,6 +58,13 @@
       "name": "Connor Dewar",
       "position": "C",
       "number": "19",
+      "status": "ACTIVE",
+      "source": "NHL Web API"
+    },
+    {
+      "name": "David Gustafsson",
+      "position": "C",
+      "number": "13",
       "status": "ACTIVE",
       "source": "NHL Web API"
     },
