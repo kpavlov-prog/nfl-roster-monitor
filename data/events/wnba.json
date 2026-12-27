@@ -4,82 +4,82 @@
  "sport": "basketball",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-12-25T00:00:00Z",
-  "toUTC": "2027-01-03T05:00:00Z"
+  "fromUTC": "2026-12-26T00:00:00Z",
+  "toUTC": "2027-01-04T05:00:00Z"
  },
  "dates": {
-  "20261224": {
-   "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
-   "events": 0,
-   "skipped": 0
-  },
   "20261225": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-27T06:26:02Z",
+   "lastSuccessAt": "2026-12-27T06:26:02Z",
    "events": 0,
    "skipped": 0
   },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-27T06:26:02Z",
+   "lastSuccessAt": "2026-12-27T06:26:02Z",
    "events": 0,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-27T06:26:02Z",
+   "lastSuccessAt": "2026-12-27T06:26:02Z",
    "events": 0,
    "skipped": 0
   },
   "20261228": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-27T06:26:02Z",
+   "lastSuccessAt": "2026-12-27T06:26:02Z",
    "events": 0,
    "skipped": 0
   },
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-27T06:26:02Z",
+   "lastSuccessAt": "2026-12-27T06:26:02Z",
    "events": 0,
    "skipped": 0
   },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-27T06:26:02Z",
+   "lastSuccessAt": "2026-12-27T06:26:02Z",
    "events": 0,
    "skipped": 0
   },
   "20261231": {
-   "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
+   "status": "preserved",
+   "checkedAt": "2026-12-27T06:26:02Z",
    "lastSuccessAt": "2026-12-26T06:33:14Z",
    "events": 0,
-   "skipped": 0
+   "error": "SSLError: HTTPSConnectionPool(host='site.api.espn.com', port=443): Max retries exceeded with url: /apis/site/v2/sports/basketball/wnba/scoreboard?dates=20261231 (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALER"
   },
   "20270101": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-27T06:26:02Z",
+   "lastSuccessAt": "2026-12-27T06:26:02Z",
    "events": 0,
    "skipped": 0
   },
   "20270102": {
    "status": "ok",
-   "checkedAt": "2026-12-26T06:33:14Z",
-   "lastSuccessAt": "2026-12-26T06:33:14Z",
+   "checkedAt": "2026-12-27T06:26:02Z",
+   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "events": 0,
+   "skipped": 0
+  },
+  "20270103": {
+   "status": "ok",
+   "checkedAt": "2026-12-27T06:26:02Z",
+   "lastSuccessAt": "2026-12-27T06:26:02Z",
    "events": 0,
    "skipped": 0
   }
  },
  "eventCount": 0,
  "events": [],
- "generatedAt": "2026-12-26T06:33:14Z"
+ "generatedAt": "2026-12-27T06:26:02Z"
 }
