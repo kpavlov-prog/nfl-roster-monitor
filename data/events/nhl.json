@@ -10,71 +10,71 @@
  "dates": {
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-28T07:19:22Z",
-   "lastSuccessAt": "2026-12-28T07:19:22Z",
+   "checkedAt": "2026-12-28T22:55:22Z",
+   "lastSuccessAt": "2026-12-28T22:55:22Z",
    "events": 11,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-28T07:19:22Z",
-   "lastSuccessAt": "2026-12-28T07:19:22Z",
+   "checkedAt": "2026-12-28T22:55:22Z",
+   "lastSuccessAt": "2026-12-28T22:55:22Z",
    "events": 7,
    "skipped": 0
   },
   "20261228": {
    "status": "ok",
-   "checkedAt": "2026-12-28T07:19:22Z",
-   "lastSuccessAt": "2026-12-28T07:19:22Z",
+   "checkedAt": "2026-12-28T22:55:22Z",
+   "lastSuccessAt": "2026-12-28T22:55:22Z",
    "events": 7,
    "skipped": 0
   },
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-28T07:19:22Z",
-   "lastSuccessAt": "2026-12-28T07:19:22Z",
+   "checkedAt": "2026-12-28T22:55:22Z",
+   "lastSuccessAt": "2026-12-28T22:55:22Z",
    "events": 11,
    "skipped": 0
   },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-28T07:19:22Z",
-   "lastSuccessAt": "2026-12-28T07:19:22Z",
+   "checkedAt": "2026-12-28T22:55:22Z",
+   "lastSuccessAt": "2026-12-28T22:55:22Z",
    "events": 5,
    "skipped": 0
   },
   "20261231": {
    "status": "ok",
-   "checkedAt": "2026-12-28T07:19:22Z",
-   "lastSuccessAt": "2026-12-28T07:19:22Z",
+   "checkedAt": "2026-12-28T22:55:22Z",
+   "lastSuccessAt": "2026-12-28T22:55:22Z",
    "events": 8,
    "skipped": 0
   },
   "20270101": {
    "status": "ok",
-   "checkedAt": "2026-12-28T07:19:22Z",
-   "lastSuccessAt": "2026-12-28T07:19:22Z",
+   "checkedAt": "2026-12-28T22:55:22Z",
+   "lastSuccessAt": "2026-12-28T22:55:22Z",
    "events": 5,
    "skipped": 0
   },
   "20270102": {
    "status": "ok",
-   "checkedAt": "2026-12-28T07:19:22Z",
-   "lastSuccessAt": "2026-12-28T07:19:22Z",
+   "checkedAt": "2026-12-28T22:55:22Z",
+   "lastSuccessAt": "2026-12-28T22:55:22Z",
    "events": 14,
    "skipped": 0
   },
   "20270103": {
    "status": "ok",
-   "checkedAt": "2026-12-28T07:19:22Z",
-   "lastSuccessAt": "2026-12-28T07:19:22Z",
+   "checkedAt": "2026-12-28T22:55:22Z",
+   "lastSuccessAt": "2026-12-28T22:55:22Z",
    "events": 5,
    "skipped": 0
   },
   "20270104": {
    "status": "ok",
-   "checkedAt": "2026-12-28T07:19:22Z",
-   "lastSuccessAt": "2026-12-28T07:19:22Z",
+   "checkedAt": "2026-12-28T22:55:22Z",
+   "lastSuccessAt": "2026-12-28T22:55:22Z",
    "events": 7,
    "skipped": 0
   }
@@ -1248,22 +1248,22 @@
    "venue": "Grand Casino Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/28 - 2:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final/OT",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 4,
+    "away": 3
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/28 - 2:00 PM EST"
+    "display": "Final/OT"
    },
    "externalLinks": [
     {
@@ -1276,7 +1276,7 @@
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-21T06:11:58Z",
+   "updatedAt": "2026-12-28T22:55:22Z",
    "officialLinks": {
     "nhl": {
      "gameId": "2026020619",
@@ -5375,5 +5375,5 @@
    }
   }
  ],
- "generatedAt": "2026-12-28T07:19:22Z"
+ "generatedAt": "2026-12-28T22:55:22Z"
 }

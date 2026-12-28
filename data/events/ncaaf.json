@@ -10,71 +10,71 @@
  "dates": {
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-28T07:19:22Z",
-   "lastSuccessAt": "2026-12-28T07:19:22Z",
+   "checkedAt": "2026-12-28T22:55:22Z",
+   "lastSuccessAt": "2026-12-28T22:55:22Z",
    "events": 5,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-28T07:19:22Z",
-   "lastSuccessAt": "2026-12-28T07:19:22Z",
+   "checkedAt": "2026-12-28T22:55:22Z",
+   "lastSuccessAt": "2026-12-28T22:55:22Z",
    "events": 0,
    "skipped": 0
   },
   "20261228": {
    "status": "ok",
-   "checkedAt": "2026-12-28T07:19:22Z",
-   "lastSuccessAt": "2026-12-28T07:19:22Z",
+   "checkedAt": "2026-12-28T22:55:22Z",
+   "lastSuccessAt": "2026-12-28T22:55:22Z",
    "events": 2,
    "skipped": 0
   },
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-28T07:19:22Z",
-   "lastSuccessAt": "2026-12-28T07:19:22Z",
+   "checkedAt": "2026-12-28T22:55:22Z",
+   "lastSuccessAt": "2026-12-28T22:55:22Z",
    "events": 3,
    "skipped": 0
   },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-28T07:19:22Z",
-   "lastSuccessAt": "2026-12-28T07:19:22Z",
+   "checkedAt": "2026-12-28T22:55:22Z",
+   "lastSuccessAt": "2026-12-28T22:55:22Z",
    "events": 3,
    "skipped": 0
   },
   "20261231": {
    "status": "ok",
-   "checkedAt": "2026-12-28T07:19:22Z",
-   "lastSuccessAt": "2026-12-28T07:19:22Z",
+   "checkedAt": "2026-12-28T22:55:22Z",
+   "lastSuccessAt": "2026-12-28T22:55:22Z",
    "events": 4,
    "skipped": 0
   },
   "20270101": {
    "status": "ok",
-   "checkedAt": "2026-12-28T07:19:22Z",
-   "lastSuccessAt": "2026-12-28T07:19:22Z",
+   "checkedAt": "2026-12-28T22:55:22Z",
+   "lastSuccessAt": "2026-12-28T22:55:22Z",
    "events": 3,
    "skipped": 0
   },
   "20270102": {
    "status": "ok",
-   "checkedAt": "2026-12-28T07:19:22Z",
-   "lastSuccessAt": "2026-12-28T07:19:22Z",
+   "checkedAt": "2026-12-28T22:55:22Z",
+   "lastSuccessAt": "2026-12-28T22:55:22Z",
    "events": 4,
    "skipped": 0
   },
   "20270103": {
    "status": "ok",
-   "checkedAt": "2026-12-28T07:19:22Z",
-   "lastSuccessAt": "2026-12-28T07:19:22Z",
+   "checkedAt": "2026-12-28T22:55:22Z",
+   "lastSuccessAt": "2026-12-28T22:55:22Z",
    "events": 0,
    "skipped": 0
   },
   "20270104": {
    "status": "ok",
-   "checkedAt": "2026-12-28T07:19:22Z",
-   "lastSuccessAt": "2026-12-28T07:19:22Z",
+   "checkedAt": "2026-12-28T22:55:22Z",
+   "lastSuccessAt": "2026-12-28T22:55:22Z",
    "events": 0,
    "skipped": 0
   }
@@ -167,22 +167,22 @@
    "venue": "Navy-Marine Corps Memorial Stadium",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/28 - 2:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 18,
+    "away": 34
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/28 - 2:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -195,7 +195,7 @@
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-21T06:11:58Z"
+   "updatedAt": "2026-12-28T22:55:22Z"
   },
   {
    "eventId": "401915453",
@@ -225,35 +225,28 @@
    "venue": "Snapdragon Stadium",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/28 - 5:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "10:42 - 2nd",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/28 - 5:00 PM EST"
+    "period": 2,
+    "clock": "10:42",
+    "display": "10:42 - 2nd"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401915453/duke-arizona",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-21T06:11:58Z"
+   "updatedAt": "2026-12-28T22:55:22Z"
   },
   {
    "eventId": "401874424",
@@ -1242,5 +1235,5 @@
    "updatedAt": "2026-12-26T06:33:14Z"
   }
  ],
- "generatedAt": "2026-12-28T07:19:22Z"
+ "generatedAt": "2026-12-28T22:55:22Z"
 }
