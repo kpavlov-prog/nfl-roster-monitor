@@ -4,315 +4,83 @@
  "sport": "football",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-12-26T00:00:00Z",
-  "toUTC": "2027-01-04T05:00:00Z"
+  "fromUTC": "2026-12-27T00:00:00Z",
+  "toUTC": "2027-01-05T05:00:00Z"
  },
  "dates": {
-  "20261225": {
-   "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
-   "events": 0,
-   "skipped": 0
-  },
   "20261226": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-28T07:19:22Z",
+   "lastSuccessAt": "2026-12-28T07:19:22Z",
    "events": 5,
    "skipped": 0
   },
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-28T07:19:22Z",
+   "lastSuccessAt": "2026-12-28T07:19:22Z",
    "events": 0,
    "skipped": 0
   },
   "20261228": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-28T07:19:22Z",
+   "lastSuccessAt": "2026-12-28T07:19:22Z",
    "events": 2,
    "skipped": 0
   },
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-28T07:19:22Z",
+   "lastSuccessAt": "2026-12-28T07:19:22Z",
    "events": 3,
    "skipped": 0
   },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-28T07:19:22Z",
+   "lastSuccessAt": "2026-12-28T07:19:22Z",
    "events": 3,
    "skipped": 0
   },
   "20261231": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-28T07:19:22Z",
+   "lastSuccessAt": "2026-12-28T07:19:22Z",
    "events": 4,
    "skipped": 0
   },
   "20270101": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-28T07:19:22Z",
+   "lastSuccessAt": "2026-12-28T07:19:22Z",
    "events": 3,
    "skipped": 0
   },
   "20270102": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-28T07:19:22Z",
+   "lastSuccessAt": "2026-12-28T07:19:22Z",
    "events": 4,
    "skipped": 0
   },
   "20270103": {
    "status": "ok",
-   "checkedAt": "2026-12-27T06:26:02Z",
-   "lastSuccessAt": "2026-12-27T06:26:02Z",
+   "checkedAt": "2026-12-28T07:19:22Z",
+   "lastSuccessAt": "2026-12-28T07:19:22Z",
+   "events": 0,
+   "skipped": 0
+  },
+  "20270104": {
+   "status": "ok",
+   "checkedAt": "2026-12-28T07:19:22Z",
+   "lastSuccessAt": "2026-12-28T07:19:22Z",
    "events": 0,
    "skipped": 0
   }
  },
- "eventCount": 24,
+ "eventCount": 20,
  "events": [
-  {
-   "eventId": "401874417",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-26T17:00:00Z",
-   "espnDate": "20261226",
-   "homeTeam": {
-    "id": "77",
-    "code": "NU",
-    "name": "Northwestern Wildcats",
-    "shortName": "Northwestern",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
-    "rosterCode": "NW",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "258",
-    "code": "UVA",
-    "name": "Virginia Cavaliers",
-    "shortName": "Virginia",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
-    "rosterCode": "UVA",
-    "monitored": true
-   },
-   "venue": "Yankee Stadium",
-   "neutralSite": true,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 20,
-    "away": 14
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874417/virginia-northwestern",
-     "verified": true
-    }
-   ],
-   "seasonType": 3,
-   "week": 1,
-   "source": "ESPN",
-   "updatedAt": "2026-12-26T22:21:35Z"
-  },
-  {
-   "eventId": "401874418",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-26T19:00:00Z",
-   "espnDate": "20261226",
-   "homeTeam": {
-    "id": "221",
-    "code": "PITT",
-    "name": "Pittsburgh Panthers",
-    "shortName": "Pitt",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
-    "rosterCode": "PITT",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "256",
-    "code": "JMU",
-    "name": "James Madison Dukes",
-    "shortName": "James Madison",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
-    "rosterCode": "JMU",
-    "monitored": true
-   },
-   "venue": "Fenway Park",
-   "neutralSite": true,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 17,
-    "away": 31
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874418/james-madison-pitt",
-     "verified": true
-    }
-   ],
-   "seasonType": 3,
-   "week": 1,
-   "source": "ESPN",
-   "updatedAt": "2026-12-27T06:26:02Z"
-  },
-  {
-   "eventId": "401874419",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-26T20:30:00Z",
-   "espnDate": "20261226",
-   "homeTeam": {
-    "id": "153",
-    "code": "UNC",
-    "name": "North Carolina Tar Heels",
-    "shortName": "North Carolina",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
-    "rosterCode": "UNC",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "356",
-    "code": "ILL",
-    "name": "Illinois Fighting Illini",
-    "shortName": "Illinois",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
-    "rosterCode": "ILL",
-    "monitored": true
-   },
-   "venue": "Bank of America Stadium",
-   "neutralSite": true,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 14,
-    "away": 35
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874419/illinois-north-carolina",
-     "verified": true
-    }
-   ],
-   "seasonType": 3,
-   "week": 1,
-   "source": "ESPN",
-   "updatedAt": "2026-12-27T06:26:02Z"
-  },
-  {
-   "eventId": "401874420",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-26T22:30:00Z",
-   "espnDate": "20261226",
-   "homeTeam": {
-    "id": "2117",
-    "code": "CMU",
-    "name": "Central Michigan Chippewas",
-    "shortName": "C Michigan",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
-    "rosterCode": "CMU",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "276",
-    "code": "MRSH",
-    "name": "Marshall Thundering Herd",
-    "shortName": "Marshall",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
-    "rosterCode": "MAR",
-    "monitored": true
-   },
-   "venue": "Hancock Whitney Stadium",
-   "neutralSite": true,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 24,
-    "away": 41
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874420/marshall-c-michigan",
-     "verified": true
-    }
-   ],
-   "seasonType": 3,
-   "week": 1,
-   "source": "ESPN",
-   "updatedAt": "2026-12-27T06:26:02Z"
-  },
   {
    "eventId": "401874422",
    "league": "NCAAF",
@@ -1474,5 +1242,5 @@
    "updatedAt": "2026-12-26T06:33:14Z"
   }
  ],
- "generatedAt": "2026-12-27T06:26:02Z"
+ "generatedAt": "2026-12-28T07:19:22Z"
 }
