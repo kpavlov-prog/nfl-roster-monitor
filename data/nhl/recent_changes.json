@@ -1,10 +1,142 @@
 {
  "league": "nhl",
- "generatedAt": "2026-12-27T15:31:09.472900+00:00",
+ "generatedAt": "2026-12-28T19:18:41.532551+00:00",
  "windowDays": 14,
- "inWindow": 96,
+ "inWindow": 100,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-28T19:18:38.838868+00:00",
+   "teamCode": "VAN",
+   "teamName": "Vancouver Canucks",
+   "type": "added",
+   "playerName": "Trey Fix-Wolansky",
+   "position": "R",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-28T19:18:38.838852+00:00",
+   "teamCode": "VAN",
+   "teamName": "Vancouver Canucks",
+   "type": "added",
+   "playerName": "Akil Thomas",
+   "position": "C",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-28T19:18:35.881415+00:00",
+   "teamCode": "STL",
+   "teamName": "St. Louis Blues",
+   "type": "removed",
+   "playerName": "Nathan Walker",
+   "position": "L",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-28T19:18:35.125432+00:00",
+   "teamCode": "SJS",
+   "teamName": "San Jose Sharks",
+   "type": "added",
+   "playerName": "Patrick Giles",
+   "position": "R",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-28T19:18:32.951935+00:00",
+   "teamCode": "PHI",
+   "teamName": "Philadelphia Flyers",
+   "type": "removed",
+   "playerName": "Aleksei Kolosov",
+   "position": "G",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-28T19:18:31.482315+00:00",
+   "teamCode": "NYR",
+   "teamName": "New York Rangers",
+   "type": "removed",
+   "playerName": "Adam Sykora",
+   "position": "L",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-28T19:18:30.732339+00:00",
+   "teamCode": "NYI",
+   "teamName": "New York Islanders",
+   "type": "removed",
+   "playerName": "Joshua Kotai",
+   "position": "G",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-28T19:18:28.550805+00:00",
+   "teamCode": "MTL",
+   "teamName": "Montreal Canadiens",
+   "type": "added",
+   "playerName": "Brett Berard",
+   "position": "L",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-28T19:18:27.979486+00:00",
+   "teamCode": "MIN",
+   "teamName": "Minnesota Wild",
+   "type": "added",
+   "playerName": "Rieger Lorenz",
+   "position": "L",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-28T19:18:27.409986+00:00",
+   "teamCode": "LAK",
+   "teamName": "Los Angeles Kings",
+   "type": "added",
+   "playerName": "Kirill Kirsanov",
+   "position": "D",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-28T19:18:25.107561+00:00",
+   "teamCode": "DAL",
+   "teamName": "Dallas Stars",
+   "type": "added",
+   "playerName": "Brandon Halverson",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-28T19:18:20.186663+00:00",
+   "teamCode": "BOS",
+   "teamName": "Boston Bruins",
+   "type": "number changed",
+   "playerName": "Simon Zajicek",
+   "position": "G",
+   "oldValue": "85",
+   "newValue": "34",
+   "severity": "low"
+  },
   {
    "timestamp": "2026-12-27T15:31:07.821409+00:00",
    "teamCode": "VGK",
@@ -972,94 +1104,6 @@
    "oldValue": "",
    "newValue": "ACTIVE",
    "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-13T23:59:36.374657+00:00",
-   "teamCode": "VAN",
-   "teamName": "Vancouver Canucks",
-   "type": "removed",
-   "playerName": "Braeden Cootes",
-   "position": "C",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-13T23:59:35.203272+00:00",
-   "teamCode": "TOR",
-   "teamName": "Toronto Maple Leafs",
-   "type": "added",
-   "playerName": "Artur Akhtyamov",
-   "position": "G",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-13T23:59:31.756017+00:00",
-   "teamCode": "PHI",
-   "teamName": "Philadelphia Flyers",
-   "type": "removed",
-   "playerName": "Aleksei Kolosov",
-   "position": "G",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-13T23:59:31.756012+00:00",
-   "teamCode": "PHI",
-   "teamName": "Philadelphia Flyers",
-   "type": "added",
-   "playerName": "Oliver Bonk",
-   "position": "D",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-13T23:59:31.756002+00:00",
-   "teamCode": "PHI",
-   "teamName": "Philadelphia Flyers",
-   "type": "added",
-   "playerName": "Erik Portillo",
-   "position": "G",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-13T23:59:27.510623+00:00",
-   "teamCode": "MIN",
-   "teamName": "Minnesota Wild",
-   "type": "removed",
-   "playerName": "Tyler Pitlick",
-   "position": "C",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-13T23:59:23.722788+00:00",
-   "teamCode": "COL",
-   "teamName": "Colorado Avalanche",
-   "type": "removed",
-   "playerName": "Maros Jedlicka",
-   "position": "C",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-13T23:59:23.171855+00:00",
-   "teamCode": "CHI",
-   "teamName": "Chicago Blackhawks",
-   "type": "removed",
-   "playerName": "Connor Mackey",
-   "position": "D",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
   }
  ]
 }
