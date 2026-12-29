@@ -10,71 +10,71 @@
  "dates": {
   "20261227": {
    "status": "ok",
-   "checkedAt": "2026-12-29T07:37:47Z",
-   "lastSuccessAt": "2026-12-29T07:37:47Z",
+   "checkedAt": "2026-12-29T20:24:36Z",
+   "lastSuccessAt": "2026-12-29T20:24:36Z",
    "events": 0,
    "skipped": 0
   },
   "20261228": {
    "status": "ok",
-   "checkedAt": "2026-12-29T07:37:47Z",
-   "lastSuccessAt": "2026-12-29T07:37:47Z",
+   "checkedAt": "2026-12-29T20:24:36Z",
+   "lastSuccessAt": "2026-12-29T20:24:36Z",
    "events": 2,
    "skipped": 0
   },
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-29T07:37:47Z",
-   "lastSuccessAt": "2026-12-29T07:37:47Z",
+   "checkedAt": "2026-12-29T20:24:36Z",
+   "lastSuccessAt": "2026-12-29T20:24:36Z",
    "events": 3,
    "skipped": 0
   },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-29T07:37:47Z",
-   "lastSuccessAt": "2026-12-29T07:37:47Z",
+   "checkedAt": "2026-12-29T20:24:36Z",
+   "lastSuccessAt": "2026-12-29T20:24:36Z",
    "events": 3,
    "skipped": 0
   },
   "20261231": {
    "status": "ok",
-   "checkedAt": "2026-12-29T07:37:47Z",
-   "lastSuccessAt": "2026-12-29T07:37:47Z",
+   "checkedAt": "2026-12-29T20:24:36Z",
+   "lastSuccessAt": "2026-12-29T20:24:36Z",
    "events": 4,
    "skipped": 0
   },
   "20270101": {
    "status": "ok",
-   "checkedAt": "2026-12-29T07:37:47Z",
-   "lastSuccessAt": "2026-12-29T07:37:47Z",
+   "checkedAt": "2026-12-29T20:24:36Z",
+   "lastSuccessAt": "2026-12-29T20:24:36Z",
    "events": 3,
    "skipped": 0
   },
   "20270102": {
    "status": "ok",
-   "checkedAt": "2026-12-29T07:37:47Z",
-   "lastSuccessAt": "2026-12-29T07:37:47Z",
+   "checkedAt": "2026-12-29T20:24:36Z",
+   "lastSuccessAt": "2026-12-29T20:24:36Z",
    "events": 4,
    "skipped": 0
   },
   "20270103": {
    "status": "ok",
-   "checkedAt": "2026-12-29T07:37:47Z",
-   "lastSuccessAt": "2026-12-29T07:37:47Z",
+   "checkedAt": "2026-12-29T20:24:36Z",
+   "lastSuccessAt": "2026-12-29T20:24:36Z",
    "events": 0,
    "skipped": 0
   },
   "20270104": {
    "status": "ok",
-   "checkedAt": "2026-12-29T07:37:47Z",
-   "lastSuccessAt": "2026-12-29T07:37:47Z",
+   "checkedAt": "2026-12-29T20:24:36Z",
+   "lastSuccessAt": "2026-12-29T20:24:36Z",
    "events": 0,
    "skipped": 0
   },
   "20270105": {
    "status": "ok",
-   "checkedAt": "2026-12-29T07:37:47Z",
-   "lastSuccessAt": "2026-12-29T07:37:47Z",
+   "checkedAt": "2026-12-29T20:24:36Z",
+   "lastSuccessAt": "2026-12-29T20:24:36Z",
    "events": 0,
    "skipped": 0
   }
@@ -225,35 +225,28 @@
    "venue": "Protective Stadium",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/29 - 2:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "7:32 - 2nd",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 21,
+    "away": 24
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/29 - 2:00 PM EST"
+    "period": 2,
+    "clock": "7:32",
+    "display": "7:32 - 2nd"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874424/east-carolina-south-carolina",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-22T00:58:22Z"
+   "updatedAt": "2026-12-29T20:24:36Z"
   },
   {
    "eventId": "401874425",
@@ -1184,5 +1177,5 @@
    "updatedAt": "2026-12-26T06:33:14Z"
   }
  ],
- "generatedAt": "2026-12-29T07:37:47Z"
+ "generatedAt": "2026-12-29T20:24:36Z"
 }
