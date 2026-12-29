@@ -1,10 +1,21 @@
 {
  "league": "nba",
- "generatedAt": "2026-12-28T19:28:07.161831+00:00",
+ "generatedAt": "2026-12-29T16:48:39.243860+00:00",
  "windowDays": 14,
- "inWindow": 39,
+ "inWindow": 37,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-29T16:48:24.804641+00:00",
+   "teamCode": "DEN",
+   "teamName": "Denver Nuggets",
+   "type": "removed",
+   "playerName": "DeMar DeRozan",
+   "position": "G",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
   {
    "timestamp": "2026-12-27T15:41:59.817796+00:00",
    "teamCode": "POR",
@@ -399,39 +410,6 @@
    "position": "G",
    "oldValue": "",
    "newValue": "5",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-15T05:42:40.288796+00:00",
-   "teamCode": "NO",
-   "teamName": "New Orleans Pelicans",
-   "type": "number changed",
-   "playerName": "Terance Mann",
-   "position": "G",
-   "oldValue": "",
-   "newValue": "3",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-15T05:42:40.288792+00:00",
-   "teamCode": "NO",
-   "teamName": "New Orleans Pelicans",
-   "type": "number changed",
-   "playerName": "Michael Porter Jr.",
-   "position": "F",
-   "oldValue": "",
-   "newValue": "5",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-15T05:42:40.288784+00:00",
-   "teamCode": "NO",
-   "teamName": "New Orleans Pelicans",
-   "type": "number changed",
-   "playerName": "Jalen Green",
-   "position": "G",
-   "oldValue": "",
-   "newValue": "4",
    "severity": "low"
   }
  ]
