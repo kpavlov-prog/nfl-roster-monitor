@@ -1,10 +1,120 @@
 {
  "league": "nhl",
- "generatedAt": "2026-12-28T19:18:41.532551+00:00",
+ "generatedAt": "2026-12-29T16:41:50.990952+00:00",
  "windowDays": 14,
- "inWindow": 100,
+ "inWindow": 106,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-29T16:41:50.434842+00:00",
+   "teamCode": "WPG",
+   "teamName": "Winnipeg Jets",
+   "type": "removed",
+   "playerName": "Domenic DiVincentiis",
+   "position": "G",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-29T16:41:45.269234+00:00",
+   "teamCode": "SJS",
+   "teamName": "San Jose Sharks",
+   "type": "removed",
+   "playerName": "Igor Chernyshov",
+   "position": "L",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-29T16:41:43.932815+00:00",
+   "teamCode": "PIT",
+   "teamName": "Pittsburgh Penguins",
+   "type": "removed",
+   "playerName": "David Gustafsson",
+   "position": "C",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-29T16:41:43.932807+00:00",
+   "teamCode": "PIT",
+   "teamName": "Pittsburgh Penguins",
+   "type": "removed",
+   "playerName": "Chase Pietila",
+   "position": "D",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-29T16:41:40.037923+00:00",
+   "teamCode": "NSH",
+   "teamName": "Nashville Predators",
+   "type": "added",
+   "playerName": "Cole O'Hara",
+   "position": "R",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-29T16:41:39.362927+00:00",
+   "teamCode": "MTL",
+   "teamName": "Montreal Canadiens",
+   "type": "added",
+   "playerName": "Florian Xhekaj",
+   "position": "L",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-29T16:41:39.362916+00:00",
+   "teamCode": "MTL",
+   "teamName": "Montreal Canadiens",
+   "type": "added",
+   "playerName": "Adam Engstrom",
+   "position": "D",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-29T16:41:38.700826+00:00",
+   "teamCode": "MIN",
+   "teamName": "Minnesota Wild",
+   "type": "removed",
+   "playerName": "Rieger Lorenz",
+   "position": "L",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-29T16:41:30.835806+00:00",
+   "teamCode": "BOS",
+   "teamName": "Boston Bruins",
+   "type": "removed",
+   "playerName": "Simon Zajicek",
+   "position": "G",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-29T16:41:30.196114+00:00",
+   "teamCode": "ANA",
+   "teamName": "Anaheim Ducks",
+   "type": "added",
+   "playerName": "Laurent Brossoit",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
   {
    "timestamp": "2026-12-28T19:18:38.838868+00:00",
    "teamCode": "VAN",
@@ -1060,50 +1170,6 @@
    "oldValue": "ACTIVE",
    "newValue": "",
    "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-15T05:27:27.965183+00:00",
-   "teamCode": "TBL",
-   "teamName": "Tampa Bay Lightning",
-   "type": "removed",
-   "playerName": "Jansen Harkins",
-   "position": "C",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-15T05:27:25.242167+00:00",
-   "teamCode": "PIT",
-   "teamName": "Pittsburgh Penguins",
-   "type": "added",
-   "playerName": "Ilya Solovyov",
-   "position": "D",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-15T05:27:23.891842+00:00",
-   "teamCode": "OTT",
-   "teamName": "Ottawa Senators",
-   "type": "added",
-   "playerName": "Jorian Donovan",
-   "position": "D",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-15T05:27:23.891835+00:00",
-   "teamCode": "OTT",
-   "teamName": "Ottawa Senators",
-   "type": "added",
-   "playerName": "Carter Yakemchuk",
-   "position": "D",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
   }
  ]
 }
