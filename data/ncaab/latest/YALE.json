@@ -4,7 +4,7 @@
   "teamId": "43",
   "conference": "Ivy League",
   "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/43.png",
-  "checkedAt": "2026-12-29T17:31:06.230898+00:00",
+  "checkedAt": "2026-12-30T17:16:11.968779+00:00",
   "players": [
     {
       "name": "Alvin Loving",
@@ -13,7 +13,7 @@
       "status": "ACTIVE",
       "class": "Sophomore",
       "providerPlayerId": "5313387",
-      "source": "ESPN Men's College Basketball Core API"
+      "source": "ESPN Men's College Basketball API"
     },
     {
       "name": "Brady Wooley",
@@ -22,7 +22,7 @@
       "status": "ACTIVE",
       "class": "Freshman",
       "providerPlayerId": "5459429",
-      "source": "ESPN Men's College Basketball Core API"
+      "source": "ESPN Men's College Basketball API"
     },
     {
       "name": "Chris Bolte",
@@ -31,7 +31,7 @@
       "status": "ACTIVE",
       "class": "Freshman",
       "providerPlayerId": "5459428",
-      "source": "ESPN Men's College Basketball Core API"
+      "source": "ESPN Men's College Basketball API"
     },
     {
       "name": "Connor May",
@@ -40,7 +40,7 @@
       "status": "ACTIVE",
       "class": "Junior",
       "providerPlayerId": "5459431",
-      "source": "ESPN Men's College Basketball Core API"
+      "source": "ESPN Men's College Basketball API"
     },
     {
       "name": "Courtney Wallace",
@@ -49,7 +49,7 @@
       "status": "ACTIVE",
       "class": "Sophomore",
       "providerPlayerId": "5313385",
-      "source": "ESPN Men's College Basketball Core API"
+      "source": "ESPN Men's College Basketball API"
     },
     {
       "name": "Daniel Ogunyemi",
@@ -58,7 +58,7 @@
       "status": "ACTIVE",
       "class": "Sophomore",
       "providerPlayerId": "5313389",
-      "source": "ESPN Men's College Basketball Core API"
+      "source": "ESPN Men's College Basketball API"
     },
     {
       "name": "Jack Louridas",
@@ -67,7 +67,7 @@
       "status": "ACTIVE",
       "class": "Freshman",
       "providerPlayerId": "5459432",
-      "source": "ESPN Men's College Basketball Core API"
+      "source": "ESPN Men's College Basketball API"
     },
     {
       "name": "Jack Sullivan",
@@ -76,7 +76,7 @@
       "status": "ACTIVE",
       "class": "Sophomore",
       "providerPlayerId": "5313388",
-      "source": "ESPN Men's College Basketball Core API"
+      "source": "ESPN Men's College Basketball API"
     },
     {
       "name": "Jacob Tsai",
@@ -85,7 +85,7 @@
       "status": "ACTIVE",
       "class": "Sophomore",
       "providerPlayerId": "5313386",
-      "source": "ESPN Men's College Basketball Core API"
+      "source": "ESPN Men's College Basketball API"
     },
     {
       "name": "Jeannot Basima",
@@ -94,7 +94,7 @@
       "status": "ACTIVE",
       "class": "Senior",
       "providerPlayerId": "5177186",
-      "source": "ESPN Men's College Basketball Core API"
+      "source": "ESPN Men's College Basketball API"
     },
     {
       "name": "Jonas Oware",
@@ -103,7 +103,7 @@
       "status": "ACTIVE",
       "class": "Freshman",
       "providerPlayerId": "5459430",
-      "source": "ESPN Men's College Basketball Core API"
+      "source": "ESPN Men's College Basketball API"
     },
     {
       "name": "Jordan Brathwaite",
@@ -112,7 +112,7 @@
       "status": "ACTIVE",
       "class": "Junior",
       "providerPlayerId": "5241753",
-      "source": "ESPN Men's College Basketball Core API"
+      "source": "ESPN Men's College Basketball API"
     },
     {
       "name": "Riley Fox",
@@ -121,7 +121,7 @@
       "status": "ACTIVE",
       "class": "Junior",
       "providerPlayerId": "5241755",
-      "source": "ESPN Men's College Basketball Core API"
+      "source": "ESPN Men's College Basketball API"
     },
     {
       "name": "Tim Winkler",
@@ -130,7 +130,7 @@
       "status": "ACTIVE",
       "class": "Freshman",
       "providerPlayerId": "5144558",
-      "source": "ESPN Men's College Basketball Core API"
+      "source": "ESPN Men's College Basketball API"
     },
     {
       "name": "Trevor Mullin",
@@ -139,11 +139,10 @@
       "status": "ACTIVE",
       "class": "Senior",
       "providerPlayerId": "5177185",
-      "source": "ESPN Men's College Basketball Core API"
+      "source": "ESPN Men's College Basketball API"
     }
   ],
-  "source": "ESPN Men's College Basketball Core API",
-  "rosterSource": "core-fallback",
-  "fallbackReason": "site roster failed: HTTPSConnectionPool(host='site.api.espn.com', port=443): Max retries exceeded with url: /apis/site/v2/sports/basketball/mens-college-basketball/teams/43/roster (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)')))",
-  "url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/mens-college-basketball/seasons/2027/teams/43/athletes?limit=200"
+  "source": "ESPN Men's College Basketball API",
+  "rosterSource": "site",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/43/roster"
 }
