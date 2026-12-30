@@ -1,10 +1,131 @@
 {
  "league": "nba",
- "generatedAt": "2026-12-29T16:48:39.243860+00:00",
+ "generatedAt": "2026-12-30T16:36:36.093520+00:00",
  "windowDays": 14,
- "inWindow": 37,
+ "inWindow": 47,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-30T16:36:35.584859+00:00",
+   "teamCode": "WSH",
+   "teamName": "Washington Wizards",
+   "type": "removed",
+   "playerName": "Anthony Davis",
+   "position": "F",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-30T16:36:35.584856+00:00",
+   "teamCode": "WSH",
+   "teamName": "Washington Wizards",
+   "type": "added",
+   "playerName": "Moses Moody",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-30T16:36:35.584854+00:00",
+   "teamCode": "WSH",
+   "teamName": "Washington Wizards",
+   "type": "added",
+   "playerName": "Kristaps Porzingis",
+   "position": "C",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-30T16:36:35.584844+00:00",
+   "teamCode": "WSH",
+   "teamName": "Washington Wizards",
+   "type": "added",
+   "playerName": "Draymond Green",
+   "position": "PF",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-30T16:36:34.945824+00:00",
+   "teamCode": "UTAH",
+   "teamName": "Utah Jazz",
+   "type": "removed",
+   "playerName": "Kobe Bufkin",
+   "position": "G",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-30T16:36:34.945815+00:00",
+   "teamCode": "UTAH",
+   "teamName": "Utah Jazz",
+   "type": "added",
+   "playerName": "Chucky Hepburn",
+   "position": "G",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-30T16:36:22.845338+00:00",
+   "teamCode": "GS",
+   "teamName": "Golden State Warriors",
+   "type": "removed",
+   "playerName": "Moses Moody",
+   "position": "G",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-30T16:36:22.845336+00:00",
+   "teamCode": "GS",
+   "teamName": "Golden State Warriors",
+   "type": "removed",
+   "playerName": "Kristaps Porzingis",
+   "position": "C",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-30T16:36:22.845334+00:00",
+   "teamCode": "GS",
+   "teamName": "Golden State Warriors",
+   "type": "removed",
+   "playerName": "Draymond Green",
+   "position": "F",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-30T16:36:22.845322+00:00",
+   "teamCode": "GS",
+   "teamName": "Golden State Warriors",
+   "type": "added",
+   "playerName": "Anthony Davis",
+   "position": "F",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-30T16:36:19.274026+00:00",
+   "teamCode": "CHI",
+   "teamName": "Chicago Bulls",
+   "type": "removed",
+   "playerName": "Drew Peterson",
+   "position": "F",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
   {
    "timestamp": "2026-12-29T16:48:24.804641+00:00",
    "teamCode": "DEN",
@@ -399,17 +520,6 @@
    "position": "F",
    "oldValue": "",
    "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-16T03:57:52.159914+00:00",
-   "teamCode": "PHX",
-   "teamName": "Phoenix Suns",
-   "type": "number changed",
-   "playerName": "Dejounte Murray",
-   "position": "G",
-   "oldValue": "",
-   "newValue": "5",
    "severity": "low"
   }
  ]
