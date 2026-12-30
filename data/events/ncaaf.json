@@ -10,71 +10,71 @@
  "dates": {
   "20261228": {
    "status": "ok",
-   "checkedAt": "2026-12-30T07:09:08Z",
-   "lastSuccessAt": "2026-12-30T07:09:08Z",
+   "checkedAt": "2026-12-30T19:51:41Z",
+   "lastSuccessAt": "2026-12-30T19:51:41Z",
    "events": 2,
    "skipped": 0
   },
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-30T07:09:08Z",
-   "lastSuccessAt": "2026-12-30T07:09:08Z",
+   "checkedAt": "2026-12-30T19:51:41Z",
+   "lastSuccessAt": "2026-12-30T19:51:41Z",
    "events": 3,
    "skipped": 0
   },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-30T07:09:08Z",
-   "lastSuccessAt": "2026-12-30T07:09:08Z",
+   "checkedAt": "2026-12-30T19:51:41Z",
+   "lastSuccessAt": "2026-12-30T19:51:41Z",
    "events": 3,
    "skipped": 0
   },
   "20261231": {
    "status": "ok",
-   "checkedAt": "2026-12-30T07:09:08Z",
-   "lastSuccessAt": "2026-12-30T07:09:08Z",
+   "checkedAt": "2026-12-30T19:51:41Z",
+   "lastSuccessAt": "2026-12-30T19:51:41Z",
    "events": 4,
    "skipped": 0
   },
   "20270101": {
    "status": "ok",
-   "checkedAt": "2026-12-30T07:09:08Z",
-   "lastSuccessAt": "2026-12-30T07:09:08Z",
+   "checkedAt": "2026-12-30T19:51:41Z",
+   "lastSuccessAt": "2026-12-30T19:51:41Z",
    "events": 3,
    "skipped": 0
   },
   "20270102": {
    "status": "ok",
-   "checkedAt": "2026-12-30T07:09:08Z",
-   "lastSuccessAt": "2026-12-30T07:09:08Z",
+   "checkedAt": "2026-12-30T19:51:41Z",
+   "lastSuccessAt": "2026-12-30T19:51:41Z",
    "events": 4,
    "skipped": 0
   },
   "20270103": {
    "status": "ok",
-   "checkedAt": "2026-12-30T07:09:08Z",
-   "lastSuccessAt": "2026-12-30T07:09:08Z",
+   "checkedAt": "2026-12-30T19:51:41Z",
+   "lastSuccessAt": "2026-12-30T19:51:41Z",
    "events": 0,
    "skipped": 0
   },
   "20270104": {
    "status": "ok",
-   "checkedAt": "2026-12-30T07:09:08Z",
-   "lastSuccessAt": "2026-12-30T07:09:08Z",
+   "checkedAt": "2026-12-30T19:51:41Z",
+   "lastSuccessAt": "2026-12-30T19:51:41Z",
    "events": 0,
    "skipped": 0
   },
   "20270105": {
    "status": "ok",
-   "checkedAt": "2026-12-30T07:09:08Z",
-   "lastSuccessAt": "2026-12-30T07:09:08Z",
+   "checkedAt": "2026-12-30T19:51:41Z",
+   "lastSuccessAt": "2026-12-30T19:51:41Z",
    "events": 0,
    "skipped": 0
   },
   "20270106": {
    "status": "ok",
-   "checkedAt": "2026-12-30T07:09:08Z",
-   "lastSuccessAt": "2026-12-30T07:09:08Z",
+   "checkedAt": "2026-12-30T19:51:41Z",
+   "lastSuccessAt": "2026-12-30T19:51:41Z",
    "events": 0,
    "skipped": 0
   }
@@ -283,35 +283,28 @@
    "venue": "EverBank Stadium",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/30 - 11:30 AM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "3:51 - 4th",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 61,
+    "away": 17
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/30 - 11:30 AM EST"
+    "period": 4,
+    "clock": "3:51",
+    "display": "3:51 - 4th"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874427/louisville-auburn",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-23T06:28:28Z"
+   "updatedAt": "2026-12-30T19:51:41Z"
   },
   {
    "eventId": "401874428",
@@ -1068,5 +1061,5 @@
    "updatedAt": "2026-12-26T06:33:14Z"
   }
  ],
- "generatedAt": "2026-12-30T07:09:08Z"
+ "generatedAt": "2026-12-30T19:51:41Z"
 }
