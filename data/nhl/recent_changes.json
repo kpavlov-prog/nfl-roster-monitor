@@ -1,10 +1,87 @@
 {
  "league": "nhl",
- "generatedAt": "2026-12-29T16:41:50.990952+00:00",
+ "generatedAt": "2026-12-30T16:23:44.274267+00:00",
  "windowDays": 14,
- "inWindow": 106,
+ "inWindow": 99,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-30T16:23:40.332666+00:00",
+   "teamCode": "TBL",
+   "teamName": "Tampa Bay Lightning",
+   "type": "added",
+   "playerName": "Nick Abruzzese",
+   "position": "C",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-30T16:23:40.332662+00:00",
+   "teamCode": "TBL",
+   "teamName": "Tampa Bay Lightning",
+   "type": "added",
+   "playerName": "Jakob Pelletier",
+   "position": "L",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-30T16:23:40.332653+00:00",
+   "teamCode": "TBL",
+   "teamName": "Tampa Bay Lightning",
+   "type": "added",
+   "playerName": "Dominic James",
+   "position": "C",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-30T16:23:36.890538+00:00",
+   "teamCode": "OTT",
+   "teamName": "Ottawa Senators",
+   "type": "removed",
+   "playerName": "Carter Yakemchuk",
+   "position": "D",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-30T16:23:30.779852+00:00",
+   "teamCode": "DET",
+   "teamName": "Detroit Red Wings",
+   "type": "added",
+   "playerName": "Dylan James",
+   "position": "L",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-30T16:23:30.121148+00:00",
+   "teamCode": "DAL",
+   "teamName": "Dallas Stars",
+   "type": "removed",
+   "playerName": "Brandon Halverson",
+   "position": "G",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-30T16:23:27.107344+00:00",
+   "teamCode": "CGY",
+   "teamName": "Calgary Flames",
+   "type": "removed",
+   "playerName": "Brennan Othmann",
+   "position": "L",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
   {
    "timestamp": "2026-12-29T16:41:50.434842+00:00",
    "teamCode": "WPG",
@@ -1016,160 +1093,6 @@
    "oldValue": "",
    "newValue": "4",
    "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-16T03:51:13.593846+00:00",
-   "teamCode": "VGK",
-   "teamName": "Vegas Golden Knights",
-   "type": "added",
-   "playerName": "Jonas Rondbjerg",
-   "position": "R",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-16T03:51:11.598135+00:00",
-   "teamCode": "TOR",
-   "teamName": "Toronto Maple Leafs",
-   "type": "removed",
-   "playerName": "Noah Chadwick",
-   "position": "D",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-16T03:51:11.598133+00:00",
-   "teamCode": "TOR",
-   "teamName": "Toronto Maple Leafs",
-   "type": "removed",
-   "playerName": "Luke Haymes",
-   "position": "C",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-16T03:51:11.598129+00:00",
-   "teamCode": "TOR",
-   "teamName": "Toronto Maple Leafs",
-   "type": "removed",
-   "playerName": "Cole McWard",
-   "position": "D",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-16T03:51:11.598122+00:00",
-   "teamCode": "TOR",
-   "teamName": "Toronto Maple Leafs",
-   "type": "removed",
-   "playerName": "Artur Akhtyamov",
-   "position": "G",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-16T03:51:10.998240+00:00",
-   "teamCode": "TBL",
-   "teamName": "Tampa Bay Lightning",
-   "type": "removed",
-   "playerName": "Dominic James",
-   "position": "C",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-16T03:51:10.998229+00:00",
-   "teamCode": "TBL",
-   "teamName": "Tampa Bay Lightning",
-   "type": "added",
-   "playerName": "Nick Abruzzese",
-   "position": "C",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-16T03:51:10.288322+00:00",
-   "teamCode": "STL",
-   "teamName": "St. Louis Blues",
-   "type": "removed",
-   "playerName": "Nathan Walker",
-   "position": "L",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-16T03:51:07.491249+00:00",
-   "teamCode": "PHI",
-   "teamName": "Philadelphia Flyers",
-   "type": "removed",
-   "playerName": "Erik Portillo",
-   "position": "G",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-16T03:51:07.491232+00:00",
-   "teamCode": "PHI",
-   "teamName": "Philadelphia Flyers",
-   "type": "added",
-   "playerName": "Aleksei Kolosov",
-   "position": "G",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-16T03:51:04.714025+00:00",
-   "teamCode": "NJD",
-   "teamName": "New Jersey Devils",
-   "type": "removed",
-   "playerName": "Marc McLaughlin",
-   "position": "C",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-16T03:51:02.580968+00:00",
-   "teamCode": "MIN",
-   "teamName": "Minnesota Wild",
-   "type": "added",
-   "playerName": "Arthur Kaliyev",
-   "position": "R",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-16T03:50:59.887833+00:00",
-   "teamCode": "EDM",
-   "teamName": "Edmonton Oilers",
-   "type": "removed",
-   "playerName": "Viljami Marjala",
-   "position": "L",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-16T03:50:55.338510+00:00",
-   "teamCode": "CGY",
-   "teamName": "Calgary Flames",
-   "type": "removed",
-   "playerName": "Alex Nylander",
-   "position": "L",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
   }
  ]
 }
