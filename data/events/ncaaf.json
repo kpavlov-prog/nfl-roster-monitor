@@ -4,199 +4,83 @@
  "sport": "football",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-12-29T00:00:00Z",
-  "toUTC": "2027-01-07T05:00:00Z"
+  "fromUTC": "2026-12-30T00:00:00Z",
+  "toUTC": "2027-01-08T05:00:00Z"
  },
  "dates": {
-  "20261228": {
-   "status": "ok",
-   "checkedAt": "2026-12-30T19:51:41Z",
-   "lastSuccessAt": "2026-12-30T19:51:41Z",
-   "events": 2,
-   "skipped": 0
-  },
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-30T19:51:41Z",
-   "lastSuccessAt": "2026-12-30T19:51:41Z",
+   "checkedAt": "2026-12-31T07:12:19Z",
+   "lastSuccessAt": "2026-12-31T07:12:19Z",
    "events": 3,
    "skipped": 0
   },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-30T19:51:41Z",
-   "lastSuccessAt": "2026-12-30T19:51:41Z",
+   "checkedAt": "2026-12-31T07:12:19Z",
+   "lastSuccessAt": "2026-12-31T07:12:19Z",
    "events": 3,
    "skipped": 0
   },
   "20261231": {
    "status": "ok",
-   "checkedAt": "2026-12-30T19:51:41Z",
-   "lastSuccessAt": "2026-12-30T19:51:41Z",
+   "checkedAt": "2026-12-31T07:12:19Z",
+   "lastSuccessAt": "2026-12-31T07:12:19Z",
    "events": 4,
    "skipped": 0
   },
   "20270101": {
    "status": "ok",
-   "checkedAt": "2026-12-30T19:51:41Z",
-   "lastSuccessAt": "2026-12-30T19:51:41Z",
+   "checkedAt": "2026-12-31T07:12:19Z",
+   "lastSuccessAt": "2026-12-31T07:12:19Z",
    "events": 3,
    "skipped": 0
   },
   "20270102": {
    "status": "ok",
-   "checkedAt": "2026-12-30T19:51:41Z",
-   "lastSuccessAt": "2026-12-30T19:51:41Z",
+   "checkedAt": "2026-12-31T07:12:19Z",
+   "lastSuccessAt": "2026-12-31T07:12:19Z",
    "events": 4,
    "skipped": 0
   },
   "20270103": {
    "status": "ok",
-   "checkedAt": "2026-12-30T19:51:41Z",
-   "lastSuccessAt": "2026-12-30T19:51:41Z",
+   "checkedAt": "2026-12-31T07:12:19Z",
+   "lastSuccessAt": "2026-12-31T07:12:19Z",
    "events": 0,
    "skipped": 0
   },
   "20270104": {
    "status": "ok",
-   "checkedAt": "2026-12-30T19:51:41Z",
-   "lastSuccessAt": "2026-12-30T19:51:41Z",
+   "checkedAt": "2026-12-31T07:12:19Z",
+   "lastSuccessAt": "2026-12-31T07:12:19Z",
    "events": 0,
    "skipped": 0
   },
   "20270105": {
    "status": "ok",
-   "checkedAt": "2026-12-30T19:51:41Z",
-   "lastSuccessAt": "2026-12-30T19:51:41Z",
+   "checkedAt": "2026-12-31T07:12:19Z",
+   "lastSuccessAt": "2026-12-31T07:12:19Z",
    "events": 0,
    "skipped": 0
   },
   "20270106": {
    "status": "ok",
-   "checkedAt": "2026-12-30T19:51:41Z",
-   "lastSuccessAt": "2026-12-30T19:51:41Z",
+   "checkedAt": "2026-12-31T07:12:19Z",
+   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "events": 0,
+   "skipped": 0
+  },
+  "20270107": {
+   "status": "ok",
+   "checkedAt": "2026-12-31T07:12:19Z",
+   "lastSuccessAt": "2026-12-31T07:12:19Z",
    "events": 0,
    "skipped": 0
   }
  },
- "eventCount": 17,
+ "eventCount": 15,
  "events": [
-  {
-   "eventId": "401874424",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-29T19:00:00Z",
-   "espnDate": "20261229",
-   "homeTeam": {
-    "id": "2579",
-    "code": "SC",
-    "name": "South Carolina Gamecocks",
-    "shortName": "South Carolina",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
-    "rosterCode": "SC",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "151",
-    "code": "ECU",
-    "name": "East Carolina Pirates",
-    "shortName": "East Carolina",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
-    "rosterCode": "ECU",
-    "monitored": true
-   },
-   "venue": "Protective Stadium",
-   "neutralSite": true,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 35,
-    "away": 27
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874424/east-carolina-south-carolina",
-     "verified": true
-    }
-   ],
-   "seasonType": 3,
-   "week": 1,
-   "source": "ESPN",
-   "updatedAt": "2026-12-30T07:09:08Z"
-  },
-  {
-   "eventId": "401874425",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-29T22:30:00Z",
-   "espnDate": "20261229",
-   "homeTeam": {
-    "id": "228",
-    "code": "CLEM",
-    "name": "Clemson Tigers",
-    "shortName": "Clemson",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
-    "rosterCode": "CLEM",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "197",
-    "code": "OKST",
-    "name": "Oklahoma State Cowboys",
-    "shortName": "Oklahoma St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
-    "rosterCode": "OKST",
-    "monitored": true
-   },
-   "venue": "Camping World Stadium",
-   "neutralSite": true,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 21,
-    "away": 44
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874425/oklahoma-st-clemson",
-     "verified": true
-    }
-   ],
-   "seasonType": 3,
-   "week": 1,
-   "source": "ESPN",
-   "updatedAt": "2026-12-30T07:09:08Z"
-  },
   {
    "eventId": "401874426",
    "league": "NCAAF",
@@ -283,10 +167,10 @@
    "venue": "EverBank Stadium",
    "neutralSite": true,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "3:51 - 4th",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
@@ -297,14 +181,21 @@
    },
    "gameState": {
     "period": 4,
-    "clock": "3:51",
-    "display": "3:51 - 4th"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874427/louisville-auburn",
+     "verified": true
+    }
+   ],
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-30T19:51:41Z"
+   "updatedAt": "2026-12-31T07:12:19Z"
   },
   {
    "eventId": "401874428",
@@ -334,22 +225,22 @@
    "venue": "Nissan Stadium",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/30 - 3:00 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 20,
+    "away": 27
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/30 - 3:00 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -362,7 +253,7 @@
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-23T06:28:28Z"
+   "updatedAt": "2026-12-31T07:12:19Z"
   },
   {
    "eventId": "401874299",
@@ -392,22 +283,22 @@
    "venue": "State Farm Stadium",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/30 - 7:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 35,
+    "away": 18
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/30 - 7:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -420,7 +311,7 @@
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-23T06:28:28Z"
+   "updatedAt": "2026-12-31T07:12:19Z"
   },
   {
    "eventId": "401874429",
@@ -1061,5 +952,5 @@
    "updatedAt": "2026-12-26T06:33:14Z"
   }
  ],
- "generatedAt": "2026-12-30T19:51:41Z"
+ "generatedAt": "2026-12-31T07:12:19Z"
 }
