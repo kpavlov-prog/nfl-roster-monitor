@@ -10,71 +10,71 @@
  "dates": {
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 9,
    "skipped": 0
   },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 6,
    "skipped": 0
   },
   "20261231": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 9,
    "skipped": 0
   },
   "20270101": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 6,
    "skipped": 0
   },
   "20270102": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 10,
    "skipped": 0
   },
   "20270103": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 8,
    "skipped": 0
   },
   "20270104": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 6,
    "skipped": 0
   },
   "20270105": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 9,
    "skipped": 0
   },
   "20270106": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 5,
    "skipped": 0
   },
   "20270107": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 12,
    "skipped": 0
   }
@@ -979,35 +979,28 @@
    "venue": "Spectrum Center",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/31 - 1:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "7:25 - 4th",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 80,
+    "away": 89
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/31 - 1:00 PM EST"
+    "period": 4,
+    "clock": "7:25",
+    "display": "7:25 - 4th"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/game/_/gameId/401910226/spurs-hornets",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-24T06:38:54Z"
+   "updatedAt": "2026-12-31T20:09:36Z"
   },
   {
    "eventId": "401910227",
@@ -4722,5 +4715,5 @@
    "updatedAt": "2026-12-31T07:12:19Z"
   }
  ],
- "generatedAt": "2026-12-31T07:12:19Z"
+ "generatedAt": "2026-12-31T20:09:36Z"
 }

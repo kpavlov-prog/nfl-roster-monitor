@@ -10,71 +10,71 @@
  "dates": {
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 11,
    "skipped": 0
   },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 5,
    "skipped": 0
   },
   "20261231": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 8,
    "skipped": 0
   },
   "20270101": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 5,
    "skipped": 0
   },
   "20270102": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 14,
    "skipped": 0
   },
   "20270103": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 5,
    "skipped": 0
   },
   "20270104": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 7,
    "skipped": 0
   },
   "20270105": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 9,
    "skipped": 0
   },
   "20270106": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 4,
    "skipped": 0
   },
   "20270107": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 10,
    "skipped": 0
   }
@@ -1181,35 +1181,28 @@
    "venue": "Canadian Tire Centre",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/31 - 2:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "17:12 - 2nd",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 4,
+    "away": 0
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/31 - 2:00 PM EST"
+    "period": 2,
+    "clock": "17:12",
+    "display": "17:12 - 2nd"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nhl/game/_/gameId/401893035/penguins-senators",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-24T06:38:54Z",
+   "updatedAt": "2026-12-31T20:09:36Z",
    "officialLinks": {
     "nhl": {
      "gameId": "2026020642",
@@ -1248,35 +1241,28 @@
    "venue": "Little Caesars Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/31 - 2:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "19:45 - 2nd",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 3
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/31 - 2:00 PM EST"
+    "period": 2,
+    "clock": "19:45",
+    "display": "19:45 - 2nd"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nhl/game/_/gameId/401893036/hurricanes-red-wings",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-24T06:38:54Z",
+   "updatedAt": "2026-12-31T20:09:36Z",
    "officialLinks": {
     "nhl": {
      "gameId": "2026020643",
@@ -1315,35 +1301,28 @@
    "venue": "Benchmark International Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/31 - 2:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "18:28 - 2nd",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 2
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/31 - 2:00 PM EST"
+    "period": 2,
+    "clock": "18:28",
+    "display": "18:28 - 2nd"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nhl/game/_/gameId/401893037/canadiens-lightning",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-24T06:38:54Z",
+   "updatedAt": "2026-12-31T20:09:36Z",
    "officialLinks": {
     "nhl": {
      "gameId": "2026020644",
@@ -1382,35 +1361,28 @@
    "venue": "Nationwide Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/31 - 2:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "16:45 - 2nd",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 2,
+    "away": 3
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/31 - 2:00 PM EST"
+    "period": 2,
+    "clock": "16:45",
+    "display": "16:45 - 2nd"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nhl/game/_/gameId/401893038/capitals-blue-jackets",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-24T06:38:54Z",
+   "updatedAt": "2026-12-31T20:09:36Z",
    "officialLinks": {
     "nhl": {
      "gameId": "2026020645",
@@ -1449,35 +1421,28 @@
    "venue": "T-Mobile Arena",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/31 - 3:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "18:58 - 1st",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 0,
+    "away": 0
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/31 - 3:00 PM EST"
+    "period": 1,
+    "clock": "18:58",
+    "display": "18:58 - 1st"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/nhl/game/_/gameId/401893039/blues-golden-knights",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 2,
    "week": null,
    "source": "ESPN",
-   "updatedAt": "2026-12-24T06:38:54Z",
+   "updatedAt": "2026-12-31T20:09:36Z",
    "officialLinks": {
     "nhl": {
      "gameId": "2026020646",
@@ -5308,5 +5273,5 @@
    }
   }
  ],
- "generatedAt": "2026-12-31T07:12:19Z"
+ "generatedAt": "2026-12-31T20:09:36Z"
 }

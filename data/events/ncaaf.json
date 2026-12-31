@@ -10,71 +10,71 @@
  "dates": {
   "20261229": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 3,
    "skipped": 0
   },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 3,
    "skipped": 0
   },
   "20261231": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 4,
    "skipped": 0
   },
   "20270101": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 3,
    "skipped": 0
   },
   "20270102": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 4,
    "skipped": 0
   },
   "20270103": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 0,
    "skipped": 0
   },
   "20270104": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 0,
    "skipped": 0
   },
   "20270105": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 0,
    "skipped": 0
   },
   "20270106": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 0,
    "skipped": 0
   },
   "20270107": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2026-12-31T20:09:36Z",
+   "lastSuccessAt": "2026-12-31T20:09:36Z",
    "events": 0,
    "skipped": 0
   }
@@ -341,35 +341,28 @@
    "venue": "Raymond James Stadium",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/31 - 12:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "3:13 - 4th",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 15,
+    "away": 18
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/31 - 12:00 PM EST"
+    "period": 4,
+    "clock": "3:13",
+    "display": "3:13 - 4th"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874429/florida-nebraska",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-24T06:38:54Z"
+   "updatedAt": "2026-12-31T20:09:36Z"
   },
   {
    "eventId": "401874396",
@@ -399,35 +392,28 @@
    "venue": "Sun Bowl",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/31 - 2:00 PM EST",
+    "state": "in",
+    "name": "STATUS_IN_PROGRESS",
+    "detail": "10:01 - 2nd",
     "completed": false,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 10,
+    "away": 0
    },
    "gameState": {
-    "period": null,
-    "clock": null,
-    "display": "12/31 - 2:00 PM EST"
+    "period": 2,
+    "clock": "10:01",
+    "display": "10:01 - 2nd"
    },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874396/smu-ucla",
-     "verified": true
-    }
-   ],
+   "externalLinks": [],
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-24T06:38:54Z"
+   "updatedAt": "2026-12-31T20:09:36Z"
   },
   {
    "eventId": "401874430",
@@ -952,5 +938,5 @@
    "updatedAt": "2026-12-26T06:33:14Z"
   }
  ],
- "generatedAt": "2026-12-31T07:12:19Z"
+ "generatedAt": "2026-12-31T20:09:36Z"
 }
