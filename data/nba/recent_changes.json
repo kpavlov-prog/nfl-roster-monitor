@@ -1,10 +1,21 @@
 {
  "league": "nba",
- "generatedAt": "2026-12-30T16:36:36.093520+00:00",
+ "generatedAt": "2026-12-31T16:48:24.762031+00:00",
  "windowDays": 14,
- "inWindow": 47,
+ "inWindow": 38,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-31T16:48:12.381045+00:00",
+   "teamCode": "GS",
+   "teamName": "Golden State Warriors",
+   "type": "number changed",
+   "playerName": "Anthony Davis",
+   "position": "F",
+   "oldValue": "",
+   "newValue": "3",
+   "severity": "low"
+  },
   {
    "timestamp": "2026-12-30T16:36:35.584859+00:00",
    "teamCode": "WSH",
@@ -410,116 +421,6 @@
    "position": "F",
    "oldValue": "32",
    "newValue": "",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-17T15:24:40.889944+00:00",
-   "teamCode": "LAC",
-   "teamName": "LA Clippers",
-   "type": "removed",
-   "playerName": "Rui Hachimura",
-   "position": "F",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-17T15:24:40.889942+00:00",
-   "teamCode": "LAC",
-   "teamName": "LA Clippers",
-   "type": "removed",
-   "playerName": "Kris Dunn",
-   "position": "G",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-17T15:24:40.889939+00:00",
-   "teamCode": "LAC",
-   "teamName": "LA Clippers",
-   "type": "removed",
-   "playerName": "Derrick Jones Jr.",
-   "position": "F",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-17T15:24:40.889934+00:00",
-   "teamCode": "LAC",
-   "teamName": "LA Clippers",
-   "type": "added",
-   "playerName": "Zeke Nnaji",
-   "position": "F",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-17T15:24:40.889921+00:00",
-   "teamCode": "LAC",
-   "teamName": "LA Clippers",
-   "type": "added",
-   "playerName": "Aaron Gordon",
-   "position": "F",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-17T15:24:37.946750+00:00",
-   "teamCode": "DEN",
-   "teamName": "Denver Nuggets",
-   "type": "removed",
-   "playerName": "Zeke Nnaji",
-   "position": "F",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-17T15:24:37.946747+00:00",
-   "teamCode": "DEN",
-   "teamName": "Denver Nuggets",
-   "type": "removed",
-   "playerName": "Aaron Gordon",
-   "position": "F",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-17T15:24:37.946743+00:00",
-   "teamCode": "DEN",
-   "teamName": "Denver Nuggets",
-   "type": "added",
-   "playerName": "Rui Hachimura",
-   "position": "F",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-17T15:24:37.946739+00:00",
-   "teamCode": "DEN",
-   "teamName": "Denver Nuggets",
-   "type": "added",
-   "playerName": "Kris Dunn",
-   "position": "G",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-17T15:24:37.946730+00:00",
-   "teamCode": "DEN",
-   "teamName": "Denver Nuggets",
-   "type": "added",
-   "playerName": "Derrick Jones Jr.",
-   "position": "F",
-   "oldValue": "",
-   "newValue": "ACTIVE",
    "severity": "low"
   }
  ]
