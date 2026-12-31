@@ -1,10 +1,54 @@
 {
  "league": "nhl",
- "generatedAt": "2026-12-30T16:23:44.274267+00:00",
+ "generatedAt": "2026-12-31T16:37:40.662097+00:00",
  "windowDays": 14,
- "inWindow": 99,
+ "inWindow": 94,
  "truncated": false,
  "changes": [
+  {
+   "timestamp": "2026-12-31T16:37:36.217520+00:00",
+   "teamCode": "TBL",
+   "teamName": "Tampa Bay Lightning",
+   "type": "removed",
+   "playerName": "Nikita Kucherov",
+   "position": "R",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
+  {
+   "timestamp": "2026-12-31T16:37:29.976006+00:00",
+   "teamCode": "NJD",
+   "teamName": "New Jersey Devils",
+   "type": "added",
+   "playerName": "Ethan Edwards",
+   "position": "D",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-31T16:37:28.129044+00:00",
+   "teamCode": "MIN",
+   "teamName": "Minnesota Wild",
+   "type": "added",
+   "playerName": "Rieger Lorenz",
+   "position": "L",
+   "oldValue": "",
+   "newValue": "ACTIVE",
+   "severity": "low"
+  },
+  {
+   "timestamp": "2026-12-31T16:37:26.335065+00:00",
+   "teamCode": "EDM",
+   "teamName": "Edmonton Oilers",
+   "type": "removed",
+   "playerName": "Max Jones",
+   "position": "L",
+   "oldValue": "ACTIVE",
+   "newValue": "",
+   "severity": "medium"
+  },
   {
    "timestamp": "2026-12-30T16:23:40.332666+00:00",
    "teamCode": "TBL",
@@ -993,105 +1037,6 @@
    "position": "L",
    "oldValue": "",
    "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-17T15:16:35.212101+00:00",
-   "teamCode": "STL",
-   "teamName": "St. Louis Blues",
-   "type": "removed",
-   "playerName": "Calle Rosen",
-   "position": "D",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-17T15:16:29.037829+00:00",
-   "teamCode": "NJD",
-   "teamName": "New Jersey Devils",
-   "type": "removed",
-   "playerName": "Ethan Edwards",
-   "position": "D",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-17T15:16:29.037822+00:00",
-   "teamCode": "NJD",
-   "teamName": "New Jersey Devils",
-   "type": "removed",
-   "playerName": "Ben Steeves",
-   "position": "L",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-16T19:03:12.071264+00:00",
-   "teamCode": "TBL",
-   "teamName": "Tampa Bay Lightning",
-   "type": "removed",
-   "playerName": "Nick Abruzzese",
-   "position": "C",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-16T19:03:12.071257+00:00",
-   "teamCode": "TBL",
-   "teamName": "Tampa Bay Lightning",
-   "type": "removed",
-   "playerName": "Jakob Pelletier",
-   "position": "L",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-16T19:03:01.177491+00:00",
-   "teamCode": "EDM",
-   "teamName": "Edmonton Oilers",
-   "type": "removed",
-   "playerName": "Alec Regula",
-   "position": "D",
-   "oldValue": "ACTIVE",
-   "newValue": "",
-   "severity": "medium"
-  },
-  {
-   "timestamp": "2026-12-16T19:03:01.177478+00:00",
-   "teamCode": "EDM",
-   "teamName": "Edmonton Oilers",
-   "type": "added",
-   "playerName": "Matt Savoie",
-   "position": "C",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-16T19:02:58.059186+00:00",
-   "teamCode": "COL",
-   "teamName": "Colorado Avalanche",
-   "type": "added",
-   "playerName": "Matthew DiMarsico",
-   "position": "C",
-   "oldValue": "",
-   "newValue": "ACTIVE",
-   "severity": "low"
-  },
-  {
-   "timestamp": "2026-12-16T19:02:55.185618+00:00",
-   "teamCode": "BUF",
-   "teamName": "Buffalo Sabres",
-   "type": "number changed",
-   "playerName": "Braden Schneider",
-   "position": "D",
-   "oldValue": "",
-   "newValue": "4",
    "severity": "low"
   }
  ]
