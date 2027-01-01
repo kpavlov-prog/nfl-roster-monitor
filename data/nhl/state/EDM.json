@@ -3,7 +3,7 @@
   "team": "Edmonton Oilers",
   "source": "NHL Web API",
   "url": "https://api-web.nhle.com/v1/roster/EDM/current",
-  "checkedAt": "2026-12-31T16:37:26.334510+00:00",
+  "checkedAt": "2027-01-01T16:51:49.672901+00:00",
   "players": [
     {
       "name": "Alex Formenton",
@@ -72,6 +72,13 @@
       "name": "Jason Dickinson",
       "position": "C",
       "number": "16",
+      "status": "ACTIVE",
+      "source": "NHL Web API"
+    },
+    {
+      "name": "Joshua Brown",
+      "position": "D",
+      "number": "44",
       "status": "ACTIVE",
       "source": "NHL Web API"
     },
