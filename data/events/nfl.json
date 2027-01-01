@@ -4,77 +4,77 @@
  "sport": "football",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-12-30T00:00:00Z",
-  "toUTC": "2027-01-08T05:00:00Z"
+  "fromUTC": "2026-12-31T00:00:00Z",
+  "toUTC": "2027-01-09T05:00:00Z"
  },
  "dates": {
-  "20261229": {
-   "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
-   "events": 0,
-   "skipped": 0
-  },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2027-01-01T07:32:56Z",
+   "lastSuccessAt": "2027-01-01T07:32:56Z",
    "events": 0,
    "skipped": 0
   },
   "20261231": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2027-01-01T07:32:56Z",
+   "lastSuccessAt": "2027-01-01T07:32:56Z",
    "events": 1,
    "skipped": 0
   },
   "20270101": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2027-01-01T07:32:56Z",
+   "lastSuccessAt": "2027-01-01T07:32:56Z",
    "events": 0,
    "skipped": 0
   },
   "20270102": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2027-01-01T07:32:56Z",
+   "lastSuccessAt": "2027-01-01T07:32:56Z",
    "events": 2,
    "skipped": 0
   },
   "20270103": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2027-01-01T07:32:56Z",
+   "lastSuccessAt": "2027-01-01T07:32:56Z",
    "events": 12,
    "skipped": 0
   },
   "20270104": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2027-01-01T07:32:56Z",
+   "lastSuccessAt": "2027-01-01T07:32:56Z",
    "events": 1,
    "skipped": 0
   },
   "20270105": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2027-01-01T07:32:56Z",
+   "lastSuccessAt": "2027-01-01T07:32:56Z",
    "events": 0,
    "skipped": 0
   },
   "20270106": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2027-01-01T07:32:56Z",
+   "lastSuccessAt": "2027-01-01T07:32:56Z",
    "events": 0,
    "skipped": 0
   },
   "20270107": {
    "status": "ok",
-   "checkedAt": "2026-12-31T07:12:19Z",
-   "lastSuccessAt": "2026-12-31T07:12:19Z",
+   "checkedAt": "2027-01-01T07:32:56Z",
+   "lastSuccessAt": "2027-01-01T07:32:56Z",
+   "events": 0,
+   "skipped": 0
+  },
+  "20270108": {
+   "status": "ok",
+   "checkedAt": "2027-01-01T07:32:56Z",
+   "lastSuccessAt": "2027-01-01T07:32:56Z",
    "events": 0,
    "skipped": 0
   }
@@ -109,22 +109,22 @@
    "venue": "Paycor Stadium",
    "neutralSite": false,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/31 - 8:15 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final/OT",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 37,
+    "away": 30
    },
    "gameState": {
-    "period": null,
+    "period": 5,
     "clock": null,
-    "display": "12/31 - 8:15 PM EST"
+    "display": "Final/OT"
    },
    "externalLinks": [
     {
@@ -137,7 +137,7 @@
    "seasonType": 2,
    "week": 17,
    "source": "ESPN",
-   "updatedAt": "2026-12-24T06:38:54Z"
+   "updatedAt": "2027-01-01T07:32:56Z"
   },
   {
    "eventId": "401873160",
@@ -1010,5 +1010,5 @@
    "updatedAt": "2026-12-28T07:19:22Z"
   }
  ],
- "generatedAt": "2026-12-31T07:12:19Z"
+ "generatedAt": "2027-01-01T07:32:56Z"
 }

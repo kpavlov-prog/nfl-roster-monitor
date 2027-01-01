@@ -4,257 +4,83 @@
  "sport": "football",
  "source": "ESPN",
  "window": {
-  "fromUTC": "2026-12-30T00:00:00Z",
-  "toUTC": "2027-01-08T05:00:00Z"
+  "fromUTC": "2026-12-31T00:00:00Z",
+  "toUTC": "2027-01-09T05:00:00Z"
  },
  "dates": {
-  "20261229": {
-   "status": "ok",
-   "checkedAt": "2026-12-31T20:09:36Z",
-   "lastSuccessAt": "2026-12-31T20:09:36Z",
-   "events": 3,
-   "skipped": 0
-  },
   "20261230": {
    "status": "ok",
-   "checkedAt": "2026-12-31T20:09:36Z",
-   "lastSuccessAt": "2026-12-31T20:09:36Z",
+   "checkedAt": "2027-01-01T07:32:56Z",
+   "lastSuccessAt": "2027-01-01T07:32:56Z",
    "events": 3,
    "skipped": 0
   },
   "20261231": {
    "status": "ok",
-   "checkedAt": "2026-12-31T20:09:36Z",
-   "lastSuccessAt": "2026-12-31T20:09:36Z",
+   "checkedAt": "2027-01-01T07:32:56Z",
+   "lastSuccessAt": "2027-01-01T07:32:56Z",
    "events": 4,
    "skipped": 0
   },
   "20270101": {
    "status": "ok",
-   "checkedAt": "2026-12-31T20:09:36Z",
-   "lastSuccessAt": "2026-12-31T20:09:36Z",
+   "checkedAt": "2027-01-01T07:32:56Z",
+   "lastSuccessAt": "2027-01-01T07:32:56Z",
    "events": 3,
    "skipped": 0
   },
   "20270102": {
    "status": "ok",
-   "checkedAt": "2026-12-31T20:09:36Z",
-   "lastSuccessAt": "2026-12-31T20:09:36Z",
+   "checkedAt": "2027-01-01T07:32:56Z",
+   "lastSuccessAt": "2027-01-01T07:32:56Z",
    "events": 4,
    "skipped": 0
   },
   "20270103": {
    "status": "ok",
-   "checkedAt": "2026-12-31T20:09:36Z",
-   "lastSuccessAt": "2026-12-31T20:09:36Z",
+   "checkedAt": "2027-01-01T07:32:56Z",
+   "lastSuccessAt": "2027-01-01T07:32:56Z",
    "events": 0,
    "skipped": 0
   },
   "20270104": {
    "status": "ok",
-   "checkedAt": "2026-12-31T20:09:36Z",
-   "lastSuccessAt": "2026-12-31T20:09:36Z",
+   "checkedAt": "2027-01-01T07:32:56Z",
+   "lastSuccessAt": "2027-01-01T07:32:56Z",
    "events": 0,
    "skipped": 0
   },
   "20270105": {
    "status": "ok",
-   "checkedAt": "2026-12-31T20:09:36Z",
-   "lastSuccessAt": "2026-12-31T20:09:36Z",
+   "checkedAt": "2027-01-01T07:32:56Z",
+   "lastSuccessAt": "2027-01-01T07:32:56Z",
    "events": 0,
    "skipped": 0
   },
   "20270106": {
    "status": "ok",
-   "checkedAt": "2026-12-31T20:09:36Z",
-   "lastSuccessAt": "2026-12-31T20:09:36Z",
+   "checkedAt": "2027-01-01T07:32:56Z",
+   "lastSuccessAt": "2027-01-01T07:32:56Z",
    "events": 0,
    "skipped": 0
   },
   "20270107": {
    "status": "ok",
-   "checkedAt": "2026-12-31T20:09:36Z",
-   "lastSuccessAt": "2026-12-31T20:09:36Z",
+   "checkedAt": "2027-01-01T07:32:56Z",
+   "lastSuccessAt": "2027-01-01T07:32:56Z",
+   "events": 0,
+   "skipped": 0
+  },
+  "20270108": {
+   "status": "ok",
+   "checkedAt": "2027-01-01T07:32:56Z",
+   "lastSuccessAt": "2027-01-01T07:32:56Z",
    "events": 0,
    "skipped": 0
   }
  },
- "eventCount": 15,
+ "eventCount": 12,
  "events": [
-  {
-   "eventId": "401874426",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-30T02:00:00Z",
-   "espnDate": "20261229",
-   "homeTeam": {
-    "id": "2483",
-    "code": "ORE",
-    "name": "Oregon Ducks",
-    "shortName": "Oregon",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
-    "rosterCode": "ORE",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "248",
-    "code": "HOU",
-    "name": "Houston Cougars",
-    "shortName": "Houston",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
-    "rosterCode": "HOU",
-    "monitored": true
-   },
-   "venue": "Alamodome",
-   "neutralSite": true,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 38,
-    "away": 16
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874426/houston-oregon",
-     "verified": true
-    }
-   ],
-   "seasonType": 3,
-   "week": 1,
-   "source": "ESPN",
-   "updatedAt": "2026-12-30T07:09:08Z"
-  },
-  {
-   "eventId": "401874427",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-30T16:30:00Z",
-   "espnDate": "20261230",
-   "homeTeam": {
-    "id": "2",
-    "code": "AUB",
-    "name": "Auburn Tigers",
-    "shortName": "Auburn",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
-    "rosterCode": "AUB",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "97",
-    "code": "LOU",
-    "name": "Louisville Cardinals",
-    "shortName": "Louisville",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
-    "rosterCode": "LOU",
-    "monitored": true
-   },
-   "venue": "EverBank Stadium",
-   "neutralSite": true,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 61,
-    "away": 17
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874427/louisville-auburn",
-     "verified": true
-    }
-   ],
-   "seasonType": 3,
-   "week": 1,
-   "source": "ESPN",
-   "updatedAt": "2026-12-31T07:12:19Z"
-  },
-  {
-   "eventId": "401874428",
-   "league": "NCAAF",
-   "leagueKey": "ncaaf",
-   "sport": "football",
-   "startTimeUTC": "2026-12-30T20:00:00Z",
-   "espnDate": "20261230",
-   "homeTeam": {
-    "id": "96",
-    "code": "UK",
-    "name": "Kentucky Wildcats",
-    "shortName": "Kentucky",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
-    "rosterCode": "UK",
-    "monitored": true
-   },
-   "awayTeam": {
-    "id": "213",
-    "code": "PSU",
-    "name": "Penn State Nittany Lions",
-    "shortName": "Penn State",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
-    "rosterCode": "PSU",
-    "monitored": true
-   },
-   "venue": "Nissan Stadium",
-   "neutralSite": true,
-   "status": {
-    "state": "post",
-    "name": "STATUS_FINAL",
-    "detail": "Final",
-    "completed": true,
-    "postponed": false,
-    "cancelled": false,
-    "delayed": false
-   },
-   "score": {
-    "home": 20,
-    "away": 27
-   },
-   "gameState": {
-    "period": 4,
-    "clock": null,
-    "display": "Final"
-   },
-   "externalLinks": [
-    {
-     "type": "espn",
-     "label": "ESPN",
-     "url": "https://www.espn.com/college-football/game/_/gameId/401874428/penn-state-kentucky",
-     "verified": true
-    }
-   ],
-   "seasonType": 3,
-   "week": 1,
-   "source": "ESPN",
-   "updatedAt": "2026-12-31T07:12:19Z"
-  },
   {
    "eventId": "401874299",
    "league": "NCAAF",
@@ -341,28 +167,35 @@
    "venue": "Raymond James Stadium",
    "neutralSite": true,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "3:13 - 4th",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 15,
+    "home": 22,
     "away": 18
    },
    "gameState": {
     "period": 4,
-    "clock": "3:13",
-    "display": "3:13 - 4th"
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874429/florida-nebraska",
+     "verified": true
+    }
+   ],
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-31T20:09:36Z"
+   "updatedAt": "2027-01-01T07:32:56Z"
   },
   {
    "eventId": "401874396",
@@ -392,28 +225,35 @@
    "venue": "Sun Bowl",
    "neutralSite": true,
    "status": {
-    "state": "in",
-    "name": "STATUS_IN_PROGRESS",
-    "detail": "10:01 - 2nd",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": 10,
+    "home": 30,
     "away": 0
    },
    "gameState": {
-    "period": 2,
-    "clock": "10:01",
-    "display": "10:01 - 2nd"
+    "period": 4,
+    "clock": null,
+    "display": "Final"
    },
-   "externalLinks": [],
+   "externalLinks": [
+    {
+     "type": "espn",
+     "label": "ESPN",
+     "url": "https://www.espn.com/college-football/game/_/gameId/401874396/smu-ucla",
+     "verified": true
+    }
+   ],
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-31T20:09:36Z"
+   "updatedAt": "2027-01-01T07:32:56Z"
   },
   {
    "eventId": "401874430",
@@ -443,22 +283,22 @@
    "venue": "Allegiant Stadium",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/31 - 3:45 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 35,
+    "away": 24
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/31 - 3:45 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -471,7 +311,7 @@
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-24T06:38:54Z"
+   "updatedAt": "2027-01-01T07:32:56Z"
   },
   {
    "eventId": "401874431",
@@ -501,22 +341,22 @@
    "venue": "Reliant Stadium",
    "neutralSite": true,
    "status": {
-    "state": "pre",
-    "name": "STATUS_SCHEDULED",
-    "detail": "12/31 - 7:30 PM EST",
-    "completed": false,
+    "state": "post",
+    "name": "STATUS_FINAL",
+    "detail": "Final",
+    "completed": true,
     "postponed": false,
     "cancelled": false,
     "delayed": false
    },
    "score": {
-    "home": null,
-    "away": null
+    "home": 31,
+    "away": 28
    },
    "gameState": {
-    "period": null,
+    "period": 4,
     "clock": null,
-    "display": "12/31 - 7:30 PM EST"
+    "display": "Final"
    },
    "externalLinks": [
     {
@@ -529,7 +369,7 @@
    "seasonType": 3,
    "week": 1,
    "source": "ESPN",
-   "updatedAt": "2026-12-24T06:38:54Z"
+   "updatedAt": "2027-01-01T07:32:56Z"
   },
   {
    "eventId": "401874320",
@@ -938,5 +778,5 @@
    "updatedAt": "2026-12-26T06:33:14Z"
   }
  ],
- "generatedAt": "2026-12-31T20:09:36Z"
+ "generatedAt": "2027-01-01T07:32:56Z"
 }
